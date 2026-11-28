@@ -6903,6 +6903,13 @@
 "pay": "2026-11-27",
 "amount": 0.24
 },
+"ARR|2026-12-15": {
+"t": "ARR",
+"ex": "2026-12-15",
+"n": "ARMOUR Residential REIT, Inc.",
+"m": "US",
+"cur": "USD"
+},
 "ART.JO|2025-01-22": {
 "t": "ART.JO",
 "ex": "2025-01-22",
@@ -7243,6 +7250,15 @@
 "m": "US",
 "cur": "USD",
 "amount": 5.757,
+"pay": "2026-12-10"
+},
+"ASR|2026-11-27": {
+"t": "ASR",
+"ex": "2026-11-27",
+"n": "Grupo Aeroportuario del Sureste, S. A. B. de C. V.",
+"m": "US",
+"cur": "USD",
+"amount": 5.369,
 "pay": "2026-12-10"
 },
 "ASX|2025-07-02": {
@@ -7841,7 +7857,8 @@
 "n": "AngloGold Ashanti plc",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-11"
+"pay": "2026-12-11",
+"amount": 0.71
 },
 "AVA|2024-11-26": {
 "t": "AVA",
@@ -9486,7 +9503,8 @@
 "n": "Baxter International Inc.",
 "m": "US",
 "cur": "USD",
-"pay": "2027-01-04"
+"pay": "2027-01-04",
+"amount": 0.01
 },
 "BA|2020-02-13": {
 "t": "BA",
@@ -11915,7 +11933,7 @@
 "BIP|2024-11-29": {
 "t": "BIP",
 "ex": "2024-11-29",
-"n": " Brookfield Infrastructure Partners Inc.",
+"n": "Brookfield Infrastructure Partners Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.405
@@ -11923,7 +11941,7 @@
 "BIP|2025-02-28": {
 "t": "BIP",
 "ex": "2025-02-28",
-"n": " Brookfield Infrastructure Partners Inc.",
+"n": "Brookfield Infrastructure Partners Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.43
@@ -11931,7 +11949,7 @@
 "BIP|2025-05-30": {
 "t": "BIP",
 "ex": "2025-05-30",
-"n": " Brookfield Infrastructure Partners Inc.",
+"n": "Brookfield Infrastructure Partners Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.43
@@ -11939,7 +11957,7 @@
 "BIP|2025-08-29": {
 "t": "BIP",
 "ex": "2025-08-29",
-"n": " Brookfield Infrastructure Partners Inc.",
+"n": "Brookfield Infrastructure Partners Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.43
@@ -11947,7 +11965,7 @@
 "BIP|2026-02-27": {
 "t": "BIP",
 "ex": "2026-02-27",
-"n": " Brookfield Infrastructure Partners Inc.",
+"n": "Brookfield Infrastructure Partners Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.455
@@ -11955,7 +11973,7 @@
 "BIP|2026-05-29": {
 "t": "BIP",
 "ex": "2026-05-29",
-"n": " Brookfield Infrastructure Partners Inc.",
+"n": "Brookfield Infrastructure Partners Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.455
@@ -11963,7 +11981,7 @@
 "BIP|2026-08-31": {
 "t": "BIP",
 "ex": "2026-08-31",
-"n": " Brookfield Infrastructure Partners Inc.",
+"n": "Brookfield Infrastructure Partners Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.455
@@ -11971,7 +11989,7 @@
 "BIP|2026-11-30": {
 "t": "BIP",
 "ex": "2026-11-30",
-"n": " Brookfield Infrastructure Partners Inc.",
+"n": "Brookfield Infrastructure Partners Inc.",
 "m": "US",
 "cur": "USD",
 "pay": "2026-12-31"
@@ -16179,7 +16197,8 @@
 "n": "Cathay General Bancorp",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-07"
+"pay": "2026-12-07",
+"amount": 0.38
 },
 "CAT|2025-01-21": {
 "t": "CAT",
@@ -16617,7 +16636,8 @@
 "n": "Cabot Corporation",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-11"
+"pay": "2026-12-11",
+"amount": 0.473
 },
 "CBU|2024-12-13": {
 "t": "CBU",
@@ -20774,7 +20794,8 @@
 "n": "Columbia Banking System, Inc.",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-14"
+"pay": "2026-12-14",
+"amount": 0.38
 },
 "COLD|2024-12-31": {
 "t": "COLD",
@@ -24053,7 +24074,8 @@
 "n": "Curtiss-Wright Corporation",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-11"
+"pay": "2026-12-11",
+"amount": 0.26
 },
 "CXT|2024-11-29": {
 "t": "CXT",
@@ -25989,6 +26011,13 @@
 "m": "US",
 "cur": "USD",
 "pay": "2027-01-15"
+},
+"DLT.JO|2019-12-18": {
+"t": "DLT.JO",
+"ex": "2019-12-18",
+"n": "Delta Property Fund Limited",
+"m": "JSE",
+"cur": "ZAR"
 },
 "DLX|2024-11-19": {
 "t": "DLX",
@@ -31428,7 +31457,8 @@
 "n": "Evercore Inc.",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-11"
+"pay": "2026-12-11",
+"amount": 0.89
 },
 "EVTC|2024-10-28": {
 "t": "EVTC",
@@ -32711,7 +32741,8 @@
 "n": "First BanCorp.",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-11"
+"pay": "2026-12-11",
+"amount": 0.25
 },
 "FBR.JO|2024-12-18": {
 "t": "FBR.JO",
@@ -34501,7 +34532,8 @@
 "n": "FLEX LNG Ltd.",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-10"
+"pay": "2026-12-10",
+"amount": 0.75
 },
 "FLOC|2025-05-14": {
 "t": "FLOC",
@@ -36303,7 +36335,8 @@
 "n": "Fortive Corporation",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-28"
+"pay": "2026-12-28",
+"amount": 0.07
 },
 "FULT|2024-12-31": {
 "t": "FULT",
@@ -37185,7 +37218,7 @@
 "n": "Greencoat Renewables PLC",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.3233
+"amount": 0.3243
 },
 "GDV|2026-03-17": {
 "t": "GDV",
@@ -37760,7 +37793,8 @@
 "n": "Griffon Corporation",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-16"
+"pay": "2026-12-16",
+"amount": 0.25
 },
 "GFI.JO|2025-03-12": {
 "t": "GFI.JO",
@@ -38233,7 +38267,8 @@
 "n": "CGI Inc.",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-18"
+"pay": "2026-12-18",
+"amount": 0.13
 },
 "GIC|2024-11-08": {
 "t": "GIC",
@@ -42152,7 +42187,8 @@
 "n": "Huntington Ingalls Industries, Inc.",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-11"
+"pay": "2026-12-11",
+"amount": 1.41
 },
 "HIMX|2025-06-30": {
 "t": "HIMX",
@@ -44628,7 +44664,8 @@
 "n": "Huntsman Corporation",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-11"
+"pay": "2026-12-11",
+"amount": 0.088
 },
 "HWC|2024-12-05": {
 "t": "HWC",
@@ -45032,7 +45069,8 @@
 "n": "Bright Horizon Energy Corporation",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-01"
+"pay": "2026-12-01",
+"amount": 0.703
 },
 "H|2024-11-22": {
 "t": "H",
@@ -52166,7 +52204,8 @@
 "n": "LCI Industries",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-11"
+"pay": "2026-12-11",
+"amount": 1.15
 },
 "LCLN|2026-09-01": {
 "t": "LCLN",
@@ -57578,7 +57617,8 @@
 "n": "MillerKnoll, Inc.",
 "m": "US",
 "cur": "USD",
-"pay": "2027-01-15"
+"pay": "2027-01-15",
+"amount": 0.188
 },
 "MLM|2024-12-02": {
 "t": "MLM",
@@ -60821,7 +60861,8 @@
 "n": "National Bank Holdings Corporation",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-15"
+"pay": "2026-12-15",
+"amount": 0.33
 },
 "NBIX|1995-12-29": {
 "t": "NBIX",
@@ -61223,7 +61264,8 @@
 "n": "NextEra Energy, Inc.",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-15"
+"pay": "2026-12-15",
+"amount": 0.623
 },
 "NEM|2024-11-27": {
 "t": "NEM",
@@ -62912,7 +62954,7 @@
 "n": "NEPI Rockcastle",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 5.495
+"amount": 5.494
 },
 "NRP|2025-03-11": {
 "t": "NRP",
@@ -64832,6 +64874,13 @@
 "cur": "ZAR",
 "amount": 1.1
 },
+"OCE.JO|2026-12-22": {
+"t": "OCE.JO",
+"ex": "2026-12-22",
+"n": "Oceana Group Limited",
+"m": "JSE",
+"cur": "ZAR"
+},
 "OCFC|2024-11-04": {
 "t": "OCFC",
 "ex": "2024-11-04",
@@ -65897,7 +65946,8 @@
 "n": "Olin Corporation",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-11"
+"pay": "2026-12-11",
+"amount": 0.2
 },
 "OMAB|2024-11-19": {
 "t": "OMAB",
@@ -71823,7 +71873,8 @@
 "n": "Perdoceo Education Corporation",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-11"
+"pay": "2026-12-11",
+"amount": 0.17
 },
 "PRGO|2024-11-29": {
 "t": "PRGO",
@@ -71888,7 +71939,8 @@
 "n": "Perrigo Company plc",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-15"
+"pay": "2026-12-15",
+"amount": 0.29
 },
 "PRGS|2024-08-30": {
 "t": "PRGS",
@@ -72377,7 +72429,7 @@
 "n": "Prosus",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 3.799
+"amount": 3.798
 },
 "PRX.JO|2026-11-05": {
 "t": "PRX.JO",
@@ -75478,7 +75530,7 @@
 "n": "Reinet",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 8.262
+"amount": 8.261
 },
 "RNR|2024-12-13": {
 "t": "RNR",
@@ -82135,7 +82187,7 @@
 "n": "Sirius Real Estate Limited",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.5812
+"amount": 0.5811
 },
 "SRE.JO|2025-06-25": {
 "t": "SRE.JO",
@@ -82143,7 +82195,7 @@
 "n": "Sirius Real Estate Limited",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.5869
+"amount": 0.5868
 },
 "SRE.JO|2025-12-10": {
 "t": "SRE.JO",
@@ -84023,7 +84075,8 @@
 "n": "Silvercorp Metals Inc.",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-11"
+"pay": "2026-12-11",
+"amount": 0.013
 },
 "SWKS|2024-12-03": {
 "t": "SWKS",
@@ -84942,6 +84995,13 @@
 "m": "JSE",
 "cur": "ZAR",
 "amount": 4.3
+},
+"TBS.JO|2027-01-13": {
+"t": "TBS.JO",
+"ex": "2027-01-13",
+"n": "Tiger Brands",
+"m": "JSE",
+"cur": "ZAR"
 },
 "TCBK|2024-12-06": {
 "t": "TCBK",
@@ -93467,7 +93527,7 @@
 "VMRK|2025-01-02": {
 "t": "VMRK",
 "ex": "2025-01-02",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.675
@@ -93475,7 +93535,7 @@
 "VMRK|2025-03-31": {
 "t": "VMRK",
 "ex": "2025-03-31",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.693
@@ -93483,7 +93543,7 @@
 "VMRK|2025-06-24": {
 "t": "VMRK",
 "ex": "2025-06-24",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.693
@@ -93491,7 +93551,7 @@
 "VMRK|2025-09-25": {
 "t": "VMRK",
 "ex": "2025-09-25",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.693
@@ -93499,7 +93559,7 @@
 "VMRK|2026-01-02": {
 "t": "VMRK",
 "ex": "2026-01-02",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.693
@@ -93507,7 +93567,7 @@
 "VMRK|2026-03-30": {
 "t": "VMRK",
 "ex": "2026-03-30",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.703
@@ -93515,7 +93575,7 @@
 "VMRK|2026-06-29": {
 "t": "VMRK",
 "ex": "2026-06-29",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.703
@@ -93523,7 +93583,7 @@
 "VMRK|2026-10-05": {
 "t": "VMRK",
 "ex": "2026-10-05",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.703,
@@ -96349,6 +96409,14 @@
 "m": "US",
 "cur": "USD",
 "amount": 0.43,
+"pay": "2026-12-30"
+},
+"WH|2026-12-15": {
+"t": "WH",
+"ex": "2026-12-15",
+"n": "Wyndham Hotels & Resorts, Inc.",
+"m": "US",
+"cur": "USD",
 "pay": "2026-12-30"
 },
 "WINA|2024-11-13": {
@@ -99505,7 +99573,8 @@
 "n": "Yum! Brands, Inc.",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-11"
+"pay": "2026-12-11",
+"amount": 0.75
 },
 "ZBH|2024-12-30": {
 "t": "ZBH",
