@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T11:50:00+02:00",
+  "generated": "2026-11-30T17:50:00+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -18,7 +18,7 @@
           "actual": -0.2,
           "forecast": -0.1,
           "previous": 0.4,
-          "next_release": null,
+          "next_release": "2026-12-01",
           "source": "Stats SA",
           "url": "https://www.sanews.gov.za/node/84138"
         },
@@ -114,7 +114,7 @@
           "actual": 49.6,
           "forecast": null,
           "previous": 48.7,
-          "next_release": null,
+          "next_release": "2026-12-01",
           "source": "Absa / BER",
           "url": "https://www.ber.ac.za/Documents/ViewMode/f6a83e2c-5cd5-4fa2-817e-d7ed68b0560d"
         },
@@ -189,14 +189,14 @@
           "better": "higher",
           "threshold": 2.0,
           "frequency": "monthly",
-          "period": "Sep 2026",
-          "release_date": "2026-10-30",
-          "actual": 19.8,
+          "period": "Oct 2026",
+          "release_date": "2026-11-30",
+          "actual": 11.6,
           "forecast": null,
-          "previous": 19.0,
+          "previous": 17.8,
           "next_release": null,
           "source": "SARS",
-          "url": "https://www.sars.gov.za/wp-content/uploads/Docs/TradeStats/2026TradeStats/Sep9987/Media-Release-September-2026.pdf"
+          "url": "https://www.riotimesonline.com/south-africa-trade-surplus-october-2026/"
         },
         {
           "key": "bus_conf",
@@ -210,7 +210,7 @@
           "actual": 38,
           "forecast": null,
           "previous": 39,
-          "next_release": null,
+          "next_release": "2026-12-02",
           "source": "RMB / BER",
           "url": "https://www.rmb.co.za/news/rmb-ber-business-confidence-stabilises-after-q2-setback"
         },
@@ -226,7 +226,7 @@
           "actual": -13,
           "forecast": null,
           "previous": -19,
-          "next_release": null,
+          "next_release": "2026-12-04",
           "source": "FNB / BER",
           "url": "https://tradingeconomics.com/south-africa/consumer-confidence/news/584526"
         }
