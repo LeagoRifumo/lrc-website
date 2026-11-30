@@ -848,3 +848,30 @@ window.LRCCal = {
   const s = document.createElement('script'); s.src = m.src.replace(/main\.js(\?.*)?$/, 'members.js?v=13.2'); document.body.appendChild(s);
   if (!document.querySelector('script[src*="snapshot.js"]')) { const k = document.createElement('script'); k.src = m.src.replace(/main\.js(\?.*)?$/, 'snapshot.js?v=15.0'); document.body.appendChild(k); }
 })();
+
+/* ---------- 30 Nov 2026: LRC badge — the 7 score areas as one small shape ----------
+   window.LRCBadge(grp, size, label?) -> SVG string. grp = { valuation, growth, profitability, health, income, sentiment, technical } (0-100).
+   The further a point reaches out, the better that area scores; the dashed ring is 50 (average). */
+window.LRCBadge = (grp, size = 64, label) => {
+  const K = [['valuation', 'Value'], ['growth', 'Growth'], ['profitability', 'Profit'], ['health', 'Health'], ['income', 'Income'], ['sentiment', 'Sentiment'], ['technical', 'Trend']];
+  if (!grp) return '';
+  const c = size / 2, R = size / 2 - 3, n = K.length;
+  const pt = (i, f) => { const a = -Math.PI / 2 + i * 2 * Math.PI / n; return [c + Math.cos(a) * R * f, c + Math.sin(a) * R * f]; };
+  const poly = f => K.map((_, i) => pt(i, f).map(v => v.toFixed(1)).join(',')).join(' ');
+  const vals = K.map(([k]) => { const v = grp[k]; return typeof v === 'number' && isFinite(v) ? Math.max(0.06, Math.min(1, v / 100)) : 0.06; });
+  const avg = K.map(([k]) => grp[k]).filter(v => typeof v === 'number').reduce((a, b, _, A) => a + b / A.length, 0);
+  const col = avg >= 60 ? '#2FA36B' : avg >= 45 ? '#D9A93E' : '#E3262B';
+  const tip = (label ? label + ' — ' : '') + 'LRC score areas: ' + K.map(([k, l]) => `${l} ${grp[k] ?? '—'}`).join(' · ');
+  return `<svg class="lrc-badge" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" role="img" aria-label="${tip}"><title>${tip}</title>
+    <polygon points="${poly(1)}" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.14)"/>
+    <polygon points="${poly(.5)}" fill="none" stroke="rgba(255,255,255,.18)" stroke-dasharray="2 2"/>
+    ${K.map((_, i) => { const [x, y] = pt(i, 1); return `<line x1="${c}" y1="${c}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="rgba(255,255,255,.07)"/>`; }).join('')}
+    <polygon points="${K.map((_, i) => pt(i, vals[i]).map(v => v.toFixed(1)).join(',')).join(' ')}" fill="${col}" fill-opacity=".35" stroke="${col}" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+};
+window.LRCGradeLegend = () => `<p class="lrc-legend"><b>How to read LRC grades:</b> <span class="sig sig-strong-buy">${window.LRC_SAFE ? 'Top scoring' : 'STRONG BUY'}</span> 75+ · <span class="sig sig-buy">${window.LRC_SAFE ? 'Strong' : 'BUY'}</span> 60–74 · <span class="sig sig-hold">${window.LRC_SAFE ? 'Average' : 'HOLD'}</span> 40–59 · <span class="sig sig-sell">${window.LRC_SAFE ? 'Weak' : 'SELL'}</span> 25–39 · <span class="sig sig-strong-sell">${window.LRC_SAFE ? 'Lowest scoring' : 'STRONG SELL'}</span> under 25 — out of 100, scored against companies in the same sector. Model scores for research and education, not advice.</p>`;
+
+/* ---------- 30 Nov 2026: load the client-experience extras (freshness, track record, onboarding, alerts, company tabs) ---------- */
+(() => {
+  const m = document.querySelector('script[src*="assets/js/main.js"]'); if (!m || document.querySelector('script[src*="lrc-plus.js"]')) return;
+  const s = document.createElement('script'); s.src = m.src.replace(/main\.js(\?.*)?$/, 'lrc-plus.js?v=1.0'); s.defer = true; document.body.appendChild(s);
+})();

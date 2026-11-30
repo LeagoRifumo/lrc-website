@@ -139,7 +139,7 @@
     IN.querySelector('.sn-x').onclick = close;
     IN.querySelectorAll('.sn-per button').forEach(b => b.onclick = () => { IN.querySelectorAll('.sn-per button').forEach(x => x.classList.toggle('on', x === b)); $('snFin').innerHTML = finChart(fs, b.dataset.per, (fs && fs.cur) || cur); });
     IN.querySelectorAll('[data-snap]').forEach(b => b.onclick = () => open(b.dataset.snap));
-    const st = IN.querySelector('.sn-star'); st.onclick = () => { const s = new Set(store.get('lrc_mine', [])); s.has(r.t) ? s.delete(r.t) : s.add(r.t); store.set('lrc_mine', [...s]); st.textContent = s.has(r.t) ? '★ On my list' : '☆ Add to my list'; };
+    const st = IN.querySelector('.sn-star'); st.onclick = () => { const s = new Set(store.get('lrc_mine', [])); s.has(r.t) ? s.delete(r.t) : s.add(r.t); store.set('lrc_mine', [...s]); window.dispatchEvent(new Event('lrcmine')); st.textContent = s.has(r.t) ? '★ On my list' : '☆ Add to my list'; };
     // remember for "Recently viewed"
     try { const k = 'lrc_recent', l = JSON.parse(localStorage.getItem(k)) || [], url = `${BASE}stock.html?t=${encodeURIComponent(r.t)}`; localStorage.setItem(k, JSON.stringify([{ l: r.t.replace('.JO', ''), u: url }].concat(l.filter(x => x.u !== url)).slice(0, 8))); } catch (e) {}
     IN.parentElement.scrollTop = 0;
