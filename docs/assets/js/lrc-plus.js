@@ -263,6 +263,26 @@
     };
   }
 
+  /* phones: Sign in and the market switch live inside the ☰ menu (header keeps search, 🔔 and ☰) */
+  function phoneMenu() {
+    const menu = document.getElementById('menu'); if (!menu || menu.querySelector('.menu-extra')) return;
+    const li = document.createElement('li'); li.className = 'menu-extra';
+    const draw = () => {
+      const acct = document.querySelector('.nav-cta .btn-acct'), mk = LS.get('lrc_mkt', 'JSE') === 'US' ? 'US' : 'JSE';
+      li.innerHTML = `<div class="mx-row"><span>Market</span><button type="button" data-m="JSE" class="${mk === 'JSE' ? 'on' : ''}">JSE</button><button type="button" data-m="US" class="${mk === 'US' ? 'on' : ''}">New York</button></div>
+        <a class="mx-acct" href="${acct ? acct.getAttribute('href') : BASE + 'top-picks.html#join'}">${acct ? esc(acct.textContent.trim()) : 'Sign in'} →</a>`;
+      li.querySelectorAll('[data-m]').forEach(b => b.onclick = () => {
+        const sel = document.getElementById('hdrMkt');
+        if (sel) { sel.value = b.dataset.m; sel.dispatchEvent(new Event('change', { bubbles: true })); }
+        else { LS.set('lrc_mkt', b.dataset.m); window.dispatchEvent(new CustomEvent('lrcmarket', { detail: b.dataset.m })); }
+        setTimeout(draw, 50);
+      });
+    };
+    draw(); menu.insertBefore(li, menu.firstChild);
+    window.addEventListener('lrcmarket', () => setTimeout(draw, 50));
+    setTimeout(draw, 1500);                       // the account button is added by members.js after load
+  }
+
   /* grade legend on the scanner (where most grades appear) */
   function legend() {
     if (page !== 'scanner.html' || !window.LRCGradeLegend) return;
@@ -272,7 +292,7 @@
 
   /* ================= boot ================= */
   const boot = () => {
-    freshness(); legend(); setupLine(); trackStrip(); bell(); tabs();
+    freshness(); legend(); phoneMenu(); setupLine(); trackStrip(); bell(); tabs();
     window.addEventListener('lrcticker', e => tabs(e.detail));
     window.addEventListener('hashchange', () => tabs());
     if (!LS.get('lrc_setup', null)) setTimeout(() => onboarding(false), 4000);

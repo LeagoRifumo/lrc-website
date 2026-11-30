@@ -1929,3 +1929,39 @@ footer .cols.cols5{grid-template-columns:1.3fr repeat(4,1fr);gap:28px}
 .cmp-float th.me{background:#1d1a12}
 .cmp-float th:first-child{position:relative;z-index:2}
 @media (max-width:620px){.az-view button{font-size:13.5px;padding:9px 8px}.az-view button small{font-size:11px}}
+/* 30 Nov 2026: readable text on phones — nothing below 12px for words, 11px for grade badges */
+@media (max-width:620px){
+  #scWrap small,#scWrap span:not(.sig):not(.tag):not(.liq-thin):not(.dot),.az-card small,.az-ml,.dash small,.dashwrap small,.hm-sh,.rk,.wl small,table small{font-size:max(12px,1em)!important}
+  .sig,.tag,.pill,.liq-thin,.az-pt,.az-val,.rchip,.tagb,table.heat .sig{font-size:11px!important;letter-spacing:.04em}
+  th,.az-tbl th,#scWrap th{font-size:11.5px!important}
+}
+@media (max-width:620px){
+  main :is(small,span,b,em,i,td,label,li,p,a,div,strong):not(.sig):not(.tag):not(.pill):not(.liq-thin):not(.az-pt):not(.az-val):not(.rchip):not(.tagb):not(.dot):not(svg *){font-size:max(12px,1em)}
+}
+/* 30 Nov 2026: simpler phone header — Sign in + market switch move into the ☰ menu */
+.menu-extra{display:none}
+@media (max-width:560px){
+  .nav-cta .btn-acct,.nav-cta .mkt-switch{display:none!important}
+  .nav-cta{gap:8px}
+  .menu.open .menu-extra{display:block;padding:6px 0 12px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:4px}
+  .mx-row{display:flex;align-items:center;gap:8px}.mx-row span{color:var(--muted);font-size:13px;margin-right:4px}
+  .mx-row button{flex:1;background:rgba(7,8,12,.5);border:1px solid var(--line);border-radius:999px;color:var(--text);font:inherit;font-weight:700;font-size:14px;padding:8px 10px;cursor:pointer}
+  .mx-row button.on{border-color:var(--gold);background:rgba(217,169,62,.14);color:var(--gold-2)}
+  .menu.open a.mx-acct{display:inline-block;margin-top:10px;border:1px solid var(--gold);border-radius:999px;padding:8px 16px!important;color:var(--gold-2);font-weight:800;border-bottom:1px solid var(--gold)!important}
+}
+@media (max-width:480px){.az-badge{display:none}.az-h-l{min-width:0}.az-h-l>div{min-width:0}.az-h-l h2{overflow-wrap:anywhere}.az-h-px,.az-h-g{min-width:0;max-width:100%}}
+@media (max-width:620px){.erows,.erow{max-width:100%;min-width:0}.erow>*{min-width:0}.erow .mn,.erow small,.erow b{overflow-wrap:anywhere;white-space:normal}}
+@media (max-width:620px){
+  .az-perf{grid-template-columns:repeat(3,minmax(0,1fr))!important}.az-perf>*{min-width:0}.az-perf span{white-space:normal}
+  .cd{white-space:normal;max-width:100%}
+  .box{max-width:100%;overflow-wrap:anywhere;min-width:0}
+}
+@media (max-width:620px){#authF,#authF *{min-width:0;max-width:100%}#authF input,#authF select,#authF button{box-sizing:border-box}}
+/* 30 Nov 2026: goal-based menu — spacing scales with the screen so the header never overflows (1281px and up) */
+@media (min-width:1281px){
+  .site-header .menu{gap:clamp(8px,calc((100vw - 1281px) * .04 + 8px),22px)!important}
+  .site-header .menu a{font-size:clamp(12.5px,calc((100vw - 1281px) * .006 + 12.5px),14.5px)!important}
+  .site-header .wrap.nav{padding-left:clamp(14px,2vw,32px);padding-right:clamp(14px,2vw,32px)}
+  .nav-cta{gap:clamp(5px,.5vw,10px)!important}
+  .nav-cta .btn{padding:8px clamp(9px,.8vw,14px)!important;font-size:clamp(12.5px,.95vw,14px)!important}
+}
