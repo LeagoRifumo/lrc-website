@@ -103,7 +103,9 @@ window.LRC_MEMBER_NEWS = [
     const bar = document.createElement('div'); bar.className = 'mbar';
     bar.innerHTML = `<span>🔒 <b>Today's Top Picks are ready.</b> Free account, takes 30 seconds.</span><a class="btn btn-gold" href="${BASE}top-picks.html#join">See Top Picks →</a><button aria-label="Close">×</button>`;
     document.body.appendChild(bar);
-    const open = () => { if (shown) return; shown = true; bar.classList.add('show'); try { sessionStorage.setItem('lrc_mbar', '1'); } catch (e) {} };
+    // one pop-up at a time (30 Nov 2026): never while the welcome box is open, and not on a visitor's very first page
+    const firstVisit = () => { try { if (document.getElementById('lrcOnb')) return true; const pg = (location.pathname.split('/').pop() || 'index.html'); return !localStorage.getItem('lrc_setup') && ['index.html', 'scanner.html', 'analyzer.html', 'top-picks.html', 'research.html', ''].includes(pg); } catch (e) { return false; } };
+    const open = () => { if (shown || firstVisit()) return; shown = true; bar.classList.add('show'); try { sessionStorage.setItem('lrc_mbar', '1'); } catch (e) {} };
     bar.querySelector('button').onclick = () => bar.classList.remove('show');
     setTimeout(open, 40000);
     addEventListener('scroll', () => { if (scrollY > (document.body.scrollHeight - innerHeight) * 0.55) open(); }, { passive: true });

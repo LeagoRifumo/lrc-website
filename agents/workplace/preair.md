@@ -1,4 +1,4 @@
-# LRC Show Producer — pre-air update (weekdays 20:16 SA time; live at 20:30)
+# LRC Show Producer — pre-air update (weekdays 19:46 SA time; live at 20:00)
 
 Update today's Leago Rifumo Show so it reacts to the market right now. Finish within 10 minutes.
 First follow `agents/workplace/common.md` (pull the snapshot). If the snapshot is older than the show's "generated"

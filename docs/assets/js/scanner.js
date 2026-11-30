@@ -40,8 +40,19 @@ const SAFE = window.LRC_SAFE === true && !$('paper');   // the one-page summary 
 if ($('scTbl')) {
   let S, E, SE, mkt = getMkt(), tab = (location.hash || '#stocks').slice(1), sortD = -1, shown = 120;
   const sel = $('scMkt'); sel.value = mkt;
-  sel.addEventListener('change', () => { mkt = sel.value; setMkt(mkt); shown = 120; fillSectors(); drawAll(); });
-  window.addEventListener('lrcmarket', e => { if (e.detail !== mkt) { mkt = e.detail; sel.value = mkt; shown = 120; fillSectors(); drawAll(); } });
+  sel.addEventListener('change', () => { mkt = sel.value; setMkt(mkt); shown = 120; ensureMkt(mkt).then(() => { fillSectors(); drawAll(); }); });
+  window.addEventListener('lrcmarket', e => { if (e.detail !== mkt) { mkt = e.detail; sel.value = mkt; shown = 120; ensureMkt(mkt).then(() => { fillSectors(); drawAll(); }); } });
+  /* 30 Nov 2026: load one market at a time (stocks_JSE.json / stocks_US.json); the other market loads only when you switch.
+     Falls back to the combined stocks.json if the split files are not there yet. */
+  let QUOTES = null; const LOADED = new Set();
+  const overlay = rows => { if (!QUOTES) return; rows.forEach(r => { const x = QUOTES[r.t]; if (x && x[0]) { r.px = x[0]; if (x[1] !== null && x[1] !== undefined) r.chg = x[1]; } }); };
+  const loadStocks = m => get('scan/stocks_' + m + '.json').then(v => ({ v, m })).catch(() => get('scan/stocks.json').then(v => ({ v, m: 'ALL' })));
+  function ensureMkt(m) {
+    if (!S || LOADED.has(m) || LOADED.has('ALL')) return Promise.resolve();
+    $('scTbl') && ($('scTbl').innerHTML = '<p class="muted-load" style="padding:18px">Loading ' + (m === 'JSE' ? 'JSE' : 'New York') + ' companies…</p>');
+    return loadStocks(m).then(({ v, m: got }) => { const have = new Set(S.rows.map(r => r.t)); const add = v.rows.filter(r => !have.has(r.t)); if (!S.live || v.generated >= S.generated) overlay(add); S.rows = S.rows.concat(add); LOADED.add(got); })
+      .catch(() => {});
+  }
   const tabs = document.querySelectorAll('#scTabs button');
   const showTab = t => { if (SAFE && t === 'setups') t = 'stocks'; tab = ['stocks', 'setups', 'invest', 'etfs', 'sectors', 'how'].includes(t) ? t : 'stocks'; tabs.forEach(b => b.classList.toggle('on', b.dataset.t === tab));
     mode = tab === 'invest' ? 'investment' : 'trading';
@@ -195,12 +206,12 @@ if ($('scTbl')) {
       .map(a => a.map(x => `"${String(x).replace(/"/g, '""')}"`).join(',')).join('\n');
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' })); a.download = `LRC_Scanner_${mkt}_${(S.as_of || {})[mkt] || ''}.csv`; a.click();
   });
-  Promise.allSettled([get('scan/stocks.json'), get('scan/etfs.json'), get('scan/sectors.json'), get('scan/quotes.json')]).then(([a, b, c, qq]) => {
+  Promise.allSettled([loadStocks(mkt), get('scan/etfs.json'), get('scan/sectors.json'), get('scan/quotes.json')]).then(([a, b, c, qq]) => {
     if (a.status !== 'fulfilled') { fail($('scTbl'), 'scanner'); return; }
-    S = a.value; E = b.status === 'fulfilled' ? b.value : null; SE = c.status === 'fulfilled' ? c.value : null;
+    S = a.value.v; LOADED.add(a.value.m); E = b.status === 'fulfilled' ? b.value : null; SE = c.status === 'fulfilled' ? c.value : null;
     // live prices (refreshed every 15 minutes) laid over the last full scan
-    if (qq.status === 'fulfilled' && qq.value && qq.value.q && qq.value.generated > S.generated) { const Q = qq.value.q; S.rows.forEach(r => { const x = Q[r.t]; if (x && x[0]) { r.px = x[0]; if (x[1] !== null && x[1] !== undefined) r.chg = x[1]; } }); S.live = qq.value.generated; }
-    $('scMeta').innerHTML = `<span class="ai">● Built by <b>${esc((window.LRCBrand || (x => x))(S.agent))}</b></span><span>Prices as of <b>JSE ${esc(S.as_of?.JSE || '—')} · NY ${esc(S.as_of?.US || '—')}</b></span><span>Scored <b>${when(S.generated)}</b></span>${S.live ? `<span class="ai">● Live prices <b>${when(S.live)}</b></span>` : ''}<span><b>${S.rows.length}</b> companies · <b>${E ? E.rows.length : 0}</b> ETFs</span>`;
+    if (qq.status === 'fulfilled' && qq.value && qq.value.q && qq.value.generated > S.generated) { QUOTES = qq.value.q; overlay(S.rows); S.live = qq.value.generated; }
+    $('scMeta').innerHTML = `<span class="ai">● Built by <b>${esc((window.LRCBrand || (x => x))(S.agent))}</b></span><span>Prices as of <b>JSE ${esc(S.as_of?.JSE || '—')} · NY ${esc(S.as_of?.US || '—')}</b></span><span>Scored <b>${when(S.generated)}</b></span>${S.live ? `<span class="ai">● Live prices <b>${when(S.live)}</b></span>` : ''}<span><b>${S.rows.length}</b> ${a.value.m === 'ALL' ? '' : (mkt === 'JSE' ? 'JSE ' : 'New York ')}companies · <b>${E ? E.rows.length : 0}</b> ETFs</span>`;
     fillSectors(); showTab(tab);
   });
 }

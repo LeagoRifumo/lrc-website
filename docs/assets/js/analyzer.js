@@ -25,6 +25,7 @@
   let CUR = null;          // { t, d, fs }
   let FSV = { st: 'is', per: 'annual' };
   let IVP = 'annual';   // intrinsic value history: 'annual' | 'quarterly'
+  let VIEW = /^#(az-)?compare$/.test(location.hash) ? 'compare' : 'analysis';   // 'analysis' | 'compare' (Compare tab opens only when clicked)
   const P = () => MODE === 'plain';
 
   /* ---------------- formatting ---------------- */
@@ -299,29 +300,55 @@
         if (m && m.t !== T) return open(m.t, true);
         $('azOut').innerHTML = `<div class="az-card"><h3>We couldn't find “${esc(T)}”</h3><p>It may not be in the LRC Stock Scanner yet (we cover about 2,500 New York and all liquid JSE companies). Search by name above or pick one from the screener.</p></div>`; return;
       }
+      VIEW = /^#(az-)?compare$/.test(location.hash) ? 'compare' : 'analysis';
       CUR = { t: T, d: a.value, fs: b.status === 'fulfilled' ? b.value : null };
       window.dispatchEvent(new CustomEvent('lrcticker', { detail: a.value.row.t }));
       FSV = { st: 'is', per: 'annual' }; IVP = 'annual';
       render();
+      if (VIEW === 'analysis' && /^#az-[a-z]+$/.test(location.hash)) { const el = document.querySelector(location.hash); if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth' }), 60); }
+      else if (VIEW === 'compare') setTimeout(scrollToView, 60);
     });
   }
   window.addEventListener('popstate', () => { const t = new URLSearchParams(location.search).get('t'); if (t) open(t, false); else { CUR = null; $('azOut').innerHTML = ''; } });
 
   function render() {
     const { d } = CUR, r = d.row, nm = r.n || short(r.t);
-    document.title = `${nm} (${short(r.t)}) — Stock Analyzer | Leago Rifumo Capital`;
+    document.title = `${nm} (${short(r.t)}) — ${VIEW === 'compare' ? 'Compare with competitors' : 'Stock Analyzer'} | Leago Rifumo Capital`;
+    cmpFloatOff();
+    const tabs = `<div class="az-view" role="tablist"><button type="button" role="tab" data-view="analysis" class="${VIEW === 'analysis' ? 'on' : ''}" aria-selected="${VIEW === 'analysis'}">Full analysis<small>every number explained</small></button><button type="button" role="tab" data-view="compare" class="${VIEW === 'compare' ? 'on' : ''}" aria-selected="${VIEW === 'compare'}">Compare with competitors<small>${esc(short(r.t))} vs its 5 closest rivals</small></button></div>`;
+    const foot = `<p class="az-foot">Data: ${esc(window.LRCBrand ? window.LRCBrand(d.source || '') : '')}${CUR.fs ? ' · ' + esc((CUR.fs.src || []).join(', ')) : ''}. Scored ${esc((d.generated || '').replace('T', ' '))} SAST. Educational research, not personal financial advice. Model estimates can be wrong — always check the source.</p>`;
+    if (VIEW === 'compare') {
+      $('azOut').innerHTML = secHead(d) + tabs + secCompare() + foot;
+      bindRender(); loadCompare();
+      return;
+    }
     const S = {
       head: secHead(d), minute: secMinute(d), value: secValue(d), ratios: secRatios(d), fs: secStatements(), price: secPrice(d),
-      pros: secPros(d), income: secIncome(d), check: secChecklist(d), next: secNext(d), compare: secCompare()
+      pros: secPros(d), income: secIncome(d), check: secChecklist(d), next: secNext(d)
     };
-    const order = LENS === 'trader' ? ['head', 'minute', 'compare', 'price', 'pros', 'ratios', 'value', 'fs', 'income', 'check', 'next'] : ['head', 'minute', 'compare', 'value', 'ratios', 'fs', 'income', 'check', 'pros', 'price', 'next'];
-    const toc = [['minute', 'In one minute'], ['compare', 'Compare with competitors'], ['value', 'What is it worth?'], ['ratios', 'All ratios'], ['fs', 'Financial statements'], ['price', 'Price & chart'], ['pros', 'Professionals'], ['income', 'Dividends'], ['check', 'Checklist']];
+    const order = LENS === 'trader' ? ['head', 'minute', 'price', 'pros', 'ratios', 'value', 'fs', 'income', 'check', 'next'] : ['head', 'minute', 'value', 'ratios', 'fs', 'income', 'check', 'pros', 'price', 'next'];
+    const toc = [['minute', 'In one minute'], ['value', 'What is it worth?'], ['ratios', 'All ratios'], ['fs', 'Financial statements'], ['price', 'Price & chart'], ['pros', 'Professionals'], ['income', 'Dividends'], ['check', 'Checklist']];
     const tocO = order.filter(k => toc.find(x => x[0] === k)).map(k => toc.find(x => x[0] === k));
-    $('azOut').innerHTML = S.head + `<nav class="az-toc">${tocO.map(([k, l]) => `<a href="#az-${k}">${l}</a>`).join('')}</nav>` + order.slice(1).map(k => S[k]).join('') +
-      `<p class="az-foot">Data: ${esc(window.LRCBrand ? window.LRCBrand(d.source || '') : '')}${CUR.fs ? ' · ' + esc((CUR.fs.src || []).join(', ')) : ''}. Scored ${esc((d.generated || '').replace('T', ' '))} SAST. Educational research, not personal financial advice. Model estimates can be wrong — always check the source.</p>`;
+    $('azOut').innerHTML = S.head + tabs + `<nav class="az-toc">${tocO.map(([k, l]) => `<a href="#az-${k}">${l}</a>`).join('')}</nav>` + order.slice(1).map(k => S[k]).join('') + foot;
     bindRender();
-    loadCompare();
   }
+  /* switch between the two tabs; the URL keeps #az-compare so the Compare tab can be linked and shared */
+  function setView(v, scroll) {
+    if (!CUR || v === VIEW) { if (scroll) scrollToView(); return; }
+    VIEW = v;
+    const u = new URL(location.href); u.hash = v === 'compare' ? 'az-compare' : '';
+    history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+    render(); window.dispatchEvent(new HashChangeEvent('hashchange'));
+    if (scroll !== false) scrollToView();
+  }
+  const scrollToView = () => { const el = document.querySelector('.az-view'); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 90, behavior: 'smooth' }); };
+  window.addEventListener('hashchange', () => {
+    if (!CUR) return;
+    const want = /^#(az-)?compare$/.test(location.hash) ? 'compare' : 'analysis';
+    if (want !== VIEW) { VIEW = want; render(); }
+    if (want === 'analysis' && /^#az-/.test(location.hash)) { const el = document.querySelector(location.hash); if (el) el.scrollIntoView({ behavior: 'smooth' }); }
+    else if (want === 'compare') scrollToView();
+  });
 
   /* ---------- header ---------- */
   function secHead(d) {
@@ -340,7 +367,7 @@
       </div>
       ${window.LRCGradeLegend ? window.LRCGradeLegend() : ''}
       ${prof.summary ? `<details class="az-about"><summary><b>What does ${esc(r.n)} do?</b> ${esc(cut(prof.summary, 180))}</summary><p>${esc(prof.summary)}</p></details>` : ''}
-      <div class="az-links"><a class="btn btn-gold" href="#az-compare">Compare with competitors</a><a class="btn btn-ghost" href="stock.html?t=${encodeURIComponent(r.t)}">One-page summary (PDF)</a><a class="btn btn-ghost" href="shares/${slug(r.t)}.html">Company profile</a><a class="btn btn-ghost" href="scanner.html">Full scanner</a></div>
+      <div class="az-links"><a class="btn btn-gold az-gocmp" href="#az-compare">Compare with competitors</a><a class="btn btn-ghost" href="stock.html?t=${encodeURIComponent(r.t)}">One-page summary (PDF)</a><a class="btn btn-ghost" href="shares/${slug(r.t)}.html">Company profile</a><a class="btn btn-ghost" href="scanner.html">Full scanner</a></div>
     </section>`;
   }
   const ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' })[n % 10] || 'th');
@@ -730,6 +757,8 @@
 
   function bindRender() {
     const out = $('azOut');
+    out.querySelectorAll('.az-view [data-view]').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
+    out.querySelectorAll('.az-gocmp').forEach(a => a.addEventListener('click', e => { e.preventDefault(); setView('compare'); }));
     out.querySelectorAll('#azFsSt button').forEach(b => b.addEventListener('click', () => { FSV.st = b.dataset.st; reFs(); }));
     out.querySelectorAll('#azFsPer button').forEach(b => b.addEventListener('click', () => { FSV.per = b.dataset.per; reFs(); }));
     bindIv();
@@ -781,8 +810,9 @@
     Promise.all(list.map(x => cmpLoad(x.t))).then(() => {
       if (!$('azCmpBody') || CUR.t !== me) return;
       const peers = list.filter(x => CMPCACHE[x.t]).map(x => Object.assign({ why: x.why }, CMPCACHE[x.t]));
+      cmpFloatOff();
       $('azCmpBody').innerHTML = cmpHtml(peers);
-      bindCompare();
+      bindCompare(); cmpFloatOn();
     });
   }
 
@@ -859,7 +889,7 @@
     /* verdict */
     const verdict = cmpVerdict(all, G);
     /* table */
-    const head = `<tr><th>${P() ? 'Measure' : 'Metric'}</th>${all.map((x, i) => `<th class="${i ? '' : 'me'}">${esc(short(x.d.row.t))}</th>`).join('')}<th>Peer median</th><th>Rank</th></tr>`;
+    const head = `<tr><th>${P() ? 'Measure' : 'Metric'}</th>${all.map((x, i) => `<th class="${i ? '' : 'me'}">${esc(short(x.d.row.t))}<small>${esc(cut(x.d.row.n, 18))}</small></th>`).join('')}<th>Peer median</th><th>Rank</th></tr>`;
     let csv = [['Group', 'Metric'].concat(all.map(x => short(x.d.row.t))).concat(['Peer median'])];
     const body = G.map(([gl, rows]) => {
       const tr = rows.map(([k, l, fn, f, hi, ex]) => {
@@ -968,17 +998,52 @@
       ['Net debt / EBITDA', x => { const v = ratioFy(x.fs, 'netdebt', 'ebitda'); return ok(v) ? NF(v, 1) + 'x' : '—'; }],
       ['Cash returned (dividends + buybacks) / FCF', x => { const dv = Math.abs(lastFy(x.fs, 'div') || 0) + Math.abs(lastFy(x.fs, 'buyback') || 0), f = lastFy(x.fs, 'fcf'); return ok(f) && f > 0 && dv > 0 ? pp(dv / f, 0) : '—'; }]
     ];
-    const tbl = `<div class="az-tw"><table class="az-tbl cmp-tbl"><thead><tr><th>Latest reported year</th>${all.map((x, i) => `<th class="${i ? '' : 'me'}">${esc(short(x.d.row.t))}</th>`).join('')}</tr></thead><tbody>${rows.map(([l, fn]) => `<tr><td>${esc(l)}</td>${all.map((x, i) => `<td class="n${i ? '' : ' me'}">${esc(fn(x))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    const tbl = `<div class="az-tw"><table class="az-tbl cmp-tbl"><thead><tr><th>Latest reported year</th>${all.map((x, i) => `<th class="${i ? '' : 'me'}">${esc(short(x.d.row.t))}<small>${esc(cut(x.d.row.n, 18))}</small></th>`).join('')}</tr></thead><tbody>${rows.map(([l, fn]) => `<tr><td>${esc(l)}</td>${all.map((x, i) => `<td class="n${i ? '' : ' me'}">${esc(fn(x))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     return `<h4 class="az-h4">${P() ? 'Their financial statements over time' : 'Reported financials'}</h4>
       <div class="az-seg cmp-met">${Object.entries(MET).map(([k, v]) => `<button type="button" data-met="${k}" class="${k === CMPMET ? 'on' : ''}">${v[0]}${v[2] === 'idx' ? '<small>first year = 100</small>' : ''}</button>`).join('')}</div>
       <div class="cmp-chart">${chart}</div>
       <p class="az-note">${m[2] === 'idx' ? (P() ? 'Each line starts at 100 so you can compare growth fairly, whatever the company\'s size or currency. A line at 200 means it doubled.' : 'Indexed to 100 in the first financial year all companies share (annual reports), removing size and currency effects.') : 'From annual reports.'}</p>${tbl}`;
   }
 
+  /* Floating company names: while a comparison table scrolls past the top of the screen, a copy of its
+     header row (ticker + name) stays pinned under the site header and follows the table sideways. */
+  let FLOAT = [];
+  function cmpFloatOff() { FLOAT.forEach(f => { f.el.remove(); f.wrap.removeEventListener('scroll', f.sync); }); FLOAT = []; }
+  function cmpFloatOn() {
+    document.querySelectorAll('#azCmpBody .cmp-tw').forEach(wrap => {
+      const tbl = wrap.querySelector('table'), th = tbl && tbl.tHead; if (!th) return;
+      const el = document.createElement('div'); el.className = 'cmp-float'; el.setAttribute('aria-hidden', 'true');
+      el.innerHTML = `<table class="az-tbl cmp-tbl"><thead>${th.innerHTML}</thead></table>`;
+      document.body.appendChild(el);
+      const f = { el, wrap, tbl };
+      f.sync = () => { const t = el.firstChild; t.style.transform = `translateX(${-wrap.scrollLeft}px)`; const fc = t.querySelector('th'); if (fc) fc.style.transform = `translateX(${wrap.scrollLeft}px)`; };
+      wrap.addEventListener('scroll', f.sync, { passive: true });
+      FLOAT.push(f);
+    });
+    cmpFloatPos();
+  }
+  function cmpFloatPos() {
+    if (!FLOAT.length) return;
+    const hdr = document.querySelector('.site-header'), top = hdr ? Math.max(0, hdr.getBoundingClientRect().bottom) : 0;
+    FLOAT.forEach(f => {
+      const r = f.tbl.getBoundingClientRect(), w = f.wrap.getBoundingClientRect(), hh = f.tbl.tHead.getBoundingClientRect().height;
+      const show = r.top < top && r.bottom > top + hh + 40;
+      f.el.style.display = show ? 'block' : 'none';
+      if (!show) return;
+      f.el.style.top = top + 'px'; f.el.style.left = w.left + 'px'; f.el.style.width = f.wrap.clientWidth + 'px';
+      const src = f.tbl.tHead.rows[0].cells, dst = f.el.querySelector('thead').rows[0].cells, t = f.el.firstChild;
+      t.style.width = f.tbl.getBoundingClientRect().width + 'px';
+      for (let i = 0; i < src.length && i < dst.length; i++) { const cw = src[i].getBoundingClientRect().width + 'px'; dst[i].style.width = cw; dst[i].style.minWidth = cw; dst[i].style.maxWidth = cw; }
+      f.sync();
+    });
+  }
+  window.addEventListener('scroll', cmpFloatPos, { passive: true });
+  window.addEventListener('resize', cmpFloatPos);
+
   function bindCompare() {
     const box = $('azCmpBody'); if (!box) return;
     box.querySelectorAll('[data-rm]').forEach(b => b.addEventListener('click', () => { CUR.cmpList = CUR.cmpList.filter(x => x.t !== b.dataset.rm); cmpSetUrl(); loadCompare(); }));
-    box.querySelectorAll('.az-riv').forEach(a => a.addEventListener('click', e => { if (e.ctrlKey || e.metaKey) return; e.preventDefault(); open(a.dataset.t, true); }));
+    box.querySelectorAll('.az-riv').forEach(a => a.addEventListener('click', e => { if (e.ctrlKey || e.metaKey) return; e.preventDefault(); cmpFloatOff(); open(a.dataset.t, true); }));
     box.querySelectorAll('[data-met]').forEach(b => b.addEventListener('click', () => { CMPMET = b.dataset.met; loadCompare(); }));
     const add = $('azCmpAdd');
     if (add) add.addEventListener('change', () => {
@@ -988,7 +1053,7 @@
       if (m.t !== CUR.d.row.t && !CUR.cmpList.find(x => x.t === m.t)) { CUR.cmpList.push({ t: m.t, n: m.n, why: 'Your choice' }); cmpSetUrl(); }
       loadCompare();
     });
-    const rs = $('azCmpReset'); if (rs) rs.addEventListener('click', () => { CUR.cmpList = null; const u = new URL(location.href); u.searchParams.delete('cmp'); history.replaceState(history.state, '', u.pathname + u.search); loadCompare(); });
+    const rs = $('azCmpReset'); if (rs) rs.addEventListener('click', () => { CUR.cmpList = null; const u = new URL(location.href); u.searchParams.delete('cmp'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); loadCompare(); });
     const cv = $('azCmpCsv'); if (cv) cv.addEventListener('click', () => {
       const s = (CUR.cmpCsv || []).map(r => r.map(v => /[",\n]/.test(String(v)) ? '"' + String(v).replace(/"/g, '""') + '"' : v).join(',')).join('\n');
       const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([s], { type: 'text/csv' })); a.download = `LRC_compare_${short(CUR.d.row.t)}.csv`; a.click();

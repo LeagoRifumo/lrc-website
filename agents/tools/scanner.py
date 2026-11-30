@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """LRC Scanner (GitHub Action, daily after the US close): scores every stock and ETF in the universe on technicals,
 sentiment and fundamentals, finds BREAKOUT / RETEST setups with entry plans, scores sectors, and writes:
-  docs/data/scan/stocks.json   one row per stock (US + JSE)          -> scanner.html
+  docs/data/scan/stocks.json   one row per stock (US + JSE)          -> tools; stocks_JSE.json / stocks_US.json -> scanner.html
   docs/data/scan/etfs.json     ETFs grouped and ranked               -> scanner.html#etfs
   docs/data/scan/sectors.json  sector scores with their ETF          -> scanner.html#sectors
   docs/data/scan/t/<SYM>.json  full detail for the one-page summary  -> stock.html?t=SYM
@@ -497,6 +497,10 @@ def main():
             'benchmarks': cfg['benchmarks']}
     dump(os.path.join(OUT, 'stocks.json'), rnd_all({**meta, 'readings': [{'k': k, 'l': l, 'g': g, 'max': mx, 'f': fm_} for k, l, g, mx, fm_, _, _ in E.READINGS],
                                                      'groups': E.GROUPS, 'medians': MEDIANS, 'rows': out_rows}))
+    # one file per market for the Scanner page (30 Nov 2026): a JSE visitor no longer downloads 2,500 New York rows
+    for mk in ('JSE', 'US'):
+        dump(os.path.join(OUT, f'stocks_{mk}.json'), rnd_all({**meta, 'market': mk, 'readings': [{'k': k, 'l': l, 'g': g, 'max': mx, 'f': fm_} for k, l, g, mx, fm_, _, _ in E.READINGS],
+                                                            'groups': E.GROUPS, 'medians': MEDIANS, 'rows': [r for r in out_rows if r.get('m') == mk]}))
     # light index for site search, the dashboard heatmap and top movers (small file, loads fast on phones)
     dump(os.path.join(OUT, 'index.json'), rnd_all({**meta, 'cols': ['t', 'n', 'm', 'sec', 'cur', 'px', 'chg', 'p1w', 'p1m', 'mcap', 'v', 'score', 'iv_v', 'val', 'liq'],
                                                    'rows': [[r.get(k) for k in ('t', 'n', 'm', 'sec', 'cur', 'px', 'chg', 'p1w', 'p1m', 'mcap', 'v', 'score', 'iv_v', 'val', 'liq')] for r in out_rows]}))
