@@ -1,0 +1,37 @@
+# LRC Scheduler — keeps every scheduled job on time.
+# GitHub's own `schedule:` triggers are best-effort and since 22 Nov 2026 fire only a few
+# times a day here. This job runs for ~5h40m, starting each workflow when its `cron:` time
+# comes (read from the workflow files), then starts itself again. The 30-minute cron below
+# and the health check restart it if the chain ever breaks. See agents/tools/scheduler.py.
+name: LRC Scheduler
+on:
+  schedule:
+    - cron: '3,33 * * * *'
+  workflow_dispatch:
+permissions:
+  actions: write
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .github/workflows
+            agents/tools/scheduler.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install --quiet croniter
+      - name: Start jobs on time
+        id: loop
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python agents/tools/scheduler.py 340
+      - name: Start the next scheduler run
+        if: steps.loop.outputs.restart == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run scheduler.yml --ref main -R "$GITHUB_REPOSITORY"

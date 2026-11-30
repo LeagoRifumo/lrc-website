@@ -1828,3 +1828,11 @@ footer .cols.cols5{grid-template-columns:1.3fr repeat(4,1fr);gap:28px}
 .cal-t td.cal-e{opacity:.45}.cal-t td.cal-x{background:transparent;border:0}
 .cal-t td.cal-w{background:#0B0D14;border-color:#2a3550}.cal-t td.cal-w b.up{color:#3ddc97}.cal-t td.cal-w b.dn{color:#F08A7E}
 @media (max-width:760px){.cal-t td{height:58px;padding:4px}.cal-t td b{font-size:11px}.cal-t td small{display:none}}
+/* 30 Nov 2026: laptop widths 1281–1439px — header no longer pushes the page sideways */
+@media (min-width:1281px) and (max-width:1439px){
+  .site-header .menu{gap:10px!important}
+  .site-header .menu a{font-size:13px}
+  .nav-cta{gap:6px!important}
+  .nav-cta .btn{padding:8px 11px!important;font-size:13px!important}
+  .site-header .wrap.nav{padding-left:18px;padding-right:18px}
+}
