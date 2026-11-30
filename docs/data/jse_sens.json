@@ -1,6 +1,6 @@
 {
  "note": "JSE company announcements (SENS) recorded by the LRC JSE Announcements job every weekday. results = published results with headline earnings per share (HEPS) vs the same period last year; trading_statements = expected HEPS change ranges; dividends = declared dividends with the JSE dates. Amounts in cents. Every entry carries its source.",
- "updated": "2026-11-27T19:00+02:00",
+ "updated": "2026-11-30T19:30+02:00",
  "results": [
   {
    "t": "CLS.JO",
@@ -384,6 +384,33 @@
    "unit": "c",
    "dps": 70.0,
    "source": "Hosken Consolidated Investments SENS — Unaudited condensed consolidated interim results and dividend declaration for the six months ended 30 September 2026 (26 Nov 2026), via Listcorp https://www.listcorp.com/jse/hci/hosken-consolidated-investments-limited/news/unaudited-condensed-consolidated-interim-results-and-dividend-declaration-for-the-six-months-ended-30-september-2026-3443632.html and InsidEntity https://www.insidentity.com/hosken-consolidated-investments-unaudited-condensed-consolidated-interim-results-and-dividend-declaration-for-the-six-months-ended-30-september-2026/ (HEPS up 14% to 1 051.9c vs 922.0c; interim gross dividend 70c vs 60c)"
+  },
+  {
+   "t": "VKE.JO",
+   "name": "Vukile Property Fund",
+   "date": "2026-11-30",
+   "period": "Six months to 30 Sep 2026",
+   "unit": "c",
+   "dps": 67.04159,
+   "source": "Vukile Property Fund — Unaudited consolidated interim results for the six months ended 30 September 2026 and dividend declaration (30 Nov 2026), as reported by Wisevoter https://wisevoter.com/world/za/2026/11/30/vukile-property-fund-declares-dividend-2026 (gross dividend 67.04159c per share; HEPS not stated in the report read; FFO per share 91.9c, up 9.5%, per Investing.com https://www.investing.com/news/company-news/vukile-h1-fy27-slides-ffo-per-share-rises-95-project-rise-ahead-93CH-5055492)"
+  },
+  {
+   "t": "THA.JO",
+   "name": "Tharisa",
+   "date": "2026-11-30",
+   "period": "Year to 30 Sep 2026",
+   "heps": 27.0,
+   "unit": "USc",
+   "source": "Tharisa plc — Annual results for the year ended 30 September 2026 (30 Nov 2026), as reported by Business Day https://www.businessday.co.za/companies/2026-11-30-higher-pgm-prices-lift-tharisas-earnings/ (figures in US cents: HEPS 27.0 US cents, down 1.8%; final dividend of 1.5c a share proposed, subject to shareholder approval, total for the year 4.0 US cents vs 3.0 US cents; timetable not stated)"
+  },
+  {
+   "t": "CPR.JO",
+   "name": "Copper 360",
+   "date": "2026-11-27",
+   "period": "Six months to 31 Aug 2026",
+   "heps": -3.2,
+   "unit": "c",
+   "source": "Copper 360 SENS — Reviewed condensed consolidated interim results for the six months ended 31 August 2026 (27 Nov 2026), as reported by IndexBox https://www.indexbox.io/blog/copper-360-narrows-interim-losses-after-strategic-reset-at-northern-cape-mine/ (headline loss per share 3.2c, narrowed by about 83%; no dividend declared)"
   }
  ],
  "trading_statements": [
@@ -466,6 +493,12 @@
    "heps_change_low": -0.495,
    "heps_change_high": -0.445,
    "source": "The SPAR Group SENS — Trading update and trading statement for the 52 weeks ended 25 September 2026 and changes to board committees (27 Nov 2026), via InsidEntity https://www.insidentity.com/the-spar-group-trading-update-and-trading-statement-for-the-52-weeks-ended-25-september-2026-and-changes-to-board-committees/ (continuing operations HEPS expected 44.5%–49.5% lower on the previously reported basis, 40.0%–45.0% lower vs the re-presented prior period; total operations HEPS expected 65%–70% lower; continuing EPS 42.0%–47.0% lower (previously reported basis); total EPS expected positive, between 182.0c and 201.2c, vs a loss of 2 507.0c)"
+  },
+  {
+   "t": "APF.JO",
+   "date": "2026-11-27",
+   "period": "Six months to 30 Sep 2026",
+   "source": "Accelerate Property Fund SENS — Trading statement (27 Nov 2026), via Listcorp https://www.listcorp.com/jse/apf/accelerate-property-fund-ltd/news/trading-statement-3444315.html (measured on distributable earnings, not HEPS: distributable loss of between 0.45c and 1c per share vs distributable earnings of 2.81c per share in the prior period; no distribution to be declared)"
   }
  ],
  "dividends": [
@@ -802,6 +835,16 @@
    "record": "2026-12-18",
    "pay": "2026-12-21",
    "source": "Hosken Consolidated Investments SENS — Unaudited condensed consolidated interim results and dividend declaration for the six months ended 30 September 2026 (26 Nov 2026), via Listcorp https://www.listcorp.com/jse/hci/hosken-consolidated-investments-limited/news/unaudited-condensed-consolidated-interim-results-and-dividend-declaration-for-the-six-months-ended-30-september-2026-3443632.html and InsidEntity https://www.insidentity.com/hosken-consolidated-investments-unaudited-condensed-consolidated-interim-results-and-dividend-declaration-for-the-six-months-ended-30-september-2026/ (interim ordinary dividend no. 67 of 70c gross; dividends tax 14c; net 56c)"
+  },
+  {
+   "t": "VKE.JO",
+   "period": "Interim",
+   "declared": "2026-11-30",
+   "amount_c": 67.04159,
+   "ldt": "2026-12-14",
+   "ex": "2026-12-15",
+   "pay": "2026-12-21",
+   "source": "Vukile Property Fund — Interim dividend declaration (30 Nov 2026), as reported by Wisevoter https://wisevoter.com/world/za/2026/11/30/vukile-property-fund-declares-dividend-2026 (gross 67.04159c; 53.63327c net for non-residents after 20% withholding tax; record date not stated)"
   }
  ]
 }
