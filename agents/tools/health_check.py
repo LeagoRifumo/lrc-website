@@ -31,9 +31,9 @@ CHECKS = [
     ('LRC Stock Scanner', 'scan/stocks.json', 'generated', 30, 62, 'scanner.yml (06:37 Tue–Sat, 17:47 Mon–Fri)'),
     ('Watchlist lists', 'scan/lists.json', 'generated', 30, 62, 'scanner.yml'),
     ('Dividend calendar', 'dividends.json', 'generated', 30, 62, 'scanner.yml'),
-    ('Market dashboard (live)', 'dashboards/live.json', 'generated', 3, 60, 'dashboard.yml (hourly, weekdays)'),
-    ('Live news wire', 'wire.json', 'generated', 2, 6, 'live-wire.yml (every 15 minutes)'),
-    ('News Desk brief', 'news.json', 'generated', 4, 60, 'scheduled task "LRC News Agent" (hourly 06:00–22:00 Mon–Fri)'),
+    ('Market dashboard (live)', 'dashboards/live.json', 'generated', 3, 60, 'live-wire.yml (every 15 minutes, started by the LRC Scheduler)'),
+    ('Live news wire', 'wire.json', 'generated', 2, 6, 'live-wire.yml (every 15 minutes, started by the LRC Scheduler)'),
+    ('News Desk brief', 'news.json', 'generated', 4, 60, 'scheduled task "LRC News Agent" (07:07, 10:07, 13:07, 16:07, 18:07 Mon–Fri)'),
     ('New York earnings calendar', 'earnings_us.json', 'generated', 30, 30, 'daily.yml (06:07 daily)'),
     ('Results filings (8-K reader)', 'results/index.json', 'updated', 30, 62, 'results.yml (05:53 Tue–Sat, 15:53 Mon–Fri)'),
     ('Economic data (macro)', 'macro.json', 'generated', 30, 80, 'scheduled task "LRC Macro Desk" (11:43 and 17:43 Mon–Fri)'),
@@ -63,6 +63,10 @@ def main():
     ok_tr = last >= (NOW.date() - dt.timedelta(days=4)).isoformat()
     report.append({'name': 'Track record', 'last_snapshot': last, 'ok': ok_tr})
     if not ok_tr: problems.append(f'- **Track record** — last snapshot {last or "none"}. Runs from: scanner.yml (track_record.py).')
+    # the LRC Scheduler (scheduler.yml) starts every job on time; restart it if its chain broke
+    sched = scheduler_alive()
+    report.append({'name': 'LRC Scheduler', 'ok': sched is not False})
+    if sched is False: problems.append('- **LRC Scheduler** was not running — restarted it now. If this repeats, open Actions → LRC Scheduler.')
     json.dump({'checked': NOW.isoformat(timespec='minutes'), 'ok': not problems, 'checks': report}, open(P('docs', 'data', 'health.json'), 'w'), indent=1)
     print('\n'.join(problems) if problems else 'All automated parts are fresh.')
     issue(problems)
@@ -74,6 +78,18 @@ def gh(method, path, body=None):
     req = urllib.request.Request(f'https://api.github.com/repos/{repo}{path}', method=method, data=json.dumps(body).encode() if body else None,
                                  headers={'Authorization': f'Bearer {tok}', 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
     with urllib.request.urlopen(req, timeout=30) as r: return json.loads(r.read() or b'null')
+
+
+def scheduler_alive():
+    """True if a scheduler run is going, False if none was (and one was started), None if unknown."""
+    if not (os.environ.get('GITHUB_TOKEN') and os.environ.get('GITHUB_REPOSITORY')): return None
+    try:
+        runs = (gh('GET', '/actions/workflows/scheduler.yml/runs?per_page=5') or {}).get('workflow_runs') or []
+        if any(r.get('status') != 'completed' for r in runs): return True
+        gh('POST', '/actions/workflows/scheduler.yml/dispatches', {'ref': 'main'})
+        return False
+    except Exception as e:
+        print('scheduler check failed:', repr(e)[:160]); return None
 
 
 def issue(problems):
