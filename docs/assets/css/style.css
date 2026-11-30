@@ -1916,3 +1916,16 @@ footer .cols.cols5{grid-template-columns:1.3fr repeat(4,1fr);gap:28px}
 .az-badge{flex:0 0 auto;margin-right:4px}.az-badge .lrc-badge{display:block}
 .cmp-bdg{float:right;margin:-4px -4px 0 4px}
 .bp-o{display:flex;gap:8px;align-items:center;margin-top:8px;font-size:13px;color:var(--text);cursor:pointer}.bp-o input{accent-color:var(--gold)}
+/* 30 Nov 2026 (late): Analyzer tabs — Full analysis | Compare with competitors; floating company names */
+.az-view{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 16px;padding:6px;border:1px solid var(--line);border-radius:14px;background:rgba(7,8,12,.55)}
+.az-view button{background:none;border:1px solid transparent;border-radius:10px;color:var(--text);font:inherit;font-weight:800;font-size:15px;padding:11px 14px;cursor:pointer;text-align:center}
+.az-view button small{display:block;font-weight:500;font-size:12px;color:var(--muted);margin-top:2px}
+.az-view button:hover{color:var(--gold-2)}
+.az-view button.on{background:linear-gradient(180deg,rgba(242,206,114,.22),rgba(217,169,62,.12));border-color:var(--gold);color:var(--gold-2)}
+.cmp-tbl thead th small{display:block;font-size:10.5px;letter-spacing:0;text-transform:none;font-weight:500;color:var(--muted);margin-top:2px;white-space:nowrap}
+.cmp-tbl thead th.me small{color:var(--gold)}
+.cmp-float{position:fixed;z-index:45;overflow:hidden;display:none;background:#0F131D;border-bottom:1px solid var(--gold);box-shadow:0 8px 18px rgba(0,0,0,.45);pointer-events:none}
+.cmp-float table{table-layout:fixed;margin:0}.cmp-float th{background:#0F131D;padding-top:9px;padding-bottom:9px;overflow:hidden;text-overflow:ellipsis}
+.cmp-float th.me{background:#1d1a12}
+.cmp-float th:first-child{position:relative;z-index:2}
+@media (max-width:620px){.az-view button{font-size:13.5px;padding:9px 8px}.az-view button small{font-size:11px}}
