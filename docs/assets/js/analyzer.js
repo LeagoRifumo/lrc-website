@@ -300,6 +300,7 @@
         $('azOut').innerHTML = `<div class="az-card"><h3>We couldn't find “${esc(T)}”</h3><p>It may not be in the LRC Stock Scanner yet (we cover about 2,500 New York and all liquid JSE companies). Search by name above or pick one from the screener.</p></div>`; return;
       }
       CUR = { t: T, d: a.value, fs: b.status === 'fulfilled' ? b.value : null };
+      window.dispatchEvent(new CustomEvent('lrcticker', { detail: a.value.row.t }));
       FSV = { st: 'is', per: 'annual' }; IVP = 'annual';
       render();
     });
@@ -311,14 +312,15 @@
     document.title = `${nm} (${short(r.t)}) — Stock Analyzer | Leago Rifumo Capital`;
     const S = {
       head: secHead(d), minute: secMinute(d), value: secValue(d), ratios: secRatios(d), fs: secStatements(), price: secPrice(d),
-      pros: secPros(d), income: secIncome(d), check: secChecklist(d), next: secNext(d)
+      pros: secPros(d), income: secIncome(d), check: secChecklist(d), next: secNext(d), compare: secCompare()
     };
-    const order = LENS === 'trader' ? ['head', 'minute', 'price', 'pros', 'ratios', 'value', 'fs', 'income', 'check', 'next'] : ['head', 'minute', 'value', 'ratios', 'fs', 'income', 'check', 'pros', 'price', 'next'];
-    const toc = [['minute', 'In one minute'], ['value', 'What is it worth?'], ['ratios', 'All ratios'], ['fs', 'Financial statements'], ['price', 'Price & chart'], ['pros', 'Professionals'], ['income', 'Dividends'], ['check', 'Checklist']];
+    const order = LENS === 'trader' ? ['head', 'minute', 'compare', 'price', 'pros', 'ratios', 'value', 'fs', 'income', 'check', 'next'] : ['head', 'minute', 'compare', 'value', 'ratios', 'fs', 'income', 'check', 'pros', 'price', 'next'];
+    const toc = [['minute', 'In one minute'], ['compare', 'Compare with competitors'], ['value', 'What is it worth?'], ['ratios', 'All ratios'], ['fs', 'Financial statements'], ['price', 'Price & chart'], ['pros', 'Professionals'], ['income', 'Dividends'], ['check', 'Checklist']];
     const tocO = order.filter(k => toc.find(x => x[0] === k)).map(k => toc.find(x => x[0] === k));
     $('azOut').innerHTML = S.head + `<nav class="az-toc">${tocO.map(([k, l]) => `<a href="#az-${k}">${l}</a>`).join('')}</nav>` + order.slice(1).map(k => S[k]).join('') +
       `<p class="az-foot">Data: ${esc(window.LRCBrand ? window.LRCBrand(d.source || '') : '')}${CUR.fs ? ' · ' + esc((CUR.fs.src || []).join(', ')) : ''}. Scored ${esc((d.generated || '').replace('T', ' '))} SAST. Educational research, not personal financial advice. Model estimates can be wrong — always check the source.</p>`;
     bindRender();
+    loadCompare();
   }
 
   /* ---------- header ---------- */
@@ -328,7 +330,7 @@
     const othG = LENS === 'trader' ? ['Long-term grade', '5–10 years', r.iv_v, r.iv_score] : ['Trading grade', '3–12 months', r.v, r.score];
     const rank = ctx.mkt_rank ? `${ordinal(ctx.mkt_rank)} largest of ${ctx.mkt_n.toLocaleString('en-ZA')} ${r.m === 'JSE' ? 'JSE' : 'New York'} companies we track${ctx.sec_rank ? ` · ${ordinal(ctx.sec_rank)} of ${ctx.sec_n} in ${esc(r.sec)}` : ''}` : '';
     return `<section class="az-head" id="az-head">
-      <div class="az-h-l"><div class="az-tk">${esc(short(r.t))}<small>${r.m === 'JSE' ? 'JSE' : 'NYSE / Nasdaq'}</small></div>
+      <div class="az-h-l">${window.LRCBadge ? `<span class="az-badge">${window.LRCBadge(r.grp, 66, r.n)}</span>` : ''}<div class="az-tk">${esc(short(r.t))}<small>${r.m === 'JSE' ? 'JSE' : 'NYSE / Nasdaq'}</small></div>
         <div><h2>${esc(r.n)}</h2><p class="az-sub">${esc(r.sec || '')}${r.ind ? ' · ' + esc(r.ind) : ''}${rank ? '<br>' + rank : ''}</p></div></div>
       <div class="az-h-px"><b>${px(t.price ?? r.px, c)}</b><span class="${(r.chg || 0) >= 0 ? 'up' : 'dn'}">${pc(r.chg, 2)} today</span><small>Market value ${big(r.mcap, c)} · 52-week ${px(t.lo52, c)} – ${px(t.hi52, c)}</small></div>
       <div class="az-h-g">
@@ -336,8 +338,9 @@
         <div class="az-g"><span>${othG[0]} <small>${othG[1]}</small></span><i class="${sigCls(othG[2])}">${esc(grade(othG[2]))}</i><em>${othG[3] ?? '—'}/100</em></div>
         <div class="az-g"><span>Valuation</span><i class="${valCls(r.val)}">${esc(valTxt(r.val))}</i></div>
       </div>
+      ${window.LRCGradeLegend ? window.LRCGradeLegend() : ''}
       ${prof.summary ? `<details class="az-about"><summary><b>What does ${esc(r.n)} do?</b> ${esc(cut(prof.summary, 180))}</summary><p>${esc(prof.summary)}</p></details>` : ''}
-      <div class="az-links"><a class="btn btn-ghost" href="stock.html?t=${encodeURIComponent(r.t)}">One-page summary (PDF)</a><a class="btn btn-ghost" href="shares/${slug(r.t)}.html">Company profile</a><a class="btn btn-ghost" href="scanner.html">Full scanner</a></div>
+      <div class="az-links"><a class="btn btn-gold" href="#az-compare">Compare with competitors</a><a class="btn btn-ghost" href="stock.html?t=${encodeURIComponent(r.t)}">One-page summary (PDF)</a><a class="btn btn-ghost" href="shares/${slug(r.t)}.html">Company profile</a><a class="btn btn-ghost" href="scanner.html">Full scanner</a></div>
     </section>`;
   }
   const ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' })[n % 10] || 'th');
@@ -614,7 +617,7 @@
 
   /* ---------- what to do next ---------- */
   function secNext(d) {
-    const r = d.row, ctx = d.context || {}, riv = (ctx.rivals || []).filter(x => x.t);
+    const r = d.row, ctx = d.context || {}, riv = (ctx.peers && ctx.peers.length ? ctx.peers : (ctx.rivals || [])).filter(x => x.t);
     return `<section class="az-card az-next" id="az-next"><div class="az-st"><h3>Keep going</h3></div>
       ${riv.length ? `<p><b>Compare with rivals:</b> ${riv.map(x => `<a href="analyzer.html?t=${encodeURIComponent(x.t)}" data-t="${esc(x.t)}" class="az-riv">${esc(x.n || x.t)}</a>`).join(' · ')}</p>` : ''}
       ${ctx.sector && ctx.sector.n ? `<p><b>Sector backdrop:</b> ${esc(r.sec)} scores ${ctx.sector.score}/100 across ${ctx.sector.n} companies; ${pp(ctx.sector.above50, 0)} trade above their 50-day average.</p>` : ''}
@@ -735,6 +738,262 @@
   window.addEventListener('resize', () => { const sv = document.querySelector('#azIvH svg'); if (!sv || !CUR) return; if ((sv.dataset.narrow === '1') !== (window.innerWidth < 620)) { $('azIvH').innerHTML = ivHistory(CUR.d); bindIv(); } });
   function bindIv() { document.querySelectorAll('#azIvH .az-ivseg button').forEach(b => b.addEventListener('click', () => { IVP = b.dataset.ivp; const el = $('azIvH'); if (el && CUR) { el.innerHTML = ivHistory(CUR.d); bindIv(); } })); }
   function reFs() { const el = $('az-fs'); if (!el) return; const tmp = document.createElement('div'); tmp.innerHTML = secStatements(); el.replaceWith(tmp.firstElementChild); bindRender(); }
+
+  /* =====================================================================
+     COMPARE WITH COMPETITORS (30 Nov 2026)
+     The company vs its 5 closest rivals, side by side: scores, size, every
+     ratio, price performance, analysts, and the financial statements over
+     time. Peers come from agents/tools/peers.py (context.peers: LRC
+     competitor list → same industry → related industry → same sector).
+     Members can remove / add companies; the list is kept in the URL (?cmp=).
+     ===================================================================== */
+  const CMP_MAX = 6;                    // rivals shown next to the company
+  const CMPCACHE = {};                  // ticker -> {d, fs} | null
+  let CMPMET = 'rev';                   // financials chart metric
+  const cmpLoad = t => CMPCACHE[t] !== undefined ? Promise.resolve(CMPCACHE[t]) :
+    Promise.allSettled([get('scan/t/' + t.replace('^', '_') + '.json'), get('fs/' + t.replace('^', '_') + '.json')]).then(([a, b]) =>
+      (CMPCACHE[t] = a.status === 'fulfilled' ? { d: a.value, fs: b.status === 'fulfilled' ? b.value : null } : null));
+  const median = a => { const v = a.filter(ok).sort((x, y) => x - y); if (!v.length) return null; const m = v.length >> 1; return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2; };
+  function cmpList() {
+    const ctx = CUR.d.context || {}, url = new URLSearchParams(location.search).get('cmp');
+    if (CUR.cmpList) return CUR.cmpList;
+    if (url) return (CUR.cmpList = url.split(',').map(s => s.trim()).filter(Boolean).slice(0, CMP_MAX).map(t => ({ t, why: 'Your choice' })));
+    const p = (ctx.peers && ctx.peers.length ? ctx.peers : (ctx.rivals || [])).filter(x => x.t);
+    return (CUR.cmpList = p.slice(0, 5).map(x => ({ t: x.t, n: x.n, why: x.why || 'Same sector' })));
+  }
+  function cmpSetUrl() {
+    const u = new URL(location.href), ctx = CUR.d.context || {};
+    const def = ((ctx.peers || ctx.rivals || []).slice(0, 5).map(x => x.t)).join(','), now = CUR.cmpList.map(x => x.t).join(',');
+    if (now && now !== def) u.searchParams.set('cmp', now); else u.searchParams.delete('cmp');
+    history.replaceState(history.state, '', u.pathname + u.search + u.hash);
+  }
+
+  function secCompare() {
+    return `<section class="az-card az-cmp" id="az-compare"><div class="az-st"><h3>${P() ? `How does ${esc(CUR.d.row.n)} compare with its competitors?` : 'Peer comparison'}</h3>
+      <p>${P() ? 'The company next to its closest rivals, side by side. Green = best of the group, red = weakest. Remove a rival or add any company you want to compare.' : 'Company vs its closest listed competitors: LRC scores, size, all valuation / growth / profitability / health / income readings, price performance, sell-side view and reported financials. Best and worst per row highlighted; peer median excludes the company.'}</p></div>
+      <div id="azCmpBody"><div class="az-loading">Loading competitors…</div></div></section>`;
+  }
+
+  function loadCompare() {
+    const box = $('azCmpBody'); if (!box || !CUR) return;
+    const me = CUR.t, list = cmpList();
+    CMPCACHE[CUR.d.row.t] = { d: CUR.d, fs: CUR.fs };
+    Promise.all(list.map(x => cmpLoad(x.t))).then(() => {
+      if (!$('azCmpBody') || CUR.t !== me) return;
+      const peers = list.filter(x => CMPCACHE[x.t]).map(x => Object.assign({ why: x.why }, CMPCACHE[x.t]));
+      $('azCmpBody').innerHTML = cmpHtml(peers);
+      bindCompare();
+    });
+  }
+
+  /* one value per company for a row; f(d, fs) -> number */
+  const R = k => d => { const q = (d.row.rd || {})[k]; return q ? q[0] : null; };
+  const lastFy = (fs, k) => { const a = fs && fs.annual; if (!a || !a.rows[k]) return null; for (let i = a.dates.length - 1; i >= 0; i--) if (ok(a.rows[k][i])) return a.rows[k][i]; return null; };
+  const fyYoY = (fs, k) => { const a = fs && fs.annual; if (!a || !a.rows[k]) return null; const v = a.rows[k].map((x, i) => [x, i]).filter(z => ok(z[0])); if (v.length < 2) return null; const [x1] = v[v.length - 1], [x0] = v[v.length - 2]; return x0 > 0 ? x1 / x0 - 1 : null; };
+  const fyCagr = (fs, k, yrs) => { const a = fs && fs.annual; if (!a || !a.rows[k]) return null; const v = a.rows[k].filter(ok); if (v.length < yrs + 1) return null; return cagr(v[v.length - 1 - yrs], v[v.length - 1], yrs); };
+  const ratioFy = (fs, n, dn) => { const x = lastFy(fs, n), y = lastFy(fs, dn); return ok(x) && ok(y) && y !== 0 ? x / y : null; };
+
+  /* [key, label, getter(d, fs), format, higherIsBetter (true/false/null), plain explanation] */
+  function cmpRows() {
+    const def = Object.fromEntries((CUR.d.readings_def || []).map(x => [x.k, x]));
+    const rd = (k, hi) => [k, (def[k] || {}).l || k, R(k), (def[k] || {}).f || 'r', hi === undefined ? (RX[k] || {}).hi : hi, (RX[k] || {})[P() ? 'p' : 'a'] || ''];
+    const G = [
+      ['LRC scores', [
+        ['iv_score', 'Long-term score (5–10 yrs)', d => d.row.iv_score, 'r0', true, 'LRC Investment scanner score out of 100: valuation, profitability, health, growth and income.'],
+        ['score', 'Trading score (3–12 m)', d => d.row.score, 'r0', true, 'LRC Trading scanner score out of 100: trend, growth, analyst sentiment and valuation.'],
+        ...GROUPS.map(([k, l]) => ['g_' + k, l + ' score', d => (d.row.grp || {})[k], 'r0', true, GROUPS.find(g => g[0] === k)[3]])
+      ]],
+      ['Size', [
+        ['mcap', 'Market value', d => d.row.mcap, 'big', null, 'What the whole company is worth on the stock market.'],
+        ['rev_ttm', 'Revenue (last 12 m)', d => (d.f || {}).revenue, 'big', null, 'Everything it sold in the last 12 months.'],
+        ['ni_ttm', 'Net profit (last 12 m)', d => ok((d.f || {}).revenue) && ok((d.f || {}).profit_margin) ? d.f.revenue * d.f.profit_margin : null, 'big', null, 'Profit left for shareholders over the last 12 months.'],
+        ['fcf_fy', 'Free cash flow (last FY)', (d, fs) => lastFy(fs, 'fcf'), 'big', null, 'Spare cash after running and investing in the business, from the latest annual report.'],
+        ['emp', 'Employees', d => (d.profile || {}).employees, 'int', null, 'Number of full-time staff.']
+      ]],
+      ['Valuation', ['fpe', 'tpe', 'peg', 'ps', 'pb', 'pfcf', 'ev_ebitda'].map(k => rd(k)).concat([
+        ['model_up', 'Model value vs price · est.', d => ok(d.row.tgt) && ok(d.row.px) ? d.row.tgt / d.row.px - 1 : null, 'pc', true, 'How far the LRC model estimate of value sits above (+) or below (−) today\'s price. A model estimate, not a promise.']])],
+      ['Growth', ['rev_growth', 'eps_growth', 'eps_growth_fwd', 'eps_growth_next', 'rev_cagr3', 'eps_cagr3'].map(k => rd(k))],
+      ['Profitability', ['gross_margin', 'op_margin', 'profit_margin', 'roe', 'roa'].map(k => rd(k))],
+      ['Financial health', ['de', 'current_ratio', 'quick_ratio', 'fcf_margin', 'net_cash_pct'].map(k => rd(k)).concat([
+        ['nd_ebitda', 'Net debt / EBITDA (last FY)', (d, fs) => ratioFy(fs, 'netdebt', 'ebitda'), 'xr', false, 'How many years of operating profit it would take to repay net debt. Below 2x is comfortable; negative = more cash than debt.']])],
+      ['Income', ['div_yield', 'payout'].map(k => rd(k))],
+      ['Price performance', [
+        ['p1m', '1 month', d => d.row.p1m, 'pc', true, 'Share price move over the last month.'],
+        ['p6m', '6 months', d => d.row.p6m, 'pc', true, 'Share price move over the last 6 months.'],
+        ['ytd', 'This year', d => d.row.ytd, 'pc', true, 'Share price move since 1 January.'],
+        rd('beta')
+      ]],
+      ['What analysts think', ['rec_mean', 'tgt_up', 'net_upgrades'].map(k => rd(k))]
+    ];
+    return G;
+  }
+  const fmtC = (f, v, cur, k) => {
+    if (v === null || v === undefined || (typeof v === 'number' && !isFinite(v))) return '—';
+    if (f === 'big') return big(v, cur);
+    if (f === 'int') return NF(v, 0);
+    if (f === 'pc') return pc(v, 1);
+    if (f === 'xr') return NF(v, 1) + 'x';
+    return fmtR(k, f, v);
+  };
+
+  function cmpHtml(peers) {
+    const me = CMPCACHE[CUR.d.row.t], all = [Object.assign({ why: 'This company' }, me)].concat(peers);
+    const curs = [...new Set(all.map(x => x.d.row.cur))], mixed = curs.length > 1;
+    const G = cmpRows();
+    const used = new Set(all.map(x => x.d.row.t));
+    /* chips + add box */
+    const chips = `<div class="cmp-chips">${all.map((x, i) => `<span class="cmp-chip${i ? '' : ' me'}" title="${esc(x.why)}"><a href="analyzer.html?t=${encodeURIComponent(x.d.row.t)}" data-t="${esc(x.d.row.t)}" class="az-riv">${esc(short(x.d.row.t))}</a>${i ? `<button type="button" data-rm="${esc(x.d.row.t)}" aria-label="Remove ${esc(x.d.row.n)}">×</button>` : ''}</span>`).join('')}
+      ${all.length - 1 < CMP_MAX ? `<span class="cmp-add"><input id="azCmpAdd" list="azCmpList" placeholder="+ Add a company" autocomplete="off"><datalist id="azCmpList">${ROWS.filter(r => !used.has(r.t)).slice(0, 4000).map(r => `<option value="${esc(short(r.t))} · ${esc(r.n)}">`).join('')}</datalist></span>` : ''}
+      <button type="button" class="cmp-reset" id="azCmpReset">Reset to LRC peers</button></div>
+      <p class="cmp-why">${P() ? 'Why these companies?' : 'Peer basis:'} ${peers.map(x => `<b>${esc(short(x.d.row.t))}</b> ${esc(x.why.toLowerCase())}`).join(' · ')}${mixed ? ` · <i>Mixed currencies (${curs.join(', ')}): money amounts are in each company's own currency and are not ranked.</i>` : ''}</p>`;
+    /* top cards */
+    const cards = `<div class="cmp-cards">${all.map((x, i) => { const r = x.d.row, up = ok(r.tgt) && ok(r.px) ? r.tgt / r.px - 1 : null; return `<div class="cmp-card${i ? '' : ' me'}">
+      <div class="cmp-c-h">${window.LRCBadge ? `<span class="cmp-bdg">${window.LRCBadge(r.grp, 44, r.n)}</span>` : ''}<b>${esc(short(r.t))}</b><span>${esc(cut(r.n, 34))}</span></div>
+      <div class="cmp-c-px">${px(r.px, r.cur)} <small class="${(r.chg || 0) >= 0 ? 'up' : 'dn'}">${pc(r.chg, 1)}</small></div>
+      <div class="cmp-c-g"><span>Long-term</span><i class="${sigCls(r.iv_v)}">${esc(grade(r.iv_v))}</i><em>${r.iv_score ?? '—'}</em></div>
+      <div class="cmp-c-g"><span>Trading</span><i class="${sigCls(r.v)}">${esc(grade(r.v))}</i><em>${r.score ?? '—'}</em></div>
+      <div class="cmp-c-v"><i class="${valCls(r.val)}">${esc(valTxt(r.val))}</i></div>
+      ${ok(up) ? `<div class="cmp-c-m">Model value ${pc(up, 0)} vs price</div>` : ''}
+      ${i ? `<a class="cmp-c-a az-riv" href="analyzer.html?t=${encodeURIComponent(r.t)}" data-t="${esc(r.t)}">Analyse ${esc(short(r.t))} →</a>` : '<div class="cmp-c-a">You are analysing</div>'}
+    </div>`; }).join('')}</div>`;
+    /* verdict */
+    const verdict = cmpVerdict(all, G);
+    /* table */
+    const head = `<tr><th>${P() ? 'Measure' : 'Metric'}</th>${all.map((x, i) => `<th class="${i ? '' : 'me'}">${esc(short(x.d.row.t))}</th>`).join('')}<th>Peer median</th><th>Rank</th></tr>`;
+    let csv = [['Group', 'Metric'].concat(all.map(x => short(x.d.row.t))).concat(['Peer median'])];
+    const body = G.map(([gl, rows]) => {
+      const tr = rows.map(([k, l, fn, f, hi, ex]) => {
+        const vals = all.map(x => { let v = fn(x.d, x.fs); if (naMetric(k, v, x.d.row)) v = 'nm'; return v; });
+        const num = vals.map((v, i) => ok(v) && !(['x'].includes(f) && v <= 0) ? v : null);
+        const money = f === 'big';
+        const rankable = hi !== null && hi !== undefined && !(money && mixed);
+        const cand = num.map((v, i) => [v, i]).filter(z => z[0] !== null);
+        let best = -1, worst = -1, rank = '';
+        if (rankable && cand.length >= 3) {
+          const s = cand.slice().sort((a, b) => hi ? b[0] - a[0] : a[0] - b[0]);
+          best = s[0][1]; worst = s[s.length - 1][1];
+          const pos = s.findIndex(z => z[1] === 0); rank = pos >= 0 ? `${pos + 1}/${s.length}` : '';
+        }
+        const med = money && mixed ? null : median(num.slice(1));
+        csv.push([gl, l].concat(vals.map((v, i) => v === 'nm' ? 'n/m' : ok(v) ? v : '')).concat([ok(med) ? med : '']));
+        const cell = (v, i) => { const c = all[i].d.row.cur; const t = v === 'nm' ? 'n/m' : fmtC(f, v, c, k); return `<td class="n${i === 0 ? ' me' : ''}${i === best ? ' best' : i === worst ? ' worst' : ''}">${esc(t)}</td>`; };
+        return `<tr><td><details><summary>${esc(l)}</summary><p>${ex}${hi === true ? ' <i>Higher is better.</i>' : hi === false ? ' <i>Lower is better.</i>' : ''}</p></details></td>${vals.map(cell).join('')}<td class="n med">${esc(fmtC(f, med, curs[0], k))}</td><td class="n rk">${rank}</td></tr>`;
+      }).join('');
+      return `<tbody><tr class="az-rg"><td colspan="${all.length + 3}">${esc(gl)}</td></tr>${tr}</tbody>`;
+    }).join('');
+    CUR.cmpCsv = csv;
+    const table = `<div class="az-tw cmp-tw"><table class="az-tbl cmp-tbl"><thead>${head}</thead>${body}</table></div>
+      <p class="az-note">${P() ? 'Rank = where ' + esc(short(CUR.d.row.t)) + ' sits in the group (1 = best). n/m = not meaningful (for example a loss-making company has no P/E). Tap a measure to see what it means.' : 'Rank among companies with data (1 = best). n/m: not meaningful (negative denominator, or bank-irrelevant ratio). Model values are LRC estimates.'} <button type="button" class="cmp-csv" id="azCmpCsv">Download CSV</button></p>`;
+    return chips + cards + verdict + `<h4 class="az-h4">${P() ? 'Side by side' : 'All metrics'}</h4>` + table + cmpFin(all);
+  }
+
+  /* plain-English verdict: leads, lags, relative value, best-in-group */
+  function cmpVerdict(all, G) {
+    const me = all[0], r = me.d.row, n = all.length, nm = short(r.t);
+    if (n < 2) return '';
+    const peers = all.slice(1);
+    const rankOf = (vals, hi) => { const s = vals.map((v, i) => [v, i]).filter(z => ok(z[0])).sort((a, b) => hi ? b[0] - a[0] : a[0] - b[0]); const p = s.findIndex(z => z[1] === 0); return p < 0 ? null : [p + 1, s.length]; };
+    const ivR = rankOf(all.map(x => x.d.row.iv_score), true), trR = rankOf(all.map(x => x.d.row.score), true);
+    const gs = GROUPS.map(([k, l]) => { const mine = (r.grp || {})[k], med = median(peers.map(x => (x.d.row.grp || {})[k])); return { k, l, mine, med, diff: ok(mine) && ok(med) ? mine - med : null }; }).filter(g => ok(g.diff));
+    const leads = gs.filter(g => g.diff >= 10).sort((a, b) => b.diff - a.diff).slice(0, 3), lags = gs.filter(g => g.diff <= -10).sort((a, b) => a.diff - b.diff).slice(0, 3);
+    const lines = [];
+    if (ivR) lines.push(`<b>${nm} ranks ${ordinal(ivR[0])} of ${ivR[1]}</b> on the LRC long-term score (${r.iv_score}/100)${trR ? ` and ${ordinal(trR[0])} of ${trR[1]} on the trading score (${r.score}/100)` : ''}.`);
+    if (leads.length) lines.push(`<span class="good">Stronger than its rivals on</span> ${leads.map(g => `${g.l.toLowerCase()} (${g.mine} vs peer median ${Math.round(g.med)})`).join(', ')}.`);
+    if (lags.length) lines.push(`<span class="bad">Weaker than its rivals on</span> ${lags.map(g => `${g.l.toLowerCase()} (${g.mine} vs ${Math.round(g.med)})`).join(', ')}.`);
+    if (!leads.length && !lags.length && gs.length) lines.push('Close to its rivals on every score area — no clear edge either way.');
+    /* relative value: forward P/E vs peer median, growth backing */
+    const fpe = R('fpe')(me.d), mFpe = median(peers.map(x => R('fpe')(x.d)).filter(v => ok(v) && v > 0));
+    const g1 = R('eps_growth_fwd')(me.d), mG = median(peers.map(x => R('eps_growth_fwd')(x.d)));
+    const fwdEps = (me.d.f || {}).forward_eps;
+    if (ok(fpe) && fpe > 0 && ok(mFpe)) {
+      const prem = fpe / mFpe - 1, faster = ok(g1) && ok(mG) && g1 > mG;
+      const word = Math.abs(prem) < 0.08 ? `in line with its rivals` : prem > 0 ? `a ${pp(prem, 0)} premium to its rivals` : `a ${pp(-prem, 0)} discount to its rivals`;
+      let why = '';
+      if (Math.abs(prem) >= 0.08) why = prem > 0 ? (faster ? ' — backed by faster expected profit growth' + (P() ? ', so the higher price has a reason.' : ` (${pc(g1, 0)} vs ${pc(mG, 0)}).`) : ' — without faster expected growth, so it is the pricier choice.') : (faster ? ' even though profits are expected to grow faster — worth a closer look.' : ' — but expected growth is also slower.');
+      lines.push(`On next year's profit it trades at <b>${xx(fpe)}</b> vs a peer median of ${xx(mFpe)}: ${word}${why}`);
+      if (ok(fwdEps) && fwdEps > 0 && Math.abs(prem) >= 0.08) lines.push(`<span class="cmp-est">If it were priced like its rivals (${xx(mFpe)} next year's profit), the share would be about <b>${px(fwdEps * mFpe, r.cur)}</b> (${pc(fwdEps * mFpe / r.px - 1, 0)} vs today) · relative-value estimate, not a target.</span>`);
+    }
+    const nc = R('net_cash_pct')(me.d), mNc = median(peers.map(x => R('net_cash_pct')(x.d)));
+    if (ok(nc) && ok(mNc) && !FIN(r)) lines.push(nc >= 0 ? `Balance sheet: more cash than debt (${pc(nc, 0)} of market value)${mNc < nc ? ', stronger than most rivals.' : '.'}` : `Balance sheet: net debt of ${pp(-nc, 0)} of market value${nc < mNc ? ', more stretched than most rivals.' : ', normal for the group.'}`);
+    /* best in group badges */
+    const best = (lab, fn, hi, pos) => { const s = all.map((x, i) => [fn(x.d, x.fs), i]).filter(z => ok(z[0]) && (!pos || z[0] > 0)).sort((a, b) => hi ? b[0] - a[0] : a[0] - b[0]); return s.length >= 2 ? `<span class="cmp-badge${s[0][1] === 0 ? ' me' : ''}"><small>${lab}</small>${esc(short(all[s[0][1]].d.row.t))}</span>` : ''; };
+    const badges = [best('Best all-round (long-term)', d => d.row.iv_score, true), best('Cheapest (fwd P/E)', R('fpe'), false, true), best('Fastest growth', R('rev_growth'), true),
+      best('Most profitable', R('op_margin'), true), best('Strongest balance sheet', R('net_cash_pct'), true), best('Highest dividend', R('div_yield'), true, true), best('Best price trend (6 m)', d => d.row.p6m, true)].join('');
+    return `<div class="cmp-verdict"><h4>${P() ? 'The short answer' : 'Read-across'}</h4>${lines.map(l => `<p>${l}</p>`).join('')}<div class="cmp-badges">${badges}</div>
+      <p class="az-note">${P() ? 'Scores and estimates are LRC model outputs for education, not advice. A company can look worse than rivals on paper and still be the better business — read why.' : 'Model read-across, educational. Relative value uses peer-median forward P/E × consensus forward EPS.'}</p></div>`;
+  }
+
+  /* financial statements side by side: chart over time + last-year table */
+  function cmpFin(all) {
+    const MET = { rev: ['Revenue', 'rev', 'idx'], ni: ['Net profit', 'ni', 'idx'], fcf: ['Free cash flow', 'fcf', 'idx'], opm: ['Operating margin', ['op', 'rev'], 'pct'], npm: ['Net margin', ['ni', 'rev'], 'pct'], roe: ['Return on equity', ['ni', 'eq'], 'pct'] };
+    const m = MET[CMPMET] || MET.rev;
+    let raw = all.map(x => {
+      const a = x.fs && x.fs.annual; if (!a) return null;
+      const pts = a.dates.map((dt, i) => { const v = Array.isArray(m[1]) ? (ok(a.rows[m[1][0]]?.[i]) && ok(a.rows[m[1][1]]?.[i]) && a.rows[m[1][1]][i] !== 0 ? a.rows[m[1][0]][i] / a.rows[m[1][1]][i] : null) : a.rows[m[1]]?.[i]; return [dt.slice(0, 4), v]; }).filter(p => ok(p[1])).slice(-6);
+      return pts.length >= 2 ? pts : null;
+    });
+    if (m[2] === 'idx') {
+      /* index every company to 100 in the SAME year (the latest first year they share), so growth is compared fairly */
+      const firsts = raw.filter(Boolean).map(p => (p.find(q => q[1] > 0) || [])[0]).filter(Boolean).sort();
+      const start = firsts[firsts.length - 1];
+      raw = raw.map(p => { if (!p) return null; const c = p.filter(q => q[0] >= start); const b = c.find(q => q[1] > 0); return b && c.length >= 2 ? c.slice(c.indexOf(b)).map(q => [q[0], q[1] / b[1] * 100]) : null; });
+    }
+    const series = raw.map((pts, i) => pts ? { t: short(all[i].d.row.t), pts } : null);
+    const S = series.filter(Boolean);
+    const COLORS = ['#F2CE72', '#5DA9E9', '#2FA36B', '#E07A5F', '#B388EB', '#9AA1B2', '#4FD1C5'];
+    let chart = '<p class="az-empty">Not enough reported history to chart.</p>';
+    if (S.length) {
+      const W = window.innerWidth < 620 ? 340 : 760, H = 260, pl = 46, pr = 14, pt = 12, pb = 26;
+      const yrs = [...new Set(S.flatMap(s => s.pts.map(p => p[0])))].sort();
+      let lo = Math.min(...S.flatMap(s => s.pts.map(p => p[1]))), hi = Math.max(...S.flatMap(s => s.pts.map(p => p[1])));
+      if (m[2] === 'pct') { lo = Math.min(lo, 0); } if (hi === lo) hi = lo + 1;
+      const X = y => pl + (yrs.length < 2 ? 0 : yrs.indexOf(y) / (yrs.length - 1)) * (W - pl - pr), Y = v => pt + (1 - (v - lo) / (hi - lo)) * (H - pt - pb);
+      const fmtY = v => m[2] === 'pct' ? NF(v * 100, 0) + '%' : NF(v, 0);
+      const ticks = [0, 0.25, 0.5, 0.75, 1].map(f => lo + f * (hi - lo));
+      chart = `<svg viewBox="0 0 ${W} ${H}" class="cmp-svg" role="img" aria-label="${esc(m[0])} over time">${ticks.map(v => `<line x1="${pl}" x2="${W - pr}" y1="${Y(v)}" y2="${Y(v)}" class="grid"/><text x="${pl - 6}" y="${Y(v) + 4}" text-anchor="end">${fmtY(v)}</text>`).join('')}
+        ${yrs.map(y => `<text x="${X(y)}" y="${H - 6}" text-anchor="middle">${y}</text>`).join('')}
+        ${S.map(s => { const c = COLORS[series.indexOf(s) % COLORS.length], me = series.indexOf(s) === 0; return `<polyline fill="none" stroke="${c}" stroke-width="${me ? 3 : 1.8}" ${me ? '' : 'stroke-opacity=".85"'} points="${s.pts.map(p => X(p[0]).toFixed(1) + ',' + Y(p[1]).toFixed(1)).join(' ')}"/>${s.pts.map(p => `<circle cx="${X(p[0]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="${me ? 3.5 : 2.5}" fill="${c}"><title>${s.t} ${p[0]}: ${m[2] === 'pct' ? pp(p[1], 1) : NF(p[1], 0)}</title></circle>`).join('')}`; }).join('')}</svg>
+        <div class="cmp-leg">${series.map((s, i) => s ? `<span><i style="background:${COLORS[i % COLORS.length]}"></i>${esc(s.t)}</span>` : '').join('')}</div>`;
+    }
+    const rows = [
+      ['Financial year', x => { const a = x.fs && x.fs.annual; return a ? fdate(a.dates[a.dates.length - 1], true) : '—'; }],
+      ['Revenue', x => big(lastFy(x.fs, 'rev') ?? lastFy(x.fs, 'nii'), x.fs ? x.fs.cur : x.d.row.cur)],
+      ['Revenue growth (y/y)', x => pc(fyYoY(x.fs, 'rev'), 1)],
+      ['Revenue growth, 5 yrs (a year)', x => pc(fyCagr(x.fs, 'rev', 5), 1)],
+      ['Operating margin', x => pp(ratioFy(x.fs, 'op', 'rev'), 1)],
+      ['Net margin', x => pp(ratioFy(x.fs, 'ni', 'rev'), 1)],
+      ['Free cash flow margin', x => pp(ratioFy(x.fs, 'fcf', 'rev'), 1)],
+      ['Return on equity', x => pp(ratioFy(x.fs, 'ni', 'eq'), 1)],
+      ['EPS growth (y/y)', x => pc(fyYoY(x.fs, 'eps'), 1)],
+      ['Net debt / EBITDA', x => { const v = ratioFy(x.fs, 'netdebt', 'ebitda'); return ok(v) ? NF(v, 1) + 'x' : '—'; }],
+      ['Cash returned (dividends + buybacks) / FCF', x => { const dv = Math.abs(lastFy(x.fs, 'div') || 0) + Math.abs(lastFy(x.fs, 'buyback') || 0), f = lastFy(x.fs, 'fcf'); return ok(f) && f > 0 && dv > 0 ? pp(dv / f, 0) : '—'; }]
+    ];
+    const tbl = `<div class="az-tw"><table class="az-tbl cmp-tbl"><thead><tr><th>Latest reported year</th>${all.map((x, i) => `<th class="${i ? '' : 'me'}">${esc(short(x.d.row.t))}</th>`).join('')}</tr></thead><tbody>${rows.map(([l, fn]) => `<tr><td>${esc(l)}</td>${all.map((x, i) => `<td class="n${i ? '' : ' me'}">${esc(fn(x))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    return `<h4 class="az-h4">${P() ? 'Their financial statements over time' : 'Reported financials'}</h4>
+      <div class="az-seg cmp-met">${Object.entries(MET).map(([k, v]) => `<button type="button" data-met="${k}" class="${k === CMPMET ? 'on' : ''}">${v[0]}${v[2] === 'idx' ? '<small>first year = 100</small>' : ''}</button>`).join('')}</div>
+      <div class="cmp-chart">${chart}</div>
+      <p class="az-note">${m[2] === 'idx' ? (P() ? 'Each line starts at 100 so you can compare growth fairly, whatever the company\'s size or currency. A line at 200 means it doubled.' : 'Indexed to 100 in the first financial year all companies share (annual reports), removing size and currency effects.') : 'From annual reports.'}</p>${tbl}`;
+  }
+
+  function bindCompare() {
+    const box = $('azCmpBody'); if (!box) return;
+    box.querySelectorAll('[data-rm]').forEach(b => b.addEventListener('click', () => { CUR.cmpList = CUR.cmpList.filter(x => x.t !== b.dataset.rm); cmpSetUrl(); loadCompare(); }));
+    box.querySelectorAll('.az-riv').forEach(a => a.addEventListener('click', e => { if (e.ctrlKey || e.metaKey) return; e.preventDefault(); open(a.dataset.t, true); }));
+    box.querySelectorAll('[data-met]').forEach(b => b.addEventListener('click', () => { CMPMET = b.dataset.met; loadCompare(); }));
+    const add = $('azCmpAdd');
+    if (add) add.addEventListener('change', () => {
+      const code = add.value.split('·')[0].trim().toLowerCase();
+      const m = ROWS.find(r => short(r.t).toLowerCase() === code || r.t.toLowerCase() === code) || ROWS.find(r => (r.n || '').toLowerCase().startsWith(add.value.trim().toLowerCase()));
+      if (!m) { add.value = ''; add.placeholder = 'Not found — try the ticker'; return; }
+      if (m.t !== CUR.d.row.t && !CUR.cmpList.find(x => x.t === m.t)) { CUR.cmpList.push({ t: m.t, n: m.n, why: 'Your choice' }); cmpSetUrl(); }
+      loadCompare();
+    });
+    const rs = $('azCmpReset'); if (rs) rs.addEventListener('click', () => { CUR.cmpList = null; const u = new URL(location.href); u.searchParams.delete('cmp'); history.replaceState(history.state, '', u.pathname + u.search); loadCompare(); });
+    const cv = $('azCmpCsv'); if (cv) cv.addEventListener('click', () => {
+      const s = (CUR.cmpCsv || []).map(r => r.map(v => /[",\n]/.test(String(v)) ? '"' + String(v).replace(/"/g, '""') + '"' : v).join(',')).join('\n');
+      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([s], { type: 'text/csv' })); a.download = `LRC_compare_${short(CUR.d.row.t)}.csv`; a.click();
+    });
+  }
 
   /* ---------------- boot ---------------- */
   bindSearch(); bindScreen();
