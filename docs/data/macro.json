@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T17:50:00+02:00",
+  "generated": "2026-12-01T18:00:00+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -109,14 +109,14 @@
           "better": "higher",
           "threshold": 1.0,
           "frequency": "monthly",
-          "period": "Oct 2026",
-          "release_date": "2026-11-02",
-          "actual": 49.6,
+          "period": "Nov 2026",
+          "release_date": "2026-12-01",
+          "actual": 46.6,
           "forecast": null,
-          "previous": 48.7,
-          "next_release": "2026-12-01",
+          "previous": 49.6,
+          "next_release": null,
           "source": "Absa / BER",
-          "url": "https://www.ber.ac.za/Documents/ViewMode/f6a83e2c-5cd5-4fa2-817e-d7ed68b0560d"
+          "url": "https://it-online.co.za/2026/12/01/pmi-dips-again-in-november/"
         },
         {
           "key": "sp_pmi",
@@ -386,14 +386,14 @@
           "better": "higher",
           "threshold": 0.5,
           "frequency": "monthly",
-          "period": "Oct 2026",
-          "release_date": "2026-11-02",
-          "actual": 55.5,
-          "forecast": 54.6,
-          "previous": 54.5,
-          "next_release": "2026-12-01",
+          "period": "Nov 2026",
+          "release_date": "2026-12-01",
+          "actual": 55.4,
+          "forecast": 55.0,
+          "previous": 55.5,
+          "next_release": null,
           "source": "ISM",
-          "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-5-october-2026-ism-manufacturing-pmi-report-302925617.html"
+          "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/"
         },
         {
           "key": "ism_svc",
@@ -434,12 +434,12 @@
           "better": "higher",
           "threshold": 0.1,
           "frequency": "monthly",
-          "period": "Sep 2026",
-          "release_date": "2026-11-03",
-          "actual": 7.52,
-          "forecast": 7.1,
-          "previous": 7.19,
-          "next_release": "2026-12-01",
+          "period": "Oct 2026",
+          "release_date": "2026-12-01",
+          "actual": 7.739,
+          "forecast": 7.45,
+          "previous": 7.525,
+          "next_release": "2027-01-05",
           "source": "BLS",
           "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
         },
