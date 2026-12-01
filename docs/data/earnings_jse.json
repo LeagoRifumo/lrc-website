@@ -161,16 +161,11 @@
    "measure": "HEPS",
    "dps": 28.46216,
    "source": "Adcorp Holdings SENS — Summary of the unaudited interim financial results and declaration of interim cash dividend for the six months ended 31 August 2026 (29 Oct 2026), via ShareData https://www.sharedata.co.za/v2/scripts/SENS.aspx?id=564734 (HEPS 60.5c vs 53.0c; interim dividend 28.46216c gross vs 24.77681c)",
-   "px_move": {
-    "move": 0.0484,
-    "from": "2026-10-28",
-    "to": "2026-10-30"
-   },
    "t": "ADR.JO",
    "lists": [],
    "idea": null,
-   "v": "HOLD",
-   "iv": "HOLD",
+   "v": null,
+   "iv": null,
    "lrc_rating": null,
    "covered": false
   },
@@ -699,7 +694,7 @@
     "Trading BUY"
    ],
    "idea": null,
-   "v": "STRONG BUY",
+   "v": "BUY",
    "iv": "BUY",
    "lrc_rating": null,
    "covered": true
@@ -865,7 +860,7 @@
    },
    "t": "CFR.JO",
    "lists": [],
-   "idea": null,
+   "idea": "Technical setups",
    "v": "HOLD",
    "iv": "HOLD",
    "lrc_rating": null,
@@ -985,7 +980,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "BUY",
+   "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
   },
@@ -1347,9 +1342,9 @@
    "lists": [
     "Investment BUY"
    ],
-   "idea": "Value & quality",
+   "idea": "Score leaders",
    "v": "HOLD",
-   "iv": "STRONG BUY",
+   "iv": "BUY",
    "lrc_rating": null,
    "covered": true
   },
@@ -2129,7 +2124,7 @@
    "t": "LHC.JO",
    "lists": [],
    "idea": null,
-   "v": "BUY",
+   "v": "HOLD",
    "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
@@ -2320,9 +2315,14 @@
    "desk": true,
    "g": "reaffirmed",
    "headline": "FFO per share up 9.5%, interim dividend up 11.4%; FY27 guidance reaffirmed; R16bn Old Mutual retail deal",
+   "px_move": {
+    "move": -0.0004,
+    "from": "2026-11-27",
+    "to": "2026-12-01"
+   },
    "t": "VKE.JO",
    "lists": [],
-   "idea": "Technical setups",
+   "idea": null,
    "v": "HOLD",
    "iv": "HOLD",
    "lrc_rating": null,
@@ -2392,6 +2392,11 @@
    "rev_actual": 730500000,
    "g": "given",
    "headline": "Revenue up 21% to $730.5m, headline EPS down 1.8% to 27.0 US cents; dividend raised",
+   "px_move": {
+    "move": -0.0552,
+    "from": "2026-11-27",
+    "to": "2026-12-01"
+   },
    "t": "THA.JO",
    "lists": [],
    "idea": null,
@@ -2469,7 +2474,7 @@
    "lists": [
     "Trading BUY"
    ],
-   "idea": "Score leaders",
+   "idea": null,
    "v": "BUY",
    "iv": "HOLD",
    "track": null
@@ -2524,7 +2529,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 32.6,
+   "market_cap_bn": 32.4,
    "auto": true,
    "t": "KRO.JO",
    "lists": [],
@@ -2544,6 +2549,6 @@
   }
  ],
  "note": "Partial list. New this week: Stefanutti Stocks (24 Nov), Alexforbes (30 Nov), Tharisa (30 Nov, indicative) and Momentum's operating update (23 Nov). SPAR's annual results are now confirmed for 4 Dec (SENS 19 Nov). Hyprop's 1 Dec pre-close date could not be re-checked (company site did not load). No company-published date in the window was found for Nutun, FirstRand, Nedbank, Absa, Anglo American, Sasol, Sibanye-Stillwater, Impala, Northam, Harmony, Gold Fields, Mondi, MTN, Remgro, Discovery, Growthpoint, Bidvest, Aspen or the other LRC watchlist names.",
- "synced": "2026-12-01T16:14+02:00",
+ "synced": "2026-12-01T17:57+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
