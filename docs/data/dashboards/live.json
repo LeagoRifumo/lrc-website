@@ -2,7 +2,7 @@
  "week_ending": "2026-12-04",
  "title": "Live — as of Wed 02 Dec 2026",
  "live": true,
- "generated": "2026-12-02T15:27+02:00",
+ "generated": "2026-12-02T15:42+02:00",
  "agent": "LRC Market Dashboard",
  "groups": [
   {
@@ -11,7 +11,7 @@
     {
      "name": "JSE All Share (J203)",
      "unit": "index",
-     "latest": 109506.64,
+     "latest": 109803.8,
      "week_ago": 108783.2969,
      "year_ago": 110836.8984,
      "as_of": "2026-12-02",
@@ -22,7 +22,7 @@
     {
      "name": "JSE Top 40 (J200)",
      "unit": "index",
-     "latest": 101684.11,
+     "latest": 101993.98,
      "week_ago": 100814.6016,
      "year_ago": 103207.2969,
      "as_of": "2026-12-02",
@@ -33,7 +33,7 @@
     {
      "name": "USD / ZAR",
      "unit": "rand per $",
-     "latest": 17.399,
+     "latest": 17.3999,
      "week_ago": 17.5217,
      "year_ago": 17.0743,
      "as_of": "2026-12-02",
@@ -44,7 +44,7 @@
     {
      "name": "EUR / ZAR",
      "unit": "rand per €",
-     "latest": 18.894,
+     "latest": 18.8941,
      "week_ago": 19.211,
      "year_ago": 19.8193,
      "as_of": "2026-12-02",
@@ -55,7 +55,7 @@
     {
      "name": "GBP / ZAR",
      "unit": "rand per £",
-     "latest": 22.656,
+     "latest": 22.6518,
      "week_ago": 22.9628,
      "year_ago": 22.5547,
      "as_of": "2026-12-02",
@@ -148,11 +148,11 @@
     {
      "name": "US 10-year Treasury",
      "unit": "%",
-     "latest": 5.054,
+     "latest": 5.052,
      "week_ago": 4.936,
-     "year_ago": 4.096,
-     "as_of": "2026-12-01",
-     "source": "Yahoo Finance ^TNX daily close (2026-12-01; week-ago 2026-11-27; year-ago 2025-12-01)",
+     "year_ago": 4.086,
+     "as_of": "2026-12-02",
+     "source": "Yahoo Finance ^TNX daily close (2026-12-02; week-ago 2026-11-27; year-ago 2025-12-02)",
      "note": "",
      "carried": false
     },
@@ -175,7 +175,7 @@
     {
      "name": "Gold",
      "unit": "$/oz",
-     "latest": 3670.3,
+     "latest": 3677.9,
      "week_ago": 3639.6001,
      "year_ago": 4220.7998,
      "as_of": "2026-12-02",
@@ -186,7 +186,7 @@
     {
      "name": "Platinum",
      "unit": "$/oz",
-     "latest": 1302.6,
+     "latest": 1314.4,
      "week_ago": 1313.9,
      "year_ago": 1644.0,
      "as_of": "2026-12-02",
@@ -197,7 +197,7 @@
     {
      "name": "Brent crude",
      "unit": "$/bbl",
-     "latest": 95.68,
+     "latest": 92.84,
      "week_ago": 95.44,
      "year_ago": 62.45,
      "as_of": "2026-12-02",
@@ -208,7 +208,7 @@
     {
      "name": "Copper",
      "unit": "$/t",
-     "latest": 12431.8522,
+     "latest": 12447.2845,
      "week_ago": 12162.889,
      "year_ago": 11378.0433,
      "as_of": "2026-12-02",
@@ -232,6 +232,6 @@
  ],
  "movers": [],
  "market_view": "",
- "auto_view": "The JSE All Share moved +0.7% on the week to 109,507 and the rand firmed 0.7% to R17.40/$. In New York the S&P 500 moved +1.5% and the Nasdaq +2.8%, with the US 10-year at 5.05%. Commodities: gold +0.8%, platinum -0.9%, Brent +0.3%, copper +2.2%.",
+ "auto_view": "The JSE All Share moved +0.9% on the week to 109,804 and the rand firmed 0.7% to R17.40/$. In New York the S&P 500 moved +1.5% and the Nasdaq +2.8%, with the US 10-year at 5.05%. Commodities: gold +1.1%, platinum +0.0%, Brent -2.7%, copper +2.3%.",
  "missing": []
 }
