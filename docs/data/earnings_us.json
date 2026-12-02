@@ -107836,6 +107836,9 @@
    "rev_yago": 18338000000,
    "n_est": 16,
    "rcur": "CNY",
+   "has_res": true,
+   "desk": false,
+   "g": "not found",
    "t": "TCOM",
    "lists": [],
    "idea": null,
@@ -108090,6 +108093,12 @@
    "measure": null,
    "dps": null,
    "source": null,
+   "has_res": true,
+   "desk": false,
+   "rev_actual": 1346300000.0,
+   "rev_prior": 1391800000.0,
+   "g": "not found",
+   "rev_yoy": -0.0327,
    "t": "SIG",
    "lists": [],
    "idea": null,
@@ -108621,7 +108630,8 @@
     "miss",
     "beat",
     "beat"
-   ]
+   ],
+   "has_res": true
   },
   {
    "date": "2026-12-02",
@@ -108702,7 +108712,8 @@
    "lists": [],
    "idea": null,
    "v": null,
-   "iv": null
+   "iv": null,
+   "has_res": true
   },
   {
    "date": "2026-12-02",
@@ -108734,7 +108745,8 @@
     "beat",
     "beat",
     "beat"
-   ]
+   ],
+   "has_res": true
   },
   {
    "date": "2026-12-02",
@@ -129266,6 +129278,6 @@
    "covered": false
   }
  ],
- "synced": "2026-12-02T06:55+02:00",
+ "synced": "2026-12-02T14:02+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
