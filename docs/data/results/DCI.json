@@ -1,1 +1,137 @@
-{"t":"DCI","name":"Donaldson Company, Inc.","m":"US","reports":[{"date":"2026-12-02","quarter":"Oct/2026","filing":{"form":"8-K","filed":"2026-12-02","items":"2.02,9.01","index":"https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/0000029644-26-000130-index.htm","docs":[{"type":"EX-99.1","desc":"EX-99.1","url":"https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/a991pr20261031.htm"}]},"title":"Donaldson Reports Record First Quarter Fiscal 2027 Sales and Earnings","auto":{"revenue":{"rev":1028700000.0,"rev_prior":935400000.0,"label":"Net sales","checked_vs_estimate":true},"guidance":{"heading":null,"section":[],"lines":["Fiscal 2027 EPS is expected to be within a range of $4.29 and $4.45, an increase from prior guidance of between $4.22 and $4.38 and inclusive of $0.12 of net EPS dilution from the acquisition of Facet.","Aerospace and Defense sales are expected to increase over 50% with the addition of Facet sales, and mid-teens organically from supportive market demand and improving supply chain conditions versus 2026.","Fiscal 2027 operating margin is projected to be between 16.8% and 17.4%, 20 basis points above prior guidance of between 16.6% and 17.2%, and compared with fiscal 2026 operating margin of 15.4%, or 16.0% on an adjusted basis."],"status":"given"}},"read":"2026-12-02T14:02+02:00"}]}
+{
+ "t": "DCI",
+ "name": "Donaldson Company, Inc.",
+ "m": "US",
+ "reports": [
+  {
+   "date": "2026-12-02",
+   "quarter": "Oct/2026",
+   "filing": {
+    "form": "8-K",
+    "filed": "2026-12-02",
+    "items": "2.02,9.01",
+    "index": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/0000029644-26-000130-index.htm",
+    "docs": [
+     {
+      "type": "EX-99.1",
+      "desc": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/a991pr20261031.htm"
+     }
+    ]
+   },
+   "title": "Donaldson Reports Record First Quarter Fiscal 2027 Sales and Earnings",
+   "auto": {
+    "revenue": {
+     "rev": 1028700000.0,
+     "rev_prior": 935400000.0,
+     "label": "Net sales",
+     "checked_vs_estimate": true
+    },
+    "guidance": {
+     "heading": null,
+     "section": [],
+     "lines": [
+      "Fiscal 2027 EPS is expected to be within a range of $4.29 and $4.45, an increase from prior guidance of between $4.22 and $4.38 and inclusive of $0.12 of net EPS dilution from the acquisition of Facet.",
+      "Aerospace and Defense sales are expected to increase over 50% with the addition of Facet sales, and mid-teens organically from supportive market demand and improving supply chain conditions versus 2026.",
+      "Fiscal 2027 operating margin is projected to be between 16.8% and 17.4%, 20 basis points above prior guidance of between 16.6% and 17.2%, and compared with fiscal 2026 operating margin of 15.4%, or 16.0% on an adjusted basis."
+     ],
+     "status": "given"
+    }
+   },
+   "read": "2026-12-02T14:02+02:00",
+   "desk": {
+    "period": "Q1 fiscal 2027 (quarter to 31 Oct 2026)",
+    "headline": "Record sales up 10% to $1.03bn; full-year EPS and margin guidance raised",
+    "numbers": {
+     "currency": "USD",
+     "revenue": 1028700000,
+     "revenue_prior": 935400000,
+     "revenue_est": 1015806200,
+     "eps": 1.07,
+     "eps_prior": 0.97,
+     "eps_basis": "diluted GAAP",
+     "other": [
+      {
+       "label": "Adjusted EPS",
+       "value": "$1.07 vs $0.94 adjusted a year ago",
+       "change": "+13.8% y/y"
+      },
+      {
+       "label": "Operating margin",
+       "value": "16.8%",
+       "change": "vs 16.0%"
+      },
+      {
+       "label": "Gross margin",
+       "value": "36.2%",
+       "change": "vs 35.2%"
+      }
+     ]
+    },
+    "results": [
+     "Sales rose 10.0% with growth in all three segments; the Facet acquisition added about $28m.",
+     "On-Road sales jumped 35% as truck production recovered; Aerospace & Defense rose 67.7% (2.1% organic).",
+     "Gross margin widened to 36.2% on pricing and volume; operating margin reached 16.8%.",
+     "Interest expense nearly doubled to $13.9m on acquisition debt.",
+     "Paid $37.1m in dividends and bought back $39.1m of shares."
+    ],
+    "guidance": {
+     "status": "raised",
+     "summary": "Fiscal 2027 EPS and operating margin ranges were lifted; the sales growth range was kept.",
+     "items": [
+      {
+       "metric": "EPS",
+       "period": "FY27",
+       "new": "$4.29–$4.45",
+       "prior": "$4.22–$4.38",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      },
+      {
+       "metric": "Operating margin",
+       "period": "FY27",
+       "new": "16.8%–17.4%",
+       "prior": "16.6%–17.2%",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      },
+      {
+       "metric": "Sales growth",
+       "period": "FY27",
+       "new": "5.5%–9.5%",
+       "prior": "5.5%–9.5%",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      },
+      {
+       "metric": "Life Sciences sales growth",
+       "period": "FY27",
+       "new": "8%–12%",
+       "prior": "7%–11%",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      }
+     ]
+    },
+    "call": {
+     "points": [],
+     "tone": "confident",
+     "source": "No call coverage found"
+    },
+    "watch": [
+     "Whether Industrial Solutions efficiency work lifts margins as planned",
+     "Facet integration and the roughly $0.12 EPS dilution",
+     "Pace of the truck-production recovery"
+    ],
+    "by": "LRC Research",
+    "written": "2026-12-02T17:00+02:00",
+    "sources": [
+     {
+      "title": "8-K Exhibit 99.1 — results release",
+      "url": "https://www.sec.gov/Archives/edgar/data/29644/000002964426000130/a991pr20261031.htm"
+     }
+    ]
+   }
+  }
+ ]
+}

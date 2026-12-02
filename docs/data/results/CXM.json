@@ -1,1 +1,144 @@
-{"t":"CXM","name":"Sprinklr, Inc.","m":"US","reports":[{"date":"2026-12-02","quarter":"","filing":{"form":"8-K","filed":"2026-12-02","items":"2.02,8.01,9.01","index":"https://www.sec.gov/Archives/edgar/data/1569345/000156934526000046/0001569345-26-000046-index.htm","docs":[{"type":"EX-99.1","desc":"EX-99.1","url":"https://www.sec.gov/Archives/edgar/data/1569345/000156934526000046/live10qearningsrelease.htm"}]},"title":"Sprinklr Announces Third Quarter Fiscal 2027 Results","auto":{"revenue":{"rev":215544000.0,"rev_prior":219068000.0,"label":"Total revenue","checked_vs_estimate":true},"guidance":{"heading":"Financial Outlook","section":["Sprinklr is providing the following guidance for the fourth fiscal quarter ending January 31, 2027:","•Subscription revenue between $195.5 million and $196.5 million.","•Total revenue between $214.0 million and $215.0 million.","•Non-GAAP operating income between $34.5 million and $35.5 million.","•Non-GAAP net income per share of approximately $0.11, assuming 232 million diluted weighted-average shares outstanding.","Sprinklr is providing the following updated guidance for the full fiscal year ending January 31, 2027:","•Subscription revenue between $781.3 million and $782.3 million.","•Total revenue between $862.8 million and $863.8 million.","•Non-GAAP operating income between $132.5 million and $133.5 million.","•Non-GAAP net income per share of approximately $0.44, assuming 238 million diluted weighted-average shares outstanding."],"lines":[],"status":"given"}},"read":"2026-12-02T16:02+02:00"}]}
+{
+ "t": "CXM",
+ "name": "Sprinklr, Inc.",
+ "m": "US",
+ "reports": [
+  {
+   "date": "2026-12-02",
+   "quarter": "",
+   "filing": {
+    "form": "8-K",
+    "filed": "2026-12-02",
+    "items": "2.02,8.01,9.01",
+    "index": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000046/0001569345-26-000046-index.htm",
+    "docs": [
+     {
+      "type": "EX-99.1",
+      "desc": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000046/live10qearningsrelease.htm"
+     }
+    ]
+   },
+   "title": "Sprinklr Announces Third Quarter Fiscal 2027 Results",
+   "auto": {
+    "revenue": {
+     "rev": 215544000.0,
+     "rev_prior": 219068000.0,
+     "label": "Total revenue",
+     "checked_vs_estimate": true
+    },
+    "guidance": {
+     "heading": "Financial Outlook",
+     "section": [
+      "Sprinklr is providing the following guidance for the fourth fiscal quarter ending January 31, 2027:",
+      "•Subscription revenue between $195.5 million and $196.5 million.",
+      "•Total revenue between $214.0 million and $215.0 million.",
+      "•Non-GAAP operating income between $34.5 million and $35.5 million.",
+      "•Non-GAAP net income per share of approximately $0.11, assuming 232 million diluted weighted-average shares outstanding.",
+      "Sprinklr is providing the following updated guidance for the full fiscal year ending January 31, 2027:",
+      "•Subscription revenue between $781.3 million and $782.3 million.",
+      "•Total revenue between $862.8 million and $863.8 million.",
+      "•Non-GAAP operating income between $132.5 million and $133.5 million.",
+      "•Non-GAAP net income per share of approximately $0.44, assuming 238 million diluted weighted-average shares outstanding."
+     ],
+     "lines": [],
+     "status": "given"
+    }
+   },
+   "read": "2026-12-02T16:02+02:00",
+   "desk": {
+    "period": "Q3 fiscal 2027 (quarter to 31 Oct 2026)",
+    "headline": "Revenue down 2% to $215.5m, subscription up 3%; Q4 outlook given",
+    "numbers": {
+     "currency": "USD",
+     "revenue": 215544000,
+     "revenue_prior": 219068000,
+     "revenue_est": 215478630,
+     "eps": 0.03,
+     "eps_prior": 0.01,
+     "eps_basis": "diluted GAAP",
+     "other": [
+      {
+       "label": "Non-GAAP EPS",
+       "value": "$0.11",
+       "change": "vs $0.12"
+      },
+      {
+       "label": "Subscription revenue",
+       "value": "$196.2m",
+       "change": "+3% y/y"
+      },
+      {
+       "label": "Free cash flow",
+       "value": "$13.3m",
+       "change": ""
+      }
+     ]
+    },
+    "results": [
+     "Total revenue slipped 2% while subscription revenue grew 3%.",
+     "Non-GAAP operating margin was 16% versus 15% a year ago.",
+     "Remaining performance obligations rose 15% to $985.9m; current RPO up 5%.",
+     "Cash and securities stood at $458.4m.",
+     "Board added $100m to the buyback; about $168m is now authorised."
+    ],
+    "guidance": {
+     "status": "given",
+     "summary": "Q4 ranges were given and full-year figures updated; the release does not show prior full-year ranges.",
+     "items": [
+      {
+       "metric": "Total revenue",
+       "period": "Q4 FY27",
+       "new": "$214.0–215.0m",
+       "prior": "",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      },
+      {
+       "metric": "Subscription revenue",
+       "period": "Q4 FY27",
+       "new": "$195.5–196.5m",
+       "prior": "",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      },
+      {
+       "metric": "Total revenue",
+       "period": "FY27",
+       "new": "$862.8–863.8m",
+       "prior": "",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      },
+      {
+       "metric": "Non-GAAP EPS",
+       "period": "FY27",
+       "new": "~$0.44",
+       "prior": "",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      }
+     ]
+    },
+    "call": {
+     "points": [],
+     "tone": "steady",
+     "source": "No call coverage found"
+    },
+    "watch": [
+     "Whether total revenue returns to growth as subscription gains build",
+     "Conversion of RPO into revenue",
+     "Buyback pace"
+    ],
+    "by": "LRC Research",
+    "written": "2026-12-02T17:00+02:00",
+    "sources": [
+     {
+      "title": "8-K Exhibit 99.1 — results release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1569345/000156934526000046/live10qearningsrelease.htm"
+     }
+    ]
+   }
+  }
+ ]
+}

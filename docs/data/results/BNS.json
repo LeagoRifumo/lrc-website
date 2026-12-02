@@ -1,1 +1,116 @@
-{"t":"BNS","name":"Bank of Nova Scotia (The)","m":"US","reports":[{"date":"2026-12-02","quarter":"Oct/2026","filing":{"form":"6-K","filed":"2026-12-02","items":"","index":"https://www.sec.gov/Archives/edgar/data/9631/000119312526484394/0001193125-26-484394-index.htm","docs":[{"type":"EX-99.1","desc":"EX-99.1","url":"https://www.sec.gov/Archives/edgar/data/9631/000119312526484394/d144450dex991.htm"},{"type":"EX-99.2","desc":"EX-99.2","url":"https://www.sec.gov/Archives/edgar/data/9631/000119312526484394/d144450dex992.htm"},{"type":"EX-99.4","desc":"EX-99.4","url":"https://www.sec.gov/Archives/edgar/data/9631/000119312526484394/d144450dex994.htm"},{"type":"EX-99.5","desc":"EX-99.5","url":"https://www.sec.gov/Archives/edgar/data/9631/000119312526484394/d144450dex995.htm"}]},"title":"Fourth Quarter 2026 Earnings Release","auto":{"revenue":{"rev":10172000000.0,"rev_prior":10535000000.0,"label":"Total revenue","checked_vs_estimate":true},"guidance":{"heading":null,"section":[],"lines":[],"status":"not found"}},"read":"2026-12-02T16:02+02:00"}]}
+{
+ "t": "BNS",
+ "name": "Bank of Nova Scotia (The)",
+ "m": "US",
+ "reports": [
+  {
+   "date": "2026-12-02",
+   "quarter": "Oct/2026",
+   "filing": {
+    "form": "6-K",
+    "filed": "2026-12-02",
+    "items": "",
+    "index": "https://www.sec.gov/Archives/edgar/data/9631/000119312526484394/0001193125-26-484394-index.htm",
+    "docs": [
+     {
+      "type": "EX-99.1",
+      "desc": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/9631/000119312526484394/d144450dex991.htm"
+     },
+     {
+      "type": "EX-99.2",
+      "desc": "EX-99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/9631/000119312526484394/d144450dex992.htm"
+     },
+     {
+      "type": "EX-99.4",
+      "desc": "EX-99.4",
+      "url": "https://www.sec.gov/Archives/edgar/data/9631/000119312526484394/d144450dex994.htm"
+     },
+     {
+      "type": "EX-99.5",
+      "desc": "EX-99.5",
+      "url": "https://www.sec.gov/Archives/edgar/data/9631/000119312526484394/d144450dex995.htm"
+     }
+    ]
+   },
+   "title": "Fourth Quarter 2026 Earnings Release",
+   "auto": {
+    "revenue": {
+     "rev": 10172000000.0,
+     "rev_prior": 10535000000.0,
+     "label": "Total revenue",
+     "checked_vs_estimate": true
+    },
+    "guidance": {
+     "heading": null,
+     "section": [],
+     "lines": [],
+     "status": "not found"
+    }
+   },
+   "read": "2026-12-02T16:02+02:00",
+   "desk": {
+    "period": "Q4 and fiscal 2026 (year to 31 Oct 2026)",
+    "headline": "Q4 adjusted EPS C$2.16, up 12% and in line; no numeric outlook given",
+    "numbers": {
+     "currency": "CAD",
+     "revenue": 10172000000,
+     "revenue_prior": 9803000000,
+     "revenue_est": 10249453860,
+     "eps": 2.15,
+     "eps_prior": 1.65,
+     "eps_est": 2.161,
+     "eps_basis": "diluted reported (adjusted C$2.16 vs C$1.93; estimate is on adjusted basis)",
+     "other": [
+      {
+       "label": "Fiscal 2026 adjusted EPS",
+       "value": "C$8.51",
+       "change": "vs C$7.09"
+      },
+      {
+       "label": "CET1 ratio",
+       "value": "12.7%",
+       "change": "vs 13.2% a year ago"
+      },
+      {
+       "label": "Q4 return on equity",
+       "value": "13.3%",
+       "change": "vs 11.0%"
+      }
+     ]
+    },
+    "results": [
+     "Q4 revenue rose to C$10.17bn from C$9.80bn; net income C$2.78bn.",
+     "Provisions for credit losses fell to C$991m from C$1,113m.",
+     "Net interest margin was 2.47%, up from 2.40%.",
+     "Fiscal 2026 adjusted ROE was 13.5%, still below the 14%+ medium-term goal.",
+     "Returned C$8.8bn to shareholders in the year; bought back 8.8m shares in Q4."
+    ],
+    "guidance": {
+     "status": "none",
+     "summary": "The release gives no numeric 2027 targets; it says the bank will keep strong capital ratios.",
+     "items": []
+    },
+    "call": {
+     "points": [],
+     "tone": "confident",
+     "source": "No call coverage found"
+    },
+    "watch": [
+     "Progress toward the 14%+ ROE target",
+     "CET1 ratio, down from 13.1% last quarter, alongside buybacks",
+     "Credit provisions in Mexico and Chile"
+    ],
+    "by": "LRC Research",
+    "written": "2026-12-02T17:00+02:00",
+    "sources": [
+     {
+      "title": "6-K Exhibit 99.1 — results release",
+      "url": "https://www.sec.gov/Archives/edgar/data/9631/000119312526484394/d144450dex991.htm"
+     }
+    ]
+   }
+  }
+ ]
+}
