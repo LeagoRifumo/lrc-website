@@ -1,6 +1,6 @@
 {
  "note": "JSE company announcements (SENS) recorded by the LRC JSE Announcements job every weekday. results = published results with headline earnings per share (HEPS) vs the same period last year; trading_statements = expected HEPS change ranges; dividends = declared dividends with the JSE dates. Amounts in cents. Every entry carries its source.",
- "updated": "2026-11-30T19:30+02:00",
+ "updated": "2026-12-02T19:30+02:00",
  "results": [
   {
    "t": "CLS.JO",
@@ -411,6 +411,28 @@
    "heps": -3.2,
    "unit": "c",
    "source": "Copper 360 SENS — Reviewed condensed consolidated interim results for the six months ended 31 August 2026 (27 Nov 2026), as reported by IndexBox https://www.indexbox.io/blog/copper-360-narrows-interim-losses-after-strategic-reset-at-northern-cape-mine/ (headline loss per share 3.2c, narrowed by about 83%; no dividend declared)"
+  },
+  {
+   "t": "ACS.JO",
+   "name": "Acsion",
+   "date": "2026-11-27",
+   "period": "Six months to 31 Aug 2026",
+   "heps": 108.0,
+   "heps_prior": 95.0,
+   "unit": "c",
+   "dps": 24.0,
+   "source": "Acsion Limited SENS — Condensed consolidated unaudited interim results for the six months ended 31 August 2026 and cash dividend declaration (27 Nov 2026), via Listcorp https://www.listcorp.com/jse/acs/acsion-limited/news/condensed-consolidated-unaudited-interim-results-for-the-six-months-ended-31-august-2026-and-cash-dividend-declaration-3444384.html (gross interim dividend 24c)"
+  },
+  {
+   "t": "NPK.JO",
+   "name": "Nampak",
+   "date": "2026-12-02",
+   "period": "Year to 30 Sep 2026",
+   "heps": 6771.0,
+   "heps_prior": 10510.0,
+   "unit": "c",
+   "dps": 2000.0,
+   "source": "Nampak Limited SENS — Annual results for the year ended 30 September 2026 and dividend declaration (2 Dec 2026), as reported by the Daily Star https://dailystar.co.za/2026/12/02/nampak-announces-first-dividend-in-more-than-ten-years/ (headline earnings R568 million vs R872 million; gross dividend 2 000c per share, 1 600c net; dividend timetable not stated in the report read)"
   }
  ],
  "trading_statements": [
@@ -845,6 +867,17 @@
    "ex": "2026-12-15",
    "pay": "2026-12-21",
    "source": "Vukile Property Fund — Interim dividend declaration (30 Nov 2026), as reported by Wisevoter https://wisevoter.com/world/za/2026/11/30/vukile-property-fund-declares-dividend-2026 (gross 67.04159c; 53.63327c net for non-residents after 20% withholding tax; record date not stated)"
+  },
+  {
+   "t": "ACS.JO",
+   "period": "Interim",
+   "declared": "2026-11-27",
+   "amount_c": 24.0,
+   "ldt": "2026-12-14",
+   "ex": "2026-12-15",
+   "record": "2026-12-18",
+   "pay": "2026-12-21",
+   "source": "Acsion Limited SENS — Interim results and cash dividend declaration (27 Nov 2026), via Listcorp https://www.listcorp.com/jse/acs/acsion-limited/news/condensed-consolidated-unaudited-interim-results-for-the-six-months-ended-31-august-2026-and-cash-dividend-declaration-3444384.html (gross interim dividend no. 12 of 24c; net 19.2c after 20% dividend tax)"
   }
  ]
 }
