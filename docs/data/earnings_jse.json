@@ -135,7 +135,7 @@
    "t": "DCP.JO",
    "lists": [],
    "idea": null,
-   "v": "SELL",
+   "v": "HOLD",
    "iv": "SELL",
    "lrc_rating": null,
    "covered": false
@@ -737,7 +737,7 @@
    "t": "PPE.JO",
    "lists": [],
    "idea": null,
-   "v": "HOLD",
+   "v": "SELL",
    "iv": "SELL",
    "lrc_rating": null,
    "covered": false
@@ -1386,7 +1386,7 @@
    "lists": [
     "Trading BUY"
    ],
-   "idea": "Technical setups",
+   "idea": "Score leaders",
    "v": "STRONG BUY",
    "iv": "BUY",
    "lrc_rating": null,
@@ -2052,49 +2052,6 @@
   },
   {
    "date": "2026-11-26",
-   "ticker": "OCE",
-   "name": "Oceana Group",
-   "when": "Not stated",
-   "period": "Year to 30 Sep 2026",
-   "quarter": "",
-   "eps_forecast": "",
-   "market_cap_bn": 8.6,
-   "reported": true,
-   "result": "up",
-   "eps_actual": null,
-   "eps_est": null,
-   "surprise": null,
-   "heps": 850.3,
-   "heps_prior": 564.8,
-   "unit": "c",
-   "change": 0.5055,
-   "measure": "HEPS",
-   "dps": 320.0,
-   "source": "Oceana Group SENS — Audited group results for the year ended 30 September 2026 and cash dividend declaration (26 Nov 2026), via InsidEntity https://www.insidentity.com/oceana-group-audited-group-results-for-the-year-ended-30-september-2026-and-cash-dividend-declaration/ (HEPS up 50.5% to 850.3c vs 564.8c; final dividend 320c vs 175c; total dividend for the year 430c vs 285c)",
-   "has_res": true,
-   "desk": true,
-   "rev_actual": 9571000000,
-   "rev_prior": 9995000000,
-   "g": "given",
-   "headline": "HEPS up 50.5% to 850.3c on strong US fishmeal and hake despite a Lucky Star fish shortage; revenue down 4.2% to R9.6bn; total dividend 430c; shortage expected to last into 2027",
-   "rev_yoy": -0.0424,
-   "px_move": {
-    "move": 0.0191,
-    "from": "2026-11-25",
-    "to": "2026-11-27"
-   },
-   "t": "OCE.JO",
-   "lists": [
-    "Trading BUY"
-   ],
-   "idea": null,
-   "v": "BUY",
-   "iv": "HOLD",
-   "lrc_rating": null,
-   "covered": true
-  },
-  {
-   "date": "2026-11-26",
    "ticker": "TBS",
    "name": "Tiger Brands",
    "when": "Not stated",
@@ -2171,6 +2128,47 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
+   "iv": "HOLD",
+   "lrc_rating": null,
+   "covered": false
+  },
+  {
+   "date": "2026-11-26",
+   "ticker": "OCE",
+   "name": "Oceana Group",
+   "when": "Not stated",
+   "period": "Year to 30 Sep 2026",
+   "quarter": "",
+   "eps_forecast": "",
+   "market_cap_bn": 8.6,
+   "reported": true,
+   "result": "up",
+   "eps_actual": null,
+   "eps_est": null,
+   "surprise": null,
+   "heps": 850.3,
+   "heps_prior": 564.8,
+   "unit": "c",
+   "change": 0.5055,
+   "measure": "HEPS",
+   "dps": 320.0,
+   "source": "Oceana Group SENS — Audited group results for the year ended 30 September 2026 and cash dividend declaration (26 Nov 2026), via InsidEntity https://www.insidentity.com/oceana-group-audited-group-results-for-the-year-ended-30-september-2026-and-cash-dividend-declaration/ (HEPS up 50.5% to 850.3c vs 564.8c; final dividend 320c vs 175c; total dividend for the year 430c vs 285c)",
+   "has_res": true,
+   "desk": true,
+   "rev_actual": 9571000000,
+   "rev_prior": 9995000000,
+   "g": "given",
+   "headline": "HEPS up 50.5% to 850.3c on strong US fishmeal and hake despite a Lucky Star fish shortage; revenue down 4.2% to R9.6bn; total dividend 430c; shortage expected to last into 2027",
+   "rev_yoy": -0.0424,
+   "px_move": {
+    "move": 0.0191,
+    "from": "2026-11-25",
+    "to": "2026-11-27"
+   },
+   "t": "OCE.JO",
+   "lists": [],
+   "idea": null,
+   "v": "BUY",
    "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
@@ -2287,7 +2285,6 @@
    },
    "t": "CPR.JO",
    "lists": [
-    "Trading SELL",
     "Investment SELL"
    ],
    "idea": null,
@@ -2433,7 +2430,7 @@
    "dps": null,
    "source": null,
    "px_move": {
-    "move": 0.0571,
+    "move": 0.048,
     "from": "2026-11-30",
     "to": "2026-12-02"
    },
@@ -2467,7 +2464,7 @@
    "dps": null,
    "source": null,
    "px_move": {
-    "move": -0.0174,
+    "move": -0.0238,
     "from": "2026-11-30",
     "to": "2026-12-02"
    },
@@ -2567,11 +2564,11 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 32.4,
+   "market_cap_bn": 32.9,
    "auto": true,
    "t": "KRO.JO",
    "lists": [],
-   "idea": null,
+   "idea": "Technical setups",
    "v": "HOLD",
    "iv": "HOLD",
    "rev_est": 1685406240,
@@ -2587,6 +2584,6 @@
   }
  ],
  "note": "Partial list. New this week: Stefanutti Stocks (24 Nov), Alexforbes (30 Nov), Tharisa (30 Nov, indicative) and Momentum's operating update (23 Nov). SPAR's annual results are now confirmed for 4 Dec (SENS 19 Nov). Hyprop's 1 Dec pre-close date could not be re-checked (company site did not load). No company-published date in the window was found for Nutun, FirstRand, Nedbank, Absa, Anglo American, Sasol, Sibanye-Stillwater, Impala, Northam, Harmony, Gold Fields, Mondi, MTN, Remgro, Discovery, Growthpoint, Bidvest, Aspen or the other LRC watchlist names.",
- "synced": "2026-12-02T16:15+02:00",
+ "synced": "2026-12-02T17:57+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
