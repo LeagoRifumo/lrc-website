@@ -109171,6 +109171,14 @@
    "rev_yago": 2294300000,
    "n_est": 12,
    "rcur": "USD",
+   "has_res": true,
+   "desk": false,
+   "rev_actual": 2272500000.0,
+   "rev_prior": 2294300000.0,
+   "g": "narrowed",
+   "rev_surprise": 0.0055,
+   "rev_result": "beat",
+   "rev_yoy": -0.0095,
    "t": "PVH",
    "lists": [],
    "idea": null,
@@ -109692,7 +109700,8 @@
     "beat",
     "beat",
     "beat"
-   ]
+   ],
+   "has_res": true
   },
   {
    "date": "2026-12-03",
@@ -109756,7 +109765,8 @@
     "beat",
     "beat",
     "beat"
-   ]
+   ],
+   "has_res": true
   },
   {
    "date": "2026-12-03",
@@ -109820,7 +109830,8 @@
     "beat",
     "inline",
     "beat"
-   ]
+   ],
+   "has_res": true
   },
   {
    "date": "2026-12-03",
@@ -109852,7 +109863,8 @@
     "beat",
     "beat",
     "beat"
-   ]
+   ],
+   "has_res": true
   },
   {
    "date": "2026-12-03",
@@ -109965,7 +109977,8 @@
    "lists": [],
    "idea": null,
    "v": null,
-   "iv": null
+   "iv": null,
+   "has_res": true
   },
   {
    "date": "2026-12-03",
@@ -109982,7 +109995,8 @@
    "lists": [],
    "idea": null,
    "v": null,
-   "iv": null
+   "iv": null,
+   "has_res": true
   },
   {
    "date": "2026-12-03",
@@ -110046,7 +110060,8 @@
     "beat",
     "beat",
     "beat"
-   ]
+   ],
+   "has_res": true
   },
   {
    "date": "2026-12-03",
@@ -110142,7 +110157,8 @@
     "beat",
     "beat",
     "beat"
-   ]
+   ],
+   "has_res": true
   },
   {
    "date": "2026-12-03",
@@ -110238,7 +110254,8 @@
     "beat",
     "beat",
     "beat"
-   ]
+   ],
+   "has_res": true
   },
   {
    "date": "2026-12-03",
@@ -110270,7 +110287,8 @@
     "beat",
     "beat",
     "beat"
-   ]
+   ],
+   "has_res": true
   },
   {
    "date": "2026-12-03",
@@ -110302,7 +110320,8 @@
     "beat",
     "beat",
     "beat"
-   ]
+   ],
+   "has_res": true
   },
   {
    "date": "2026-12-03",
@@ -133847,6 +133866,6 @@
    "covered": false
   }
  ],
- "synced": "2026-12-03T06:55+02:00",
+ "synced": "2026-12-03T15:58+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
