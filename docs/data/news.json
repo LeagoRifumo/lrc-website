@@ -1,43 +1,40 @@
 {
- "edition": "Morning brief · Thursday 3 December 2026 07:07",
- "generated": "2026-12-03T07:11+02:00",
- "covers": "Wednesday's US session and after-hours results, overnight oil and currency moves, and South African news since Monday evening",
+ "edition": "Midday update · Thursday 3 December 2026 13:16",
+ "generated": "2026-12-03T13:16+02:00",
+ "covers": "Thursday's South African data, overnight and morning moves, and US pre-market trade",
  "agent": "LRC News Desk",
- "headline": "Salesforce falls about 10% after hours on a soft outlook; Gold Fields raises its Northern Star bid; oil climbs for a third day on Gulf shipping attacks",
- "summary": "South Africa's economy grew 0.4% in the third quarter after a 0.1% contraction, and petrol fell R3.52 a litre on 2 December (eNCA, 1 Dec 2026; SAnews, Dec 2026). On Wednesday the Dow rose 0.63% for a seventh straight gain while the S&P 500 slipped 0.04% and the Nasdaq fell 0.45%, and Salesforce then dropped about 10% after hours (Investrade, 2 Dec 2026; Stock Analysis, 2 Dec 2026). Brent was $95.37 a barrel early on Thursday as attacks on Gulf shipping raised supply worries, while the dollar held at a 20-month high with markets expecting a US rate rise next week (Reuters via AsiaOne, 3 Dec 2026; Investing.com, 3 Dec 2026).",
+ "headline": "Bitcoin falls as much as 11% on encryption fears; Salesforce down about 11% before the open; South Africa's current account gap nearly closes",
+ "summary": "South Africa's current account deficit narrowed to R1.5bn in the third quarter, while the November PMI slipped to 48.8 (SARB via Business Report and Finimize, 3 Dec 2026). In US pre-market trade Salesforce was down 10.7% and S&P 500 futures 0.34% lower, and bitcoin fell as much as 11% after a US warning on encryption (TECHi and CoinDesk, 3 Dec 2026). The dollar is at a 21-month high, gold was about $3,680 and Brent near $96 on Gulf shipping risk (TAFS, PiQ and Social News XYZ, 3 Dec 2026).",
  "sections": [
   {
    "name": "Breaking",
    "items": [
     {
-     "title": "Salesforce falls about 10% after hours as its fourth-quarter outlook misses estimates",
-     "summary": "Third-quarter revenue rose 13% to $11.63bn and adjusted earnings per share were $4.14 against $3.45 expected, helped by $0.47 of investment gains. Fourth-quarter revenue guidance of $12.14bn–$12.29bn and adjusted EPS of $3.39–$3.41 were below the $12.34bn and $3.56 expected. The shares traded at $172.94 at 4:16 p.m. New York time.",
-     "source": "Stock Analysis, 2 Dec 2026",
-     "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/",
+     "title": "Bitcoin drops as much as 11% after US agencies urge faster move to quantum-resistant encryption",
+     "summary": "Bitcoin fell to about $52,200, an eight-month low, on Thursday. On 2 December the NSA, CISA and the White House cyber office urged faster migration after disclosures by AI companies, while saying there was no immediate, widespread threat; the NSA did not mention bitcoin and the risk to it remains unproven.",
+     "source": "CoinDesk, 3 Dec 2026",
+     "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"
+    },
+    {
+     "title": "Salesforce down 10.7% in pre-market trade after soft outlook",
+     "summary": "The shares were $171.75 against Wednesday's $192.37 close, in thin trade up to 10:30 SAST. Fourth-quarter revenue and adjusted earnings guidance came in below estimates.",
+     "source": "TECHi, 3 Dec 2026; Stock Analysis, 2 Dec 2026",
+     "url": "https://www.techi.com/premarket-salesforce-snowflake-ai-hardware-stocks-thursday-nvidia-senate-hearing/",
      "tickers": [
       "CRM"
      ]
-    },
-    {
-     "title": "Gold Fields adds cash to its bid for Australia's Northern Star",
-     "summary": "The improved proposal offers 0.3125 Gold Fields shares plus A$9.75 in cash for each Northern Star share, with the cash part up A$2.50. Reuters values it at A$38.5bn (US$25.6bn), or A$26.83 a share, and reports Northern Star has not yet formed a view; its shares rose as much as 5% on Thursday.",
-     "source": "Gold Fields filing, 2 Dec 2026; Reuters via Investing.com, 3 Dec 2026",
-     "url": "https://www.investing.com/news/stock-market-news/northern-star-says-no-view-yet-on-gold-fields-revised-256-billion-offer-5063056",
-     "tickers": [
-      "GFI.JO"
-     ]
-    },
-    {
-     "title": "Oil rises for a third day as Gulf shipping attacks increase supply worries",
-     "summary": "Brent for February was $95.37 a barrel and WTI for January $87.06 early on Thursday. Iran's armed forces chief threatened regional energy infrastructure if Iranian facilities are attacked, and Iran's Revolutionary Guards said several tankers caught fire after hitting mines near the Strait of Hormuz. A larger-than-expected rise in US crude stocks limited the gain.",
-     "source": "Reuters via AsiaOne, 3 Dec 2026",
-     "url": "https://www.asiaone.com/money/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries"
     }
    ]
   },
   {
    "name": "US markets",
    "items": [
+    {
+     "title": "Futures slightly lower; Snowflake up 8% before the open",
+     "summary": "S&P 500 futures were down 0.34% and Nasdaq-100 futures 0.08% in pre-market readings up to 10:30 SAST. Snowflake was 8.1% higher at $322.96.",
+     "source": "TECHi, 3 Dec 2026",
+     "url": "https://www.techi.com/premarket-salesforce-snowflake-ai-hardware-stocks-thursday-nvidia-senate-hearing/"
+    },
     {
      "title": "Dow up a seventh day; Nasdaq slips as Nvidia and some tech names fall",
      "summary": "On Wednesday the Dow gained 323 points (0.63%) to 51,258, the S&P 500 eased 0.04% to 7,401, the Nasdaq fell 0.45% to 24,689 and the Russell 2000 rose 0.55% to 2,781. The 10-year Treasury yield rose 2.2 basis points to 5.076%. S&P 500 futures were down 0.3% in early Asian trade on Thursday.",
@@ -51,27 +48,12 @@
      "url": "https://investrade.com/market-review-december-02-2026/"
     },
     {
-     "title": "Markets price a 93.7% chance of a quarter-point Fed rate rise next week",
-     "summary": "CME FedWatch pricing put the chance of a 25 basis point increase at 93.7% and of 50 basis points at 6.3%. The Fed meets on 8–9 December.",
-     "source": "Investing.com, 3 Dec 2026",
-     "url": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
-    },
-    {
-     "title": "Nvidia chief Jensen Huang faces a public Senate hearing on Thursday",
-     "summary": "In prepared remarks Huang says Nvidia did not knowingly sell restricted chips to customers he believed were diverting them to China, and that he did not believe the Singapore firm Megaspeed was doing so. The Senate Banking Committee hearing is set for 10 a.m. US Eastern time (17:00 SAST).",
+     "title": "Nvidia chief Jensen Huang testifies in the Senate at 17:00 SAST",
+     "summary": "In prepared remarks Huang says Nvidia did not knowingly sell restricted chips to customers he believed were diverting them to China, and that he did not believe the Singapore firm Megaspeed was doing so.",
      "source": "CBS News, 2 Dec 2026",
      "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
      "tickers": [
       "NVDA"
-     ]
-    },
-    {
-     "title": "Warren Buffett has died at 96",
-     "summary": "Berkshire Hathaway announced that Buffett, its chairman emeritus, died on 1 December. Chief executive Greg Abel paid tribute to him; Berkshire will honour him at its next annual meeting.",
-     "source": "Berkshire Hathaway statement, 1 Dec 2026",
-     "url": "https://www.berkshirehathaway.com/dec0126.pdf",
-     "tickers": [
-      "BRK-B"
      ]
     }
    ]
@@ -79,6 +61,24 @@
   {
    "name": "South Africa",
    "items": [
+    {
+     "title": "Current account deficit all but disappears in the third quarter",
+     "summary": "The deficit narrowed to R1.5bn from a revised R217.2bn in the second quarter (2.6% of GDP). The goods trade surplus widened to R247.2bn from R148bn, with imports falling by more than exports.",
+     "source": "Business Report (SARB data), 3 Dec 2026",
+     "url": "https://businessreport.co.za/economy/2026-12-03-south-africas-current-account-deficit-nearly-disappears-in-third-quarter/"
+    },
+    {
+     "title": "Private sector shrinks further in November",
+     "summary": "The S&P Global PMI slipped to 48.8 from 49.0 (below 50 means contraction). Output fell for a third month and input-cost inflation reached a five-month high.",
+     "source": "Finimize, 3 Dec 2026",
+     "url": "https://finimize.com/content/south-africas-private-sector-slipped-further-in-november"
+    },
+    {
+     "title": "Rand little changed in early trade",
+     "summary": "The rand was R17.3725 per dollar at 08:34 SAST, before the current account release, and the 2035 government bond yield was up 1.5 basis points at 8.655%.",
+     "source": "Reuters via CNBC Africa, 3 Dec 2026",
+     "url": "https://www.cnbcafrica.com/2026/south-african-rand-little-changed-before-pmi-current-account-data"
+    },
     {
      "title": "Economy grows 0.4% in the third quarter, avoiding a technical recession",
      "summary": "GDP rose 0.4% after a 0.1% contraction in the second quarter. Finance, trade, agriculture and manufacturing added to growth and household spending rose 0.8%, while mining fell 5.9% on lower platinum group metals, iron ore and coal output.",
@@ -90,12 +90,6 @@
      "summary": "The changes took effect on 2 December: 93 and 95 petrol fell R3.52 a litre, diesel fell 48 cents (0.05% sulphur) and 94 cents (0.005% sulphur), while the maximum retail price of LPG rose R1.68 (R1.81 in the Western Cape).",
      "source": "SAnews, Dec 2026",
      "url": "https://www.sanews.gov.za/south-africa/petrol-diesel-prices-decrease-ahead-festive-season"
-    },
-    {
-     "title": "Rand weakened early on Wednesday as oil rebounded",
-     "summary": "The rand was R17.4375 per dollar at 06:57 GMT on Wednesday, about 0.1% weaker, and the 2035 government bond yield rose 2.5 basis points to 8.635%.",
-     "source": "Reuters via CNBC Africa, 2 Dec 2026",
-     "url": "https://www.cnbcafrica.com/2026/south-african-rand-slips-as-oil-rebounds-and-gold-softens"
     }
    ]
   },
@@ -103,22 +97,28 @@
    "name": "Forex & commodities",
    "items": [
     {
-     "title": "Dollar at a 20-month high; yen near levels that drew intervention",
-     "summary": "The dollar reached its strongest level since March 2025 in Asian trade on Thursday, with the yen near 161 per dollar.",
-     "source": "Investing.com, 3 Dec 2026",
-     "url": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
+     "title": "Oil holds near $95–$96 as Gulf shipping risk meets rising US stocks",
+     "summary": "Brent was reported up 0.56% at $95.87 on Thursday, with WTI above $87; later headlines said prices had eased. US crude stocks rose 3.3 million barrels, while attacks on shipping near the Strait of Hormuz kept supply worries high.",
+     "source": "IANS via Social News XYZ, 3 Dec 2026; Discovery Alert, 3 Dec 2026",
+     "url": "https://www.socialnews.xyz/2026/12/03/brent-nears-96-on-strait-of-hormuz-tensions-gold-jumps-1-pc"
     },
     {
-     "title": "Rand about R17.38 per dollar this morning",
-     "summary": "Early on 3 December the LRC scan showed USD/ZAR at 17.377, EUR/USD at 1.082 and GBP/USD at 1.296.",
+     "title": "Pound below $1.30 as the dollar reaches a 21-month high",
+     "summary": "GBP/USD was about 1.2966, down 0.36%, at 07:46 SAST, its lowest in more than 19 months; the dollar index was 105.04, up a sixth day.",
+     "source": "TAFS (Anadolu data), 3 Dec 2026",
+     "url": "https://tafs.uz/en/2026/12/03/pound-falls-below-1-30-for-the-first-time-since-april-2025"
+    },
+    {
+     "title": "Gold about $3,680; Citi lowers its short-term target",
+     "summary": "Spot gold was up 0.6% at $3,680.22 an ounce at 11:50 SAST ahead of Friday's US jobs report. Citi cut its 0–3 month gold target to $3,700 from $4,500.",
+     "source": "PiQ, 3 Dec 2026; Newsquawk, 3 Dec 2026",
+     "url": "https://piqmarkets.com/story/gold-edges-higher-to-3-680-an-ounce-ahead-of-us-payrolls"
+    },
+    {
+     "title": "Midday scan: rand R17.35, platinum and copper higher",
+     "summary": "At 11:51 SAST the LRC scan showed USD/ZAR 17.353, EUR/USD 1.083, platinum $1,344 an ounce (+1.6%) and copper $5.66 a pound (+1.3%).",
      "source": "LRC Forex & Commodities scan, 3 Dec 2026",
      "url": "https://www.leagorifumocapital.co.za/scanner.html"
-    },
-    {
-     "title": "Gold, platinum and copper rose on Wednesday",
-     "summary": "Gold futures gained 1.43% to $3,679.50 an ounce (Investrade). In the LRC scan, platinum rose 3.8% to $1,344 an ounce, palladium 9.8% to $970 and copper 3.3% to $5.69 a pound.",
-     "source": "Investrade, 2 Dec 2026; LRC Forex & Commodities scan, 2 Dec 2026",
-     "url": "https://investrade.com/market-review-december-02-2026/"
     }
    ]
   },
@@ -126,40 +126,40 @@
    "name": "Our coverage",
    "items": [
     {
-     "title": "Salesforce (LRC rating HOLD): after-hours price is well below Wednesday's close",
-     "summary": "The share closed at $192.40, before the after-hours fall to about $172.94. The scanner holds it at HOLD because there is no BUY below the 200-day average; the LRC Analyst Target is $275. That close and rating do not yet reflect trading after the results.",
-     "source": "LRC Stock Scanner, 2 Dec 2026; Stock Analysis, 2 Dec 2026",
-     "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/",
+     "title": "Salesforce (LRC rating HOLD): pre-market price far below the rated close",
+     "summary": "The pre-market $171.75 compares with the $192.40 close the rating is based on and an LRC Analyst Target of $275. HOLD reflects no BUY below the 200-day average; the rating is unchanged.",
+     "source": "TECHi, 3 Dec 2026; LRC Stock Scanner, 2 Dec 2026",
+     "url": "https://www.techi.com/premarket-salesforce-snowflake-ai-hardware-stocks-thursday-nvidia-senate-hearing/",
      "tickers": [
       "CRM"
      ]
     },
     {
-     "title": "Gold Fields (LRC rating HOLD): bid raised",
-     "summary": "The share closed Wednesday at R637.80, up 1%. The rating is HOLD, capped because the LRC price target range sits below the price (midpoint about 25% lower); the LRC Analyst Target is R480.50.",
-     "source": "LRC Stock Scanner, 2 Dec 2026; Gold Fields filing, 2 Dec 2026",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001172724/000162828026076596/improvedoffersens-02dec2.htm",
+     "title": "Gold Fields (LRC rating HOLD): Northern Star reported to be weighing rejection",
+     "summary": "Bloomberg reported that Northern Star sees the revised offer as too low and is still deliberating; the company says it has not yet formed a view. HOLD is capped because the LRC price target range midpoint is about 25% below the R637.80 close of 2 December.",
+     "source": "Mining.com.au, 3 Dec 2026; LRC Stock Scanner, 2 Dec 2026",
+     "url": "https://mining.com.au/northern-star-may-reject-sweetened-gold-fields-bid/",
      "tickers": [
       "GFI.JO"
      ]
     },
     {
-     "title": "Nvidia (LRC rating HOLD) fell 3.2% before the Senate hearing",
-     "summary": "The share closed at $151.70 on Wednesday. HOLD reflects less than the 10% upside to the LRC Analyst Target ($160.10) that a BUY needs.",
+     "title": "Bitcoin-linked shares: Strategy and Coinbase (both LRC rating HOLD)",
+     "summary": "Both are exposed to the bitcoin fall. Their last closes, on 2 December, were $83.97 for Strategy and $108.10 for Coinbase, before US trading reacts today. Ratings are unchanged.",
      "source": "LRC Stock Scanner, 2 Dec 2026",
      "url": "https://www.leagorifumocapital.co.za/scanner.html",
      "tickers": [
-      "NVDA"
+      "MSTR",
+      "COIN"
      ]
     },
     {
-     "title": "Platinum miners up with the metal: Sibanye-Stillwater +4.0%, Implats +3.4% (both HOLD)",
-     "summary": "Sibanye-Stillwater closed at R37.32 and Impala Platinum at R181.40 on Wednesday. Both ratings are unchanged at HOLD.",
-     "source": "LRC Stock Scanner, 2 Dec 2026",
-     "url": "https://www.leagorifumocapital.co.za/scanner.html",
+     "title": "Nvidia (LRC rating HOLD) slightly lower before the hearing",
+     "summary": "The shares were about 0.9% down at $150.41 pre-market. HOLD reflects less than the 10% upside to the LRC Analyst Target ($160.10) that a BUY needs.",
+     "source": "TECHi, 3 Dec 2026; LRC Stock Scanner, 2 Dec 2026",
+     "url": "https://www.techi.com/premarket-salesforce-snowflake-ai-hardware-stocks-thursday-nvidia-senate-hearing/",
      "tickers": [
-      "SSW.JO",
-      "IMP.JO"
+      "NVDA"
      ]
     },
     {
@@ -185,11 +185,10 @@
   }
  ],
  "watch_today": [
-  "How Salesforce trades when Wall Street opens (16:30 SAST)",
+  "Salesforce, Strategy and Coinbase when Wall Street opens (16:30 SAST)",
   "Jensen Huang's Senate Banking Committee hearing, 17:00 SAST",
-  "South Africa's third-quarter current-account figures from the SARB",
   "US ISM services survey for November (consensus 54.6)",
-  "Northern Star's next response to Gold Fields; Gold Fields shares on the JSE",
+  "Northern Star's response to Gold Fields",
   "Ahead: Spar results and the US jobs report Fri 4 Dec; Fed decision 9 Dec"
  ]
 }
