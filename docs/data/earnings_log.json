@@ -4548,6 +4548,23 @@
 "rcur": "USD",
 "qend": "2026-12-31"
 },
+"APF.JO|2026-12-03": {
+"t": "APF.JO",
+"ticker": "APF",
+"name": "Accelerate Property Fund",
+"m": "JSE",
+"date": "2026-12-03",
+"period": "Six months to 30 Sep 2026",
+"heps": -2.16,
+"heps_prior": 5.01,
+"unit": "c",
+"change": -1.4311,
+"result": "down",
+"measure": "HEPS",
+"dps": null,
+"source": "Accelerate Property Fund SENS — Unaudited interim condensed results for the six months ended 30 September 2026 (3 Dec 2026), via Sharenet https://www.sharenet.co.za/v3/sens_display.php?tdate=20261203165500&seq=78&scode= (headline loss per share 2.16c vs earnings of 5.01c; no dividend declared)",
+"result_done": true
+},
 "APG|2026-10-29": {
 "t": "APG",
 "ticker": "APG",
@@ -11483,6 +11500,23 @@
 "quarter_end": "2026-06-30",
 "result_done": true,
 "source": "Nasdaq"
+},
+"BTN.JO|2026-12-02": {
+"t": "BTN.JO",
+"ticker": "BTN",
+"name": "Burstone Group",
+"m": "JSE",
+"date": "2026-12-02",
+"period": "Six months to 30 Sep 2026",
+"heps": null,
+"heps_prior": null,
+"unit": "c",
+"change": null,
+"result": null,
+"measure": "HEPS",
+"dps": 48.7067,
+"source": "Burstone Group — Interim results for the six months ended 30 September 2026 and dividend declaration (2 Dec 2026), as reported by MarketScreener https://www.marketscreener.com/news/burstone-group-limited-declares-dividend-for-the-six-months-ended-30-september-2026-payable-on-11-j-ce7851dcd880f521 and Property Wheel https://propertywheel.co.za/2026/12/burstone-to-buy-out-german-and-polish-logistics-assets-as-blackstone-partnership-winds-down/ (distributable income per share 52.66c vs 51.07c; interim dividend 48.70670c vs 45.95989c; HEPS not stated in the reports read)",
+"result_done": false
 },
 "BTSG|2026-10-30": {
 "t": "BTSG",
@@ -22834,6 +22868,23 @@
 "quarter_end": "2026-09-30",
 "result_done": true,
 "source": "Nasdaq"
+},
+"EMN.JO|2026-11-26": {
+"t": "EMN.JO",
+"ticker": "EMN",
+"name": "eMedia Holdings",
+"m": "JSE",
+"date": "2026-11-26",
+"period": "Six months to 30 Sep 2026",
+"heps": 12.44,
+"heps_prior": 27.09,
+"unit": "c",
+"change": -0.5408,
+"result": "down",
+"measure": "HEPS",
+"dps": 13.0,
+"source": "eMedia Holdings SENS — Unaudited consolidated condensed interim results and cash dividend declaration for the period ended 30 September 2026 (26 Nov 2026), via Listcorp https://www.listcorp.com/jse/emh/e-media-holdings-limited/news/unaudited-consolidated-condensed-interim-results-and-cash-dividend-declaration-for-the-period-ended-30-september-2026-3443598.html (HEPS 12.44c vs 27.09c, down 54.1%; interim dividend 13c vs 14c)",
+"result_done": true
 },
 "EMN|2026-10-29": {
 "t": "EMN",

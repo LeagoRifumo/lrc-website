@@ -1,6 +1,6 @@
 {
  "note": "JSE company announcements (SENS) recorded by the LRC JSE Announcements job every weekday. results = published results with headline earnings per share (HEPS) vs the same period last year; trading_statements = expected HEPS change ranges; dividends = declared dividends with the JSE dates. Amounts in cents. Every entry carries its source.",
- "updated": "2026-12-02T19:30+02:00",
+ "updated": "2026-12-03T18:56+02:00",
  "results": [
   {
    "t": "CLS.JO",
@@ -433,6 +433,36 @@
    "unit": "c",
    "dps": 2000.0,
    "source": "Nampak Limited SENS — Annual results for the year ended 30 September 2026 and dividend declaration (2 Dec 2026), as reported by the Daily Star https://dailystar.co.za/2026/12/02/nampak-announces-first-dividend-in-more-than-ten-years/ (headline earnings R568 million vs R872 million; gross dividend 2 000c per share, 1 600c net; dividend timetable not stated in the report read)"
+  },
+  {
+   "t": "EMN.JO",
+   "name": "eMedia Holdings",
+   "date": "2026-11-26",
+   "period": "Six months to 30 Sep 2026",
+   "heps": 12.44,
+   "heps_prior": 27.09,
+   "unit": "c",
+   "dps": 13.0,
+   "source": "eMedia Holdings SENS — Unaudited consolidated condensed interim results and cash dividend declaration for the period ended 30 September 2026 (26 Nov 2026), via Listcorp https://www.listcorp.com/jse/emh/e-media-holdings-limited/news/unaudited-consolidated-condensed-interim-results-and-cash-dividend-declaration-for-the-period-ended-30-september-2026-3443598.html (HEPS 12.44c vs 27.09c, down 54.1%; interim dividend 13c vs 14c)"
+  },
+  {
+   "t": "BTN.JO",
+   "name": "Burstone Group",
+   "date": "2026-12-02",
+   "period": "Six months to 30 Sep 2026",
+   "unit": "c",
+   "dps": 48.7067,
+   "source": "Burstone Group — Interim results for the six months ended 30 September 2026 and dividend declaration (2 Dec 2026), as reported by MarketScreener https://www.marketscreener.com/news/burstone-group-limited-declares-dividend-for-the-six-months-ended-30-september-2026-payable-on-11-j-ce7851dcd880f521 and Property Wheel https://propertywheel.co.za/2026/12/burstone-to-buy-out-german-and-polish-logistics-assets-as-blackstone-partnership-winds-down/ (distributable income per share 52.66c vs 51.07c; interim dividend 48.70670c vs 45.95989c; HEPS not stated in the reports read)"
+  },
+  {
+   "t": "APF.JO",
+   "name": "Accelerate Property Fund",
+   "date": "2026-12-03",
+   "period": "Six months to 30 Sep 2026",
+   "heps": -2.16,
+   "heps_prior": 5.01,
+   "unit": "c",
+   "source": "Accelerate Property Fund SENS — Unaudited interim condensed results for the six months ended 30 September 2026 (3 Dec 2026), via Sharenet https://www.sharenet.co.za/v3/sens_display.php?tdate=20261203165500&seq=78&scode= (headline loss per share 2.16c vs earnings of 5.01c; no dividend declared)"
   }
  ],
  "trading_statements": [
@@ -521,6 +551,18 @@
    "date": "2026-11-27",
    "period": "Six months to 30 Sep 2026",
    "source": "Accelerate Property Fund SENS — Trading statement (27 Nov 2026), via Listcorp https://www.listcorp.com/jse/apf/accelerate-property-fund-ltd/news/trading-statement-3444315.html (measured on distributable earnings, not HEPS: distributable loss of between 0.45c and 1c per share vs distributable earnings of 2.81c per share in the prior period; no distribution to be declared)"
+  },
+  {
+   "t": "RMH.JO",
+   "date": "2026-12-01",
+   "period": "Year to 30 Sep 2026",
+   "source": "RMB Holdings SENS — Voluntary trading statement (1 Dec 2026), via Listcorp https://www.listcorp.com/jse/rmh/rmb-holdings-limited/news/voluntary-trading-statement-3446063.html (HEPS about 0.1c vs a headline loss of 1.4c, so no percentage change is given; EPS 8.6c–9.0c vs a loss of 18.2c; net asset value per share 56.1c–56.9c vs 47.5c, up 18.1%–19.8%)"
+  },
+  {
+   "t": "SBP.JO",
+   "date": "2026-12-02",
+   "period": "Year to 31 Dec 2026",
+   "source": "Sabvest Capital — Trading statement in respect of the twelve months ending 31 December 2026 (2 Dec 2026), as reported by Squawk News https://squawknews.com/news/1006039-sabvest-capital-expects-2026-net-asset-value-per-share-to-rise-18-25 (measured on net asset value per share, not HEPS: expected up 18%–25%)"
   }
  ],
  "dividends": [
@@ -878,6 +920,39 @@
    "record": "2026-12-18",
    "pay": "2026-12-21",
    "source": "Acsion Limited SENS — Interim results and cash dividend declaration (27 Nov 2026), via Listcorp https://www.listcorp.com/jse/acs/acsion-limited/news/condensed-consolidated-unaudited-interim-results-for-the-six-months-ended-31-august-2026-and-cash-dividend-declaration-3444384.html (gross interim dividend no. 12 of 24c; net 19.2c after 20% dividend tax)"
+  },
+  {
+   "t": "EMN.JO",
+   "period": "Interim",
+   "declared": "2026-11-26",
+   "amount_c": 13.0,
+   "ldt": "2026-12-14",
+   "ex": "2026-12-15",
+   "record": "2026-12-18",
+   "pay": "2026-12-21",
+   "source": "eMedia Holdings SENS — Interim results and cash dividend declaration (26 Nov 2026), via Listcorp https://www.listcorp.com/jse/emh/e-media-holdings-limited/news/unaudited-consolidated-condensed-interim-results-and-cash-dividend-declaration-for-the-period-ended-30-september-2026-3443598.html (gross 13.00c; net 10.40c)"
+  },
+  {
+   "t": "NPN.JO",
+   "period": "Final",
+   "declared": "2026-11-30",
+   "amount_c": 648.0,
+   "ldt": "2026-12-08",
+   "ex": "2026-12-09",
+   "record": "2026-12-11",
+   "pay": "2026-12-14",
+   "source": "Naspers SENS — Dividend finalisation announcement (30 Nov 2026), via Listcorp https://www.listcorp.com/jse/npn/naspers-limited-n/news/dividend-finalisation-announcement-3445342.html (year ended 31 March 2026: 648c per N ordinary share vs 508c; A ordinary shares 129.6c; 'declared' date shown is the finalisation announcement)"
+  },
+  {
+   "t": "BTN.JO",
+   "period": "Interim",
+   "declared": "2026-12-02",
+   "amount_c": 48.7067,
+   "ldt": "2027-01-05",
+   "ex": "2027-01-06",
+   "record": "2027-01-08",
+   "pay": "2027-01-11",
+   "source": "Burstone Group — Dividend declaration for the six months ended 30 September 2026 (2 Dec 2026), as reported by MarketScreener https://www.marketscreener.com/news/burstone-group-limited-declares-dividend-for-the-six-months-ended-30-september-2026-payable-on-11-j-ce7851dcd880f521 (48.70670c per share)"
   }
  ]
 }
