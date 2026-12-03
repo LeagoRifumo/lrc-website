@@ -109172,10 +109172,11 @@
    "n_est": 12,
    "rcur": "USD",
    "has_res": true,
-   "desk": false,
-   "rev_actual": 2272500000.0,
-   "rev_prior": 2294300000.0,
+   "desk": true,
+   "rev_actual": 2272500000,
+   "rev_prior": 2294300000,
    "g": "narrowed",
+   "headline": "Revenue down 1% to $2.27bn, adjusted EPS $2.87 beat; EPS range narrowed upward, sales outlook trimmed",
    "rev_surprise": 0.0055,
    "rev_result": "beat",
    "rev_yoy": -0.0095,
@@ -133866,6 +133867,6 @@
    "covered": false
   }
  ],
- "synced": "2026-12-03T15:58+02:00",
+ "synced": "2026-12-03T16:18+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
