@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T12:00:00+02:00",
+  "generated": "2026-12-03T17:55:30+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -48,9 +48,9 @@
           "period": "Oct 2026",
           "release_date": "2026-11-18",
           "actual": 5.2,
-          "forecast": null,
+          "forecast": 5.2,
           "previous": 4.5,
-          "next_release": null,
+          "next_release": "2026-12-15",
           "source": "Stats SA",
           "url": "https://www.statssa.gov.za/?p=20108"
         },
@@ -98,7 +98,7 @@
           "actual": 7.25,
           "forecast": 7.25,
           "previous": 7.25,
-          "next_release": null,
+          "next_release": "2027-01-28",
           "source": "SARB",
           "url": "https://www.sanews.gov.za/south-africa/interest-rate-stays-unchanged-725"
         },
@@ -125,14 +125,14 @@
           "better": "higher",
           "threshold": 0.5,
           "frequency": "monthly",
-          "period": "Oct 2026",
-          "release_date": "2026-11-05",
-          "actual": 49.0,
+          "period": "Nov 2026",
+          "release_date": "2026-12-03",
+          "actual": 48.8,
           "forecast": null,
           "previous": 49.0,
           "next_release": null,
           "source": "S&P Global",
-          "url": "https://www.cnbcafrica.com/2026/south-africas-private-sector-stays-mired-in-contraction-pmi-shows"
+          "url": "https://www.iux24.com/news/south-african-private-sector-contracts-at-fastest-pace-this-year-as-pmi-falls-to-48-8-in-november-20261203/"
         },
         {
           "key": "retail",
@@ -205,14 +205,14 @@
           "better": "higher",
           "threshold": 2.0,
           "frequency": "quarterly",
-          "period": "Q3 2026",
-          "release_date": "2026-09-02",
-          "actual": 38,
+          "period": "Q4 2026",
+          "release_date": "2026-12-02",
+          "actual": 34,
           "forecast": null,
-          "previous": 39,
-          "next_release": "2026-12-02",
+          "previous": 38,
+          "next_release": null,
           "source": "RMB / BER",
-          "url": "https://www.rmb.co.za/news/rmb-ber-business-confidence-stabilises-after-q2-setback"
+          "url": "https://www.ewn.co.za/sa-businesses-ending-2026-with-pessimistic-operating-environment"
         },
         {
           "key": "cons_conf",
@@ -290,14 +290,14 @@
           "better": "lower",
           "threshold": 5,
           "frequency": "weekly",
-          "period": "w/e 21 Nov",
-          "release_date": "2026-11-25",
-          "actual": 189,
-          "forecast": 200,
-          "previous": 202,
+          "period": "w/e 28 Nov",
+          "release_date": "2026-12-03",
+          "actual": 181,
+          "forecast": 195,
+          "previous": 191,
           "next_release": null,
           "source": "US Department of Labor",
-          "url": "https://www.roic.ai/news/us-jobless-claims-fall-to-189000-beating-expectations-11-25-2026"
+          "url": "https://kfgo.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
         },
         {
           "key": "cpi",
@@ -402,14 +402,14 @@
           "better": "higher",
           "threshold": 0.5,
           "frequency": "monthly",
-          "period": "Oct 2026",
-          "release_date": "2026-11-04",
-          "actual": 54.5,
-          "forecast": 54.8,
-          "previous": 54.9,
-          "next_release": "2026-12-03",
+          "period": "Nov 2026",
+          "release_date": "2026-12-03",
+          "actual": 55.8,
+          "forecast": 54.5,
+          "previous": 54.5,
+          "next_release": "2027-01-07",
           "source": "ISM",
-          "url": "https://www.prnewswire.com/news-releases/services-pmi-at-54-5-october-2026-ism-services-pmi-report-302928112.html"
+          "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
         },
         {
           "key": "retail",
