@@ -1,31 +1,37 @@
 {
- "edition": "Evening update · Monday 30 November 2026 18:07",
- "generated": "2026-11-30T18:07+02:00",
- "covers": "Wall Street's open on the last trading day of November, chip and software moves, Treasury yields and oil, plus Monday's South African news: October trade figures, the IDC offer for ArcelorMittal South Africa and the bond rally after S&P's upgrade",
+ "edition": "Morning brief · Thursday 3 December 2026 07:07",
+ "generated": "2026-12-03T07:11+02:00",
+ "covers": "Wednesday's US session and after-hours results, overnight oil and currency moves, and South African news since Monday evening",
  "agent": "LRC News Desk",
- "headline": "Wall Street opens higher to end November, led by chipmakers, while software shares including Salesforce slip; SA trade surplus narrows to R11.6bn",
- "summary": "US stocks rose at the open on Monday, with the S&P 500 up 0.6% and the Nasdaq up 0.9% shortly after 9:35 a.m. New York time, as Micron and Broadcom gained and Nvidia fell 1% (AP via Pittsburgh Post-Gazette, 30 Nov 2026); by about 11:00 a.m. the gains had narrowed to 0.35% for the S&P 500 and 0.81% for the Nasdaq, and software shares were lower (Yahoo Finance, 30 Nov 2026). In South Africa, the trade surplus narrowed to R11.6bn in October and the rand eased to about R17.44 per dollar, while the IDC offered R1.80 a share to buy out ArcelorMittal South Africa's minorities (Rio Times; Reuters via TimesLIVE, 30 Nov 2026). Brent crude rose 1.6% to $92.28 a barrel early in the New York session but is still heading for a fall of roughly 20% in November (AP via Pittsburgh Post-Gazette; Seoul Economic Daily, 30 Nov 2026).",
+ "headline": "Salesforce falls about 10% after hours on a soft outlook; Gold Fields raises its Northern Star bid; oil climbs for a third day on Gulf shipping attacks",
+ "summary": "South Africa's economy grew 0.4% in the third quarter after a 0.1% contraction, and petrol fell R3.52 a litre on 2 December (eNCA, 1 Dec 2026; SAnews, Dec 2026). On Wednesday the Dow rose 0.63% for a seventh straight gain while the S&P 500 slipped 0.04% and the Nasdaq fell 0.45%, and Salesforce then dropped about 10% after hours (Investrade, 2 Dec 2026; Stock Analysis, 2 Dec 2026). Brent was $95.37 a barrel early on Thursday as attacks on Gulf shipping raised supply worries, while the dollar held at a 20-month high with markets expecting a US rate rise next week (Reuters via AsiaOne, 3 Dec 2026; Investing.com, 3 Dec 2026).",
  "sections": [
   {
    "name": "Breaking",
    "items": [
     {
-     "title": "IDC offers R1.80 a share to buy out ArcelorMittal South Africa and delist it",
-     "summary": "The state-backed Industrial Development Corporation (IDC) proposed on Monday to buy out minority shareholders of ArcelorMittal South Africa at R1.80 a share, a 38.5% premium to the closing price on 29 July, when the parties signed transaction agreements, and then delist the company. Phased share purchases and debt conversions would give the IDC 76%–77.5%, with parent ArcelorMittal keeping the rest, and the IDC could become sole owner within five years; the IDC is also lending a further R1.1bn for balance-sheet restructuring. The steelmaker reported a headline loss of R1.489bn for the six months to 30 June (Reuters via TimesLIVE, 30 Nov 2026).",
-     "source": "Reuters via TimesLIVE, 30 Nov 2026",
-     "url": "https://www.timeslive.co.za/news/business/2026-11-30-state-backed-idc-makes-offer-to-buy-out-arcelormittal-south-africa/"
+     "title": "Salesforce falls about 10% after hours as its fourth-quarter outlook misses estimates",
+     "summary": "Third-quarter revenue rose 13% to $11.63bn and adjusted earnings per share were $4.14 against $3.45 expected, helped by $0.47 of investment gains. Fourth-quarter revenue guidance of $12.14bn–$12.29bn and adjusted EPS of $3.39–$3.41 were below the $12.34bn and $3.56 expected. The shares traded at $172.94 at 4:16 p.m. New York time.",
+     "source": "Stock Analysis, 2 Dec 2026",
+     "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/",
+     "tickers": [
+      "CRM"
+     ]
     },
     {
-     "title": "S&P upgrades South Africa to BB+; local-currency rating back to investment grade (BBB-)",
-     "summary": "On Friday 27 Nov S&P raised the long-term foreign-currency rating to BB+ from BB and the local-currency rating to BBB- from BB+, and moved the outlook from positive to stable. S&P cited budgets beating targets, a fourth primary surplus expected in 2026/27, debt falling from 76.2% of GDP in 2025/26 to 72.3% by 2029/30 and progress on reforms. Treasury said the foreign-currency rating is at its highest since 2017, one notch below investment grade (National Treasury via SAnews, 29 Nov 2026). S&P also lifted the short-term local-currency rating to A-3 from B and expects growth of 1.3% in 2026 and 1.7% a year in 2027–29 (Business Day via TimesLIVE, 30 Nov 2026).",
-     "source": "SAnews (National Treasury statement), 29 Nov 2026",
-     "url": "https://www.sanews.gov.za/south-africa/sp-upgrades-south-africa-moving-country-closer-investment-grade"
+     "title": "Gold Fields adds cash to its bid for Australia's Northern Star",
+     "summary": "The improved proposal offers 0.3125 Gold Fields shares plus A$9.75 in cash for each Northern Star share, with the cash part up A$2.50. Reuters values it at A$38.5bn (US$25.6bn), or A$26.83 a share, and reports Northern Star has not yet formed a view; its shares rose as much as 5% on Thursday.",
+     "source": "Gold Fields filing, 2 Dec 2026; Reuters via Investing.com, 3 Dec 2026",
+     "url": "https://www.investing.com/news/stock-market-news/northern-star-says-no-view-yet-on-gold-fields-revised-256-billion-offer-5063056",
+     "tickers": [
+      "GFI.JO"
+     ]
     },
     {
-     "title": "Moody's keeps South Africa at Ba2, positive outlook maintained",
-     "summary": "Moody's published a periodic review on Friday 27 Nov without changing the Ba2 rating, two notches below investment grade, and kept the positive outlook it set in May; it wants stronger proof of structural reforms before an upgrade (The National, 29 Nov 2026; SAnews, 29 Nov 2026).",
-     "source": "The National, 29 Nov 2026",
-     "url": "https://thenational.co.za/news/2026-11-29-south-africa-moves-closer-to-investment-grade-after-s-p-upgrade/"
+     "title": "Oil rises for a third day as Gulf shipping attacks increase supply worries",
+     "summary": "Brent for February was $95.37 a barrel and WTI for January $87.06 early on Thursday. Iran's armed forces chief threatened regional energy infrastructure if Iranian facilities are attacked, and Iran's Revolutionary Guards said several tankers caught fire after hitting mines near the Strait of Hormuz. A larger-than-expected rise in US crude stocks limited the gain.",
+     "source": "Reuters via AsiaOne, 3 Dec 2026",
+     "url": "https://www.asiaone.com/money/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries"
     }
    ]
   },
@@ -33,34 +39,40 @@
    "name": "US markets",
    "items": [
     {
-     "title": "Wall Street opens higher: S&P 500 +0.6%, Nasdaq +0.9%, Dow +154 points",
-     "summary": "At about 9:35 a.m. New York time (16:35 SAST) the S&P 500 was up 0.6%, the Nasdaq composite up 0.9% and the Dow up 154 points (0.3%). AP notes the S&P 500 is still about 6% below its early-October record. By about 11:00 a.m. the gains had narrowed: S&P 500 7,322.69 (+0.35%), Nasdaq 24,325.19 (+0.81%), Dow 50,811.16 (+0.07%), Russell 2000 -0.34%.",
-     "source": "AP via Pittsburgh Post-Gazette, 30 Nov 2026; Yahoo Finance, 30 Nov 2026",
-     "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-november-30-2026-YMHUFZWPLBYIFXPWILGVIQ7TV4/"
+     "title": "Dow up a seventh day; Nasdaq slips as Nvidia and some tech names fall",
+     "summary": "On Wednesday the Dow gained 323 points (0.63%) to 51,258, the S&P 500 eased 0.04% to 7,401, the Nasdaq fell 0.45% to 24,689 and the Russell 2000 rose 0.55% to 2,781. The 10-year Treasury yield rose 2.2 basis points to 5.076%. S&P 500 futures were down 0.3% in early Asian trade on Thursday.",
+     "source": "Investrade, 2 Dec 2026; investingLive, 3 Dec 2026",
+     "url": "https://investrade.com/market-review-december-02-2026/"
     },
     {
-     "title": "Chipmakers lead: Micron +6.7%, Broadcom +4.6%; Nvidia -1% before Huang's testimony",
-     "summary": "Micron rose 6.7% and Broadcom 4.6% early on Monday, while Nvidia fell 1%. Nvidia chief executive Jensen Huang is due to appear before three House committees on Tuesday.",
-     "source": "AP via Pittsburgh Post-Gazette, 30 Nov 2026; Yahoo Finance, 30 Nov 2026",
-     "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-november-30-2026-YMHUFZWPLBYIFXPWILGVIQ7TV4/"
+     "title": "Private employers added 76,000 jobs in November, just under the 80,000 expected",
+     "summary": "The ADP figure comes before Friday's official jobs report, where the consensus is for 90,000 jobs and 4.1% unemployment.",
+     "source": "Investrade, 2 Dec 2026; Admiral Markets preview of the 4 Dec report",
+     "url": "https://investrade.com/market-review-december-02-2026/"
     },
     {
-     "title": "Software shares fall: Salesforce, Intuit, ServiceNow, Adobe, Workday lower",
-     "summary": "Software names declined on Monday morning while chip stocks rallied; Salesforce traded at $195.63, down 1.3%, at 11:02 a.m. New York time.",
-     "source": "Yahoo Finance, 30 Nov 2026",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+     "title": "Markets price a 93.7% chance of a quarter-point Fed rate rise next week",
+     "summary": "CME FedWatch pricing put the chance of a 25 basis point increase at 93.7% and of 50 basis points at 6.3%. The Fed meets on 8–9 December.",
+     "source": "Investing.com, 3 Dec 2026",
+     "url": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
     },
     {
-     "title": "10-year Treasury yield near 4.98%; markets price a Fed rate rise on 9 December",
-     "summary": "The 10-year yield was about 4.976%, up 4 basis points, in late morning New York trade. Markets are pricing a 25 basis point rate increase at the Fed's 9 December decision and up to three more this cycle (Bloomberg, quoted by Yahoo Finance). Morgan Stanley strategists said they do not expect the Fed to raise rates as much as markets expect.",
-     "source": "Yahoo Finance, 30 Nov 2026",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+     "title": "Nvidia chief Jensen Huang faces a public Senate hearing on Thursday",
+     "summary": "In prepared remarks Huang says Nvidia did not knowingly sell restricted chips to customers he believed were diverting them to China, and that he did not believe the Singapore firm Megaspeed was doing so. The Senate Banking Committee hearing is set for 10 a.m. US Eastern time (17:00 SAST).",
+     "source": "CBS News, 2 Dec 2026",
+     "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+     "tickers": [
+      "NVDA"
+     ]
     },
     {
-     "title": "Friday recap: S&P 500 +1.6%, best week since April 2025",
-     "summary": "On Friday the Dow closed at 50,774.94 (+1.2%), the Nasdaq at 24,129.50 (+2.3%) and the S&P 500 at 7,297.49 (+1.6%). For the week the Nasdaq rose 6.7%, the S&P 500 5.6% and the Dow 5.5%.",
-     "source": "Zacks, 30 Nov 2026",
-     "url": "https://www.zacks.com/stock/news/3036955/stock-market-news-for-nov-30-2026"
+     "title": "Warren Buffett has died at 96",
+     "summary": "Berkshire Hathaway announced that Buffett, its chairman emeritus, died on 1 December. Chief executive Greg Abel paid tribute to him; Berkshire will honour him at its next annual meeting.",
+     "source": "Berkshire Hathaway statement, 1 Dec 2026",
+     "url": "https://www.berkshirehathaway.com/dec0126.pdf",
+     "tickers": [
+      "BRK-B"
+     ]
     }
    ]
   },
@@ -68,34 +80,22 @@
    "name": "South Africa",
    "items": [
     {
-     "title": "Trade surplus narrows to R11.6bn in October as fuel imports climb",
-     "summary": "SARS figures showed a trade surplus of R11.6bn in October, down from a revised R17.8bn in September. Exports rose 5.4% to R200.1bn while imports rose 9.6% to R188.5bn, led by fuel. The surplus for January to October is R178.6bn, against R131.3bn a year earlier; the SARB's third-quarter current-account figures are due on 3 December (Rio Times, 30 Nov 2026; Newsquawk, 30 Nov 2026).",
-     "source": "Rio Times, 30 Nov 2026",
-     "url": "https://www.riotimesonline.com/south-africa-trade-surplus-october-2026"
+     "title": "Economy grows 0.4% in the third quarter, avoiding a technical recession",
+     "summary": "GDP rose 0.4% after a 0.1% contraction in the second quarter. Finance, trade, agriculture and manufacturing added to growth and household spending rose 0.8%, while mining fell 5.9% on lower platinum group metals, iron ore and coal output.",
+     "source": "eNCA, 1 Dec 2026",
+     "url": "https://www.enca.com/business-top-stories/south-africas-economy-grows-04-third-quarter"
     },
     {
-     "title": "Bonds rally: 2035 government bond yield down 5 basis points to 8.565%",
-     "summary": "In early deals on Monday the yield on the benchmark 2035 bond fell 5 basis points to 8.565%, the first trade since S&P returned the local-currency rating to investment grade; the rand traded at R17.36 per dollar at 08:07 SA time, little changed from Friday's R17.3576 (Reuters via CNBC Africa, 30 Nov 2026).",
-     "source": "Reuters via CNBC Africa, 30 Nov 2026",
-     "url": "https://www.cnbcafrica.com/2026/south-african-rand-steady-ahead-of-month-end-economic-data"
+     "title": "Petrol down R3.52 a litre; diesel down 48c to 94c",
+     "summary": "The changes took effect on 2 December: 93 and 95 petrol fell R3.52 a litre, diesel fell 48 cents (0.05% sulphur) and 94 cents (0.005% sulphur), while the maximum retail price of LPG rose R1.68 (R1.81 in the Western Cape).",
+     "source": "SAnews, Dec 2026",
+     "url": "https://www.sanews.gov.za/south-africa/petrol-diesel-prices-decrease-ahead-festive-season"
     },
     {
-     "title": "Private-sector credit growth slows to 5.58% in October, below forecasts",
-     "summary": "SARB figures showed credit extension to the private sector grew 5.58% year on year in October, down from 6.23% in September and below the 5.80% forecast in a Reuters poll; M3 money supply growth eased to 7.29% from 7.93% (IUX, 30 Nov 2026; Wisevoter, 30 Nov 2026).",
-     "source": "IUX, 30 Nov 2026",
-     "url": "https://www.iux24.com/news/south-african-rand-holds-steady-as-markets-await-key-economic-data-releases-20261130/"
-    },
-    {
-     "title": "All Share up 3.9% last week; rand recovers 22 cents to R17.34",
-     "summary": "The JSE All Share gained 3.9% over the week and the rand closed Friday at R17.34 per dollar from R17.56 a week earlier, though it is still more than R1 weaker than at the start of November (Chris Harmse, The National, 30 Nov 2026).",
-     "source": "The National (opinion column), 30 Nov 2026",
-     "url": "https://thenational.co.za/thought/2026-11-30-markets-rebound-as-rand-recovers-and-fuel-prices-diverge/"
-    },
-    {
-     "title": "Petrol expected to fall and diesel to rise on Wednesday 2 December",
-     "summary": "Mid-month data point to petrol falling by roughly R2.35–R2.57 a litre and diesel rising by about 49–87 cents, partly because the temporary fuel-levy relief ends on 1 December; these are estimates, and the official adjustment has not yet been announced (Chris Harmse, The National, 30 Nov 2026).",
-     "source": "The National (opinion column), 30 Nov 2026",
-     "url": "https://thenational.co.za/thought/2026-11-30-markets-rebound-as-rand-recovers-and-fuel-prices-diverge/"
+     "title": "Rand weakened early on Wednesday as oil rebounded",
+     "summary": "The rand was R17.4375 per dollar at 06:57 GMT on Wednesday, about 0.1% weaker, and the 2035 government bond yield rose 2.5 basis points to 8.635%.",
+     "source": "Reuters via CNBC Africa, 2 Dec 2026",
+     "url": "https://www.cnbcafrica.com/2026/south-african-rand-slips-as-oil-rebounds-and-gold-softens"
     }
    ]
   },
@@ -103,28 +103,22 @@
    "name": "Forex & commodities",
    "items": [
     {
-     "title": "Brent up 1.6% to $92.28 early in the New York session",
-     "summary": "Oil rebounded on Monday morning in New York, with Brent up 1.6% at $92.28 a barrel, though it is still on course for a monthly fall of about 20%. Gold futures were little changed at about $3,664 an ounce late in the New York morning, after rising as much as 1.4% earlier in the day.",
-     "source": "AP via Pittsburgh Post-Gazette, 30 Nov 2026; Yahoo Finance, 30 Nov 2026",
-     "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-november-30-2026-YMHUFZWPLBYIFXPWILGVIQ7TV4/"
+     "title": "Dollar at a 20-month high; yen near levels that drew intervention",
+     "summary": "The dollar reached its strongest level since March 2025 in Asian trade on Thursday, with the yen near 161 per dollar.",
+     "source": "Investing.com, 3 Dec 2026",
+     "url": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219"
     },
     {
-     "title": "Rand eases to about R17.44 per dollar by the afternoon",
-     "summary": "USD/ZAR traded at 17.36 at 08:07 SA time against Friday's close of 17.3576 (Wisevoter, 30 Nov 2026) and was quoted at about 17.44 after the trade figures, compared with 16.71 a month earlier (Rio Times, 30 Nov 2026). Into Monday EUR/USD was 1.093 and GBP/USD 1.311 (LRC Forex & Commodities scan, 29 Nov 2026).",
-     "source": "Rio Times, 30 Nov 2026; Wisevoter, 30 Nov 2026; LRC Forex & Commodities scan, 29 Nov 2026",
-     "url": "https://www.riotimesonline.com/south-africa-trade-surplus-october-2026"
+     "title": "Rand about R17.38 per dollar this morning",
+     "summary": "Early on 3 December the LRC scan showed USD/ZAR at 17.377, EUR/USD at 1.082 and GBP/USD at 1.296.",
+     "source": "LRC Forex & Commodities scan, 3 Dec 2026",
+     "url": "https://www.leagorifumocapital.co.za/scanner.html"
     },
     {
-     "title": "Oil heads for its first monthly fall since June, down roughly 20% in November",
-     "summary": "Brent for February delivery fell to around $90 a barrel and WTI for January to about $83, leaving both down roughly 20% this month. OPEC+ delayed its 2027 output decision after members disagreed; it agreed to finish assessing each member's maximum production capacity by March and to set targets by June. The IEA expects supply to exceed demand by 1.7 million barrels a day on average in the fourth quarter (Seoul Economic Daily, citing Bloomberg, 30 Nov 2026).",
-     "source": "Seoul Economic Daily, 30 Nov 2026",
-     "url": "https://en.sedaily.com/world/2026/11/30/oil-set-for-first-monthly-drop-in-five-months"
-    },
-    {
-     "title": "Gold +3.8%, platinum +5.7% on Friday; Brent -4.0% to $90.84",
-     "summary": "Gold futures settled at $3,668.50 an ounce (+3.8%) and platinum at $1,312.40 (+5.7%); copper rose 5.0% to $5.60/lb, while Brent fell 4.0% to $90.84 and WTI 0.7% to $83.08 a barrel (LRC Forex & Commodities scan, 27 Nov 2026). Spot gold was $3,653 late on Friday, up about 3.3% on the week but down about 6% for November (FinanceFeeds, 29 Nov 2026).",
-     "source": "LRC Forex & Commodities scan, 27 Nov 2026; FinanceFeeds, 29 Nov 2026",
-     "url": "https://financefeeds.com/gold-price-today-3653-sunday-week-ahead-6-percent-november-loss-payrolls-4-december-bull-3742-bear-3567/"
+     "title": "Gold, platinum and copper rose on Wednesday",
+     "summary": "Gold futures gained 1.43% to $3,679.50 an ounce (Investrade). In the LRC scan, platinum rose 3.8% to $1,344 an ounce, palladium 9.8% to $970 and copper 3.3% to $5.69 a pound.",
+     "source": "Investrade, 2 Dec 2026; LRC Forex & Commodities scan, 2 Dec 2026",
+     "url": "https://investrade.com/market-review-december-02-2026/"
     }
    ]
   },
@@ -132,91 +126,70 @@
    "name": "Our coverage",
    "items": [
     {
-     "title": "Salesforce (LRC rating BUY) slips 1.3% to $195.63 two days before results",
-     "summary": "Salesforce fell with other software shares on Monday, to $195.63 at 11:02 a.m. New York time, against Friday's $198.20 in the LRC Stock Scanner. Results are due on Wednesday 2 December. The rating is unchanged; the price remains well below the LRC Analyst Target of $274.10.",
-     "source": "Yahoo Finance, 30 Nov 2026; LRC Stock Scanner, 27 Nov 2026",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
+     "title": "Salesforce (LRC rating HOLD): after-hours price is well below Wednesday's close",
+     "summary": "The share closed at $192.40, before the after-hours fall to about $172.94. The scanner holds it at HOLD because there is no BUY below the 200-day average; the LRC Analyst Target is $275. That close and rating do not yet reflect trading after the results.",
+     "source": "LRC Stock Scanner, 2 Dec 2026; Stock Analysis, 2 Dec 2026",
+     "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/",
      "tickers": [
       "CRM"
      ]
     },
     {
-     "title": "Chip moves: Micron +6.7%, Broadcom +4.6%, Nvidia -1% (all LRC rating HOLD); Amazon +1.4% (HOLD)",
-     "summary": "Early Monday moves in New York. Amazon's gain keeps it above the $247.10 retest level in the LRC Stock Scanner (Friday close $254.10). Broadcom reports on 9 December and Micron on 17 December. No rating changes.",
-     "source": "AP via Pittsburgh Post-Gazette, 30 Nov 2026; LRC Stock Scanner, 27 Nov 2026",
-     "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-november-30-2026-YMHUFZWPLBYIFXPWILGVIQ7TV4/",
+     "title": "Gold Fields (LRC rating HOLD): bid raised",
+     "summary": "The share closed Wednesday at R637.80, up 1%. The rating is HOLD, capped because the LRC price target range sits below the price (midpoint about 25% lower); the LRC Analyst Target is R480.50.",
+     "source": "LRC Stock Scanner, 2 Dec 2026; Gold Fields filing, 2 Dec 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001172724/000162828026076596/improvedoffersens-02dec2.htm",
      "tickers": [
-      "MU",
-      "AVGO",
-      "NVDA",
-      "AMZN"
+      "GFI.JO"
      ]
     },
     {
-     "title": "ArcelorMittal South Africa (LRC rating HOLD): IDC offer of R1.80 is about 30% above Friday's R1.38 close",
-     "summary": "The share closed Friday at R1.38, up about 19% on the week, and trades thinly; the R1.80 IDC offer is about 30% above that close. The rating stays HOLD (LRC Stock Scanner, 27 Nov 2026; offer terms from Reuters via TimesLIVE, 30 Nov 2026).",
-     "source": "LRC Stock Scanner, 27 Nov 2026; Reuters via TimesLIVE, 30 Nov 2026",
-     "url": "https://www.timeslive.co.za/news/business/2026-11-30-state-backed-idc-makes-offer-to-buy-out-arcelormittal-south-africa/",
-     "tickers": [
-      "ACL.JO"
-     ]
-    },
-    {
-     "title": "Platinum miners jump with the metal: Implats +8.6%, Sibanye-Stillwater +5.9% (both LRC rating HOLD)",
-     "summary": "Impala Platinum closed Friday at R180.10 and Sibanye-Stillwater at R35.90 after platinum's 5.7% rise; both remain HOLD in a falling longer-term trend (LRC Stock Scanner, 27 Nov 2026).",
-     "source": "LRC Stock Scanner, 27 Nov 2026",
+     "title": "Nvidia (LRC rating HOLD) fell 3.2% before the Senate hearing",
+     "summary": "The share closed at $151.70 on Wednesday. HOLD reflects less than the 10% upside to the LRC Analyst Target ($160.10) that a BUY needs.",
+     "source": "LRC Stock Scanner, 2 Dec 2026",
      "url": "https://www.leagorifumocapital.co.za/scanner.html",
      "tickers": [
-      "IMP.JO",
-      "SSW.JO"
-     ]
-    },
-    {
-     "title": "Tiger Brands (LRC rating HOLD) adds 2.3% to R304.40, further above the price target range",
-     "summary": "After the results jump the share is about 27% above the LRC price target midpoint of about R222, which caps the rating at HOLD (LRC Stock Scanner, 27 Nov 2026).",
-     "source": "LRC Stock Scanner, 27 Nov 2026",
-     "url": "https://www.leagorifumocapital.co.za/scanner.html",
-     "tickers": [
-      "TBS.JO"
-     ]
-    },
-    {
-     "title": "Life Healthcare now LRC rating HOLD after slipping 2.1% to R12.39",
-     "summary": "The scanner moved the share from BUY to HOLD as the upside to the LRC Analyst Target (R13.26) fell below the 10% a BUY needs; ex-dividend date is 15 Dec (LRC Stock Scanner, 27 Nov 2026).",
-     "source": "LRC Stock Scanner, 27 Nov 2026",
-     "url": "https://www.leagorifumocapital.co.za/scanner.html",
-     "tickers": [
-      "LHC.JO"
-     ]
-    },
-    {
-     "title": "Oceana (LRC rating BUY) at R73.05, just above its R72.15 trigger level",
-     "summary": "The share rose 0.9% on Friday and stays BUY; the LRC target is R91.02 and the ex-dividend date is 22 Dec (LRC Stock Scanner, 27 Nov 2026).",
-     "source": "LRC Stock Scanner, 27 Nov 2026",
-     "url": "https://www.leagorifumocapital.co.za/scanner.html",
-     "tickers": [
-      "OCE.JO"
-     ]
-    },
-    {
-     "title": "Results this week: Salesforce (LRC rating BUY) on 2 Dec, Spar (LRC rating HOLD) on 4 Dec",
-     "summary": "Salesforce closed Friday at $198.20 against an LRC target of $274.10; Spar closed at R61.26 against a target of R65.16. Nvidia (HOLD, $150.50) goes ex-dividend on 2 Dec (LRC Stock Scanner, 27 Nov 2026).",
-     "source": "LRC Stock Scanner, 27 Nov 2026",
-     "url": "https://www.leagorifumocapital.co.za/scanner.html",
-     "tickers": [
-      "CRM",
-      "SPP.JO",
       "NVDA"
+     ]
+    },
+    {
+     "title": "Platinum miners up with the metal: Sibanye-Stillwater +4.0%, Implats +3.4% (both HOLD)",
+     "summary": "Sibanye-Stillwater closed at R37.32 and Impala Platinum at R181.40 on Wednesday. Both ratings are unchanged at HOLD.",
+     "source": "LRC Stock Scanner, 2 Dec 2026",
+     "url": "https://www.leagorifumocapital.co.za/scanner.html",
+     "tickers": [
+      "SSW.JO",
+      "IMP.JO"
+     ]
+    },
+    {
+     "title": "Spar (LRC rating HOLD) reports on Friday",
+     "summary": "The share closed at R59.41 on Wednesday against an LRC Analyst Target of R65.22.",
+     "source": "LRC Stock Scanner, 2 Dec 2026",
+     "url": "https://www.leagorifumocapital.co.za/scanner.html",
+     "tickers": [
+      "SPP.JO"
+     ]
+    },
+    {
+     "title": "Broadcom and Micron (both HOLD) have results coming",
+     "summary": "Broadcom reports on 9 December (close $340.40, target $360.10) and Micron on 17 December (close $719.50). Micron stays HOLD as the scanner gives no BUY below the 200-day average.",
+     "source": "LRC Stock Scanner, 2 Dec 2026",
+     "url": "https://www.leagorifumocapital.co.za/scanner.html",
+     "tickers": [
+      "AVGO",
+      "MU"
      ]
     }
    ]
   }
  ],
  "watch_today": [
-  "Wall Street's close on the last day of November: whether the morning gains hold",
-  "Nvidia chief Jensen Huang before three House committees on Tuesday 1 December",
-  "ArcelorMittal South Africa's share price against the R1.80 IDC offer when the JSE reopens",
-  "US ISM manufacturing survey for November, expected Tuesday 1 December",
-  "Week ahead: official fuel price change Wed 2 Dec, Salesforce results 2 Dec, SARB current account 3 Dec, Spar results 4 Dec, US jobs report Fri 4 Dec, Fed decision 9 Dec"
+  "How Salesforce trades when Wall Street opens (16:30 SAST)",
+  "Jensen Huang's Senate Banking Committee hearing, 17:00 SAST",
+  "South Africa's third-quarter current-account figures from the SARB",
+  "US ISM services survey for November (consensus 54.6)",
+  "Northern Star's next response to Gold Fields; Gold Fields shares on the JSE",
+  "Ahead: Spar results and the US jobs report Fri 4 Dec; Fed decision 9 Dec"
  ]
 }
