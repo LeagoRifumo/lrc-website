@@ -1430,7 +1430,13 @@
 "eps_yago": 0.53,
 "n_est": 11,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.79,
+"eps_est": 0.22,
+"surprise": 2.591,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "AEP|2026-10-28": {
 "t": "AEP",
@@ -2183,7 +2189,13 @@
 "eps_yago": -0.25,
 "n_est": 13,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": -0.2,
+"eps_est": -0.2603,
+"surprise": 0.2317,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "AI|2026-12-09": {
 "t": "AI",
@@ -5445,7 +5457,13 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 2.6
+"market_cap_bn": 2.6,
+"eps_actual": 0.09,
+"eps_est": 0.08044,
+"surprise": 0.1188,
+"result": "beat",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "ASB|2026-10-22": {
 "t": "ASB",
@@ -6382,7 +6400,13 @@
 "eps_yago": 0.44,
 "n_est": 19,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.59,
+"eps_est": 0.2478,
+"surprise": 1.381,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "AVAV|2026-12-08": {
 "t": "AVAV",
@@ -9814,7 +9838,13 @@
 "eps_yago": 3.28,
 "n_est": 8,
 "rcur": "CAD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 3.96,
+"eps_est": 3.756,
+"surprise": 0.0544,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "BMRN|2026-10-26": {
 "t": "BMRN",
@@ -9910,7 +9940,13 @@
 "eps_yago": 1.93,
 "n_est": 4,
 "rcur": "CAD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 2.16,
+"eps_est": 2.161,
+"surprise": -0.0007,
+"result": "inline",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "BNTX|2026-11-03": {
 "t": "BNTX",
@@ -12453,7 +12489,13 @@
 "eps_yago": -0.74,
 "n_est": 8,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.99,
+"eps_est": 0.1789,
+"surprise": 4.534,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "CBRL|2026-12-09": {
 "t": "CBRL",
@@ -16585,7 +16627,13 @@
 "eps_yago": 3.25,
 "n_est": 40,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 5.9,
+"eps_est": 3.271,
+"surprise": 0.8036,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "CRON|2026-11-05": {
 "t": "CRON",
@@ -17943,7 +17991,13 @@
 "eps_yago": 0.12,
 "n_est": 7,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.11,
+"eps_est": 0.111,
+"surprise": -0.0095,
+"result": "inline",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "CXT|2026-11-04": {
 "t": "CXT",
@@ -18498,7 +18552,13 @@
 "eps_yago": 0.94,
 "n_est": 5,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 1.15,
+"eps_est": 1.127,
+"surprise": 0.0207,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "DCI|2026-12-03": {
 "t": "DCI",
@@ -19413,7 +19473,13 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 25.3
+"market_cap_bn": 25.3,
+"eps_actual": 1.16,
+"eps_est": 0.9248,
+"surprise": 0.2543,
+"result": "beat",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "DLX|2026-11-04": {
 "t": "DLX",
@@ -20440,7 +20506,13 @@
 "eps_yago": 0.7364,
 "n_est": 10,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.8035,
+"eps_est": 0.736,
+"surprise": 0.0917,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "DTE|2026-11-05": {
 "t": "DTE",
@@ -24889,7 +24961,13 @@
 "eps_yago": 0.68,
 "n_est": 20,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 1.68,
+"eps_est": 1.408,
+"surprise": 0.1929,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "FIVN|2026-11-05": {
 "t": "FIVN",
@@ -29255,7 +29333,13 @@
 "eps_yago": 0.66,
 "n_est": 17,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.99,
+"eps_est": 0.9385,
+"surprise": 0.0549,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "GWRE|2026-12-03": {
 "t": "GWRE",
@@ -30953,7 +31037,13 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 8.6
+"market_cap_bn": 8.6,
+"eps_actual": 1.28,
+"eps_est": 1.152,
+"surprise": 0.1107,
+"result": "beat",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "HRB|2026-11-05": {
 "t": "HRB",
@@ -43704,7 +43794,13 @@
 "eps_yago": 0.09,
 "n_est": 8,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.4,
+"eps_est": 0.3679,
+"surprise": 0.0872,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "N91.JO|2026-11-16": {
 "t": "N91.JO",
@@ -44091,7 +44187,13 @@
 "eps_yago": 0.31,
 "n_est": 13,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.2746,
+"eps_est": 0.3311,
+"surprise": -0.1707,
+"result": "miss",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "NDAQ|2026-10-22": {
 "t": "NDAQ",
@@ -46104,7 +46206,13 @@
 "eps_yago": -0.1,
 "n_est": 17,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": -0.03,
+"eps_est": -0.06743,
+"surprise": 0.5551,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "NTSK|2026-12-10": {
 "t": "NTSK",
@@ -48932,7 +49040,13 @@
 "eps_yago": 0.16,
 "n_est": 17,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.15,
+"eps_est": 0.1477,
+"surprise": 0.0158,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "PATH|2026-12-03": {
 "t": "PATH",
@@ -52510,7 +52624,13 @@
 "eps_yago": 2.83,
 "n_est": 12,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 3.7,
+"eps_est": 3.076,
+"surprise": 0.2028,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "PVH|2026-12-03": {
 "t": "PVH",
@@ -57411,7 +57531,13 @@
 "eps_yago": 0.63,
 "n_est": 9,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 1.32,
+"eps_est": 0.8471,
+"surprise": 0.5582,
+"result": "beat",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "SII|2026-11-04": {
 "t": "SII",
@@ -58817,7 +58943,13 @@
 "eps_yago": 0.35,
 "n_est": 39,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.62,
+"eps_est": 0.447,
+"surprise": 0.3871,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "SNPS|2026-12-08": {
 "t": "SNPS",
@@ -62763,7 +62895,13 @@
 "eps_yago": 0.41,
 "n_est": 14,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.78,
+"eps_est": 0.92,
+"surprise": -0.1522,
+"result": "miss",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "THO|2026-12-08": {
 "t": "THO",
@@ -72047,7 +72185,13 @@
 "eps_yago": 0.96,
 "n_est": 42,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 1.23,
+"eps_est": 1.161,
+"surprise": 0.0594,
+"result": "beat",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "ZTO|2026-11-17": {
 "t": "ZTO",

@@ -2515,11 +2515,22 @@
    "ticker": "NPK",
    "name": "Nampak",
    "when": "Not stated",
-   "period": "Annual results to 30 Sep 2026 (online presentation 10:00-11:30)",
+   "period": "Year to 30 Sep 2026",
+   "quarter": "",
    "eps_forecast": "",
    "market_cap_bn": 4.3,
-   "covered": true,
-   "lrc_rating": null,
+   "reported": true,
+   "result": "down",
+   "eps_actual": null,
+   "eps_est": null,
+   "surprise": null,
+   "heps": 6771.0,
+   "heps_prior": 10510.0,
+   "unit": "c",
+   "change": -0.3558,
+   "measure": "HEPS",
+   "dps": 2000.0,
+   "source": "Nampak Limited SENS — Annual results for the year ended 30 September 2026 and dividend declaration (2 Dec 2026), as reported by the Daily Star https://dailystar.co.za/2026/12/02/nampak-announces-first-dividend-in-more-than-ten-years/ (headline earnings R568 million vs R872 million; gross dividend 2 000c per share, 1 600c net; dividend timetable not stated in the report read)",
    "t": "NPK.JO",
    "lists": [
     "Trading BUY"
@@ -2527,8 +2538,8 @@
    "idea": null,
    "v": "BUY",
    "iv": "HOLD",
-   "track": null,
-   "source": "Nampak investors page (2026 year-end results presentation Wed 2 Dec 2026 10:00), https://nampak.com/investors; trading statement per Business Day 23 Nov 2026 (expects to publish 2 Dec), https://www.businessday.co.za/companies/2026-11-23-nampak-earnings-come-under-pressure-as-zimbabwe-business-takes-a-knock/ | Re-checked 23 Nov 2026 by LRC Research"
+   "lrc_rating": null,
+   "covered": true
   },
   {
    "date": "2026-12-03",
@@ -2615,9 +2626,34 @@
    "track": null,
    "lrc_rating": null,
    "covered": false
+  },
+  {
+   "date": "2027-02-03",
+   "ticker": "LSK",
+   "name": "Lesaka Technologies, Inc.",
+   "when": "Not stated",
+   "period": "Expected date (market data feed) — confirm on SENS",
+   "eps_forecast": "",
+   "market_cap_bn": 5.1,
+   "auto": true,
+   "t": "LSK.JO",
+   "lists": [],
+   "idea": null,
+   "v": "HOLD",
+   "iv": "SELL",
+   "rev_est": 184000000,
+   "rev_est_low": 184000000,
+   "rev_est_high": 184000000,
+   "rev_yago": 178734000,
+   "n_est": 1,
+   "rcur": "USD",
+   "qend": "2026-12-31",
+   "track": null,
+   "lrc_rating": null,
+   "covered": false
   }
  ],
  "note": "Partial list. New this week: Stefanutti Stocks (24 Nov), Alexforbes (30 Nov), Tharisa (30 Nov, indicative) and Momentum's operating update (23 Nov). SPAR's annual results are now confirmed for 4 Dec (SENS 19 Nov). Hyprop's 1 Dec pre-close date could not be re-checked (company site did not load). No company-published date in the window was found for Nutun, FirstRand, Nedbank, Absa, Anglo American, Sasol, Sibanye-Stillwater, Impala, Northam, Harmony, Gold Fields, Mondi, MTN, Remgro, Discovery, Growthpoint, Bidvest, Aspen or the other LRC watchlist names.",
- "synced": "2026-12-02T18:55+02:00",
+ "synced": "2026-12-03T05:16+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }

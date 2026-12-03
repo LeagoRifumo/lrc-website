@@ -1,14 +1,42 @@
 {
-"updated": "2026-12-02T16:02+02:00",
+"updated": "2026-12-03T05:16+02:00",
 "queue": [
 {
-"t": "BNS",
-"name": "Bank of Nova Scotia (The)",
+"t": "NPK.JO",
+"name": "Nampak",
+"m": "JSE",
+"date": "2026-12-02",
+"period": "Year to 30 Sep 2026",
+"source": "Nampak Limited SENS — Annual results for the year ended 30 September 2026 and dividend declaration (2 Dec 2026), as reported by the Daily Star https://dailystar.co.za/2026/12/02/nampak-announces-first-dividend-in-more-than-ten-years/ (headline earnings R568 million vs R872 million; gross dividend 2 000c per share, 1 600c net; dividend timetable not stated in the report read)",
+"priority": 3,
+"mcap_bn": 0.2
+},
+{
+"t": "CRM",
+"name": "Salesforce, Inc.",
 "m": "US",
 "date": "2026-12-02",
-"text": "agents/work/8k/BNS_2026-12-02.txt",
+"text": "agents/work/8k/CRM_2026-12-02.txt",
 "priority": 2,
-"mcap_bn": 102.5
+"mcap_bn": 158.7
+},
+{
+"t": "BMO",
+"name": "Bank Of Montreal",
+"m": "US",
+"date": "2026-12-02",
+"text": "agents/work/8k/BMO_2026-12-02.txt",
+"priority": 2,
+"mcap_bn": 112.0
+},
+{
+"t": "SNOW",
+"name": "Snowflake Inc.",
+"m": "US",
+"date": "2026-12-02",
+"text": "agents/work/8k/SNOW_2026-12-02.txt",
+"priority": 2,
+"mcap_bn": 104.2
 },
 {
 "t": "TCOM",
@@ -20,49 +48,59 @@
 "mcap_bn": 26.0
 },
 {
-"t": "DCI",
-"name": "Donaldson Company, Inc.",
+"t": "FIVE",
+"name": "Five Below, Inc.",
 "m": "US",
 "date": "2026-12-02",
-"text": "agents/work/8k/DCI_2026-12-02.txt",
+"text": "agents/work/8k/FIVE_2026-12-02.txt",
 "priority": 2,
-"mcap_bn": 9.9
+"mcap_bn": 11.3
 },
 {
-"t": "M",
-"name": "Macy's Inc",
+"t": "NTSK",
+"name": "Netskope, Inc.",
 "m": "US",
 "date": "2026-12-02",
-"text": "agents/work/8k/M_2026-12-02.txt",
+"text": "agents/work/8k/NTSK_2026-12-02.txt",
 "priority": 2,
-"mcap_bn": 6.5
+"mcap_bn": 11.1
 },
 {
-"t": "SIG",
-"name": "Signet Jewelers Limited",
-"m": "US",
-"date": "2026-12-01",
-"text": "agents/work/8k/SIG_2026-12-01.txt",
-"priority": 2,
-"mcap_bn": 4.1
-},
-{
-"t": "CBRL",
-"name": "Cracker Barrel Old Country Store, Inc.",
+"t": "AEO",
+"name": "American Eagle Outfitters, Inc.",
 "m": "US",
 "date": "2026-12-02",
-"text": "agents/work/8k/CBRL_2026-12-02.txt",
+"text": "agents/work/8k/AEO_2026-12-02.txt",
+"priority": 2,
+"mcap_bn": 3.6
+},
+{
+"t": "BLBD",
+"name": "Blue Bird Corporation",
+"m": "US",
+"date": "2026-12-02",
+"text": "agents/work/8k/BLBD_2026-12-02.txt",
+"priority": 2,
+"mcap_bn": 2.0
+},
+{
+"t": "AI",
+"name": "C3.ai, Inc.",
+"m": "US",
+"date": "2026-12-02",
+"text": "agents/work/8k/AI_2026-12-02.txt",
 "priority": 2,
 "mcap_bn": 1.7
 },
 {
-"t": "CXM",
-"name": "Sprinklr, Inc.",
-"m": "US",
-"date": "2026-12-02",
-"text": "agents/work/8k/CXM_2026-12-02.txt",
+"t": "ACS.JO",
+"name": "Acsion",
+"m": "JSE",
+"date": "2026-11-27",
+"period": "Six months to 31 Aug 2026",
+"source": "Acsion Limited SENS — Condensed consolidated unaudited interim results for the six months ended 31 August 2026 and cash dividend declaration (27 Nov 2026), via Listcorp https://www.listcorp.com/jse/acs/acsion-limited/news/condensed-consolidated-unaudited-interim-results-for-the-six-months-ended-31-august-2026-and-cash-dividend-declaration-3444384.html (gross interim dividend 24c)",
 "priority": 2,
-"mcap_bn": 1.5
+"mcap_bn": 0.3
 }
 ]
 }
