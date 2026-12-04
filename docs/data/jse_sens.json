@@ -1,6 +1,6 @@
 {
  "note": "JSE company announcements (SENS) recorded by the LRC JSE Announcements job every weekday. results = published results with headline earnings per share (HEPS) vs the same period last year; trading_statements = expected HEPS change ranges; dividends = declared dividends with the JSE dates. Amounts in cents. Every entry carries its source.",
- "updated": "2026-12-03T18:56+02:00",
+ "updated": "2026-12-04T18:45+02:00",
  "results": [
   {
    "t": "CLS.JO",
@@ -463,6 +463,16 @@
    "heps_prior": 5.01,
    "unit": "c",
    "source": "Accelerate Property Fund SENS — Unaudited interim condensed results for the six months ended 30 September 2026 (3 Dec 2026), via Sharenet https://www.sharenet.co.za/v3/sens_display.php?tdate=20261203165500&seq=78&scode= (headline loss per share 2.16c vs earnings of 5.01c; no dividend declared)"
+  },
+  {
+   "t": "SPP.JO",
+   "name": "Spar",
+   "date": "2026-12-04",
+   "period": "52 weeks to 25 Sep 2026",
+   "heps": 369.7,
+   "heps_prior": 661.3,
+   "unit": "c",
+   "source": "The SPAR Group SENS — Audited group results for the 52 weeks ended 26 September 2026 (4 Dec 2026), via Listcorp https://www.listcorp.com/jse/spp/spar-group-limited/news/audited-group-results-for-the-52-weeks-ended-26-september-2026-3447763.html (continuing operations, reported HEPS 369.7c vs 661.3c, down 44.1%; comparable HEPS 397.2c vs 795.8c, down 50.1%; no dividend declared; the headline says 26 September, the text says 25 September)"
   }
  ],
  "trading_statements": [
@@ -563,6 +573,13 @@
    "date": "2026-12-02",
    "period": "Year to 31 Dec 2026",
    "source": "Sabvest Capital — Trading statement in respect of the twelve months ending 31 December 2026 (2 Dec 2026), as reported by Squawk News https://squawknews.com/news/1006039-sabvest-capital-expects-2026-net-asset-value-per-share-to-rise-18-25 (measured on net asset value per share, not HEPS: expected up 18%–25%)"
+  },
+  {
+   "t": "BEL.JO",
+   "date": "2026-12-02",
+   "period": "Year to 31 Dec 2026",
+   "heps_change_high": -0.5,
+   "source": "Bell Equipment SENS — Trading statement (2 Dec 2026), via Listcorp https://www.listcorp.com/jse/bel/bell-equipment-limited/news/trading-statement-3446732.html (HEPS expected at least 50%, or 207c, lower than 413c; no lower bound given; results expected on or about 26 Mar 2027)"
   }
  ],
  "dividends": [
@@ -699,7 +716,11 @@
    "period": "Final",
    "declared": "2026-11-11",
    "amount_c": 28.45381,
-   "source": "Dipula Properties SENS — Audited consolidated financial results for the year ended 31 August 2026 and guidance (11 Nov 2026), via Sharenet https://www.sharenet.co.za/v3/sens_display.php?tdate=20261111080000&seq=17&scode= — dividend number 29 for 1 Mar to 31 Aug 2026; salient dates to follow in a circular"
+   "source": "Dipula Properties SENS — Audited consolidated financial results for the year ended 31 August 2026 and guidance (11 Nov 2026), via Sharenet https://www.sharenet.co.za/v3/sens_display.php?tdate=20261111080000&seq=17&scode= ; Dipula SENS — Dividend election declaration and availability of dividend re-investment option circular (4 Dec 2026), via Listcorp https://www.listcorp.com/jse/dib/dipula-income-fund-limited-b/news/dividend-election-declaration-and-availability-of-dividend-re-investment-option-circular-3447962.html (dividend number 29, 28.45381c; cash unless the re-investment option is elected; pay date is when dematerialised accounts are credited)",
+   "ldt": "2026-12-21",
+   "ex": "2026-12-22",
+   "record": "2026-12-24",
+   "pay": "2026-12-28"
   },
   {
    "t": "SRE.JO",
