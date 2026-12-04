@@ -135,8 +135,8 @@
    "t": "DCP.JO",
    "lists": [],
    "idea": null,
-   "v": "HOLD",
-   "iv": "HOLD",
+   "v": "SELL",
+   "iv": "SELL",
    "lrc_rating": null,
    "covered": false
   },
@@ -335,8 +335,7 @@
    },
    "t": "MKR.JO",
    "lists": [
-    "Trading SELL",
-    "Investment SELL"
+    "Trading SELL"
    ],
    "idea": null,
    "v": "SELL",
@@ -535,8 +534,7 @@
    },
    "t": "MKR.JO",
    "lists": [
-    "Trading SELL",
-    "Investment SELL"
+    "Trading SELL"
    ],
    "idea": null,
    "v": "SELL",
@@ -695,8 +693,8 @@
    "lists": [
     "Trading BUY"
    ],
-   "idea": null,
-   "v": "BUY",
+   "idea": "Technical setups",
+   "v": "STRONG BUY",
    "iv": "HOLD",
    "lrc_rating": null,
    "covered": true
@@ -944,8 +942,7 @@
    },
    "t": "MKR.JO",
    "lists": [
-    "Trading SELL",
-    "Investment SELL"
+    "Trading SELL"
    ],
    "idea": null,
    "v": "SELL",
@@ -1242,7 +1239,7 @@
    "t": "TKG.JO",
    "lists": [],
    "idea": null,
-   "v": "BUY",
+   "v": "HOLD",
    "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
@@ -2324,7 +2321,7 @@
     "Investment SELL"
    ],
    "idea": null,
-   "v": "HOLD",
+   "v": "SELL",
    "iv": "STRONG SELL",
    "lrc_rating": null,
    "covered": true
@@ -2364,7 +2361,7 @@
    },
    "t": "ACS.JO",
    "lists": [],
-   "idea": "Technical setups",
+   "idea": null,
    "v": "HOLD",
    "iv": "BUY",
    "lrc_rating": null,
@@ -2589,7 +2586,7 @@
    "t": "NPK.JO",
    "lists": [],
    "idea": null,
-   "v": "BUY",
+   "v": "HOLD",
    "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
@@ -2628,37 +2625,8 @@
    "t": "BTN.JO",
    "lists": [],
    "idea": null,
-   "v": "SELL",
+   "v": "HOLD",
    "iv": "HOLD",
-   "lrc_rating": null,
-   "covered": false
-  },
-  {
-   "date": "2026-12-03",
-   "ticker": "OMU",
-   "name": "Old Mutual",
-   "when": "After close",
-   "period": "Q3 voluntary operating update & pre-close call (call 16:00 SAST; diary provisional)",
-   "quarter": "",
-   "eps_forecast": "",
-   "market_cap_bn": 57.4,
-   "reported": true,
-   "result": null,
-   "eps_actual": null,
-   "eps_est": null,
-   "surprise": null,
-   "heps": null,
-   "heps_prior": null,
-   "unit": null,
-   "change": null,
-   "measure": null,
-   "dps": null,
-   "source": null,
-   "t": "OMU.JO",
-   "lists": [],
-   "idea": null,
-   "v": "BUY",
-   "iv": "BUY",
    "lrc_rating": null,
    "covered": false
   },
@@ -2690,11 +2658,53 @@
    "g": "given",
    "headline": "Headline loss of 2.16c a share vs 5.01c earnings; revenue down 16%, no dividend, debt due March 2027",
    "rev_yoy": -0.1597,
+   "px_move": {
+    "move": 0.0,
+    "from": "2026-12-02",
+    "to": "2026-12-04"
+   },
    "t": "APF.JO",
+   "lists": [
+    "Trading SELL",
+    "Investment SELL"
+   ],
+   "idea": null,
+   "v": "SELL",
+   "iv": "STRONG SELL",
+   "lrc_rating": null,
+   "covered": true
+  },
+  {
+   "date": "2026-12-03",
+   "ticker": "OMU",
+   "name": "Old Mutual",
+   "when": "After close",
+   "period": "Q3 voluntary operating update & pre-close call (call 16:00 SAST; diary provisional)",
+   "quarter": "",
+   "eps_forecast": "",
+   "market_cap_bn": 57.4,
+   "reported": true,
+   "result": null,
+   "eps_actual": null,
+   "eps_est": null,
+   "surprise": null,
+   "heps": null,
+   "heps_prior": null,
+   "unit": null,
+   "change": null,
+   "measure": null,
+   "dps": null,
+   "source": null,
+   "px_move": {
+    "move": 0.0124,
+    "from": "2026-12-03",
+    "to": "2026-12-04"
+   },
+   "t": "OMU.JO",
    "lists": [],
    "idea": null,
-   "v": "HOLD",
-   "iv": "HOLD",
+   "v": "BUY",
+   "iv": "BUY",
    "lrc_rating": null,
    "covered": false
   },
@@ -2748,7 +2758,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 34.5,
+   "market_cap_bn": 33.4,
    "auto": true,
    "t": "KRO.JO",
    "lists": [],
@@ -2773,7 +2783,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 4.8,
+   "market_cap_bn": 5.1,
    "auto": true,
    "t": "LSK.JO",
    "lists": [],
@@ -2798,7 +2808,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 3.6,
+   "market_cap_bn": 4.2,
    "auto": true,
    "t": "SAP.JO",
    "lists": [],
@@ -2824,6 +2834,6 @@
   }
  ],
  "note": "Partial list. New this week: Stefanutti Stocks (24 Nov), Alexforbes (30 Nov), Tharisa (30 Nov, indicative) and Momentum's operating update (23 Nov). SPAR's annual results are now confirmed for 4 Dec (SENS 19 Nov). Hyprop's 1 Dec pre-close date could not be re-checked (company site did not load). No company-published date in the window was found for Nutun, FirstRand, Nedbank, Absa, Anglo American, Sasol, Sibanye-Stillwater, Impala, Northam, Harmony, Gold Fields, Mondi, MTN, Remgro, Discovery, Growthpoint, Bidvest, Aspen or the other LRC watchlist names.",
- "synced": "2026-12-04T16:20+02:00",
+ "synced": "2026-12-04T18:02+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
