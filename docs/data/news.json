@@ -1,38 +1,34 @@
 {
- "edition": "Morning brief · Friday 4 December 2026 07:14",
- "generated": "2026-12-04T07:14+02:00",
- "covers": "Thursday's US close, overnight news and early Friday trade",
+ "edition": "Midday update · Friday 4 December 2026 13:20",
+ "generated": "2026-12-04T13:20+02:00",
+ "covers": "Friday morning in South Africa and Europe, and early US futures trade",
  "agent": "LRC News Desk",
- "headline": "Crypto shares slide and cybersecurity jumps; Northern Star faults Gold Fields' approach; US jobs report due at 15:30",
- "summary": "South African precious metal miners closed higher on Thursday, and the rand was about R17.45 per dollar early on Friday (LRC Stock Scanner, 3 Dec 2026; LRC Forex & Commodities scan, 4 Dec 2026). The S&P 500 ended up 0.06% and the Nasdaq 0.34% while the Dow fell 0.20%, and shares tied to bitcoin dropped sharply (NBC Palm Springs and LRC Stock Scanner, 3 Dec 2026). Spot gold eased 1.1% to about $3,689 and Brent was about $93 early on Friday, with US jobs data the next big test (Business Recorder, 4 Dec 2026).",
+ "headline": "AI shares and Nasdaq futures fall on OpenAI revenue report; Spar earnings drop; rand 1% weaker before US jobs data",
+ "summary": "Spar's annual headline earnings per share fell 44.1% and it declared no dividend, while the rand was about 1% weaker at R17.55 per dollar at 08:29 SAST (TechCentral and Business Recorder, 4 Dec 2026). Nasdaq 100 futures fell about 2% after a Wall Street Journal report that OpenAI's revenue is below its internal target (CoinDesk and Forbes, 4 Dec 2026). Gold, platinum and oil were all lower, with US jobs data due at 15:30 SAST (The Star and Business Recorder, 4 Dec 2026).",
  "sections": [
   {
    "name": "Breaking",
    "items": [
     {
-     "title": "Strategy down 15.5% and Coinbase 9.9% as bitcoin slides",
-     "summary": "Strategy closed at $70.96 and Coinbase at $97.38 on Thursday. Bitcoin was reported at $52,358, down a further 2.5%, in Asian trade on Friday on fears that AI could threaten encryption.",
-     "source": "LRC Stock Scanner, 3 Dec 2026; The Star (Malaysia), 4 Dec 2026",
-     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear",
+     "title": "AI and chip shares sell off on OpenAI revenue report",
+     "summary": "The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualised revenue, roughly 20% below its internal fourth-quarter target. Nasdaq 100 futures fell 2.2%, Samsung Electronics and SK Hynix each lost more than 6%, and bitcoin slid about 4.6% to around $50,400.",
+     "source": "CoinDesk, 4 Dec 2026",
+     "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff"
+    },
+    {
+     "title": "Spar: headline earnings down 44.1%, no dividend",
+     "summary": "Headline earnings per share fell 44.1% to 369.7c. Expected credit losses on money owed by retailers rose to R852 million from R405 million, and turnover was up 0.9% at R133.4 billion. The shares were up 5.3% at R62.13 at 12:55 SAST.",
+     "source": "TechCentral, 4 Dec 2026; LRC Market Dashboard prices, 4 Dec 2026 12:55",
+     "url": "https://techcentral.co.za/spar-writes-off-r127-million-software-spar2u/289070/",
      "tickers": [
-      "MSTR",
-      "COIN"
+      "SPP.JO"
      ]
     },
     {
-     "title": "Northern Star says Gold Fields did not contact it before the new bid",
-     "summary": "Northern Star said Gold Fields made no attempt to reach its representatives between 13 September and 2 December, and that its board has not formed a view on the revised offer. Gold Fields says the offer raises the implied value by 10.3%. The Financial Times reported that Elliott, with more than 6% of Northern Star, wants the board to engage.",
-     "source": "Business Day, 4 Dec 2026",
-     "url": "https://www.businessday.co.za/companies/2026-12-04-northern-star-chides-gold-fields-over-buyout-approach/",
-     "tickers": [
-      "GFI.JO"
-     ]
-    },
-    {
-     "title": "India raises its policy rate by half a point to 6%",
-     "summary": "The Reserve Bank of India's step was double its 25 basis point rise in October. Consumer inflation was 6.09% in October, above the bank's 6% upper limit.",
-     "source": "The Tribune, 4 Dec 2026",
-     "url": "https://www.tribuneindia.com/news/december-meeting/rbi-raises-repo-rate-by-50-bps-to-6-retains-calibrated-tightening-stance"
+     "title": "Rand slides about 1% before US jobs data",
+     "summary": "The rand was at R17.5499 per dollar at 08:29 SAST. The yield on the 2035 government bond rose 2 basis points to 8.63%.",
+     "source": "Business Recorder, 4 Dec 2026",
+     "url": "https://www.brecorder.com/news/40452085/south-african-rand-slides-1-on-caution-ahead-of-us-jobs-data"
     }
    ]
   },
@@ -40,26 +36,26 @@
    "name": "US markets",
    "items": [
     {
+     "title": "Futures point lower before the open",
+     "summary": "Early on Friday Nasdaq 100 futures were down about 1.8% and S&P 500 futures nearly 0.7%. Before the open Nvidia was down nearly 3.7% at $145.02 and Micron 3.6% lower.",
+     "source": "Forbes, 4 Dec 2026",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/",
+     "tickers": [
+      "NVDA",
+      "MU"
+     ]
+    },
+    {
+     "title": "Jobs report due at 15:30 SAST",
+     "summary": "Economists expect 90,000 new jobs in November after 165,000 in October. Markets priced a 92.5% chance of a quarter-point Federal Reserve rate rise next week and 7.5% of a half-point rise.",
+     "source": "Business Recorder, 4 Dec 2026",
+     "url": "https://www.brecorder.com/news/40452085/south-african-rand-slides-1-on-caution-ahead-of-us-jobs-data"
+    },
+    {
      "title": "Wall Street closes mixed",
      "summary": "The S&P 500 rose 0.06% to 7,405.98 and the Nasdaq 0.34% to 24,773.02. The Dow fell 0.20% to 51,156.87.",
      "source": "NBC Palm Springs, 3 Dec 2026",
      "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/03/wall-street-closes-mixed-as-dow-falls-100-points-nasdaq-gains"
-    },
-    {
-     "title": "Jobs report due at 15:30 SAST",
-     "summary": "Economists expect 92,000 new jobs in November after 165,000 in October, with unemployment unchanged at 4.1% and hourly earnings up 0.3% on the month.",
-     "source": "Newsquawk preview for 4 Dec 2026",
-     "url": "https://www.newsquawk.com/headlines/preview-us-november-2026-jobs-data-is-due-on-4th-december-at-1330gmt0830est"
-    },
-    {
-     "title": "Cybersecurity shares jump",
-     "summary": "Palo Alto Networks closed up 14.2% at $461.91 and CrowdStrike up 13.5% at $271.62 after warnings about encryption weaknesses.",
-     "source": "LRC Stock Scanner, 3 Dec 2026; Motley Fool, 3 Dec 2026",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-     "tickers": [
-      "PANW",
-      "CRWD"
-     ]
     },
     {
      "title": "Tesla and SpaceX have no merger agreement yet",
@@ -69,12 +65,6 @@
      "tickers": [
       "TSLA"
      ]
-    },
-    {
-     "title": "Anthropic to join the Nasdaq-100 on 21 December",
-     "summary": "The newly listed company qualifies under the fast-entry rule. J.P. Morgan estimates index funds will buy about $12.7 billion of the shares. They closed up 8.3% at $121.04 on Thursday.",
-     "source": "Stock Analysis, 3 Dec 2026",
-     "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-confirmed-december-21/"
     },
     {
      "title": "Moody's lowers Nike's credit rating to A3",
@@ -91,17 +81,22 @@
    "name": "South Africa",
    "items": [
     {
-     "title": "Precious metal miners closed higher on Thursday",
-     "summary": "Valterra rose 3.7% to R1,203.89, AngloGold 3.7% to R1,437.97, Harmony 2.5% to R253.93 and Impala 2.0% to R185.01. Naspers fell 2.0% and Prosus 1.9%.",
-     "source": "LRC Stock Scanner, 3 Dec 2026 close",
+     "title": "Current account deficit nearly closes",
+     "summary": "The third-quarter deficit narrowed to R1.5 billion from a revised R217.2 billion in the second quarter, or from 2.6% of GDP to zero. The trade surplus widened to R247.2 billion from R148 billion.",
+     "source": "Business Day, 3 Dec 2026",
+     "url": "https://www.businessday.co.za/economy/2026-12-03-current-account-deficit-narrows-sharply-to-r15bn-in-third-quarter/"
+    },
+    {
+     "title": "Precious metal miners fall with metal prices",
+     "summary": "At about 12:57 SAST Sibanye-Stillwater was down 3.1% at R36.78, Gold Fields 3.0% at R625.35, AngloGold 3.0% at R1,394.76, Harmony 2.0% at R248.83 and Impala 1.5% at R182.23.",
+     "source": "LRC Market Dashboard prices, 4 Dec 2026",
      "url": "https://www.leagorifumocapital.co.za/scanner.html",
      "tickers": [
-      "VAL.JO",
+      "SSW.JO",
+      "GFI.JO",
       "ANG.JO",
       "HAR.JO",
-      "IMP.JO",
-      "NPN.JO",
-      "PRX.JO"
+      "IMP.JO"
      ]
     },
     {
@@ -116,28 +111,22 @@
    "name": "Forex & commodities",
    "items": [
     {
-     "title": "Gold gives back some of Thursday's jump",
-     "summary": "At 05:48 SAST spot gold was down 1.1% at $3,689.02, silver down 3% at $44.53 and platinum down 2.4% at $1,331.63, as the dollar reached a 21-month high. Gold was still on track for a modest weekly gain.",
-     "source": "Business Recorder, 4 Dec 2026",
-     "url": "https://www.brecorder.com/news/40452071/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data"
+     "title": "Gold, silver and platinum drop as the dollar firms",
+     "summary": "Spot gold was down 2.3% at $3,645.16, silver 5.6% at $43.31 and platinum 3.9% at $1,310.62, with the dollar at a 21-month high. Gold was roughly flat for the week.",
+     "source": "The Star (Malaysia), 4 Dec 2026",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/04/gold-drops-over-2-as-resilient-dollar-drags-prices-ahead-of-us-payrolls"
     },
     {
-     "title": "Oil steadies after Thursday's drop",
-     "summary": "At 03:31 SAST Brent was $93.00 and WTI $84.38, little changed, after settling 2.5% and 3.0% lower. Higher US stocks weighed on prices, while attacks on tankers in the Strait of Hormuz kept supply risk in view.",
+     "title": "Oil extends its fall",
+     "summary": "At 12:15 SAST Brent was down 2.1% at $90.96 and WTI 1.9% at $82.74. Higher US crude stocks added to supply, while attacks on tankers in the Strait of Hormuz continued.",
      "source": "Business Recorder, 4 Dec 2026",
-     "url": "https://www.brecorder.com/news/40452064/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions"
+     "url": "https://www.brecorder.com/news/40452064/oil-extends-decline-as-rising-us-inventories-offset-middle-east-disruptions"
     },
     {
-     "title": "Rand and major currencies weaker against the dollar",
-     "summary": "Early on Friday USD/ZAR was 17.45 (up 0.5%, meaning a weaker rand), EUR/USD 1.0815 and GBP/USD 1.2958.",
-     "source": "LRC Forex & Commodities scan, 4 Dec 2026 07:04 SAST",
+     "title": "Dollar firm against major currencies; copper lower",
+     "summary": "At 11:52 SAST EUR/USD was 1.0808, GBP/USD 1.2927 and the dollar index 105.23. Copper was down 0.9% at $5.57 a pound.",
+     "source": "LRC Forex & Commodities scan, 4 Dec 2026 11:52 SAST",
      "url": "https://www.leagorifumocapital.co.za/markets.html"
-    },
-    {
-     "title": "Asian shares head for a second weekly gain",
-     "summary": "MSCI's Asia-Pacific index outside Japan rose 1.1%, Japan's Nikkei 0.7% and South Korea's Kospi 2.7% in Friday trade as an AI-driven sell-off eased.",
-     "source": "PiQ, 4 Dec 2026",
-     "url": "https://piqmarkets.com/story/asian-shares-head-for-second-weekly-gain-as-ai-rout-calms"
     }
    ]
   },
@@ -145,21 +134,31 @@
    "name": "Our coverage",
    "items": [
     {
-     "title": "Spar (LRC rating HOLD): annual results due today",
-     "summary": "Spar's 27 November trading statement guided to continuing headline earnings per share 40.0% to 45.0% lower against the restated prior year. The share closed at R59.00 against an LRC Analyst Target of R51.80.",
-     "source": "SPAR trading statement via InsidEntity, 27 Nov 2026; LRC Stock Scanner, 3 Dec 2026",
-     "url": "https://www.insidentity.com/the-spar-group-trading-update-and-trading-statement-for-the-52-weeks-ended-25-september-2026-and-changes-to-board-committees/",
+     "title": "Spar (LRC rating HOLD): results within its guided range",
+     "summary": "The 44.1% fall compares with guidance of 40% to 45% lower for continuing headline earnings per share. On a comparable basis Reuters reported 397.2c, down 50.1%; for total operations the figure was 122.1c, down 69.5% (BusinessTech). At R62.13 the share was above the LRC Analyst Target of R51.80. The rating is unchanged.",
+     "source": "CNBC Africa (Reuters), 4 Dec 2026; BusinessTech, 4 Dec 2026; LRC Stock Scanner",
+     "url": "https://www.cnbcafrica.com/2026/south-african-grocer-spar-posts-50-drop-in-annual-earnings",
      "tickers": [
       "SPP.JO"
      ]
     },
     {
-     "title": "Gold Fields (LRC rating HOLD) closed at R645.00",
-     "summary": "The share rose 1.1% on Thursday, before Northern Star's latest comments were reported. HOLD is capped because the midpoint of the LRC price target range is 25% below the market price.",
-     "source": "LRC Stock Scanner, 3 Dec 2026 close",
-     "url": "https://www.leagorifumocapital.co.za/scanner.html",
+     "title": "Gold Fields (LRC rating HOLD): Northern Star faults the approach",
+     "summary": "Northern Star said Gold Fields made no attempt to reach its representatives between 13 September and 2 December, and that its board has not formed a view on the revised offer. The Gold Fields share was down 3.0% at R625.35 at 12:57 SAST. HOLD is capped by the LRC price target range.",
+     "source": "Business Day, 4 Dec 2026; LRC Market Dashboard prices",
+     "url": "https://www.businessday.co.za/companies/2026-12-04-northern-star-chides-gold-fields-over-buyout-approach/",
      "tickers": [
       "GFI.JO"
+     ]
+    },
+    {
+     "title": "Nvidia and Micron (both LRC rating HOLD) lower before the open",
+     "summary": "The early falls follow the OpenAI report. Nvidia has less than the 10% upside to the LRC Analyst Target that a BUY needs, based on Thursday's close of $150.60; Micron gets no BUY while below its 200-day average.",
+     "source": "Forbes, 4 Dec 2026; LRC Stock Scanner, 3 Dec 2026 close",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/",
+     "tickers": [
+      "NVDA",
+      "MU"
      ]
     },
     {
@@ -180,35 +179,16 @@
      "tickers": [
       "AMD"
      ]
-    },
-    {
-     "title": "Micron up 5.8%; Salesforce down 4.9% (both LRC rating HOLD)",
-     "summary": "Micron closed at $761.10 and Salesforce at $182.88. Neither gets a BUY while below its 200-day average. Micron reports on 17 December.",
-     "source": "LRC Stock Scanner, 3 Dec 2026 close",
-     "url": "https://www.leagorifumocapital.co.za/scanner.html",
-     "tickers": [
-      "MU",
-      "CRM"
-     ]
-    },
-    {
-     "title": "Nvidia and Broadcom (both LRC rating HOLD)",
-     "summary": "Nvidia closed 0.8% lower at $150.57 after its chief executive's Senate hearing, and Broadcom 1.1% higher at $344.08. Both have less than the 10% upside to the LRC Analyst Target that a BUY needs. Broadcom reports on 9 December.",
-     "source": "LRC Stock Scanner, 3 Dec 2026 close",
-     "url": "https://www.leagorifumocapital.co.za/scanner.html",
-     "tickers": [
-      "NVDA",
-      "AVGO"
-     ]
     }
    ]
   }
  ],
  "watch_today": [
-  "Spar annual results",
-  "US November jobs report at 15:30 SAST (consensus 92,000 jobs, 4.1% unemployment)",
+  "US November jobs report at 15:30 SAST (consensus 90,000 jobs)",
+  "Wall Street open: AI and chip shares after the OpenAI report",
+  "Rand, gold and platinum after the jobs data",
+  "Spar shares after the annual results",
   "Gold Fields and Northern Star: whether the board agrees to talks",
-  "Bitcoin and crypto-linked shares",
-  "Federal Reserve decision on 9 December (a quarter-point rise was priced at 92.5% on 4 December)"
+  "Federal Reserve decision next week"
  ]
 }
