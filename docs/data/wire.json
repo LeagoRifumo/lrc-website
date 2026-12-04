@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T01:13+02:00",
+ "generated": "2026-12-05T01:27+02:00",
  "agent": "LRC Live Wire",
  "sources_ok": 15,
  "sources_failed": [],
@@ -55,6 +55,15 @@
    "source": "OilPrice.com",
    "region": "FX",
    "published": "2026-12-05T01:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold Price Bounces Off Session Lows to Trade at About $3,789",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2d3YUkwbDZET0ZfZEdOMVdGb2hhNzhDbmZvcnZyRXpTLWdBb0ZtbWdobGRjMjZPTDlPRHFoTi01T2lqd2diVGNfN0F2UVRfeDN2Y3lPY2RmNU5wSGgyS3RDb3l2QnNVSjlVUjFVMWk4cG1TWFY5UmRUZkxwSm56YjZGaEZDckszWDRFOU9n?oc=5",
+   "source": "FXDailyReport.Com",
+   "region": "FX",
+   "published": "2026-12-05T00:52+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -397,7 +406,7 @@
    "source": "MarketWatch Bulletins",
    "region": "US",
    "published": "2026-12-04T22:21+02:00",
-   "breaking": true,
+   "breaking": false,
    "tickers": []
   },
   {
@@ -806,15 +815,6 @@
    "tickers": []
   },
   {
-   "title": "The R110bn question for EasyEquities …",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHl6eGNfcXpFcm9Ydjl2YlhtOTU3YThlVmxCT3BRN3VtT2dOQXRxZ1BjT2JtNnY0azZ2YXR4NmF6aklETF95MTFMU3ZzczI3VlZUR2FWaVpSWGZrZXA5Wm80M0M1bFRQWFNydDh3ME9HZWdESkN4T3dYT0w3ZWgzUHprTndMYzZIN3FuakFEdnQ5bnc?oc=5",
-   "source": "Moneyweb",
-   "region": "SA",
-   "published": "2026-12-04T16:41+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "South Africa beats Morocco, Ghana and Kenya as Africa’s most desired relocation destination for youth",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHRpNXhjVng2RTR4M1NQMXYwb0hoZjhwYmxROFBLWGp2dnZIcFpVM1ZJb2d6TGJ3elJrMzlFMnN2alM3YVFGcF9DSnprV1RxUGFqbjVCVFRUdnF0NTd6Yml1eVdrRW9VUUFQblJXYkVabE03ekxVU2d2Wmk5RWdsTFAxWko4TnRWdm15NTVkTU5ubEp0bU1JX2hPWFJNekExZ0daN25VN0cyQmdNd2RvdmFNZWR1TnNmS2dsd0x2WGQyaEhWZ3pPSEs0WDVGOWs?oc=5",
    "source": "Business Insider Africa",
@@ -860,11 +860,20 @@
    "tickers": []
   },
   {
-   "title": "Former doping sample collector banned for trying to tamper with son’s Craven Week test",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMzdNdFRaOVBMREdxWUlYVk10REppSmt6em1sRmQzM1JITmZjMEdxTWFKWDRzT20tT3hiZUE0ME1wWlRrVk5JdTBYUUR5cThacmNJdEk2cUpfTTd3Qlh1WEMwdUd1UVpIUGZJSG9obS1WTWRiSG10d1ZPbDBUYXNiU3N5NGVhUkNHNkRLWDg5N2R3a0h3Qll1XzlJY2V2UUZpanI4ZVlqYWtCcng3V2FuVkFiMDlva2l6ZENLYmUyeU94TE1vWnY0Z1BwT2FCeFBDMk5F?oc=5",
-   "source": "Daily Maverick",
+   "title": "The R110bn question for EasyEquities …",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHl6eGNfcXpFcm9Ydjl2YlhtOTU3YThlVmxCT3BRN3VtT2dOQXRxZ1BjT2JtNnY0azZ2YXR4NmF6aklETF95MTFMU3ZzczI3VlZUR2FWaVpSWGZrZXA5Wm80M0M1bFRQWFNydDh3ME9HZWdESkN4T3dYT0w3ZWgzUHprTndMYzZIN3FuakFEdnQ5bnc?oc=5",
+   "source": "Moneyweb",
    "region": "SA",
-   "published": "2026-12-04T16:12+02:00",
+   "published": "2026-12-04T16:23+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold Fields hits back at Northern Star’s takeover claims",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUNxSzk4T2FpcENhWjlTQkRhRC1CdlVldTZUN1pjTldGR0FrNElZWnFMSTlYaVVwbUhyVW1UNTdNYjlKb1lGZlJORGp1V0FxbG85NUpzUUFKaGt0WkZEWVZFMEVIZVhYX3dRd2tfWUtJRlV5TnhzenFPZ0VtOTFIbHBYOFZ3dw?oc=5",
+   "source": "Mining.com",
+   "region": "SA",
+   "published": "2026-12-04T16:22+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -1063,15 +1072,6 @@
    "source": "TradingView",
    "region": "FX",
    "published": "2026-12-04T14:46+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Putting a social conscience into tax strategy",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTQU0wbnZ3LVFPdDhFWG5IMVRuZ0xuV3B4cW9DZkxmcXdvWEhCTjhvblBiRkZfVll6TllHWXJBZnBKOGg3UHlxT1ZJUmUzcDNSUm9DbFh4R2pTcDM0QklLakh1SU0yV1UtVEZjVlQtWFo?oc=5",
-   "source": "Moneyweb",
-   "region": "SA",
-   "published": "2026-12-04T14:37+02:00",
    "breaking": false,
    "tickers": []
   },
