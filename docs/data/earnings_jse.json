@@ -2709,29 +2709,38 @@
    "covered": false
   },
   {
-   "when": "Before open",
-   "period": "Annual results for 52 weeks to 25 Sep 2026 (SENS 07:05 SAST; webcast 08:30)",
-   "source": "SPAR SENS 'Results presentation', 19 Nov 2026 via ShareData, https://www.sharedata.co.za/data/002201/news.htm (opened 23 Nov 2026); market cap = Yahoo Finance close 20 Nov 2026 via the LRC Stock Scanner",
-   "market_cap_bn": 11.1,
-   "name": "SPAR Group",
    "date": "2026-12-04",
    "ticker": "SPP",
+   "name": "Spar",
+   "when": "Before open",
+   "period": "52 weeks to 25 Sep 2026",
+   "quarter": "",
    "eps_forecast": "",
-   "covered": false,
-   "lrc_rating": null,
+   "market_cap_bn": 11.1,
+   "reported": true,
+   "result": "down",
+   "eps_actual": null,
+   "eps_est": null,
+   "surprise": null,
+   "heps": 369.7,
+   "heps_prior": 661.3,
+   "unit": "c",
+   "change": -0.4409,
+   "measure": "HEPS",
+   "dps": null,
+   "source": "The SPAR Group SENS — Audited group results for the 52 weeks ended 26 September 2026 (4 Dec 2026), via Listcorp https://www.listcorp.com/jse/spp/spar-group-limited/news/audited-group-results-for-the-52-weeks-ended-26-september-2026-3447763.html (continuing operations, reported HEPS 369.7c vs 661.3c, down 44.1%; comparable HEPS 397.2c vs 795.8c, down 50.1%; no dividend declared; the headline says 26 September, the text says 25 September)",
+   "px_move": {
+    "move": 0.0505,
+    "from": "2026-12-03",
+    "to": "2026-12-04"
+   },
    "t": "SPP.JO",
    "lists": [],
    "idea": null,
    "v": "HOLD",
    "iv": "SELL",
-   "track": null,
-   "ts": {
-    "date": "2026-11-27",
-    "low": -0.495,
-    "high": -0.445,
-    "period": "52 weeks to 25 Sep 2026",
-    "source": "The SPAR Group SENS — Trading update and trading statement for the 52 weeks ended 25 September 2026 and changes to board committees (27 Nov 2026), via InsidEntity https://www.insidentity.com/the-spar-group-trading-update-and-trading-statement-for-the-52-weeks-ended-25-september-2026-and-changes-to-board-committees/ (continuing operations HEPS expected 44.5%–49.5% lower on the previously reported basis, 40.0%–45.0% lower vs the re-presented prior period; total operations HEPS expected 65%–70% lower; continuing EPS 42.0%–47.0% lower (previously reported basis); total EPS expected positive, between 182.0c and 201.2c, vs a loss of 2 507.0c)"
-   }
+   "lrc_rating": null,
+   "covered": false
   },
   {
    "date": "2026-12-14",
@@ -2834,6 +2843,6 @@
   }
  ],
  "note": "Partial list. New this week: Stefanutti Stocks (24 Nov), Alexforbes (30 Nov), Tharisa (30 Nov, indicative) and Momentum's operating update (23 Nov). SPAR's annual results are now confirmed for 4 Dec (SENS 19 Nov). Hyprop's 1 Dec pre-close date could not be re-checked (company site did not load). No company-published date in the window was found for Nutun, FirstRand, Nedbank, Absa, Anglo American, Sasol, Sibanye-Stillwater, Impala, Northam, Harmony, Gold Fields, Mondi, MTN, Remgro, Discovery, Growthpoint, Bidvest, Aspen or the other LRC watchlist names.",
- "synced": "2026-12-04T23:42+02:00",
+ "synced": "2026-12-05T00:51+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
