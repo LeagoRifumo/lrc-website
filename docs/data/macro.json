@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T17:55:30+02:00",
+  "generated": "2026-12-04T17:50:08+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -258,14 +258,14 @@
           "better": "lower",
           "threshold": 0.1,
           "frequency": "monthly",
-          "period": "Oct 2026",
-          "release_date": "2026-11-06",
-          "actual": 4.1,
-          "forecast": null,
-          "previous": 4.2,
-          "next_release": "2026-12-04",
+          "period": "Nov 2026",
+          "release_date": "2026-12-04",
+          "actual": 4.0,
+          "forecast": 4.1,
+          "previous": 4.1,
+          "next_release": "2027-01-08",
           "source": "BLS",
-          "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm"
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
         },
         {
           "key": "nfp",
@@ -274,14 +274,14 @@
           "better": "higher",
           "threshold": 20,
           "frequency": "monthly",
-          "period": "Oct 2026",
-          "release_date": "2026-11-06",
-          "actual": 165,
-          "forecast": 65,
-          "previous": 60,
-          "next_release": "2026-12-04",
+          "period": "Nov 2026",
+          "release_date": "2026-12-04",
+          "actual": -6,
+          "forecast": 90,
+          "previous": 144,
+          "next_release": "2027-01-08",
           "source": "BLS",
-          "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm"
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
         },
         {
           "key": "claims",
