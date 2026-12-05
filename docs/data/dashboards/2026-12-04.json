@@ -15,7 +15,7 @@
      "year_ago": 110924.7031,
      "as_of": "2026-12-04",
      "source": "Yahoo Finance ^J203.JO daily close (2026-12-04; week-ago 2026-11-27; year-ago 2025-12-04)",
-     "note": "",
+     "note": "Up 1.0% on the week (close confirmed by Trading Economics) as S&P's 30 Nov rating upgrade and Q3 GDP growth of 0.4% supported local assets.",
      "carried": false
     },
     {
@@ -26,7 +26,7 @@
      "year_ago": 103172.7969,
      "as_of": "2026-12-04",
      "source": "Yahoo Finance ^J200.JO daily close (2026-12-04; week-ago 2026-11-27; year-ago 2025-12-04)",
-     "note": "",
+     "note": "Large caps up 1.1% on the week, in line with the broader market.",
      "carried": false
     },
     {
@@ -37,7 +37,7 @@
      "year_ago": 17.0328,
      "as_of": "2026-12-04",
      "source": "Yahoo Finance ZAR=X daily close (2026-12-04; week-ago 2026-11-27; year-ago 2025-12-04)",
-     "note": "",
+     "note": "Rand firmed 0.9% from near R17.5/$ on 30 Nov as the S&P upgrade and a softer dollar after weak US jobs data offset Fed-hike bets.",
      "carried": false
     },
     {
@@ -48,7 +48,7 @@
      "year_ago": 19.8688,
      "as_of": "2026-12-04",
      "source": "Yahoo Finance EURZAR=X daily close (2026-12-04; week-ago 2026-11-27; year-ago 2025-12-04)",
-     "note": "",
+     "note": "Rand gained 2.2% against the euro on the week.",
      "carried": false
     },
     {
@@ -59,7 +59,7 @@
      "year_ago": 22.7321,
      "as_of": "2026-12-04",
      "source": "Yahoo Finance GBPZAR=X daily close (2026-12-04; week-ago 2026-11-27; year-ago 2025-12-04)",
-     "note": "",
+     "note": "Rand gained 1.9% against the pound on the week.",
      "carried": false
     },
     {
@@ -69,31 +69,31 @@
      "week_ago": 7.25,
      "year_ago": 6.75,
      "as_of": "2026-11-19",
-     "source": "SAnews, 'Interest rate stays unchanged at 7.25%', 19 Nov 2026, https://www.sanews.gov.za/node/85767; EWN, 'Reserve Bank keeps rates on hold, but warns it's a pause for now', 19 Nov 2026, https://www.ewn.co.za/2026/11/19/reserve-bank-keeps-rates-on-hold-but-warns-its-a-pause-for-now; SARB November 2026 MPC statement, https://www.resbank.co.za/content/dam/sarb/publications/statements/monetary-policy-statements/2026/november/november-statement.pdf (not opened). Year-ago: SAnews, 'Repo rate reduced to 6.75%', decision 20 Nov 2025, effective same day, https://www.sanews.gov.za/south-africa/repo-rate-reduced-675-0 (accessed 23 Nov 2026)",
-     "note": "MPC held at 7.25% on 19 Nov in a 4-3 vote, with three members for a hike; Kganyago called it 'a pause for now'. Prime stays at 10.75%.",
-     "carried": true
+     "source": "SARB, November 2026 MPC statement, https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november; unchanged as at 4 Dec 2026, next MPC statement 28 Jan 2027. Year-ago: SAnews, 'Repo rate reduced to 6.75%', 20 Nov 2025, https://www.sanews.gov.za/south-africa/repo-rate-reduced-675-0 (accessed 5 Dec 2026)",
+     "note": "Held at 7.25% on 19 Nov in a 4-3 vote (three members wanted +25bp); next decision 28 Jan 2027.",
+     "carried": false
     },
     {
      "name": "SA 10-year government bond",
      "unit": "%",
-     "latest": 8.85,
-     "week_ago": 8.725,
-     "year_ago": 8.66,
-     "as_of": "2026-11-20",
-     "source": "Trading Economics, South Africa 10Y Government Bond Yield (generic), 8.85% on 20 Nov 2026, +0.19pp y/y, https://tradingeconomics.com/south-africa/government-bond-yield. Week-ago 8.725% is the prior-week dashboard value (Trading Economics). Year-ago (about 8.66%) is derived as 8.85 - 0.19 from the y/y change on the TE page. Cross-check: TimesLIVE, 20 Nov 2026, said the 10y rose to 8.975% before settling at 8.775% on Thursday 19 Nov, https://www.timeslive.co.za/politics/2026-11-20-rand-and-jse-pay-the-price-of-not-knowing-who-will-run-joburg/ (accessed 23 Nov 2026)",
-     "note": "Yield up about 12.5bp on the week, driven by the October CPI jump to 5.2%, a hawkish SARB hold and uncertainty over the Gauteng coalition and GNU.",
-     "carried": true
+     "latest": 8.75,
+     "week_ago": null,
+     "year_ago": 8.32,
+     "as_of": "2026-12-04",
+     "source": "Trading Economics, South Africa 10-Year Government Bond Yield, 8.75% on 4 Dec 2026, +0.43pp y/y, https://tradingeconomics.com/south-africa/government-bond-yield. Year-ago derived as 8.75 - 0.43. Week-ago (27 Nov) close not published on the pages opened; TE news gave 'above 8.80%' on 24 Nov and 8.72% on 30 Nov, https://tradingeconomics.com/south-africa/government-bond-yield/news/593873 (accessed 5 Dec 2026)",
+     "note": "Eased from above 8.80% in late November after S&P raised SA's local-currency rating to investment grade (BBB-) on 30 Nov.",
+     "carried": false
     },
     {
      "name": "SA CPI inflation (y/y)",
      "unit": "%",
      "latest": 5.2,
-     "week_ago": 4.5,
+     "week_ago": 5.2,
      "year_ago": 3.6,
      "as_of": "2026-10",
-     "source": "Stats SA October 2026 CPI (P0141), released 18 Nov 2026, as reported by SAnews, 'Inflation rises to 5.2% in October', https://www.sanews.gov.za/node/85723 and Business Day, 18 Nov 2026, https://www.businessday.co.za/economy/2026-11-18-inflation-soars-to-52-in-october-ahead-of-rates-call/. Week-ago is September 2026 (4.5%). Year-ago is October 2025 (3.6%), per Stats SA 'Inflation climbs for a second consecutive month', https://www.statssa.gov.za/?p=18956 and TimesLIVE, 19 Nov 2025 (seen in search results, not opened) (accessed 23 Nov 2026)",
-     "note": "Highest since May 2024. Fuel rose 11.8% m/m (42.9% y/y), and transport added 2.1pp to the headline rate; the target is 3%.",
-     "carried": true
+     "source": "Stats SA October 2026 CPI (released 18 Nov 2026), as reported by SAnews, 'Inflation rises to 5.2% in October', https://www.sanews.gov.za/node/85723. Year-ago (October 2025, 3.6%) and release schedule from Stats SA P0141 September 2026, https://www.statssa.gov.za/publications/P0141/P0141September2026.pdf (accessed 5 Dec 2026)",
+     "note": "Highest since May 2024, driven by fuel (+42.9% y/y); November CPI is due on 15 Dec.",
+     "carried": false
     }
    ]
   },
@@ -108,7 +108,7 @@
      "year_ago": 6857.1201,
      "as_of": "2026-12-04",
      "source": "Yahoo Finance ^GSPC daily close (2026-12-04; week-ago 2026-11-27; year-ago 2025-12-04)",
-     "note": "",
+     "note": "Flat on the week but down 1.5% on Friday after November payrolls fell by 6,000 and AI-linked chip stocks sold off.",
      "carried": false
     },
     {
@@ -119,19 +119,19 @@
      "year_ago": 23505.1406,
      "as_of": "2026-12-04",
      "source": "Yahoo Finance ^IXIC daily close (2026-12-04; week-ago 2026-11-27; year-ago 2025-12-04)",
-     "note": "",
+     "note": "Nvidia, AMD and Broadcom fell about 8% on Friday on renewed doubts about AI spending; cybersecurity names rallied mid-week.",
      "carried": false
     },
     {
      "name": "MSCI Emerging Markets",
      "unit": "index",
-     "latest": 1420.01,
-     "week_ago": 1550.18,
+     "latest": 1500.79,
+     "week_ago": 1470.86,
      "year_ago": null,
-     "as_of": "2026-11-20",
-     "source": "YCharts, MSCI Emerging Markets (^MSEM), 1,420.01 on 20 Nov 2026 (-45.48 on the day), https://ycharts.com/indices/^MSEM. MarketScreener, MSCI Emerging Markets, closes of 1,550.18 on 13 Nov and 1,465.49 on 19 Nov 2026, https://in.marketscreener.com/quote/index/MSCI-EMERGING-MARKETS-107361476/. Bear-market context: Wallstreetcn/Longbridge, 20 Nov 2026, https://longbridge.com/en/news/306334514. Year-ago: not sourced (accessed 23 Nov 2026)",
-     "note": "Down 8.4% on the week, its biggest weekly fall since March 2020, and 21% below the June peak, in a bear market, as the AI/tech selloff spread.",
-     "carried": true
+     "as_of": "2026-12-04",
+     "source": "YCharts, MSCI Emerging Markets (^MSEM), 1,500.79 on 4 Dec 2026 (-2.23% on the day), https://ycharts.com/indices/^MSEM. Week-ago: MarketScreener, MSCI Emerging Markets, close 1,470.86 on 27 Nov 2026, https://www.marketscreener.com/quote/index/MSCI-EMERGING-MARKETS-107361476/. Year-ago level not published on either page (accessed 5 Dec 2026)",
+     "note": "Up about 2% on the week (two publishers) despite a 2.2% drop on Friday as AI-linked tech stocks sold off.",
+     "carried": false
     },
     {
      "name": "US Fed funds rate (upper)",
@@ -139,10 +139,10 @@
      "latest": 4.0,
      "week_ago": 4.0,
      "year_ago": 4.0,
-     "as_of": "2026-11-20",
-     "source": "FRED, Federal Funds Target Range - Upper Limit (DFEDTARU), 4.00% for 18-22 Nov 2026, https://fred.stlouisfed.org/series/DFEDTARU. Year-ago: Federal Reserve press release, 29 Oct 2025, target range lowered to 3-3/4 to 4 percent, https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm. Pricing: Motley Fool, 16 Nov 2026 (CME FedWatch 100% for a December hike as at 12 Nov), https://www.fool.com/investing/2026/11/16/theres-now-100-chance-fed-rate-hike-in-december-thats-not-worst-news-for-wall-street/; 1Trader weekly recap, 20 Nov 2026 (>95% after the hawkish October FOMC minutes), https://1trader.com/en/forex-weekly-2026-11-20/ (accessed 23 Nov 2026)",
-     "note": "Range unchanged at 3.75-4.00%, but futures price a December 9 hike at more than 95% after hawkish October FOMC minutes; the dollar is at a 19-month high.",
-     "carried": true
+     "as_of": "2026-12-04",
+     "source": "FRED, Federal Funds Target Range - Upper Limit (DFEDTARU), 4.00% on 4 Dec 2026, https://fred.stlouisfed.org/series/DFEDTARU. Year-ago: range 3.75-4.00% before the Fed's 10 Dec 2025 cut, https://federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm. Pricing: Regards of Wall Street (updated 30 Nov 2026, citing CME FedWatch ~98% for +25bp), https://www.regardsofwallstreet.com/news/december-2026-fed-meeting-dates-hike-odds; Trading Economics US 10Y news, 4 Dec 2026 (~88% after payrolls) (accessed 5 Dec 2026)",
+     "note": "Range 3.75-4.00%; futures price a 25bp hike at the 8-9 Dec FOMC, though odds eased to about 88% after November payrolls fell.",
+     "carried": false
     },
     {
      "name": "US 10-year Treasury",
@@ -152,7 +152,7 @@
      "year_ago": 4.108,
      "as_of": "2026-12-04",
      "source": "Yahoo Finance ^TNX daily close (2026-12-04; week-ago 2026-11-27; year-ago 2025-12-04)",
-     "note": "",
+     "note": "Still near 5%; the yield fell about 9bp on Friday after the weak payrolls report.",
      "carried": false
     },
     {
@@ -162,9 +162,9 @@
      "week_ago": 3.7,
      "year_ago": 3.0,
      "as_of": "2026-09",
-     "source": "BLS CPI news release for September 2026 (released 14 Oct 2026), all items +3.7% y/y and core +2.6%, https://www.bls.gov/news.release/archives/cpi_10142026.htm. BLS October 2026 CPI (released 10 Nov 2026): +0.4% m/m SA, no 12-month change because October 2025 data were not collected, https://www.bls.gov/news.release/cpi.nr0.htm. Year-ago: September 2025 3.0%, per ABA Banking Journal, 'Consumer price inflation 3% in September', https://bankingjournal.aba.com/2025/10/consumer-price-inflation-3-in-september/ (headline only; page redirect not followed) (accessed 23 Nov 2026)",
-     "note": "No October y/y because the 2025 shutdown left a data gap; October rose 0.4% m/m (core 0.3%). November CPI is due 10 Dec.",
-     "carried": true
+     "source": "BLS CPI release for September 2026 (14 Oct 2026), https://www.dol.gov/newsroom/economicdata/cpi_10142026.pdf; October 2026 release (10 Nov 2026, +0.4% m/m, no 12-month change), https://www.bls.gov/news.release/cpi.nr0.htm; schedule https://www.bls.gov/schedule/news_release/cpi.htm. Year-ago: BLS archive, September 2025 3.0%, https://www.bls.gov/news.release/archives/cpi_12182025.htm (accessed 5 Dec 2026)",
+     "note": "Latest y/y is September's 3.7%; October had no annual figure due to the 2025 data gap. November CPI is due on 10 Dec.",
+     "carried": false
     }
    ]
   },
@@ -179,7 +179,7 @@
      "year_ago": 4243.0,
      "as_of": "2026-12-04",
      "source": "Yahoo Finance GC=F daily close (2026-12-04; week-ago 2026-11-27; year-ago 2025-12-04)",
-     "note": "",
+     "note": "Second straight weekly gain on safe-haven demand from the crypto and AI-stock sell-off and weaker US jobs data.",
      "carried": false
     },
     {
@@ -190,7 +190,7 @@
      "year_ago": 1654.4,
      "as_of": "2026-12-04",
      "source": "Yahoo Finance PL=F daily close (2026-12-04; week-ago 2026-11-27; year-ago 2025-12-04)",
-     "note": "",
+     "note": "Rose from below $1,290 on 1 Dec to about $1,350 as weak US jobs data tempered Fed-tightening bets.",
      "carried": false
     },
     {
@@ -201,7 +201,7 @@
      "year_ago": 63.26,
      "as_of": "2026-12-04",
      "source": "Yahoo Finance BZ=F daily close (2026-12-04; week-ago 2026-11-27; year-ago 2025-12-04)",
-     "note": "",
+     "note": "Oversupply weighed: Gulf exports are back near pre-war levels and US crude stocks rose for a fourth week; Brent fell about 19% in November.",
      "carried": false
     },
     {
@@ -212,26 +212,150 @@
      "year_ago": 11665.7469,
      "as_of": "2026-12-04",
      "source": "Yahoo Finance HG=F daily close (2026-12-04; week-ago 2026-11-27; year-ago 2025-12-04) — converted $/lb × 2,204.62 to $/t",
-     "note": "",
+     "note": "Reached a more-than-one-week high above $5.60/lb on 3 Dec on strong Chinese buying, then slipped with Friday's tech sell-off.",
      "carried": false
     },
     {
      "name": "Iron ore",
      "unit": "$/t",
-     "latest": 90.67,
-     "week_ago": 91.48,
-     "year_ago": 104.25,
-     "as_of": "2026-11-20",
-     "source": "Trading Economics, Iron Ore 62% Fe CFR (CFD), 90.67 USD/t on 20 Nov 2026, -13.03% y/y, https://tradingeconomics.com/commodity/ironore62; cross-checked against OilPriceAPI, 90.67 USD/t, https://www.oilpriceapi.com/live/iron-ore-price. Week-ago 91.48 is the prior-week dashboard value (Trading Economics). Year-ago (about 104.25) is derived as 90.67 / (1 - 0.1303). Drivers: Trading Economics, iron ore CNY news, 16-20 Nov 2026, https://tradingeconomics.com/commodity/iron-ore-cny/news/601447 (accessed 23 Nov 2026)",
-     "note": "Near four-year lows: Dalian futures fell to about CNY650, the lowest since October 2022, on weak Chinese steel output (October -1.6%) and rising Simandou supply.",
-     "carried": true
+     "latest": 92.2,
+     "week_ago": null,
+     "year_ago": 106.25,
+     "as_of": "2026-12-04",
+     "source": "Trading Economics, Iron Ore 62% Fe CFR, 92.20 USD/t on 4 Dec 2026 (-14.02% y/y), https://tradingeconomics.com/commodity/iron-ore. Year-ago: Yieh.com, 4 Dec 2025 price, https://www.yieh.com/en/News/iron-ore-holds-almost-flat-on-dec-4-with-support-from-fed-rate-cut-expectations/158158. 27 Nov 2026 price not available on pages opened (accessed 5 Dec 2026)",
+     "note": "Roughly flat on the month (-1% m/m) and 14% lower than a year ago.",
+     "carried": false
     }
    ]
   }
  ],
  "auto_view": "The JSE All Share moved +1.0% on the week to 109,827 and the rand firmed 0.9% to R17.37/$. In New York the S&P 500 moved -0.0% and the Nasdaq +0.2%, with the US 10-year at 5.02%. Commodities: gold +3.9%, platinum +2.7%, Brent -4.0%, copper +2.5%.",
  "missing": [],
- "agent": "LRC Dashboard automation",
- "movers": [],
- "market_view": ""
+ "agent": "LRC Research",
+ "movers": [
+  {
+   "market": "US",
+   "type": "gainer",
+   "rank": 1,
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "price": 215.5,
+   "move": 0.322,
+   "why": "—"
+  },
+  {
+   "market": "US",
+   "type": "gainer",
+   "rank": 2,
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "price": 178.2,
+   "move": 0.278,
+   "why": "Cybersecurity stocks rallied on 3 Dec (FTNT +11%) after an NSA warning that recent AI discoveries threaten widely used encryption and urged a move to post-quantum encryption"
+  },
+  {
+   "market": "US",
+   "type": "gainer",
+   "rank": 3,
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "price": 466.6,
+   "move": 0.272,
+   "why": "Up 14% to a record close on 3 Dec in a cybersecurity rally after an NSA warning on AI threats to encryption; had also gained 10.1% on 30 Nov alongside peers' AI-security launches"
+  },
+  {
+   "market": "US",
+   "type": "loser",
+   "rank": 1,
+   "ticker": "DXCM",
+   "name": "DexCom",
+   "price": 72.52,
+   "move": -0.148,
+   "why": "Fell 15.9% on 3 Dec after a draft Medicare proposal limited glucose-monitor coverage for non-insulin Type 2 patients and Baird downgraded it to Neutral (target cut to $78 from $105)"
+  },
+  {
+   "market": "US",
+   "type": "loser",
+   "rank": 2,
+   "ticker": "COIN",
+   "name": "Coinbase Global",
+   "price": 91.32,
+   "move": -0.147,
+   "why": "Fell nearly 10% on 3 Dec to its lowest close since Nov 2023 as bitcoin sold off on fears that an NSA warning about AI and encryption meant bitcoin's cryptography could be weakened"
+  },
+  {
+   "market": "US",
+   "type": "loser",
+   "rank": 3,
+   "ticker": "CPRT",
+   "name": "Copart",
+   "price": 28.38,
+   "move": -0.145,
+   "why": "Fell 7.5% after Q1 FY2027 results (1 Dec): adjusted EPS $0.37 vs $0.40 expected, with ACV deal costs weighing on margins and no guidance given"
+  },
+  {
+   "market": "SA",
+   "type": "gainer",
+   "rank": 1,
+   "ticker": "OMU",
+   "name": "Old Mutual",
+   "price": 15.5,
+   "move": 0.095,
+   "why": "Shares rallied after Old Mutual added a further R2bn buyback (taking the programme to R3bn) and reported strong client flows (per headlines; articles not opened)"
+  },
+  {
+   "market": "SA",
+   "type": "gainer",
+   "rank": 2,
+   "ticker": "NPH",
+   "name": "Northam Platinum",
+   "price": 258.6,
+   "move": 0.077,
+   "why": "—"
+  },
+  {
+   "market": "SA",
+   "type": "gainer",
+   "rank": 3,
+   "ticker": "DSY",
+   "name": "Discovery",
+   "price": 291.42,
+   "move": 0.074,
+   "why": "—"
+  },
+  {
+   "market": "SA",
+   "type": "loser",
+   "rank": 1,
+   "ticker": "CML",
+   "name": "Coronation Fund Managers",
+   "price": 36.93,
+   "move": -0.066,
+   "why": "—"
+  },
+  {
+   "market": "SA",
+   "type": "loser",
+   "rank": 2,
+   "ticker": "CNP",
+   "name": "Canal+ SA",
+   "price": 52.0,
+   "move": -0.055,
+   "why": "—"
+  },
+  {
+   "market": "SA",
+   "type": "loser",
+   "rank": 3,
+   "ticker": "TFG",
+   "name": "The Foschini Group",
+   "price": 47.22,
+   "move": -0.053,
+   "why": "—"
+  }
+ ],
+ "market_view": "The JSE All Share gained 1.0% to 109,827 and the rand firmed to R17.37/$ after S&P raised South Africa's local-currency rating to investment grade, although CPI at 5.2% keeps the SARB's 7.25% repo rate on hold with a hiking bias. In New York the S&P 500 ended flat at 7,297 after a 1.5% Friday drop on weaker November payrolls and an AI-chip sell-off, with the 10-year near 5% and markets still pricing a Fed hike on 9 Dec. Gold and platinum rose on safe-haven demand while Brent fell on oversupply, so investors should expect continued volatility in rate-sensitive and AI-linked shares and keep watching US and SA CPI on 10 and 15 Dec.",
+ "movers_period": "Week to 4 Dec 2026 (close 27 Nov to close 4 Dec 2026)",
+ "movers_sources": "US: S&P 500 constituents — Trefis S&P 500 movers and Podkey weekly gainers/laggards (4 Dec 2026), MarketScreener and 24/7 Wall St quotes, reasons from TheStreet, Finviz and 24/7 Wall St. SA: 100 largest JSE shares by market cap — Sharenet and ShareData quote pages (27 Nov and 4 Dec 2026 closes), cross-checked with LRC Stock Scanner closes (Yahoo Finance, 4 Dec 2026). Accessed 5 Dec 2026.",
+ "updated_by": "Filled 5 Dec 2026 from SARB, Stats SA, BLS, FRED, Trading Economics, YCharts, MarketScreener, Sharenet, ShareData, Trefis and company news. Prayer Nkuna, Analyst"
 }
