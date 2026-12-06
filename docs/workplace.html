@@ -263,7 +263,7 @@ h1,.pagehead h1{font-family:var(--font-display);font-weight:700}
 <div id="root"></div>
 <div id="modal"></div>
 <div id="toast" role="status" aria-live="polite"></div>
-<datalist id="pairs"><option value="EUR/USD"></option><option value="GBP/USD"></option><option value="USD/JPY"></option><option value="USD/ZAR"></option><option value="EUR/ZAR"></option><option value="GBP/ZAR"></option><option value="AUD/USD"></option><option value="USD/CAD"></option><option value="USD/CHF"></option><option value="NZD/USD"></option><option value="EUR/GBP"></option><option value="EUR/JPY"></option><option value="GBP/JPY"></option></datalist>
+<datalist id="pairs"><option value="EUR/USD"></option><option value="GBP/USD"></option><option value="USD/JPY"></option><option value="USD/ZAR"></option><option value="EUR/ZAR"></option><option value="GBP/ZAR"></option><option value="AUD/USD"></option><option value="USD/CAD"></option><option value="USD/CHF"></option><option value="NZD/USD"></option><option value="EUR/GBP"></option><option value="EUR/JPY"></option><option value="GBP/JPY"></option><option value="AUD/ZAR"></option><option value="ZAR/JPY"></option><option value="EUR/AUD"></option><option value="EUR/CAD"></option><option value="EUR/CHF"></option><option value="EUR/NZD"></option><option value="GBP/AUD"></option><option value="GBP/CAD"></option><option value="GBP/CHF"></option><option value="GBP/NZD"></option><option value="AUD/JPY"></option><option value="CAD/JPY"></option><option value="CHF/JPY"></option><option value="NZD/JPY"></option><option value="AUD/CAD"></option><option value="AUD/CHF"></option><option value="AUD/NZD"></option><option value="NZD/CAD"></option><option value="NZD/CHF"></option><option value="CAD/CHF"></option><option value="USD/MXN"></option><option value="USD/CNH"></option><option value="USD/TRY"></option><option value="USD/BRL"></option></datalist>
 <datalist id="commods"><option value="XAU/USD">Gold</option><option value="XAG/USD">Silver</option><option value="XPT/USD">Platinum</option><option value="XPD/USD">Palladium</option><option value="COPPER">Copper</option><option value="BRENT">Brent crude</option><option value="WTI">WTI crude</option><option value="NATGAS">Natural gas</option><option value="IRONORE">Iron ore</option><option value="COAL">Coal (Richards Bay)</option><option value="WHEAT">Wheat</option><option value="CORN">Corn</option><option value="SOYBEANS">Soybeans</option><option value="COFFEE">Coffee</option><option value="SUGAR">Sugar</option><option value="COCOA">Cocoa</option></datalist>
 <script src="assets/vendor/supabase.js"></script>
 <script>
@@ -312,7 +312,7 @@ const SOON = {};
 /* ---------- state ---------- */
 const S = { db:null, user:null, me:null, owner:false, readOnly:false, noDb:false, loadNote:null, pending:false,
   staff:{}, staffLoaded:false, claims:{}, claimsLoaded:false, auth:undefined, sessionName:null,
-  config:null, configLoaded:false, ideas:[], ideasLoaded:false, flags:[], marks:{}, edition:null, picks:{}, pickhist:[], picksTab:"site", site:null, siteMeta:null, siteErr:"", calMonth:null, jOpen:null, jDesk:"all", shows:{}, showId:null, showFilter:"all", forecasts:{}, fcId:null,
+  config:null, configLoaded:false, ideas:[], ideasLoaded:false, flags:[], marks:{}, edition:null, picks:{}, pickhist:[], picksTab:"site", fxGroup:"all", site:null, siteMeta:null, siteErr:"", calMonth:null, jOpen:null, jDesk:"all", shows:{}, showId:null, showFilter:"all", forecasts:{}, fcId:null,
   view:"today", desk:"eq", role:{ eq:null, fx:null, cm:null }, filter:{ eq:"active", fx:"active", cm:"active" }, logDesk:"all", flagFilter:"open", gateMode:null };
 try { const s = JSON.parse(sessionStorage.getItem("lrc-ws") || "{}"); S.sessionName = s.name || null; S.role = Object.assign(S.role, s.role || {}); } catch (e) {}
 const saveSession = () => { try { sessionStorage.setItem("lrc-ws", JSON.stringify({ name: S.sessionName, role: S.role })); } catch (e) {} };
@@ -891,14 +891,32 @@ function viewPicks() {
   return head + meta + `<div class="grid2">${col("Bull", L.bull || [])}${col("Bear", L.bear || [])}</div>
     <p class="subtle">Rating and score come from the LRC Scanner. "Trend pick" means the scanner rates it HOLD but its trend and momentum pass the rules. Tap a name for the full fundamental and technical thesis.</p>`;
 }
+const TONE_CLS = t => /Strong|Firm/.test(t || "") ? "buy" : /Soft|Weak/.test(t || "") ? "sell" : "";
+const ALIGN_CLS = a => a === "Agree" ? "buy" : a === "Conflict" ? "sell" : a ? "warn" : "";
+const pairCcys = code => code === "DXY" ? ["USD"] : String(code || "").split("/").filter(Boolean);
+function fxMacroStrip() {
+  const m = (S.edition && S.edition.fxMacro) || {}, keys = Object.keys(m);
+  if (!keys.length) return "";
+  return `<div class="tblwrap"><div class="tbl-title">Currency macro · the building blocks of every pair</div><table><thead><tr><th>Currency</th><th>Central bank</th><th class="num">Policy rate</th><th>Stance</th><th>Next meeting</th><th>Inflation</th><th>Tone</th></tr></thead><tbody>
+    ${keys.map(k => { const c = m[k] || {}; return `<tr><td class="mono"><b>${esc(k)}</b></td><td>${esc(c.cb || "—")}</td><td class="num">${esc(c.rate || "—")}</td><td><span class="pill ${c.stance === "Hawkish" ? "buy" : c.stance === "Dovish" ? "sell" : ""}">${esc(c.stance || "—")}</span></td><td>${c.nextMeeting ? fmtDate(c.nextMeeting) : "—"}</td><td>${esc(c.inflation || "—")}</td><td><span class="pill ${TONE_CLS(c.tone)}">${esc(c.tone || "—")}</span></td></tr>`; }).join("")}</tbody></table></div>
+  <p class="subtle" style="margin:0">Hawkish = leaning to higher rates, which usually supports the currency. A pair tends to move toward the currency whose central bank is more hawkish and whose economy is stronger.</p>`;
+}
 function scoreboard(cls) {
-  const rows = (S.edition[cls] || []);
-  if (!rows.length) return `<div class="empty">No ${cls === "fx" ? "forex" : "commodities"} scoreboard in this edition.</div>`;
-  return `<div class="tblwrap"><table><thead><tr><th>#</th><th>Instrument</th><th class="num">Price</th><th class="num">1 week</th><th class="num">1 month</th><th class="num">RSI</th><th>Setup</th><th class="num">Score</th><th>Bias</th><th>Desk note</th></tr></thead><tbody>
+  const all = (S.edition[cls] || []);
+  if (!all.length) return `<div class="empty">No ${cls === "fx" ? "forex" : "commodities"} scoreboard in this edition.</div>`;
+  let chips = "", rows = all;
+  if (cls === "fx") {
+    const groups = ["all"].concat([...new Set(all.map(r => r.g).filter(Boolean))]);
+    if (!groups.includes(S.fxGroup)) S.fxGroup = "all";
+    chips = `<div class="filters" role="group" aria-label="Pair group">${groups.map(g => `<button class="chip" aria-pressed="${S.fxGroup === g}" data-act="fxg" data-f="${esc(g)}">${g === "all" ? `All pairs · ${all.length}` : esc(g)}</button>`).join("")}</div>`;
+    if (S.fxGroup !== "all") rows = all.filter(r => r.g === S.fxGroup);
+  }
+  const noteCell = r => `<td style="white-space:normal;min-width:260px">${r.desk && r.desk.alignment ? `<span class="pill ${ALIGN_CLS(r.desk.alignment)}" title="Macro vs chart">${r.desk.alignment === "Agree" ? "Macro + chart agree" : r.desk.alignment === "Conflict" ? "Macro vs chart conflict" : "Mixed signals"}</span> ` : ""}${esc(r.note || "")}${r.desk && r.desk.decision ? `<div class="subtle" style="margin-top:4px"><b>Decision:</b> ${esc(r.desk.decision)}</div>` : ""}</td>`;
+  return (cls === "fx" ? fxMacroStrip() : "") + chips + `<div class="tblwrap"><table><thead><tr><th>#</th><th>Instrument</th><th class="num">Price</th><th class="num">1 week</th><th class="num">1 month</th><th class="num">RSI</th><th>Setup</th><th class="num">Score</th><th>Bias</th><th>Desk note</th></tr></thead><tbody>
   ${rows.map(r => `<tr style="cursor:pointer" data-act="openboard" data-cls="${cls}" data-code="${esc(r.code)}"><td>${r.rank}</td><td><b class="mono">${esc(r.code)}</b><div class="subtle">${esc(r.n)}</div></td><td class="num">${fmtP(r.px)}</td>
     <td class="num ${r.p1w > 0 ? "pos" : r.p1w < 0 ? "neg" : ""}">${pct(r.p1w)}</td><td class="num ${r.p1m > 0 ? "pos" : r.p1m < 0 ? "neg" : ""}">${pct(r.p1m)}</td><td class="num">${r.rsi != null ? Math.round(r.rsi) : "—"}</td>
-    <td>${esc(r.setup || "—")}</td><td class="num">${r.score}</td><td><span class="pill ${r.bias === "Bull" ? "buy" : r.bias === "Bear" ? "sell" : ""}">${esc(r.bias)}</span></td><td style="white-space:normal;min-width:220px">${esc(r.note || "")}</td></tr>`).join("")}</tbody></table></div>
-  <p class="subtle">Ranked strongest bull to strongest bear on the LRC technical score (trend, momentum, setup, stretch, volume). Bull 60+, Bear 40 or less. Tap a row for the levels.</p>`;
+    <td>${esc(r.setup || "—")}</td><td class="num">${r.score}</td><td><span class="pill ${r.bias === "Bull" ? "buy" : r.bias === "Bear" ? "sell" : ""}">${esc(r.bias)}</span></td>${noteCell(r)}</tr>`).join("")}</tbody></table></div>
+  <p class="subtle">Ranked strongest bull to strongest bear on the LRC technical score (trend, momentum, setup, stretch, volume). Bull 60+, Bear 40 or less.${cls === "fx" ? " Tap a pair for the full desk note: macro, micro, decision and both currencies' briefs." : " Tap a row for the levels."}</p>`;
 }
 function picksStats() {
   const open = Object.values(S.picks).filter(p => p && p.ticker), hist = S.pickhist;
@@ -943,10 +961,28 @@ function boardModal(cls, code) {
   const desk = cls, pl = r.plan, canHand = can(desk, "fund") && !S.readOnly && r.bias !== "Neutral";
   const body = `<div class="idea-h" style="padding:0"><span class="asset">${esc(r.code)}</span><span class="pill ${r.bias === "Bull" ? "buy" : r.bias === "Bear" ? "sell" : ""}">${esc(r.bias)}</span><span class="pill outline">Score ${r.score} · #${r.rank}</span></div>
     <div class="subtle">${esc(r.n)} · ${esc(r.unit)} · price ${fmtP(r.px)} on ${fmtDate(r.date)}</div>${r.note ? `<p class="thesis">${esc(r.note)}</p>` : ""}
+    ${cls === "fx" ? fxDeskBlock(r) : ""}
     ${kv([["1 day", pct(r.chg)], ["1 week", pct(r.p1w)], ["1 month", pct(r.p1m)], ["Year to date", pct(r.ytd)], ["RSI", r.rsi != null ? Math.round(r.rsi) : ""], ["50-day avg", fmtP(r.sma50)], ["200-day avg", fmtP(r.sma200)], ["Support", fmtP(r.sup)], ["Resistance", fmtP(r.res)]])}
     ${pl ? `<div><div class="subtle">${esc(r.setup)} setup · ${esc(pl.side)} · ${esc(pl.how || "")}</div><div class="levels" style="margin-top:6px"><div><span>Entry</span><b>${fmtP(pl.entry)}</b></div><div><span>Stop</span><b>${fmtP(pl.stop)}</b></div><div><span>Target (3R)</span><b>${fmtP(pl.t2)}</b></div><div><span>First (2R)</span><b>${fmtP(pl.t1)}</b></div></div></div>` : `<div class="note">No valid setup today. Wait for one before any trade.</div>`}`;
   openModal({ title: esc(r.n), wide: true, body, buttons: canHand ? `<button class="btn primary" type="submit">Send to handover</button>` : "",
-    onSubmit: async () => { try { await sendToHandover(desk, { asset: r.code, bias: r.bias === "Bull" ? "Buy" : "Sell", thesis: r.note || "", invalidation: "", drivers: [] }, `From the ${cls === "fx" ? "Forex" : "Commodities"} scoreboard (#${r.rank})`); } catch (e) { return writeErr(e); } } });
+    onSubmit: async () => { try { await sendToHandover(desk, { asset: r.code, bias: r.bias === "Bull" ? "Buy" : "Sell", thesis: (r.desk ? [r.desk.macro, r.desk.micro, r.desk.decision].filter(Boolean).join("\n\n") : "") || r.note || "", invalidation: (r.desk && r.desk.changesIf) || "", drivers: (r.desk && r.desk.drivers) || [] }, `From the ${cls === "fx" ? "Forex" : "Commodities"} scoreboard (#${r.rank})`); } catch (e) { return writeErr(e); } } });
+}
+function fxDeskBlock(r) {
+  const d = r.desk || {}, m = (S.edition && S.edition.fxMacro) || {};
+  const sec = (h, t) => t ? `<div><div class="subtle" style="font-weight:600">${h}</div><p class="thesis" style="margin-top:2px">${esc(t)}</p></div>` : "";
+  const brief = k => { const c = m[k]; if (!c) return ""; return `<div class="half"><h3>${esc(k)} · ${esc(c.cb || "")} <span class="pill ${TONE_CLS(c.tone)}">${esc(c.tone || "—")}</span></h3>
+    ${kv([["Policy rate", esc(c.rate) + (c.rateAsOf ? ` <span class="subtle">(${fmtDate(c.rateAsOf)})</span>` : "")], ["Stance", esc(c.stance)], ["Next meeting", c.nextMeeting ? fmtDate(c.nextMeeting) : ""], ["Inflation", esc(c.inflation)], ["Growth", esc(c.growth)]])}
+    ${(c.drivers || []).length ? `<div class="checks">${c.drivers.map(x => `<span class="pill outline">${esc(x)}</span>`).join("")}</div>` : ""}${c.view ? `<p class="thesis">${esc(c.view)}</p>` : ""}</div>`; };
+  const briefs = pairCcys(r.code).map(brief).filter(Boolean);
+  const src = (d.sources || []).filter(x => x && x.url).map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title || x.url)}</a></li>`).join("");
+  if (!d.macro && !d.micro && !d.decision && !briefs.length) return `<div class="note">The full macro desk note arrives with the next Screening Analyst edition.</div>`;
+  return `<div class="panel" style="display:flex;flex-direction:column;gap:10px;padding:14px">
+      <div class="flag-h"><b style="font-family:var(--font-display)">Desk note</b>${d.alignment ? `<span class="pill ${ALIGN_CLS(d.alignment)}">${d.alignment === "Agree" ? "Macro and chart agree" : d.alignment === "Conflict" ? "Macro and chart conflict" : "Mixed signals"}</span>` : ""}${(d.drivers || []).map(x => `<span class="pill outline">${esc(x)}</span>`).join("")}</div>
+      ${sec("Macro · the two economies", d.macro)}${sec("Micro · what is moving the pair now", d.micro)}
+      ${d.decision ? `<div class="verdict ${d.alignment === "Agree" ? "ok" : d.alignment === "Conflict" ? "no" : "wait"}"><strong>Decision</strong><p class="thesis" style="margin:4px 0 0">${esc(d.decision)}</p></div>` : ""}
+      ${kv([["Watch next", esc(d.watch)], ["View changes if", esc(d.changesIf)]])}
+      ${src ? `<div><div class="subtle">Sources</div><ul style="margin:4px 0 0;padding-left:18px">${src}</ul></div>` : ""}</div>
+    ${briefs.length ? `<div class="halves" style="border:1px solid var(--line);border-radius:8px${briefs.length === 1 ? ";grid-template-columns:1fr" : ""}">${briefs.join("")}</div>` : ""}`;
 }
 async function sendToHandover(desk, fund, source) {
   const now = new Date().toISOString();
@@ -1392,6 +1428,7 @@ document.addEventListener("click", async e => {
   if (act === "st-next") { ST.i++; stageRender(); return; }
   if (act === "st-prev") { ST.i--; stageRender(); return; }
   if (act === "ptab") { S.picksTab = b.dataset.f; render(true); return; }
+  if (act === "fxg") { S.fxGroup = b.dataset.f; render(true); return; }
   if (act === "openpick") { pickModal(b.dataset.id); return; }
   if (act === "openboard") { boardModal(b.dataset.cls, b.dataset.code); return; }
   if (act === "flagfilter") { S.flagFilter = b.dataset.f; render(true); return; }
