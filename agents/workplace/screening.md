@@ -35,7 +35,7 @@ First follow `agents/workplace/common.md` (pull the snapshot).
 
 5a. FOREX MACRO DESK (forex board only). A currency pair is a bet on one economy against another, so build the view
    from each currency first, then the pair.
-   i. Currency briefs — one per currency on the board (USD, EUR, GBP, JPY, CHF, AUD, NZD, CAD, ZAR, MXN, CNH, TRY,
+   i. Currency briefs — one per currency on the board (USD, EUR, GBP, JPY, CHF, AUD, NZD, CAD, ZAR, MXN, CNY, TRY,
       BRL). Open the central bank's latest decision or statement and the latest CPI release (official site, or two
       agreeing quality sources); use `docs/data/macro.json` for the US and SA figures. Keep a brief from the
       previous edition's `fxMacro` when nothing changed since its `asOf`, and re-check every brief at least weekly.

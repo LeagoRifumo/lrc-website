@@ -52,7 +52,7 @@ ASSETS = [
     ('CAD/CHF', 'CADCHF=X', 'Canadian dollar / Swiss franc', 'fx', 'Commodity crosses', 'CHF per CAD'),
     # Emerging markets
     ('USD/MXN', 'MXN=X', 'US dollar / Mexican peso', 'fx', 'Emerging markets', 'MXN per USD'),
-    ('USD/CNH', 'CNH=X', 'US dollar / offshore yuan', 'fx', 'Emerging markets', 'CNH per USD'),
+    ('USD/CNY', 'CNY=X', 'US dollar / Chinese yuan', 'fx', 'Emerging markets', 'CNY per USD'),
     ('USD/TRY', 'TRY=X', 'US dollar / Turkish lira', 'fx', 'Emerging markets', 'TRY per USD'),
     ('USD/BRL', 'BRL=X', 'US dollar / Brazilian real', 'fx', 'Emerging markets', 'BRL per USD'),
     ('DXY', 'DX-Y.NYB', 'US dollar index', 'fx', 'Dollar', 'index'),
