@@ -4,7 +4,7 @@
 #gm-root h3{font-size:24px;margin:0 0 4px} #gm-root h3 small{font-family:var(--sans);font-size:13px;font-weight:500}
 #gm-root h4{font-family:var(--sans);font-size:14px;font-weight:700;margin:4px 0 6px}
 .gm-h{margin-top:10px!important} .gm-h small{color:var(--muted)}
-.gm-tabs{display:flex;gap:6px;flex-wrap:wrap;align-items:center;position:sticky;top:0;z-index:5;background:var(--black);padding:10px 0;border-bottom:1px solid var(--line)}
+.gm-tabs{display:flex;gap:6px;flex-wrap:wrap;align-items:center;background:var(--black);padding:10px 0;border-bottom:1px solid var(--line)}
 .gm-tab{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:8px 16px;font:600 14px var(--sans);cursor:pointer;display:inline-flex;align-items:center;gap:7px;min-height:40px}
 .gm-tab small{color:var(--muted);font-weight:500;font-size:12px}
 .gm-tab:hover{border-color:var(--gold)}
@@ -87,3 +87,16 @@
 .g-dleg li{display:grid;grid-template-columns:14px 1fr auto auto;gap:8px;align-items:center} .g-dleg i{width:12px;height:12px;border-radius:3px;display:block}
 .g-dleg small{color:var(--muted);min-width:36px;text-align:right}
 .gm-tip{position:fixed;z-index:80;pointer-events:none;background:#0b0e16;color:var(--text);border:1px solid var(--gold-3);font:13px/1.45 var(--sans);padding:7px 10px;border-radius:8px;white-space:pre-line;display:none;box-shadow:0 8px 24px rgba(0,0,0,.4);max-width:260px}
+/* heatmap */
+.gm-tbl.hm td,.gm-tbl.hm th{padding:7px 10px}
+.gm-tbl.hm th.c,.gm-tbl.hm td.hm-c{text-align:center}
+.gm-tbl.hm td.hm-c,.gm-tbl.hm td.hm-s{color:#fff;font-weight:700;border-bottom:2px solid var(--panel)}
+.gm-tbl.hm td.hm-c{min-width:96px}
+.gm-tbl.hm td.hm-s small{font-weight:500;opacity:.8;margin-left:3px}
+.gm-tbl.hm tfoot td{border-top:1px solid var(--line);font-size:15px}
+.hm-new{color:var(--gold-2)!important;font-weight:600}
+.hm-ch{font-size:12px;opacity:.8}
+.hm-score{display:flex;gap:8px;flex-wrap:wrap}
+.hm-score>div{border-radius:12px;padding:10px 14px;color:#fff;min-width:150px;display:flex;flex-direction:column}
+.hm-score small{font-size:12px;opacity:.85} .hm-score b{font-size:26px;line-height:1.1} .hm-score span{font-size:12px;opacity:.85}
+.gm-vt{margin:10px 0 2px;border-top:1px dashed rgba(217,169,62,.18);padding-top:6px}
