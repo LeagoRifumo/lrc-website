@@ -53,3 +53,10 @@ upcoming events, news, and the LRC currency call. The page draws every chart fro
     supports (e.g. "US · CPI Nov 3.6% vs 3.7% forecast · ▲ USD call unchanged").
 
 Never name the tools behind the website in anything written to docs/. Facts and research views only; no buy or sell advice.
+
+## Aligned Top Picks (Workplace)
+The Workplace "Top picks · Aligned" tab is built by `docs/assets/js/align.js` from `data/macro_global.json`,
+`data/scan/macro_assets.json` and `data/scan/lists.json`. The website Workplace rebuilds it on every page load, so keeping
+those three files current (including the heat rows and each economy's bias score) keeps the board aligned. Rules: chart 50% +
+macro 50% (shares: chart 40%, fundamentals 30%, macro 30%); a pair's macro = half the currency-score gap plus a carry lift
+from the policy-rate gap. Never hand-edit the board.

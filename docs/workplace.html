@@ -266,6 +266,7 @@ h1,.pagehead h1{font-family:var(--font-display);font-weight:700}
 <datalist id="pairs"><option value="EUR/USD"></option><option value="GBP/USD"></option><option value="USD/JPY"></option><option value="USD/ZAR"></option><option value="EUR/ZAR"></option><option value="GBP/ZAR"></option><option value="AUD/USD"></option><option value="USD/CAD"></option><option value="USD/CHF"></option><option value="NZD/USD"></option><option value="EUR/GBP"></option><option value="EUR/JPY"></option><option value="GBP/JPY"></option><option value="AUD/ZAR"></option><option value="ZAR/JPY"></option><option value="EUR/AUD"></option><option value="EUR/CAD"></option><option value="EUR/CHF"></option><option value="EUR/NZD"></option><option value="GBP/AUD"></option><option value="GBP/CAD"></option><option value="GBP/CHF"></option><option value="GBP/NZD"></option><option value="AUD/JPY"></option><option value="CAD/JPY"></option><option value="CHF/JPY"></option><option value="NZD/JPY"></option><option value="AUD/CAD"></option><option value="AUD/CHF"></option><option value="AUD/NZD"></option><option value="NZD/CAD"></option><option value="NZD/CHF"></option><option value="CAD/CHF"></option><option value="USD/MXN"></option><option value="USD/CNY"></option><option value="USD/TRY"></option><option value="USD/BRL"></option></datalist>
 <datalist id="commods"><option value="XAU/USD">Gold</option><option value="XAG/USD">Silver</option><option value="XPT/USD">Platinum</option><option value="XPD/USD">Palladium</option><option value="COPPER">Copper</option><option value="BRENT">Brent crude</option><option value="WTI">WTI crude</option><option value="NATGAS">Natural gas</option><option value="IRONORE">Iron ore</option><option value="COAL">Coal (Richards Bay)</option><option value="WHEAT">Wheat</option><option value="CORN">Corn</option><option value="SOYBEANS">Soybeans</option><option value="COFFEE">Coffee</option><option value="SUGAR">Sugar</option><option value="COCOA">Cocoa</option></datalist>
 <script src="assets/vendor/supabase.js"></script>
+<script src="assets/js/align.js?v=1.0"></script>
 <script>
 {
 "use strict";
@@ -312,7 +313,7 @@ const SOON = {};
 /* ---------- state ---------- */
 const S = { db:null, user:null, me:null, owner:false, readOnly:false, noDb:false, loadNote:null, pending:false,
   staff:{}, staffLoaded:false, claims:{}, claimsLoaded:false, auth:undefined, sessionName:null,
-  config:null, configLoaded:false, ideas:[], ideasLoaded:false, flags:[], marks:{}, edition:null, picks:{}, pickhist:[], picksTab:"site", fxGroup:"all", site:null, siteMeta:null, siteErr:"", calMonth:null, jOpen:null, jDesk:"all", shows:{}, showId:null, showFilter:"all", forecasts:{}, fcId:null,
+  config:null, configLoaded:false, ideas:[], ideasLoaded:false, flags:[], marks:{}, edition:null, picks:{}, pickhist:[], picksTab:"aligned", align:null, alErr:"", alCls:"all", alAl:"all", fxGroup:"all", site:null, siteMeta:null, siteErr:"", calMonth:null, jOpen:null, jDesk:"all", shows:{}, showId:null, showFilter:"all", forecasts:{}, fcId:null,
   view:"today", desk:"eq", role:{ eq:null, fx:null, cm:null }, filter:{ eq:"active", fx:"active", cm:"active" }, logDesk:"all", flagFilter:"open", gateMode:null };
 try { const s = JSON.parse(sessionStorage.getItem("lrc-ws") || "{}"); S.sessionName = s.name || null; S.role = Object.assign(S.role, s.role || {}); } catch (e) {}
 const saveSession = () => { try { sessionStorage.setItem("lrc-ws", JSON.stringify({ name: S.sessionName, role: S.role })); } catch (e) {} };
@@ -478,7 +479,7 @@ async function afterSignIn() {
   live(db.doc("config/desks"), snap => { S.config = snap.exists ? snap.data() : null; S.configLoaded = true; render(); }, "settings");
   live(db.collection("ideas"), snap => { S.ideas = snap.docs.map(d => Object.assign({ id: d.id }, d.data())); S.ideasLoaded = true; render(); }, "handover board");
   live(db.collection("flags"), snap => { S.flags = snap.docs.map(d => Object.assign({ id: d.id }, d.data())).sort((a, b) => (b.at || "").localeCompare(a.at || "")); render(); }, "news flags");
-  loadSitePicks();
+  loadSitePicks(); loadAligned();
   live(db.collection("picks"), snap => { S.picks = {}; S.edition = null; snap.docs.forEach(d => { if (d.id === "edition") S.edition = d.data(); else S.picks[d.id] = d.data(); }); render(); }, "top picks");
   live(db.collection("shows"), snap => { S.shows = {}; snap.docs.forEach(d => S.shows[d.id] = d.data()); render(); }, "shows");
   live(db.collection("forecasts"), snap => { S.forecasts = {}; snap.docs.forEach(d => S.forecasts[d.id] = d.data()); render(); }, "forecasts");
@@ -856,6 +857,23 @@ async function loadSitePicks() {
   render();
 }
 setInterval(() => { if (S.phase === "ready") loadSitePicks(); }, 15 * 60000);
+async function loadAligned() {
+  try {
+    const get = u => fetch(u + "?t=" + Date.now(), { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(u + " " + r.status); return r.json(); });
+    const [g, a, l] = await Promise.all([get("data/macro_global.json"), get("data/scan/macro_assets.json"), get("data/scan/lists.json")]);
+    S.align = window.LRCAlign.build(g, a, l); S.alErr = "";
+  } catch (e) { S.alErr = (e && e.message) || "connection problem"; }
+  if (S.view === "picks") render();
+}
+setInterval(() => { if (S.phase === "ready") loadAligned(); }, 15 * 60000);
+function alignedModal(id) {
+  const d = window.LRCAlign.detail(S.align, id); if (!d) return;
+  const i = d.item, desk = i.cls === "fx" ? "fx" : i.cls === "cm" ? "cm" : "eq", canHand = can(desk, "fund") && !S.readOnly && i.align === "Agree";
+  openModal({ title: d.title, wide: true, body: d.body, buttons: canHand ? `<button class="btn primary" type="submit">Send to handover</button>` : "",
+    onSubmit: async () => { try { await sendToHandover(desk, { asset: i.code, company: desk === "eq" ? i.name : "", exchange: i.cls === "jse" ? "JSE" : "", bias: i.side > 0 ? "Buy" : "Sell",
+      thesis: `Aligned board: chart ${i.tech.dir > 0 ? "bullish" : i.tech.dir < 0 ? "bearish" : "neutral"} (score ${i.tech.score}); macro ${i.macro.score} (${i.macro.why}); conviction ${i.conv}.`, invalidation: "", catalyst: "", catalystDate: "",
+      price: i.px, drivers: [] }, `From Top picks · Aligned (${i.code}, grade ${i.grade})`); } catch (e) { return writeErr(e); } } });
+}
 function sitePicksView() {
   if (S.site === null) return `<div class="empty">Loading the website's Top Picks…</div>`;
   if (S.siteErr && !S.site.length) return `<div class="empty">The website's Top Picks couldn't be loaded (${esc(S.siteErr)}). Reload the page.</div>`;
@@ -872,9 +890,10 @@ function sitePicksView() {
 }
 function viewPicks() {
   const ed = S.edition, tab = S.picksTab;
-  const tabs = `<div class="filters" role="group" aria-label="Picks">${[["site", "Website picks"], ["JSE", "JSE screen"], ["US", "US screen"], ["fx", "Forex"], ["cm", "Commodities"], ["stats", "Analytics"]].map(([k, l]) => `<button class="chip" aria-pressed="${tab === k}" data-act="ptab" data-f="${k}">${l}</button>`).join("")}</div>`;
+  const tabs = `<div class="filters" role="group" aria-label="Picks">${[["aligned", "Aligned · all markets"], ["site", "Website picks"], ["JSE", "JSE screen"], ["US", "US screen"], ["fx", "Forex"], ["cm", "Commodities"], ["stats", "Analytics"]].map(([k, l]) => `<button class="chip" aria-pressed="${tab === k}" data-act="ptab" data-f="${k}">${l}</button>`).join("")}</div>`;
   const head = `<div class="pagehead"><div><h1>Top picks</h1><p>The website's Top Picks, plus the Workplace screen picks (bullish and bearish, with full theses) chosen by fixed rules every weekday before the US PM session. They're candidates, not LRC ratings: a name becomes a trade only through the Work-sheet and the handover desk.</p></div>${tabs}</div>`;
   if (tab === "site") return head + sitePicksView();
+  if (tab === "aligned") return head + (S.alErr && !S.align ? `<div class="empty">The aligned board couldn't be loaded (${esc(S.alErr)}). Reload the page.</div>` : window.LRCAlign ? window.LRCAlign.view(S.align, { cls: S.alCls, align: S.alAl }) : `<div class="empty">Loading…</div>`);
   if (!ed) return head + `<div class="empty">The first edition arrives after the Screening Analyst's next run (weekdays 12:47 SA time).</div>`;
   const meta = `<p class="subtle" style="margin:0">Edition ${fmtDate(ed.date)} · built ${fmtDT(ed.generated)}${ed.dataAsOf ? ` · prices from the scan of ${esc(ed.dataAsOf)}` : ""}. ${esc(ed.note || "")}</p>
     ${(ed.shortfalls || []).length ? `<div class="note warn">${ed.shortfalls.map(esc).join("<br>")}</div>` : ""}`;
@@ -1428,6 +1447,9 @@ document.addEventListener("click", async e => {
   if (act === "st-next") { ST.i++; stageRender(); return; }
   if (act === "st-prev") { ST.i--; stageRender(); return; }
   if (act === "ptab") { S.picksTab = b.dataset.f; render(true); return; }
+  if (act === "alcls") { S.alCls = b.dataset.f; render(true); return; }
+  if (act === "alal") { S.alAl = b.dataset.f; render(true); return; }
+  if (act === "alopen") { alignedModal(b.dataset.id); return; }
   if (act === "fxg") { S.fxGroup = b.dataset.f; render(true); return; }
   if (act === "openpick") { pickModal(b.dataset.id); return; }
   if (act === "openboard") { boardModal(b.dataset.cls, b.dataset.code); return; }
