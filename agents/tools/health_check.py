@@ -37,6 +37,7 @@ CHECKS = [
     ('New York earnings calendar', 'earnings_us.json', 'generated', 30, 30, 'daily.yml (06:07 daily)'),
     ('Results filings (8-K reader)', 'results/index.json', 'updated', 30, 62, 'results.yml (05:53 Tue–Sat, 15:53 Mon–Fri)'),
     ('Economic data (macro)', 'macro.json', 'generated', 30, 80, 'scheduled task "LRC Macro Desk" (11:43 and 17:43 Mon–Fri)'),
+    ('Global macro (8 economies)', 'macro_global.json', 'generated', 30, 80, 'scheduled task "LRC Global Macro Desk" (21:41 Mon–Fri)'),
 ]
 
 
