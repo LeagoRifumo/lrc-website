@@ -1205,7 +1205,7 @@
    "t": "TKG.JO",
    "lists": [],
    "idea": null,
-   "v": "HOLD",
+   "v": "BUY",
    "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
@@ -2050,8 +2050,8 @@
    "lists": [
     "Trading BUY"
    ],
-   "idea": "Technical setups",
-   "v": "STRONG BUY",
+   "idea": null,
+   "v": "BUY",
    "iv": "BUY",
    "lrc_rating": null,
    "covered": true
@@ -2367,7 +2367,7 @@
    "lists": [],
    "idea": "Score leaders",
    "v": "HOLD",
-   "iv": "HOLD",
+   "iv": "BUY",
    "lrc_rating": null,
    "covered": false
   },
@@ -2631,11 +2631,10 @@
    },
    "t": "APF.JO",
    "lists": [
-    "Trading SELL",
     "Investment SELL"
    ],
    "idea": null,
-   "v": "SELL",
+   "v": "HOLD",
    "iv": "STRONG SELL",
    "lrc_rating": null,
    "covered": true
@@ -2755,7 +2754,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 33.4,
+   "market_cap_bn": 33.7,
    "auto": true,
    "t": "KRO.JO",
    "lists": [],
@@ -2780,7 +2779,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 5.1,
+   "market_cap_bn": 5.0,
    "auto": true,
    "t": "LSK.JO",
    "lists": [],
@@ -2805,7 +2804,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 4.2,
+   "market_cap_bn": 4.7,
    "auto": true,
    "t": "SAP.JO",
    "lists": [],
@@ -2831,6 +2830,6 @@
   }
  ],
  "note": "Partial list; December and early January are a quiet reporting period. In the 5 Dec 2026 - 9 Jan 2027 window: Glencore's annual investor update (7 Dec) and Standard Bank's FY26 pre-close call, moved to 10 Dec at 17:00 SAST per the company's investor calendar (previously listed as 14 Dec). Already released before this window: FirstRand's interim trading update (3 Dec), Nedbank and Resilient pre-close updates (1 Dec), Sabvest's trading statement (2 Dec; results mid-to-late March 2027). Just after the window: Tharisa Q1 production (12 Jan, indicative) and Richemont Q3 sales (14 Jan). No company-published date in the window was found for the other LRC watchlist names, Anglo American, Sasol, Sappi, Investec, Capitec, Mr Price, Cashbuild, Alphamin or ArcelorMittal SA.",
- "synced": "2026-12-07T16:59+02:00",
+ "synced": "2026-12-07T18:04+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
