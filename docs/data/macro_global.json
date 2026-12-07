@@ -1,0 +1,4555 @@
+{
+ "generated": "2026-12-07T17:00:00+02:00",
+ "agent": "LRC Global Macro Desk",
+ "order": [
+  "US",
+  "JP",
+  "ZA",
+  "CA",
+  "AU",
+  "CH",
+  "GB",
+  "EU"
+ ],
+ "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months.",
+ "themes": [
+  {
+   "h": "Energy shock still driving inflation",
+   "d": "Brent rose to about $92.6 on 7 Dec after three down sessions, on reports of tanker attacks near Hormuz. It is still roughly 46% above a year ago. Goldman lifted its December Brent forecast to $105.",
+   "src": "Wisevoter / Fortune, 7 Dec 2026",
+   "url": "https://wisevoter.com/world/2026/12/07/brent-crude-rises-above-92-barrel"
+  },
+  {
+   "h": "Central bank super-fortnight",
+   "d": "RBA (8 Dec), BoC and Fed (9 Dec), SNB (10 Dec), BoE and ECB (17 Dec), BoJ (18 Dec). Markets price hikes from the Fed, BoC, ECB and BoJ, and holds from the RBA, SNB and BoE.",
+   "src": "Admiral Markets",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
+  },
+  {
+   "h": "Yen back at the 160 line",
+   "d": "USD/JPY broke 160 on 1 Dec and touched about 161.5. Japan warned of possible US-Japan coordinated intervention.",
+   "src": "Babypips, 4 Dec 2026",
+   "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04"
+  },
+  {
+   "h": "South Africa: upgrade vs. weak growth",
+   "d": "S&P moved SA rand debt back to investment grade and the rand firmed ~2% to R17.37, but growth is thin at 0.4% q/q and AGOA benefits end on 1 Jan 2027.",
+   "src": "IOL, 30 Nov 2026",
+   "url": "https://iol.co.za/business/economy/2026-11-30-rand-gets-a-boost-from-south-africas-credit-rating-upgrade-but-us-rate-fears-linger/"
+  }
+ ],
+ "economies": {
+  "US": {
+   "name": "United States",
+   "short": "USA",
+   "ccy": "USD",
+   "bank": "Federal Reserve (FOMC)",
+   "rateLabel": "Fed funds target range",
+   "rate": "3.75–4.00%",
+   "rateNow": 4.0,
+   "stance": "Hiking",
+   "lastMove": "+25bp to 3.75–4.00% on 16 Sep 2026 (first hike since 2023); held on 28 Oct in a 10–2 vote.",
+   "next": {
+    "date": "2026-12-09",
+    "time": "21:00",
+    "expect": "A 25bp hike to 4.00–4.25% is fully priced; new dot plot."
+   },
+   "markets": "Brent ~$92.6, gold ~$3,773 (7 Dec). Treasury yields fell after the weak payrolls report.",
+   "ind": {
+    "cpi": {
+     "v": "4.1%",
+     "p": "Oct 2026 (est.)"
+    },
+    "core": {
+     "v": "2.8%",
+     "p": "Oct 2026 (est.)"
+    },
+    "gdp": {
+     "v": "4.3%",
+     "p": "Q3 2026, annualised",
+     "prev": "2.2%"
+    },
+    "unemp": {
+     "v": "4.0%",
+     "p": "Nov 2026",
+     "prev": "4.1%"
+    }
+   },
+   "events": [
+    {
+     "date": "2026-12-09",
+     "time": "21:00",
+     "what": "FOMC rate decision + dot plot",
+     "high": true,
+     "series": "rate"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "15:30",
+     "what": "CPI inflation · Nov 2026",
+     "high": true,
+     "series": "cpi"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "15:30",
+     "what": "GDP · Q3 final",
+     "series": "gdp"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "15:30",
+     "what": "Jobs report · Dec 2026",
+     "high": true,
+     "series": "unemp"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-04",
+     "h": "Payrolls fall 6,000 in November; unemployment 4.0%",
+     "d": "Missed forecasts of about +80k, and September–October were revised down by a combined 78k. The jobless rate dipped because the labour force shrank.",
+     "impact": "high",
+     "src": "BLS / Babypips",
+     "url": "https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed"
+    },
+    {
+     "date": "2026-12-02",
+     "h": "Economists unanimous on a December hike",
+     "d": "All 93 economists in a 2 Dec survey expect 25bp on 9 Dec; nearly 60% see another hike in Q1 2027.",
+     "impact": "high",
+     "src": "Aktualita",
+     "url": "https://aktualita.co/en/world/fed-rate-hike-december-2026"
+    },
+    {
+     "date": "2026-11-25",
+     "h": "Q3 GDP revised up to 4.3% annualised",
+     "d": "Up from 3.4% in the advance estimate and well above the ~3.5% consensus.",
+     "impact": "med",
+     "src": "BEA",
+     "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+    },
+    {
+     "date": "2026-11-10",
+     "h": "October CPI +0.4% m/m, core +0.3%, both above forecast",
+     "d": "Shelter rose 0.3%; energy is still a large contributor.",
+     "impact": "med",
+     "src": "BLS",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+    }
+   ],
+   "view": "Hawkish. The hike is priced, so the market move comes from the dot plot. Payrolls at −6k with downward revisions point to 'one and watch'. Dots showing more 2027 hikes would be USD-positive and a near-term headwind for the rand and JSE rate-sensitives.",
+   "series": {
+    "cpi": {
+     "label": "CPI inflation",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 2,
+     "src": "BLS via FRED (CPIAUCSL), y/y computed",
+     "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+     "note": "Oct 2025 index never published (shutdown); Oct 2026 y/y is an estimate (4.1%).",
+     "signal": "bull",
+     "meaning": "Inflation is back above 4% (est.) after bottoming near 2.4% in 2025: the energy shock reversed two years of progress. That keeps the Fed hiking, which is bullish for USD and bearish for bonds and rate-sensitive stocks.",
+     "rel": [
+      {
+       "r": "Aug 2026",
+       "d": "2026-09-11",
+       "a": 3.4,
+       "p": 3.4,
+       "f": 3.4,
+       "ft": "cons"
+      },
+      {
+       "r": "Sep 2026",
+       "d": "2026-10-14",
+       "a": 3.7,
+       "p": 3.4,
+       "f": 3.6,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-10",
+       "a": null,
+       "p": null,
+       "f": 3.7,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       2.9
+      ],
+      [
+       "2025-01",
+       3.0
+      ],
+      [
+       "2025-02",
+       2.8
+      ],
+      [
+       "2025-03",
+       2.4
+      ],
+      [
+       "2025-04",
+       2.3
+      ],
+      [
+       "2025-05",
+       2.4
+      ],
+      [
+       "2025-06",
+       2.7
+      ],
+      [
+       "2025-07",
+       2.7
+      ],
+      [
+       "2025-08",
+       2.9
+      ],
+      [
+       "2025-09",
+       3.0
+      ],
+      [
+       "2025-11",
+       2.7
+      ],
+      [
+       "2025-12",
+       2.7
+      ],
+      [
+       "2026-01",
+       2.4
+      ],
+      [
+       "2026-02",
+       2.4
+      ],
+      [
+       "2026-03",
+       3.3
+      ],
+      [
+       "2026-04",
+       3.8
+      ],
+      [
+       "2026-05",
+       4.2
+      ],
+      [
+       "2026-06",
+       3.5
+      ],
+      [
+       "2026-07",
+       3.3
+      ],
+      [
+       "2026-08",
+       3.4
+      ],
+      [
+       "2026-09",
+       3.7
+      ],
+      [
+       "2026-10",
+       4.1
+      ]
+     ]
+    },
+    "core": {
+     "label": "Core CPI",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 2,
+     "src": "BLS via FRED (CPILFESL), y/y computed",
+     "url": "https://fred.stlouisfed.org/series/CPILFESL",
+     "note": "Oct 2026 y/y is an estimate.",
+     "signal": "neutral",
+     "meaning": "Core at 2.8% is rising but sits far below headline, so most of the shock is energy. If core keeps climbing, more 2027 hikes get priced, which would add to USD strength.",
+     "pts": [
+      [
+       "2024-12",
+       3.2
+      ],
+      [
+       "2025-01",
+       3.3
+      ],
+      [
+       "2025-02",
+       3.1
+      ],
+      [
+       "2025-03",
+       2.8
+      ],
+      [
+       "2025-04",
+       2.8
+      ],
+      [
+       "2025-05",
+       2.8
+      ],
+      [
+       "2025-06",
+       2.9
+      ],
+      [
+       "2025-07",
+       3.1
+      ],
+      [
+       "2025-08",
+       3.1
+      ],
+      [
+       "2025-09",
+       3.0
+      ],
+      [
+       "2025-11",
+       2.6
+      ],
+      [
+       "2025-12",
+       2.6
+      ],
+      [
+       "2026-01",
+       2.5
+      ],
+      [
+       "2026-02",
+       2.5
+      ],
+      [
+       "2026-03",
+       2.6
+      ],
+      [
+       "2026-04",
+       2.7
+      ],
+      [
+       "2026-05",
+       2.8
+      ],
+      [
+       "2026-06",
+       2.6
+      ],
+      [
+       "2026-07",
+       2.5
+      ],
+      [
+       "2026-08",
+       2.4
+      ],
+      [
+       "2026-09",
+       2.6
+      ],
+      [
+       "2026-10",
+       2.8
+      ]
+     ]
+    },
+    "unemp": {
+     "label": "Unemployment rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "avg",
+     "src": "BLS via FRED (UNRATE)",
+     "url": "https://fred.stlouisfed.org/series/UNRATE",
+     "note": "Oct 2025 not collected (shutdown).",
+     "signal": "neutral",
+     "meaning": "Unemployment eased from 4.5% (Nov 2025) to 4.0%, but payrolls fell 6k in November, so the drop reflects a shrinking labour force, not strong hiring. A low rate lets the Fed keep hiking; falling payrolls are the warning sign for USD bulls.",
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-06",
+       "a": 4.1,
+       "p": 4.2,
+       "f": 4.2,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-04",
+       "a": 4.0,
+       "p": 4.1,
+       "f": 4.1,
+       "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-08",
+       "a": null,
+       "p": 4.0,
+       "f": null,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       4.1
+      ],
+      [
+       "2025-01",
+       4.0
+      ],
+      [
+       "2025-02",
+       4.2
+      ],
+      [
+       "2025-03",
+       4.2
+      ],
+      [
+       "2025-04",
+       4.2
+      ],
+      [
+       "2025-05",
+       4.3
+      ],
+      [
+       "2025-06",
+       4.1
+      ],
+      [
+       "2025-07",
+       4.3
+      ],
+      [
+       "2025-08",
+       4.3
+      ],
+      [
+       "2025-09",
+       4.4
+      ],
+      [
+       "2025-11",
+       4.5
+      ],
+      [
+       "2025-12",
+       4.4
+      ],
+      [
+       "2026-01",
+       4.3
+      ],
+      [
+       "2026-02",
+       4.4
+      ],
+      [
+       "2026-03",
+       4.3
+      ],
+      [
+       "2026-04",
+       4.3
+      ],
+      [
+       "2026-05",
+       4.3
+      ],
+      [
+       "2026-06",
+       4.2
+      ],
+      [
+       "2026-07",
+       4.1
+      ],
+      [
+       "2026-08",
+       4.1
+      ],
+      [
+       "2026-09",
+       4.2
+      ],
+      [
+       "2026-10",
+       4.1
+      ],
+      [
+       "2026-11",
+       4.0
+      ]
+     ]
+    },
+    "gdp": {
+     "label": "Real GDP growth",
+     "basis": "% q/q annualised",
+     "freq": "Q",
+     "agg": "avg",
+     "src": "BEA via FRED (A191RL1Q225SBEA)",
+     "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA",
+     "signal": "bull",
+     "meaning": "Growth swung from 0.2% (Q4 2025) to 4.3% annualised in Q3 2026, so the economy is running hot. Strong growth plus high inflation points to a hawkish Fed: bullish USD, good for earnings, but higher rates cap valuations.",
+     "rel": [
+      {
+       "r": "Q3 adv.",
+       "d": "2026-10-29",
+       "a": 3.4,
+       "p": 2.2,
+       "f": 3.2,
+       "ft": "cons"
+      },
+      {
+       "r": "Q3 2nd est.",
+       "d": "2026-11-25",
+       "a": 4.3,
+       "p": 2.2,
+       "f": 3.5,
+       "ft": "cons"
+      },
+      {
+       "r": "Q3 final",
+       "d": "2026-12-23",
+       "a": null,
+       "p": 4.3,
+       "f": null,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-10",
+       2.4
+      ],
+      [
+       "2025-01",
+       0.1
+      ],
+      [
+       "2025-04",
+       4.0
+      ],
+      [
+       "2025-07",
+       3.9
+      ],
+      [
+       "2025-10",
+       0.2
+      ],
+      [
+       "2026-01",
+       2.5
+      ],
+      [
+       "2026-04",
+       2.2
+      ],
+      [
+       "2026-07",
+       4.3
+      ]
+     ]
+    },
+    "rate": {
+     "label": "Fed funds (upper bound)",
+     "basis": "%",
+     "freq": "M",
+     "agg": "last",
+     "src": "Federal Reserve decisions (2025 history pending verification)",
+     "url": "https://cambridgecurrencies.com/next-federal-reserve-interest-rate-decision/",
+     "signal": "bull",
+     "meaning": "The Fed cut to 3.50–3.75% by Dec 2025, then reversed with a hike in Sep 2026. A December hike would confirm a tightening cycle, which is bullish USD against low-yielders (JPY, CHF).",
+     "rel": [
+      {
+       "r": "16 Sep",
+       "d": "2026-09-16",
+       "a": 4.0,
+       "p": 3.75,
+       "f": 4.0,
+       "ft": "cons"
+      },
+      {
+       "r": "28 Oct",
+       "d": "2026-10-28",
+       "a": 4.0,
+       "p": 4.0,
+       "f": 4.0,
+       "ft": "cons"
+      },
+      {
+       "r": "9 Dec",
+       "d": "2026-12-09",
+       "a": null,
+       "p": 4.0,
+       "f": 4.25,
+       "ft": "mkt"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       4.5
+      ],
+      [
+       "2025-01",
+       4.5
+      ],
+      [
+       "2025-02",
+       4.5
+      ],
+      [
+       "2025-03",
+       4.5
+      ],
+      [
+       "2025-04",
+       4.5
+      ],
+      [
+       "2025-05",
+       4.5
+      ],
+      [
+       "2025-06",
+       4.5
+      ],
+      [
+       "2025-07",
+       4.5
+      ],
+      [
+       "2025-08",
+       4.5
+      ],
+      [
+       "2025-09",
+       4.25
+      ],
+      [
+       "2025-10",
+       4.0
+      ],
+      [
+       "2025-11",
+       4.0
+      ],
+      [
+       "2025-12",
+       3.75
+      ],
+      [
+       "2026-01",
+       3.75
+      ],
+      [
+       "2026-02",
+       3.75
+      ],
+      [
+       "2026-03",
+       3.75
+      ],
+      [
+       "2026-04",
+       3.75
+      ],
+      [
+       "2026-05",
+       3.75
+      ],
+      [
+       "2026-06",
+       3.75
+      ],
+      [
+       "2026-07",
+       3.75
+      ],
+      [
+       "2026-08",
+       3.75
+      ],
+      [
+       "2026-09",
+       4.0
+      ],
+      [
+       "2026-10",
+       4.0
+      ],
+      [
+       "2026-11",
+       4.0
+      ]
+     ]
+    }
+   },
+   "bias": {
+    "call": "Mildly bullish",
+    "score": 1,
+    "why": "Hot growth (4.3%), ~4% inflation and a hiking Fed outweigh soft payrolls.",
+    "assets": "Equities: rate-sensitive sectors under pressure, banks benefit. Bonds: bearish."
+   }
+  },
+  "JP": {
+   "name": "Japan",
+   "short": "Japan",
+   "ccy": "JPY",
+   "bank": "Bank of Japan",
+   "rateLabel": "Overnight call rate",
+   "rate": "1.25%",
+   "rateNow": 1.25,
+   "stance": "Hiking",
+   "lastMove": "+25bp to 1.25% on 18 Sep 2026 (7–2 vote), the highest since 1995; held on 30 Oct (8–1).",
+   "next": {
+    "date": "2026-12-18",
+    "time": "Morning",
+    "expect": "Reports say the BoJ told the government it plans to raise to 1.50%."
+   },
+   "markets": "USD/JPY ~160–161 (4 Dec), in the intervention zone.",
+   "ind": {
+    "cpi": {
+     "v": "2.3%",
+     "p": "Oct 2026",
+     "prev": "2.1%"
+    },
+    "core": {
+     "v": "2.2%",
+     "p": "Oct 2026 (ex fresh food)",
+     "prev": "2.1%"
+    },
+    "gdp": {
+     "v": "-0.1%",
+     "p": "Q3 2026, annualised",
+     "prev": "1.7%"
+    },
+    "unemp": {
+     "v": "2.4%",
+     "p": "Oct 2026",
+     "prev": "2.4%"
+    }
+   },
+   "events": [
+    {
+     "date": "2026-12-08",
+     "time": "01:50",
+     "what": "GDP · Q3 final",
+     "series": "gdp"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "01:30",
+     "what": "CPI inflation · Nov 2026",
+     "series": "cpi"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "Morning",
+     "what": "BoJ policy decision",
+     "high": true,
+     "series": "rate"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-06",
+     "h": "BoJ tells government it plans to hike to 1.5% next week",
+     "d": "Reported by Kyodo via Reuters. It would be the third hike of 2026.",
+     "impact": "high",
+     "src": "FXStreet",
+     "url": "https://www.fxstreet.com/news/boj-tells-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-news-202612062357"
+    },
+    {
+     "date": "2026-12-04",
+     "h": "Tokyo warns of intervention as USD/JPY tests 160 again",
+     "d": "The finance minister spoke with the US Treasury and flagged possible joint action.",
+     "impact": "high",
+     "src": "Babypips",
+     "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04"
+    },
+    {
+     "date": "2026-11-20",
+     "h": "Core CPI 2.2% in October, highest of 2026",
+     "d": "Driven by the end of household energy subsidies.",
+     "impact": "med",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/20/japan-inflation-cpi-october.html"
+    },
+    {
+     "date": "2026-11-16",
+     "h": "Economy shrinks 0.1% annualised in Q3",
+     "d": "Bad weather hurt consumption and energy imports dragged on trade.",
+     "impact": "med",
+     "src": "Admiral Markets",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/japan-gdp-q3-2026-yen-usdjpy-160"
+    }
+   ],
+   "view": "The 1.50% hike looks pre-announced, so the yen's reaction depends on guidance toward 1.75–2.0%. With the Fed also hiking, the rate gap barely narrows. Intervention risk above 160–162 caps USD/JPY upside.",
+   "series": {
+    "cpi": {
+     "label": "CPI inflation",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 2,
+     "src": "Statistics Bureau via YCharts / TradingEconomics",
+     "url": "https://tradingeconomics.com/japan/inflation-cpi",
+     "note": "2026 on the new 2025-base index.",
+     "signal": "bull",
+     "meaning": "Inflation fell from 4.0% (Jan 2025) to 1.3% (Feb 2026), then rebounded to 2.3% as energy subsidies ended. Being back above the 2% target gives the BoJ cover to hike, which is mildly bullish for JPY.",
+     "rel": [
+      {
+       "r": "Sep 2026",
+       "d": "2026-10-22",
+       "a": 2.1,
+       "p": 1.9,
+       "f": 2.3,
+       "ft": "TE"
+      },
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-19",
+       "a": 2.3,
+       "p": 2.1,
+       "f": 2.0,
+       "ft": "TE"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-17",
+       "a": null,
+       "p": 2.3,
+       "f": 2.4,
+       "ft": "TE"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       3.6
+      ],
+      [
+       "2025-01",
+       4.0
+      ],
+      [
+       "2025-02",
+       3.7
+      ],
+      [
+       "2025-03",
+       3.6
+      ],
+      [
+       "2025-04",
+       3.6
+      ],
+      [
+       "2025-05",
+       3.5
+      ],
+      [
+       "2025-06",
+       3.3
+      ],
+      [
+       "2025-07",
+       3.1
+      ],
+      [
+       "2025-08",
+       2.7
+      ],
+      [
+       "2025-09",
+       2.9
+      ],
+      [
+       "2025-10",
+       3.0
+      ],
+      [
+       "2025-11",
+       2.9
+      ],
+      [
+       "2025-12",
+       2.1
+      ],
+      [
+       "2026-01",
+       1.5
+      ],
+      [
+       "2026-02",
+       1.3
+      ],
+      [
+       "2026-03",
+       1.5
+      ],
+      [
+       "2026-04",
+       1.4
+      ],
+      [
+       "2026-05",
+       1.5
+      ],
+      [
+       "2026-06",
+       1.6
+      ],
+      [
+       "2026-07",
+       1.9
+      ],
+      [
+       "2026-08",
+       1.9
+      ],
+      [
+       "2026-09",
+       2.1
+      ],
+      [
+       "2026-10",
+       2.3
+      ]
+     ]
+    },
+    "unemp": {
+     "label": "Unemployment rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "avg",
+     "src": "OECD via FRED (LRHUTTTTJPM156S); Oct from TradingEconomics",
+     "url": "https://fred.stlouisfed.org/series/LRHUTTTTJPM156S",
+     "signal": "neutral",
+     "meaning": "Unemployment has been rock-steady at 2.4–2.7%. A tight labour market supports wage growth and further BoJ hikes.",
+     "rel": [
+      {
+       "r": "Sep 2026",
+       "d": "2026-10-29",
+       "a": 2.4,
+       "p": 2.5,
+       "f": 2.5,
+       "ft": "cons"
+      },
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-30",
+       "a": 2.4,
+       "p": 2.4,
+       "f": 2.4,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       2.5
+      ],
+      [
+       "2025-01",
+       2.5
+      ],
+      [
+       "2025-02",
+       2.4
+      ],
+      [
+       "2025-03",
+       2.5
+      ],
+      [
+       "2025-04",
+       2.5
+      ],
+      [
+       "2025-05",
+       2.5
+      ],
+      [
+       "2025-06",
+       2.5
+      ],
+      [
+       "2025-07",
+       2.4
+      ],
+      [
+       "2025-08",
+       2.6
+      ],
+      [
+       "2025-09",
+       2.6
+      ],
+      [
+       "2025-10",
+       2.6
+      ],
+      [
+       "2025-11",
+       2.6
+      ],
+      [
+       "2025-12",
+       2.6
+      ],
+      [
+       "2026-01",
+       2.7
+      ],
+      [
+       "2026-02",
+       2.6
+      ],
+      [
+       "2026-03",
+       2.7
+      ],
+      [
+       "2026-04",
+       2.5
+      ],
+      [
+       "2026-05",
+       2.5
+      ],
+      [
+       "2026-06",
+       2.5
+      ],
+      [
+       "2026-07",
+       2.4
+      ],
+      [
+       "2026-08",
+       2.5
+      ],
+      [
+       "2026-09",
+       2.4
+      ],
+      [
+       "2026-10",
+       2.4
+      ]
+     ]
+    },
+    "gdp": {
+     "label": "Real GDP growth",
+     "basis": "% q/q annualised",
+     "freq": "Q",
+     "agg": "avg",
+     "src": "Cabinet Office via FRED (JPNRGDPEXP), computed",
+     "url": "https://fred.stlouisfed.org/series/JPNRGDPEXP",
+     "signal": "bear",
+     "meaning": "Growth stalled at −0.1% annualised in Q3 after a firm first half. A weak economy limits how far the BoJ can go, which caps yen upside.",
+     "rel": [
+      {
+       "r": "Q2 final",
+       "d": "2026-09-07",
+       "a": 1.4,
+       "p": 1.8,
+       "f": 1.1,
+       "ft": "cons"
+      },
+      {
+       "r": "Q3 prelim.",
+       "d": "2026-11-15",
+       "a": -0.1,
+       "p": 1.7,
+       "f": 0.3,
+       "ft": "cons"
+      },
+      {
+       "r": "Q3 final",
+       "d": "2026-12-07",
+       "a": null,
+       "p": -0.1,
+       "f": 0.0,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-10",
+       1.2
+      ],
+      [
+       "2025-01",
+       2.1
+      ],
+      [
+       "2025-04",
+       0.8
+      ],
+      [
+       "2025-07",
+       -1.5
+      ],
+      [
+       "2025-10",
+       1.1
+      ],
+      [
+       "2026-01",
+       1.9
+      ],
+      [
+       "2026-04",
+       1.7
+      ],
+      [
+       "2026-07",
+       -0.1
+      ]
+     ]
+    },
+    "rate": {
+     "label": "BoJ policy rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "last",
+     "src": "Bank of Japan decisions (2025 history pending verification)",
+     "url": "https://tradingeconomics.com/japan/interest-rate",
+     "signal": "neutral",
+     "meaning": "The rate rose from 0.25% to 1.25% in two years, with 1.50% signalled for 18 Dec. Normalising rates is yen-positive, but the ~2.75-point gap to the Fed still favours USD/JPY carry.",
+     "rel": [
+      {
+       "r": "18 Sep",
+       "d": "2026-09-18",
+       "a": 1.25,
+       "p": 1.0,
+       "f": 1.25,
+       "ft": "cons"
+      },
+      {
+       "r": "30 Oct",
+       "d": "2026-10-30",
+       "a": 1.25,
+       "p": 1.25,
+       "f": 1.25,
+       "ft": "cons"
+      },
+      {
+       "r": "18 Dec",
+       "d": "2026-12-18",
+       "a": null,
+       "p": 1.25,
+       "f": 1.5,
+       "ft": "mkt"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       0.25
+      ],
+      [
+       "2025-01",
+       0.5
+      ],
+      [
+       "2025-02",
+       0.5
+      ],
+      [
+       "2025-03",
+       0.5
+      ],
+      [
+       "2025-04",
+       0.5
+      ],
+      [
+       "2025-05",
+       0.5
+      ],
+      [
+       "2025-06",
+       0.5
+      ],
+      [
+       "2025-07",
+       0.5
+      ],
+      [
+       "2025-08",
+       0.5
+      ],
+      [
+       "2025-09",
+       0.5
+      ],
+      [
+       "2025-10",
+       0.5
+      ],
+      [
+       "2025-11",
+       0.5
+      ],
+      [
+       "2025-12",
+       0.75
+      ],
+      [
+       "2026-01",
+       0.75
+      ],
+      [
+       "2026-02",
+       0.75
+      ],
+      [
+       "2026-03",
+       0.75
+      ],
+      [
+       "2026-04",
+       0.75
+      ],
+      [
+       "2026-05",
+       0.75
+      ],
+      [
+       "2026-06",
+       1.0
+      ],
+      [
+       "2026-07",
+       1.0
+      ],
+      [
+       "2026-08",
+       1.0
+      ],
+      [
+       "2026-09",
+       1.25
+      ],
+      [
+       "2026-10",
+       1.25
+      ],
+      [
+       "2026-11",
+       1.25
+      ]
+     ]
+    }
+   },
+   "bias": {
+    "call": "Neutral",
+    "score": 0,
+    "why": "BoJ hikes and intervention threats near 160 support the yen, but the gap to the Fed and weak GDP keep carry in USD/JPY. Two-way risk.",
+    "assets": "Equities: exporters gain while the yen stays weak. JGB yields: rising."
+   }
+  },
+  "ZA": {
+   "name": "South Africa",
+   "short": "SA",
+   "ccy": "ZAR",
+   "bank": "South African Reserve Bank",
+   "rateLabel": "Repo rate (prime 10.75%)",
+   "rate": "7.25%",
+   "rateNow": 7.25,
+   "stance": "On hold (hawkish)",
+   "lastMove": "+25bp to 7.25% on 23 Sep 2026; held on 19 Nov in a 4–3 vote, with three members wanting another 25bp.",
+   "next": null,
+   "nextNote": "Jan 2027",
+   "markets": "USD/ZAR R17.37 (30 Nov) after the S&P upgrade.",
+   "ind": {
+    "cpi": {
+     "v": "5.2%",
+     "p": "Oct 2026",
+     "prev": "4.5%"
+    },
+    "core": {
+     "v": "4.2%",
+     "p": "Oct 2026",
+     "prev": "4.0%"
+    },
+    "gdp": {
+     "v": "0.4%",
+     "p": "Q3 2026, q/q",
+     "prev": "-0.1%"
+    },
+    "unemp": {
+     "v": "33.7%",
+     "p": "Q3 2026",
+     "prev": "33.6%"
+    }
+   },
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "10:00",
+     "what": "CPI inflation · Nov 2026",
+     "high": true,
+     "series": "cpi"
+    },
+    {
+     "date": "2027-01-01",
+     "time": "",
+     "what": "AGOA trade benefits end for SA exporters",
+     "high": true
+    },
+    {
+     "date": "2027-02-16",
+     "time": "11:30",
+     "what": "Jobs data (QLFS) · Q4 2026",
+     "series": "unemp"
+    },
+    {
+     "date": "2027-03-09",
+     "time": "11:30",
+     "what": "GDP · Q4 2026",
+     "series": "gdp"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-27",
+     "h": "S&P upgrades SA: rand debt back to investment grade",
+     "d": "Local-currency rating raised to BBB- (the first investment grade since 2017) and foreign-currency to BB+. The rand gained ~2% to R17.37.",
+     "impact": "high",
+     "src": "The National",
+     "url": "https://thenational.co.za/news/2026-11-29-south-africa-moves-closer-to-investment-grade-after-s-p-upgrade/"
+    },
+    {
+     "date": "2026-12-01",
+     "h": "GDP grows 0.4% in Q3; mining falls 5.9%",
+     "d": "A recovery from the Q2 contraction, but far short of what is needed to cut unemployment.",
+     "impact": "med",
+     "src": "Rio Times",
+     "url": "https://www.riotimesonline.com/south-africa-economy-q3-2026-growth-mining/"
+    },
+    {
+     "date": "2026-11-19",
+     "h": "SARB holds repo at 7.25% in a 4–3 split",
+     "d": "Three members wanted a hike. The SARB flagged rising core inflation; prime stays 10.75%.",
+     "impact": "high",
+     "src": "Channel Africa",
+     "url": "https://www.channelafrica.co.za/channelafrica/news/sarb-holds-repo-rate-at-7-25/"
+    },
+    {
+     "date": "2026-11-10",
+     "h": "Unemployment edges up to 33.7% in Q3",
+     "d": "101,000 jobs were added, but more people were looking for work.",
+     "impact": "med",
+     "src": "Stats SA",
+     "url": "https://statssa.gov.za/?PPN=P0211&SCH=74513&amp=&amp=&page_id=1856"
+    }
+   ],
+   "view": "On hold, but the 4–3 split and rising core inflation keep a January hike live. The S&P upgrade supports SA bonds, banks and the rand. Weak growth, the mining drag and AGOA's expiry on 1 Jan cap the upside for domestic cyclicals.",
+   "series": {
+    "cpi": {
+     "label": "CPI inflation",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 3,
+     "src": "Stats SA (P0141, CPI history table)",
+     "url": "https://www.statssa.gov.za/publications/P0141/CPIHistory.pdf",
+     "note": "Mar 2026 not loaded.",
+     "signal": "bull",
+     "meaning": "Inflation nearly doubled, from 2.7% (Mar 2025) to 5.2%, and is now 2.2 points above the new 3% target. That keeps the SARB hawkish: supportive for ZAR carry, negative for bonds and consumer stocks.",
+     "rel": [
+      {
+       "r": "Sep 2026",
+       "d": "2026-10-21",
+       "a": 4.5,
+       "p": 4.4,
+       "f": 4.7,
+       "ft": "cons"
+      },
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-18",
+       "a": 5.2,
+       "p": 4.5,
+       "f": 5.2,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-15",
+       "a": null,
+       "p": 5.2,
+       "f": 5.3,
+       "ft": "TE"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       3.0
+      ],
+      [
+       "2025-01",
+       3.2
+      ],
+      [
+       "2025-02",
+       3.2
+      ],
+      [
+       "2025-03",
+       2.7
+      ],
+      [
+       "2025-04",
+       2.8
+      ],
+      [
+       "2025-05",
+       2.8
+      ],
+      [
+       "2025-06",
+       3.0
+      ],
+      [
+       "2025-07",
+       3.5
+      ],
+      [
+       "2025-08",
+       3.3
+      ],
+      [
+       "2025-09",
+       3.4
+      ],
+      [
+       "2025-10",
+       3.6
+      ],
+      [
+       "2025-11",
+       3.5
+      ],
+      [
+       "2025-12",
+       3.6
+      ],
+      [
+       "2026-01",
+       3.5
+      ],
+      [
+       "2026-02",
+       3.0
+      ],
+      [
+       "2026-04",
+       4.0
+      ],
+      [
+       "2026-05",
+       4.5
+      ],
+      [
+       "2026-06",
+       5.0
+      ],
+      [
+       "2026-07",
+       4.3
+      ],
+      [
+       "2026-08",
+       4.4
+      ],
+      [
+       "2026-09",
+       4.5
+      ],
+      [
+       "2026-10",
+       5.2
+      ]
+     ]
+    },
+    "core": {
+     "label": "Core CPI",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 3,
+     "src": "Stats SA / TradingEconomics",
+     "url": "https://tradingeconomics.com/south-africa/core-inflation-rate",
+     "signal": "bull",
+     "meaning": "Core at 4.2% shows second-round effects spreading beyond fuel. This is the reason three MPC members voted for a hike.",
+     "pts": [
+      [
+       "2026-05",
+       3.8
+      ],
+      [
+       "2026-06",
+       4.1
+      ],
+      [
+       "2026-07",
+       4.2
+      ],
+      [
+       "2026-08",
+       4.1
+      ],
+      [
+       "2026-09",
+       4.0
+      ],
+      [
+       "2026-10",
+       4.2
+      ]
+     ]
+    },
+    "unemp": {
+     "label": "Unemployment rate",
+     "basis": "%",
+     "freq": "Q",
+     "agg": "avg",
+     "src": "Stats SA QLFS",
+     "url": "https://statssa.gov.za/?PPN=P0211&SCH=74513&amp=&amp=&page_id=1856",
+     "signal": "bear",
+     "meaning": "Unemployment rose from 31.4% (Q4 2025) to 33.7%, the cost of weak growth and higher rates. That is politically and fiscally negative for SA assets.",
+     "rel": [
+      {
+       "r": "Q2 2026",
+       "d": "2026-08-11",
+       "a": 33.6,
+       "p": 32.7,
+       "f": 33.1,
+       "ft": "TE"
+      },
+      {
+       "r": "Q3 2026",
+       "d": "2026-11-10",
+       "a": 33.7,
+       "p": 33.6,
+       "f": 32.5,
+       "ft": "TE"
+      },
+      {
+       "r": "Q4 2026",
+       "d": "2027-02-16",
+       "a": null,
+       "p": 33.7,
+       "f": 33.2,
+       "ft": "TE"
+      }
+     ],
+     "pts": [
+      [
+       "2024-10",
+       31.9
+      ],
+      [
+       "2025-01",
+       32.9
+      ],
+      [
+       "2025-04",
+       33.2
+      ],
+      [
+       "2025-07",
+       31.9
+      ],
+      [
+       "2025-10",
+       31.4
+      ],
+      [
+       "2026-01",
+       32.7
+      ],
+      [
+       "2026-04",
+       33.6
+      ],
+      [
+       "2026-07",
+       33.7
+      ]
+     ]
+    },
+    "gdp": {
+     "label": "Real GDP growth",
+     "basis": "% q/q",
+     "freq": "Q",
+     "agg": "avg",
+     "src": "IMF IFS via FRED (NGDPRSAXDCZAQ) to Q4 2025; Stats SA after",
+     "url": "https://fred.stlouisfed.org/series/NGDPRSAXDCZAQ",
+     "signal": "bear",
+     "meaning": "Growth averages under 0.3% a quarter, too slow to cut unemployment or attract strong inflows. That is bearish for domestic cyclicals and limits ZAR upside.",
+     "rel": [
+      {
+       "r": "Q2 2026",
+       "d": "2026-09-08",
+       "a": -0.2,
+       "p": 0.4,
+       "f": -0.1,
+       "ft": "cons"
+      },
+      {
+       "r": "Q3 2026",
+       "d": "2026-12-01",
+       "a": 0.4,
+       "p": -0.1,
+       "f": 0.6,
+       "ft": "TE"
+      },
+      {
+       "r": "Q4 2026",
+       "d": "2027-03-09",
+       "a": null,
+       "p": 0.4,
+       "f": null,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-10",
+       0.4
+      ],
+      [
+       "2025-01",
+       0.1
+      ],
+      [
+       "2025-04",
+       0.8
+      ],
+      [
+       "2025-07",
+       0.3
+      ],
+      [
+       "2025-10",
+       0.4
+      ],
+      [
+       "2026-01",
+       0.4
+      ],
+      [
+       "2026-04",
+       -0.1
+      ],
+      [
+       "2026-07",
+       0.4
+      ]
+     ]
+    },
+    "rate": {
+     "label": "SARB repo rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "last",
+     "src": "SARB decisions (bond.co.za, 2025 history pending verification)",
+     "url": "https://bond.co.za/interest-rate-forecast-south-africa",
+     "signal": "bull",
+     "meaning": "The repo rate was cut to 6.75% by Nov 2025, then hiked twice in 2026 to 7.25%. A real rate of ~2% plus the S&P upgrade makes attractive carry, which supports ZAR.",
+     "rel": [
+      {
+       "r": "23 Sep",
+       "d": "2026-09-23",
+       "a": 7.25,
+       "p": 7.0,
+       "f": 7.25,
+       "ft": "cons"
+      },
+      {
+       "r": "19 Nov",
+       "d": "2026-11-19",
+       "a": 7.25,
+       "p": 7.25,
+       "f": 7.25,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       7.75
+      ],
+      [
+       "2025-01",
+       7.5
+      ],
+      [
+       "2025-02",
+       7.5
+      ],
+      [
+       "2025-03",
+       7.5
+      ],
+      [
+       "2025-04",
+       7.5
+      ],
+      [
+       "2025-05",
+       7.25
+      ],
+      [
+       "2025-06",
+       7.25
+      ],
+      [
+       "2025-07",
+       7.0
+      ],
+      [
+       "2025-08",
+       7.0
+      ],
+      [
+       "2025-09",
+       7.0
+      ],
+      [
+       "2025-10",
+       7.0
+      ],
+      [
+       "2025-11",
+       6.75
+      ],
+      [
+       "2025-12",
+       6.75
+      ],
+      [
+       "2026-01",
+       6.75
+      ],
+      [
+       "2026-02",
+       6.75
+      ],
+      [
+       "2026-03",
+       6.75
+      ],
+      [
+       "2026-04",
+       6.75
+      ],
+      [
+       "2026-05",
+       7.0
+      ],
+      [
+       "2026-06",
+       7.0
+      ],
+      [
+       "2026-07",
+       7.0
+      ],
+      [
+       "2026-08",
+       7.0
+      ],
+      [
+       "2026-09",
+       7.25
+      ],
+      [
+       "2026-10",
+       7.25
+      ],
+      [
+       "2026-11",
+       7.25
+      ]
+     ]
+    }
+   },
+   "bias": {
+    "call": "Mildly bullish",
+    "score": 1,
+    "why": "A ~2% real rate and the S&P upgrade attract inflows. Weak growth, rising unemployment and a hawkish Fed are the risks.",
+    "assets": "JSE: banks and SA bonds benefit from the upgrade; retailers are hurt by higher rates."
+   }
+  },
+  "CA": {
+   "name": "Canada",
+   "short": "Canada",
+   "ccy": "CAD",
+   "bank": "Bank of Canada",
+   "rateLabel": "Overnight rate target",
+   "rate": "2.50%",
+   "rateNow": 2.5,
+   "stance": "Hiking",
+   "lastMove": "+25bp to 2.50% on 28 Oct 2026, the first hike since 2023.",
+   "next": {
+    "date": "2026-12-09",
+    "time": "16:45",
+    "expect": "~94% priced for a hike to 2.75%."
+   },
+   "markets": "",
+   "ind": {
+    "cpi": {
+     "v": "3.1%",
+     "p": "Oct 2026",
+     "prev": "3.1%"
+    },
+    "core": {
+     "v": "1.8%",
+     "p": "Oct 2026 (ex food & energy)",
+     "prev": "2.1%"
+    },
+    "gdp": {
+     "v": "2.2%",
+     "p": "Q3 2026, annualised",
+     "prev": "4.1%"
+    },
+    "unemp": {
+     "v": "6.4%",
+     "p": "Nov 2026",
+     "prev": "6.7%"
+    }
+   },
+   "events": [
+    {
+     "date": "2026-12-09",
+     "time": "16:45",
+     "what": "Bank of Canada rate decision",
+     "high": true,
+     "series": "rate"
+    },
+    {
+     "date": "2026-12-14",
+     "time": "15:30",
+     "what": "CPI inflation · Nov 2026",
+     "series": "cpi"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "15:30",
+     "what": "Jobs report · Dec 2026",
+     "series": "unemp"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-04",
+     "h": "Jobs +24,000; unemployment falls to 6.4%",
+     "d": "Most of the drop came from fewer people looking for work.",
+     "impact": "high",
+     "src": "Statistics Canada",
+     "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+    },
+    {
+     "date": "2026-11-30",
+     "h": "Q3 GDP +2.2% annualised, beating forecasts",
+     "d": "Above the 1.5% consensus and the BoC's 2% forecast.",
+     "impact": "med",
+     "src": "Beinsure",
+     "url": "https://beinsure.com/news/canadas-economic-growth-beating-forecasts/"
+    },
+    {
+     "date": "2026-11-16",
+     "h": "CPI holds at 3.1% in October; core cools",
+     "d": "Natural gas, gasoline and groceries pushed prices up.",
+     "impact": "med",
+     "src": "Statistics Canada",
+     "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm"
+    }
+   ],
+   "view": "A hike to 2.75% is almost fully priced. Cooling core inflation supports the 'last for a while' hint, so a dovish hike is the risk for CAD. Oil near $93 is the support.",
+   "series": {
+    "cpi": {
+     "label": "CPI inflation",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 2,
+     "src": "Statistics Canada via YCharts",
+     "url": "https://ycharts.com/indicators/canada_inflation_rate",
+     "signal": "bull",
+     "meaning": "Inflation climbed from 1.7% (mid-2025) to 3.1%, above the 1–3% band, almost all from energy (core 1.8%). The BoC is hiking on pass-through risk, which is modestly CAD-positive.",
+     "rel": [
+      {
+       "r": "Sep 2026",
+       "d": "2026-10-19",
+       "a": 3.1,
+       "p": 3.0,
+       "f": 3.2,
+       "ft": "cons"
+      },
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-16",
+       "a": 3.1,
+       "p": 3.1,
+       "f": 3.2,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-14",
+       "a": null,
+       "p": 3.1,
+       "f": 3.1,
+       "ft": "TE"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       1.8
+      ],
+      [
+       "2025-01",
+       1.9
+      ],
+      [
+       "2025-02",
+       2.6
+      ],
+      [
+       "2025-03",
+       2.3
+      ],
+      [
+       "2025-04",
+       1.7
+      ],
+      [
+       "2025-05",
+       1.7
+      ],
+      [
+       "2025-06",
+       1.9
+      ],
+      [
+       "2025-07",
+       1.7
+      ],
+      [
+       "2025-08",
+       1.9
+      ],
+      [
+       "2025-09",
+       2.4
+      ],
+      [
+       "2025-10",
+       2.2
+      ],
+      [
+       "2025-11",
+       2.2
+      ],
+      [
+       "2025-12",
+       2.4
+      ],
+      [
+       "2026-01",
+       2.3
+      ],
+      [
+       "2026-02",
+       1.8
+      ],
+      [
+       "2026-03",
+       2.4
+      ],
+      [
+       "2026-04",
+       2.8
+      ],
+      [
+       "2026-05",
+       3.2
+      ],
+      [
+       "2026-06",
+       2.8
+      ],
+      [
+       "2026-07",
+       3.0
+      ],
+      [
+       "2026-08",
+       3.0
+      ],
+      [
+       "2026-09",
+       3.1
+      ],
+      [
+       "2026-10",
+       3.1
+      ]
+     ]
+    },
+    "unemp": {
+     "label": "Unemployment rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "avg",
+     "src": "OECD via FRED (LRHUTTTTCAM156S); Nov from StatCan",
+     "url": "https://fred.stlouisfed.org/series/LRHUTTTTCAM156S",
+     "signal": "neutral",
+     "meaning": "Unemployment has hovered at 6.4–7.1% for two years; November's drop to 6.4% came from fewer job seekers. The slack argues the BoC stops soon.",
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-06",
+       "a": 6.7,
+       "p": 6.5,
+       "f": 6.5,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-04",
+       "a": 6.4,
+       "p": 6.7,
+       "f": 6.6,
+       "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-08",
+       "a": null,
+       "p": 6.4,
+       "f": null,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       6.7
+      ],
+      [
+       "2025-01",
+       6.7
+      ],
+      [
+       "2025-02",
+       6.6
+      ],
+      [
+       "2025-03",
+       6.8
+      ],
+      [
+       "2025-04",
+       6.9
+      ],
+      [
+       "2025-05",
+       7.0
+      ],
+      [
+       "2025-06",
+       6.9
+      ],
+      [
+       "2025-07",
+       6.9
+      ],
+      [
+       "2025-08",
+       7.1
+      ],
+      [
+       "2025-09",
+       7.1
+      ],
+      [
+       "2025-10",
+       6.9
+      ],
+      [
+       "2025-11",
+       6.6
+      ],
+      [
+       "2025-12",
+       6.8
+      ],
+      [
+       "2026-01",
+       6.5
+      ],
+      [
+       "2026-02",
+       6.7
+      ],
+      [
+       "2026-03",
+       6.7
+      ],
+      [
+       "2026-04",
+       6.9
+      ],
+      [
+       "2026-05",
+       6.6
+      ],
+      [
+       "2026-06",
+       6.5
+      ],
+      [
+       "2026-07",
+       6.4
+      ],
+      [
+       "2026-08",
+       6.4
+      ],
+      [
+       "2026-09",
+       6.5
+      ],
+      [
+       "2026-10",
+       6.7
+      ],
+      [
+       "2026-11",
+       6.4
+      ]
+     ]
+    },
+    "gdp": {
+     "label": "Real GDP growth",
+     "basis": "% q/q annualised",
+     "freq": "Q",
+     "agg": "avg",
+     "src": "IMF IFS via FRED (NGDPRSAXDCCAQ), computed; Q2–Q3 2026 StatCan",
+     "url": "https://fred.stlouisfed.org/series/NGDPRSAXDCCAQ",
+     "signal": "bull",
+     "meaning": "Growth is solid: 4.1% (revised) in Q2 and 2.2% in Q3 after near-zero late 2025, with oil prices helping.",
+     "rel": [
+      {
+       "r": "Q2 2026",
+       "d": "2026-08-28",
+       "a": 3.3,
+       "p": 0.3,
+       "f": 3.4,
+       "ft": "cons"
+      },
+      {
+       "r": "Q3 2026",
+       "d": "2026-11-30",
+       "a": 2.2,
+       "p": 4.1,
+       "f": 1.5,
+       "ft": "cons"
+      },
+      {
+       "r": "Q4 2026",
+       "d": "2027-03-01",
+       "a": null,
+       "p": 2.2,
+       "f": null,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-10",
+       2.8
+      ],
+      [
+       "2025-01",
+       2.9
+      ],
+      [
+       "2025-04",
+       -1.0
+      ],
+      [
+       "2025-07",
+       1.9
+      ],
+      [
+       "2025-10",
+       -1.0
+      ],
+      [
+       "2026-01",
+       0.3
+      ],
+      [
+       "2026-04",
+       4.1
+      ],
+      [
+       "2026-07",
+       2.2
+      ]
+     ]
+    },
+    "rate": {
+     "label": "BoC overnight rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "last",
+     "src": "Bank of Canada decisions (2025 history pending verification)",
+     "url": "https://www.retiresmarter.ca/blog/bank-of-canada-2026-every-rate-decision-2027-dates/",
+     "signal": "neutral",
+     "meaning": "The BoC cut from 3.25% to 2.25% in 2025 and made its first hike, to 2.50%, in Oct 2026; 2.75% is expected on 9 Dec. It is still a low yielder, so carry appeal is limited.",
+     "rel": [
+      {
+       "r": "28 Oct",
+       "d": "2026-10-28",
+       "a": 2.5,
+       "p": 2.25,
+       "f": 2.5,
+       "ft": "cons"
+      },
+      {
+       "r": "9 Dec",
+       "d": "2026-12-09",
+       "a": null,
+       "p": 2.5,
+       "f": 2.75,
+       "ft": "mkt"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       3.25
+      ],
+      [
+       "2025-01",
+       3.0
+      ],
+      [
+       "2025-02",
+       3.0
+      ],
+      [
+       "2025-03",
+       2.75
+      ],
+      [
+       "2025-04",
+       2.75
+      ],
+      [
+       "2025-05",
+       2.75
+      ],
+      [
+       "2025-06",
+       2.75
+      ],
+      [
+       "2025-07",
+       2.75
+      ],
+      [
+       "2025-08",
+       2.75
+      ],
+      [
+       "2025-09",
+       2.5
+      ],
+      [
+       "2025-10",
+       2.25
+      ],
+      [
+       "2025-11",
+       2.25
+      ],
+      [
+       "2025-12",
+       2.25
+      ],
+      [
+       "2026-01",
+       2.25
+      ],
+      [
+       "2026-02",
+       2.25
+      ],
+      [
+       "2026-03",
+       2.25
+      ],
+      [
+       "2026-04",
+       2.25
+      ],
+      [
+       "2026-05",
+       2.25
+      ],
+      [
+       "2026-06",
+       2.25
+      ],
+      [
+       "2026-07",
+       2.25
+      ],
+      [
+       "2026-08",
+       2.25
+      ],
+      [
+       "2026-09",
+       2.25
+      ],
+      [
+       "2026-10",
+       2.5
+      ],
+      [
+       "2026-11",
+       2.5
+      ]
+     ]
+    }
+   },
+   "bias": {
+    "call": "Neutral",
+    "score": 0,
+    "why": "The hike is priced and core inflation is cooling. Oil near $93 is the support.",
+    "assets": "TSX: energy supported; rate-sensitive stocks capped."
+   }
+  },
+  "AU": {
+   "name": "Australia",
+   "short": "Australia",
+   "ccy": "AUD",
+   "bank": "Reserve Bank of Australia",
+   "rateLabel": "Cash rate target",
+   "rate": "4.85%",
+   "rateNow": 4.85,
+   "stance": "Hiking (pause expected)",
+   "lastMove": "+25bp to 4.85% on 3 Nov 2026 (6–3 vote): the fifth hike of 2026 and the highest since 2008.",
+   "next": {
+    "date": "2026-12-08",
+    "time": "05:30",
+    "expect": "A hold at 4.85% is widely expected; the statement tone is key."
+   },
+   "markets": "",
+   "ind": {
+    "cpi": {
+     "v": "4.9%",
+     "p": "Oct 2026",
+     "prev": "4.3%"
+    },
+    "core": {
+     "v": "3.8%",
+     "p": "Oct 2026 (trimmed mean)",
+     "prev": "3.6%"
+    },
+    "gdp": {
+     "v": "0.3%",
+     "p": "Q3 2026, q/q",
+     "prev": "0.5%"
+    },
+    "unemp": {
+     "v": "4.9%",
+     "p": "Oct 2026",
+     "prev": "4.7%"
+    }
+   },
+   "events": [
+    {
+     "date": "2026-12-08",
+     "time": "05:30",
+     "what": "RBA cash rate decision",
+     "high": true,
+     "series": "rate"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "02:30",
+     "what": "Jobs report · Nov 2026",
+     "series": "unemp"
+    },
+    {
+     "date": "2027-01-06",
+     "time": "02:30",
+     "what": "CPI inflation · Nov 2026",
+     "series": "cpi"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-25",
+     "h": "Inflation jumps to 4.9%, highest in three years",
+     "d": "Housing +6.4% and transport +10.6% year on year.",
+     "impact": "high",
+     "src": "ABS",
+     "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release"
+    },
+    {
+     "date": "2026-11-19",
+     "h": "Unemployment rises to 4.9%; 43,500 jobs lost",
+     "d": "The highest since October 2021.",
+     "impact": "high",
+     "src": "Babypips",
+     "url": "https://www.babypips.com/news/headline-australia-unemployment-46-aud-slides-rba-doubts-2026-11-19"
+    },
+    {
+     "date": "2026-11-03",
+     "h": "RBA hikes to 4.85%, fifth rise of 2026",
+     "d": "The vote was 6–3.",
+     "impact": "med",
+     "src": "RBA Watch",
+     "url": "https://rbawatch.com.au/"
+    }
+   ],
+   "view": "With inflation and unemployment both at 4.9%, the mix looks like stagflation. A hold is the base case. A hawkish hold supports AUD; any hint that the cycle is over weakens it.",
+   "series": {
+    "cpi": {
+     "label": "CPI inflation (monthly)",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 2.5,
+     "src": "ABS complete monthly CPI (series starts Apr 2025)",
+     "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+     "signal": "bull",
+     "meaning": "Inflation jumped from 1.9% (Jun 2025) to 4.9%, the highest in three years and well above the 2–3% band. That keeps the RBA on hold with a hiking bias.",
+     "rel": [
+      {
+       "r": "Sep 2026",
+       "d": "2026-10-28",
+       "a": 4.3,
+       "p": 4.0,
+       "f": 4.2,
+       "ft": "cons"
+      },
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-25",
+       "a": 4.9,
+       "p": 4.3,
+       "f": 4.7,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2027-01-06",
+       "a": null,
+       "p": 4.9,
+       "f": 4.7,
+       "ft": "TE"
+      }
+     ],
+     "pts": [
+      [
+       "2025-04",
+       2.4
+      ],
+      [
+       "2025-05",
+       2.1
+      ],
+      [
+       "2025-06",
+       1.9
+      ],
+      [
+       "2025-07",
+       3.0
+      ],
+      [
+       "2025-08",
+       3.2
+      ],
+      [
+       "2025-09",
+       3.6
+      ],
+      [
+       "2025-10",
+       3.8
+      ],
+      [
+       "2025-11",
+       3.4
+      ],
+      [
+       "2025-12",
+       3.8
+      ],
+      [
+       "2026-01",
+       3.8
+      ],
+      [
+       "2026-02",
+       3.7
+      ],
+      [
+       "2026-03",
+       4.6
+      ],
+      [
+       "2026-04",
+       4.2
+      ],
+      [
+       "2026-05",
+       4.0
+      ],
+      [
+       "2026-06",
+       3.8
+      ],
+      [
+       "2026-07",
+       3.5
+      ],
+      [
+       "2026-08",
+       4.0
+      ],
+      [
+       "2026-09",
+       4.3
+      ],
+      [
+       "2026-10",
+       4.9
+      ]
+     ]
+    },
+    "core": {
+     "label": "Trimmed-mean CPI",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 2.5,
+     "src": "ABS / TradingEconomics",
+     "url": "https://tradingeconomics.com/australia/inflation-cpi",
+     "signal": "bull",
+     "meaning": "The trimmed mean is at 3.8% and rising, so underlying inflation is climbing too, not just fuel.",
+     "pts": [
+      [
+       "2026-01",
+       3.3
+      ],
+      [
+       "2026-02",
+       3.3
+      ],
+      [
+       "2026-03",
+       3.3
+      ],
+      [
+       "2026-04",
+       3.4
+      ],
+      [
+       "2026-05",
+       3.6
+      ],
+      [
+       "2026-06",
+       3.6
+      ],
+      [
+       "2026-08",
+       3.6
+      ],
+      [
+       "2026-09",
+       3.6
+      ],
+      [
+       "2026-10",
+       3.8
+      ]
+     ]
+    },
+    "unemp": {
+     "label": "Unemployment rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "avg",
+     "src": "OECD via FRED (LRHUTTTTAUM156S); Oct from ABS",
+     "url": "https://fred.stlouisfed.org/series/LRHUTTTTAUM156S",
+     "signal": "bear",
+     "meaning": "Unemployment rose from ~4.0% to 4.9%: the five hikes are biting. Rising joblessness makes more hikes harder, which is AUD-negative.",
+     "rel": [
+      {
+       "r": "Sep 2026",
+       "d": "2026-10-15",
+       "a": 4.7,
+       "p": 4.7,
+       "f": 4.6,
+       "ft": "cons"
+      },
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-19",
+       "a": 4.9,
+       "p": 4.7,
+       "f": 4.7,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-17",
+       "a": null,
+       "p": 4.9,
+       "f": 4.9,
+       "ft": "TE"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       4.0
+      ],
+      [
+       "2025-01",
+       4.1
+      ],
+      [
+       "2025-02",
+       4.1
+      ],
+      [
+       "2025-03",
+       4.1
+      ],
+      [
+       "2025-04",
+       4.1
+      ],
+      [
+       "2025-05",
+       4.1
+      ],
+      [
+       "2025-06",
+       4.3
+      ],
+      [
+       "2025-07",
+       4.3
+      ],
+      [
+       "2025-08",
+       4.2
+      ],
+      [
+       "2025-09",
+       4.4
+      ],
+      [
+       "2025-10",
+       4.3
+      ],
+      [
+       "2025-11",
+       4.3
+      ],
+      [
+       "2025-12",
+       4.1
+      ],
+      [
+       "2026-01",
+       4.1
+      ],
+      [
+       "2026-02",
+       4.3
+      ],
+      [
+       "2026-03",
+       4.3
+      ],
+      [
+       "2026-04",
+       4.5
+      ],
+      [
+       "2026-05",
+       4.4
+      ],
+      [
+       "2026-06",
+       4.4
+      ],
+      [
+       "2026-07",
+       4.5
+      ],
+      [
+       "2026-08",
+       4.7
+      ],
+      [
+       "2026-09",
+       4.7
+      ],
+      [
+       "2026-10",
+       4.9
+      ]
+     ]
+    },
+    "gdp": {
+     "label": "Real GDP growth",
+     "basis": "% q/q",
+     "freq": "Q",
+     "agg": "avg",
+     "src": "IMF IFS via FRED (NGDPRSAXDCAUQ), computed; Q3 2026 ABS",
+     "url": "https://fred.stlouisfed.org/series/NGDPRSAXDCAUQ",
+     "signal": "bear",
+     "meaning": "Growth slowed to 0.3% q/q, with net trade a drag and households cautious.",
+     "rel": [
+      {
+       "r": "Q2 2026",
+       "d": "2026-09-02",
+       "a": 0.4,
+       "p": 0.3,
+       "f": 0.3,
+       "ft": "cons"
+      },
+      {
+       "r": "Q3 2026",
+       "d": "2026-12-02",
+       "a": 0.3,
+       "p": 0.5,
+       "f": 0.5,
+       "ft": "cons"
+      },
+      {
+       "r": "Q4 2026",
+       "d": "2027-03-03",
+       "a": null,
+       "p": 0.3,
+       "f": 0.2,
+       "ft": "TE"
+      }
+     ],
+     "pts": [
+      [
+       "2024-10",
+       0.4
+      ],
+      [
+       "2025-01",
+       0.4
+      ],
+      [
+       "2025-04",
+       0.8
+      ],
+      [
+       "2025-07",
+       0.5
+      ],
+      [
+       "2025-10",
+       0.9
+      ],
+      [
+       "2026-01",
+       0.3
+      ],
+      [
+       "2026-04",
+       0.4
+      ],
+      [
+       "2026-07",
+       0.3
+      ]
+     ]
+    },
+    "rate": {
+     "label": "RBA cash rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "last",
+     "src": "RBA decisions (Lendology; 2025 history pending verification)",
+     "url": "https://www.lendology.com.au/blog/rba-cash-rate/",
+     "signal": "neutral",
+     "meaning": "Five hikes in 2026 (3.60%→4.85%) took the rate to its highest since 2008. The cycle is near its peak, and markets price a hold.",
+     "rel": [
+      {
+       "r": "29 Sep",
+       "d": "2026-09-29",
+       "a": 4.6,
+       "p": 4.35,
+       "f": null,
+       "ft": "cons"
+      },
+      {
+       "r": "3 Nov",
+       "d": "2026-11-03",
+       "a": 4.85,
+       "p": 4.6,
+       "f": 4.85,
+       "ft": "mkt"
+      },
+      {
+       "r": "8 Dec",
+       "d": "2026-12-08",
+       "a": null,
+       "p": 4.85,
+       "f": 4.85,
+       "ft": "mkt"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       4.35
+      ],
+      [
+       "2025-01",
+       4.35
+      ],
+      [
+       "2025-02",
+       4.1
+      ],
+      [
+       "2025-03",
+       4.1
+      ],
+      [
+       "2025-04",
+       4.1
+      ],
+      [
+       "2025-05",
+       3.85
+      ],
+      [
+       "2025-06",
+       3.85
+      ],
+      [
+       "2025-07",
+       3.85
+      ],
+      [
+       "2025-08",
+       3.6
+      ],
+      [
+       "2025-09",
+       3.6
+      ],
+      [
+       "2025-10",
+       3.6
+      ],
+      [
+       "2025-11",
+       3.6
+      ],
+      [
+       "2025-12",
+       3.6
+      ],
+      [
+       "2026-01",
+       3.6
+      ],
+      [
+       "2026-02",
+       3.85
+      ],
+      [
+       "2026-03",
+       4.1
+      ],
+      [
+       "2026-04",
+       4.1
+      ],
+      [
+       "2026-05",
+       4.35
+      ],
+      [
+       "2026-06",
+       4.35
+      ],
+      [
+       "2026-07",
+       4.35
+      ],
+      [
+       "2026-08",
+       4.35
+      ],
+      [
+       "2026-09",
+       4.6
+      ],
+      [
+       "2026-10",
+       4.6
+      ],
+      [
+       "2026-11",
+       4.85
+      ]
+     ]
+    }
+   },
+   "bias": {
+    "call": "Mildly bearish",
+    "score": -1,
+    "why": "Peak-rate risk, unemployment at 4.9% and slowing growth outweigh hot inflation.",
+    "assets": "ASX: rate-sensitives and consumer names under pressure."
+   }
+  },
+  "CH": {
+   "name": "Switzerland",
+   "short": "Switzerland",
+   "ccy": "CHF",
+   "bank": "Swiss National Bank",
+   "rateLabel": "SNB policy rate",
+   "rate": "0.00%",
+   "rateNow": 0.0,
+   "stance": "On hold",
+   "lastMove": "Cut to 0% in June 2025; held at every 2026 assessment.",
+   "next": {
+    "date": "2026-12-10",
+    "time": "11:00",
+    "expect": "A hold at 0% is expected; Nomura sees no hike before 2028."
+   },
+   "markets": "CHF weakening vs USD as the policy gap widens (7 Dec).",
+   "ind": {
+    "cpi": {
+     "v": "1.4%",
+     "p": "Nov 2026",
+     "prev": "1.5%"
+    },
+    "core": {
+     "v": "0.6%",
+     "p": "Nov 2026",
+     "prev": "0.5%"
+    },
+    "gdp": {
+     "v": "0.2%",
+     "p": "Q3 2026, q/q",
+     "prev": "1.3%"
+    },
+    "unemp": {
+     "v": "3.1%",
+     "p": "Nov 2026 (registered)",
+     "prev": "3.0%"
+    }
+   },
+   "events": [
+    {
+     "date": "2026-12-10",
+     "time": "11:00",
+     "what": "SNB policy decision",
+     "high": true,
+     "series": "rate"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-07",
+     "h": "Franc weakens vs dollar ahead of Fed and SNB",
+     "d": "Investors expect the SNB to stay at 0% while the Fed hikes.",
+     "impact": "med",
+     "src": "TMGM",
+     "url": "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-weakens-against-us-dollar-focus-is-on-fed-snb-policy-202612070711"
+    },
+    {
+     "date": "2026-12-02",
+     "h": "Inflation eases to 1.4% in November",
+     "d": "Prices fell 0.3% on the month.",
+     "impact": "med",
+     "src": "Federal Statistical Office",
+     "url": "https://www.bfs.admin.ch/en/newnsb/ahdpI2kd9Lw7"
+    },
+    {
+     "date": "2026-11-30",
+     "h": "Q3 GDP +0.2%, led by industry",
+     "d": "Services stalled; household spending was solid.",
+     "impact": "med",
+     "src": "SECO",
+     "url": "https://www.seco.admin.ch/en/newnsb/u8yX5hRNMGol"
+    }
+   ],
+   "view": "At 0% with core inflation at 0.6%, the SNB is the clear outlier as peers hike. That favours CHF as a funding currency; Gulf risk-off flows are the main offset.",
+   "series": {
+    "cpi": {
+     "label": "Inflation (HICP)",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 2,
+     "src": "Eurostat HICP via YCharts (national CPI: 1.4% Nov)",
+     "url": "https://ycharts.com/indicators/switzerland_inflation_rate",
+     "note": "Chart uses the EU-harmonised index; the tile shows national CPI.",
+     "signal": "bear",
+     "meaning": "Inflation rose from ~0% through 2025 to 1.4–1.6%, within the SNB's 0–2% range, so the SNB has no urgency to hike. Bearish for CHF against hiking peers.",
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-03",
+       "a": 1.5,
+       "p": 1.0,
+       "f": 1.3,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-02",
+       "a": 1.4,
+       "p": 1.5,
+       "f": 1.3,
+       "ft": "TE"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       0.4
+      ],
+      [
+       "2025-01",
+       0.2
+      ],
+      [
+       "2025-02",
+       0.1
+      ],
+      [
+       "2025-03",
+       0.1
+      ],
+      [
+       "2025-04",
+       0.3
+      ],
+      [
+       "2025-05",
+       -0.2
+      ],
+      [
+       "2025-06",
+       0.2
+      ],
+      [
+       "2025-07",
+       0.1
+      ],
+      [
+       "2025-08",
+       0.0
+      ],
+      [
+       "2025-09",
+       0.0
+      ],
+      [
+       "2025-10",
+       0.1
+      ],
+      [
+       "2025-11",
+       0.0
+      ],
+      [
+       "2025-12",
+       0.2
+      ],
+      [
+       "2026-01",
+       0.2
+      ],
+      [
+       "2026-02",
+       0.5
+      ],
+      [
+       "2026-03",
+       0.6
+      ],
+      [
+       "2026-04",
+       0.5
+      ],
+      [
+       "2026-05",
+       0.9
+      ],
+      [
+       "2026-06",
+       0.7
+      ],
+      [
+       "2026-07",
+       0.7
+      ],
+      [
+       "2026-08",
+       0.9
+      ],
+      [
+       "2026-09",
+       1.2
+      ],
+      [
+       "2026-10",
+       1.6
+      ]
+     ]
+    },
+    "unemp": {
+     "label": "Unemployment (registered)",
+     "basis": "%",
+     "freq": "M",
+     "agg": "avg",
+     "src": "SECO via TradingEconomics",
+     "url": "https://tradingeconomics.com/switzerland/unemployment-rate",
+     "note": "Only Jul–Nov 2026 loaded so far.",
+     "signal": "bear",
+     "meaning": "Registered unemployment edged up to 3.1%, the highest since March.",
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-05",
+       "a": 3.0,
+       "p": 3.0,
+       "f": 3.1,
+       "ft": "TE"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-07",
+       "a": 3.1,
+       "p": 3.0,
+       "f": 3.0,
+       "ft": "TE"
+      }
+     ],
+     "pts": [
+      [
+       "2026-07",
+       3.0
+      ],
+      [
+       "2026-08",
+       3.0
+      ],
+      [
+       "2026-09",
+       3.0
+      ],
+      [
+       "2026-10",
+       3.0
+      ],
+      [
+       "2026-11",
+       3.1
+      ]
+     ]
+    },
+    "gdp": {
+     "label": "Real GDP growth",
+     "basis": "% q/q",
+     "freq": "Q",
+     "agg": "avg",
+     "src": "Eurostat via FRED (CLVMNACSAB1GQCH), computed; 2026 SECO sport-adjusted",
+     "url": "https://www.seco.admin.ch/en/gross-domestic-product",
+     "signal": "neutral",
+     "meaning": "A Q2 boom (+1.3%) was followed by 0.2% in Q3: industry is leading while services are flat.",
+     "rel": [
+      {
+       "r": "Q3 flash",
+       "d": "2026-11-16",
+       "a": 0.2,
+       "p": 1.5,
+       "f": 0.7,
+       "ft": "TE"
+      },
+      {
+       "r": "Q3 final",
+       "d": "2026-11-30",
+       "a": 0.2,
+       "p": 1.3,
+       "f": 0.2,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-10",
+       0.4
+      ],
+      [
+       "2025-01",
+       1.0
+      ],
+      [
+       "2025-04",
+       -0.1
+      ],
+      [
+       "2025-07",
+       -0.3
+      ],
+      [
+       "2025-10",
+       0.5
+      ],
+      [
+       "2026-01",
+       0.5
+      ],
+      [
+       "2026-04",
+       1.3
+      ],
+      [
+       "2026-07",
+       0.2
+      ]
+     ]
+    },
+    "rate": {
+     "label": "SNB policy rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "last",
+     "src": "SNB decisions (2025 history pending verification)",
+     "url": "https://brokeralarab.com/en/interest-rates/snb",
+     "signal": "bear",
+     "meaning": "The SNB cut to 0% in June 2025 and has held since, while peers hike. The widest rate gap in years makes CHF a funding currency: bearish CHF vs USD, EUR and GBP.",
+     "rel": [
+      {
+       "r": "24 Sep",
+       "d": "2026-09-24",
+       "a": 0.0,
+       "p": 0.0,
+       "f": 0.0,
+       "ft": "cons"
+      },
+      {
+       "r": "10 Dec",
+       "d": "2026-12-10",
+       "a": null,
+       "p": 0.0,
+       "f": 0.0,
+       "ft": "mkt"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       0.5
+      ],
+      [
+       "2025-01",
+       0.5
+      ],
+      [
+       "2025-02",
+       0.5
+      ],
+      [
+       "2025-03",
+       0.25
+      ],
+      [
+       "2025-04",
+       0.25
+      ],
+      [
+       "2025-05",
+       0.25
+      ],
+      [
+       "2025-06",
+       0.0
+      ],
+      [
+       "2025-07",
+       0.0
+      ],
+      [
+       "2025-08",
+       0.0
+      ],
+      [
+       "2025-09",
+       0.0
+      ],
+      [
+       "2025-10",
+       0.0
+      ],
+      [
+       "2025-11",
+       0.0
+      ],
+      [
+       "2025-12",
+       0.0
+      ],
+      [
+       "2026-01",
+       0.0
+      ],
+      [
+       "2026-02",
+       0.0
+      ],
+      [
+       "2026-03",
+       0.0
+      ],
+      [
+       "2026-04",
+       0.0
+      ],
+      [
+       "2026-05",
+       0.0
+      ],
+      [
+       "2026-06",
+       0.0
+      ],
+      [
+       "2026-07",
+       0.0
+      ],
+      [
+       "2026-08",
+       0.0
+      ],
+      [
+       "2026-09",
+       0.0
+      ],
+      [
+       "2026-10",
+       0.0
+      ],
+      [
+       "2026-11",
+       0.0
+      ]
+     ]
+    }
+   },
+   "bias": {
+    "call": "Mildly bearish",
+    "score": -1,
+    "why": "A 0% rate while peers hike makes CHF a funding currency. Gulf risk-off flows are the main offset.",
+    "assets": "SMI: defensive; a weaker CHF helps exporters."
+   }
+  },
+  "GB": {
+   "name": "United Kingdom",
+   "short": "UK",
+   "ccy": "GBP",
+   "bank": "Bank of England",
+   "rateLabel": "Bank Rate",
+   "rate": "4.00%",
+   "rateNow": 4.0,
+   "stance": "Hiking",
+   "lastMove": "+25bp to 4.00% on 5 Nov 2026 (8–1), the first rise since August 2023.",
+   "next": {
+    "date": "2026-12-17",
+    "time": "14:00",
+    "expect": "The market survey sees 4.25% by February."
+   },
+   "markets": "",
+   "ind": {
+    "cpi": {
+     "v": "3.6%",
+     "p": "Oct 2026",
+     "prev": "3.5%"
+    },
+    "core": {
+     "v": "2.8%",
+     "p": "Oct 2026",
+     "prev": "2.8%"
+    },
+    "gdp": {
+     "v": "0.7%",
+     "p": "Q3 2026, q/q",
+     "prev": "0.5%"
+    },
+    "unemp": {
+     "v": "4.6%",
+     "p": "Jul–Sep 2026",
+     "prev": "4.7%"
+    }
+   },
+   "events": [
+    {
+     "date": "2026-12-15",
+     "time": "09:00",
+     "what": "Jobs report · Oct 2026",
+     "series": "unemp"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "09:00",
+     "what": "CPI inflation · Nov 2026",
+     "high": true,
+     "series": "cpi"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "14:00",
+     "what": "Bank of England rate decision",
+     "high": true,
+     "series": "rate"
+    },
+    {
+     "date": "2026-12-22",
+     "time": "09:00",
+     "what": "GDP · Q3 final",
+     "series": "gdp"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-11-05",
+     "h": "BoE hikes to 4%, first rise since 2023",
+     "d": "Eight members voted for 4.00% and one for 4.25%.",
+     "impact": "high",
+     "src": "Bank of England",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026"
+    },
+    {
+     "date": "2026-11-30",
+     "h": "Q3 GDP +0.7%, strongest since early 2024",
+     "d": "Services led the growth.",
+     "impact": "med",
+     "src": "ICAEW",
+     "url": "https://www.icaew.com/insights/viewpoints-on-the-news/2026/nov-2026/suren-thiru-on-why-the-uk-economy-continues-to-defy-expectations"
+    },
+    {
+     "date": "2026-11-18",
+     "h": "CPI rises to 3.6% in October",
+     "d": "Goods inflation hit its highest since September 2023; core held at 2.8%.",
+     "impact": "med",
+     "src": "ONS",
+     "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026"
+    }
+   ],
+   "view": "The BoE has just started hiking, and strong Q3 growth gives it room. On 17 Dec the vote split matters more than the decision.",
+   "series": {
+    "cpi": {
+     "label": "CPI inflation",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 2,
+     "src": "ONS via YCharts / TradingEconomics",
+     "url": "https://ycharts.com/indicators/uk_inflation_rate",
+     "signal": "bull",
+     "meaning": "Inflation is 3.6% after dipping to 2.6% in June 2026, with goods and fuel pushing it up. The BoE is now hiking, which supports GBP.",
+     "rel": [
+      {
+       "r": "Sep 2026",
+       "d": "2026-10-21",
+       "a": 3.5,
+       "p": 3.1,
+       "f": 3.4,
+       "ft": "cons"
+      },
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-18",
+       "a": 3.6,
+       "p": 3.5,
+       "f": 3.7,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-16",
+       "a": null,
+       "p": 3.6,
+       "f": null,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       2.5
+      ],
+      [
+       "2025-01",
+       3.0
+      ],
+      [
+       "2025-02",
+       2.8
+      ],
+      [
+       "2025-03",
+       2.6
+      ],
+      [
+       "2025-04",
+       3.5
+      ],
+      [
+       "2025-05",
+       3.4
+      ],
+      [
+       "2025-06",
+       3.6
+      ],
+      [
+       "2025-07",
+       3.8
+      ],
+      [
+       "2025-08",
+       3.8
+      ],
+      [
+       "2025-09",
+       3.8
+      ],
+      [
+       "2025-10",
+       3.6
+      ],
+      [
+       "2025-11",
+       3.2
+      ],
+      [
+       "2025-12",
+       3.4
+      ],
+      [
+       "2026-01",
+       3.0
+      ],
+      [
+       "2026-02",
+       3.0
+      ],
+      [
+       "2026-03",
+       3.3
+      ],
+      [
+       "2026-04",
+       2.8
+      ],
+      [
+       "2026-05",
+       2.8
+      ],
+      [
+       "2026-06",
+       2.6
+      ],
+      [
+       "2026-07",
+       2.9
+      ],
+      [
+       "2026-08",
+       3.1
+      ],
+      [
+       "2026-09",
+       3.5
+      ],
+      [
+       "2026-10",
+       3.6
+      ]
+     ]
+    },
+    "core": {
+     "label": "Core CPI",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 2,
+     "src": "ONS via YCharts / TradingEconomics",
+     "url": "https://tradingeconomics.com/united-kingdom/core-inflation-rate",
+     "signal": "neutral",
+     "meaning": "Core is steady at 2.8%, so underlying pressure is contained and the BoE can move gradually.",
+     "pts": [
+      [
+       "2026-04",
+       2.5
+      ],
+      [
+       "2026-07",
+       2.6
+      ],
+      [
+       "2026-08",
+       2.6
+      ],
+      [
+       "2026-09",
+       2.8
+      ],
+      [
+       "2026-10",
+       2.8
+      ]
+     ]
+    },
+    "unemp": {
+     "label": "Unemployment rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "avg",
+     "src": "OECD via FRED (LRHUTTTTGBM156S) to Jul 2026",
+     "url": "https://fred.stlouisfed.org/series/LRHUTTTTGBM156S",
+     "note": "Chart is the OECD monthly series; ONS headline (3-month avg) is 4.6% for Jul–Sep.",
+     "signal": "bull",
+     "meaning": "Unemployment peaked at 5.2% in late 2025 and fell back to 4.6–4.7%. A healing labour market supports the BoE's hikes.",
+     "rel": [
+      {
+       "r": "Aug 2026",
+       "d": "2026-10-20",
+       "a": 4.7,
+       "p": 4.9,
+       "f": 4.9,
+       "ft": "cons"
+      },
+      {
+       "r": "Sep 2026",
+       "d": "2026-11-17",
+       "a": 4.6,
+       "p": 4.7,
+       "f": 4.7,
+       "ft": "cons"
+      },
+      {
+       "r": "Oct 2026",
+       "d": "2026-12-15",
+       "a": null,
+       "p": 4.6,
+       "f": 4.6,
+       "ft": "TE"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       4.4
+      ],
+      [
+       "2025-01",
+       4.5
+      ],
+      [
+       "2025-02",
+       4.6
+      ],
+      [
+       "2025-03",
+       4.6
+      ],
+      [
+       "2025-04",
+       4.7
+      ],
+      [
+       "2025-05",
+       4.7
+      ],
+      [
+       "2025-06",
+       4.7
+      ],
+      [
+       "2025-07",
+       4.8
+      ],
+      [
+       "2025-08",
+       5.0
+      ],
+      [
+       "2025-09",
+       5.1
+      ],
+      [
+       "2025-10",
+       5.1
+      ],
+      [
+       "2025-11",
+       5.2
+      ],
+      [
+       "2025-12",
+       5.2
+      ],
+      [
+       "2026-01",
+       4.9
+      ],
+      [
+       "2026-02",
+       5.0
+      ],
+      [
+       "2026-03",
+       4.9
+      ],
+      [
+       "2026-04",
+       4.9
+      ],
+      [
+       "2026-05",
+       4.9
+      ],
+      [
+       "2026-06",
+       4.9
+      ],
+      [
+       "2026-07",
+       4.7
+      ]
+     ]
+    },
+    "gdp": {
+     "label": "Real GDP growth",
+     "basis": "% q/q",
+     "freq": "Q",
+     "agg": "avg",
+     "src": "IMF IFS via FRED (NGDPRSAXDCGBQ), computed; 2026 ONS",
+     "url": "https://fred.stlouisfed.org/series/NGDPRSAXDCGBQ",
+     "signal": "bull",
+     "meaning": "Growth of 0.6%, 0.5% and 0.7% q/q in 2026 is the strongest run since 2024.",
+     "rel": [
+      {
+       "r": "Q2 final",
+       "d": "2026-09-30",
+       "a": 0.5,
+       "p": 0.6,
+       "f": 0.4,
+       "ft": "cons"
+      },
+      {
+       "r": "Q3 prelim.",
+       "d": "2026-11-12",
+       "a": 0.7,
+       "p": 0.5,
+       "f": 0.7,
+       "ft": "cons"
+      },
+      {
+       "r": "Q3 final",
+       "d": "2026-12-22",
+       "a": null,
+       "p": 0.5,
+       "f": 0.7,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-10",
+       0.4
+      ],
+      [
+       "2025-01",
+       0.6
+      ],
+      [
+       "2025-04",
+       0.2
+      ],
+      [
+       "2025-07",
+       0.1
+      ],
+      [
+       "2025-10",
+       0.1
+      ],
+      [
+       "2026-01",
+       0.6
+      ],
+      [
+       "2026-04",
+       0.5
+      ],
+      [
+       "2026-07",
+       0.7
+      ]
+     ]
+    },
+    "rate": {
+     "label": "Bank Rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "last",
+     "src": "Bank of England decisions (2025 history pending verification)",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+     "signal": "bull",
+     "meaning": "The BoE cut from 4.75% to 3.75% by Dec 2025, then made its first hike, to 4.00%, in Nov 2026. The market survey sees 4.25% by February.",
+     "rel": [
+      {
+       "r": "5 Nov",
+       "d": "2026-11-05",
+       "a": 4.0,
+       "p": 3.75,
+       "f": 4.0,
+       "ft": "cons"
+      },
+      {
+       "r": "17 Dec",
+       "d": "2026-12-17",
+       "a": null,
+       "p": 4.0,
+       "f": null,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       4.75
+      ],
+      [
+       "2025-01",
+       4.75
+      ],
+      [
+       "2025-02",
+       4.5
+      ],
+      [
+       "2025-03",
+       4.5
+      ],
+      [
+       "2025-04",
+       4.5
+      ],
+      [
+       "2025-05",
+       4.25
+      ],
+      [
+       "2025-06",
+       4.25
+      ],
+      [
+       "2025-07",
+       4.25
+      ],
+      [
+       "2025-08",
+       4.0
+      ],
+      [
+       "2025-09",
+       4.0
+      ],
+      [
+       "2025-10",
+       4.0
+      ],
+      [
+       "2025-11",
+       4.0
+      ],
+      [
+       "2025-12",
+       3.75
+      ],
+      [
+       "2026-01",
+       3.75
+      ],
+      [
+       "2026-02",
+       3.75
+      ],
+      [
+       "2026-03",
+       3.75
+      ],
+      [
+       "2026-04",
+       3.75
+      ],
+      [
+       "2026-05",
+       3.75
+      ],
+      [
+       "2026-06",
+       3.75
+      ],
+      [
+       "2026-07",
+       3.75
+      ],
+      [
+       "2026-08",
+       3.75
+      ],
+      [
+       "2026-09",
+       3.75
+      ],
+      [
+       "2026-10",
+       3.75
+      ],
+      [
+       "2026-11",
+       4.0
+      ]
+     ]
+    }
+   },
+   "bias": {
+    "call": "Mildly bullish",
+    "score": 1,
+    "why": "The BoE has started hiking, Q3 growth was strong at 0.7%, and unemployment is falling.",
+    "assets": "FTSE 100: a stronger GBP weighs on dollar earners; gilts under pressure."
+   }
+  },
+  "EU": {
+   "name": "Euro area",
+   "short": "Eurozone",
+   "ccy": "EUR",
+   "bank": "European Central Bank",
+   "rateLabel": "Deposit facility rate",
+   "rate": "2.50%",
+   "rateNow": 2.5,
+   "stance": "Hiking",
+   "lastMove": "+25bp on 11 Jun and 10 Sep 2026; held at 2.50% on 29 Oct.",
+   "next": {
+    "date": "2026-12-17",
+    "time": "15:15",
+    "expect": "~96% priced for a hike to 2.75%; new staff projections."
+   },
+   "markets": "",
+   "ind": {
+    "cpi": {
+     "v": "3.7%",
+     "p": "Nov 2026 (flash)",
+     "prev": "4.0%"
+    },
+    "core": {
+     "v": "2.4%",
+     "p": "Nov 2026 (flash)",
+     "prev": "2.6%"
+    },
+    "gdp": {
+     "v": "0.4%",
+     "p": "Q3 2026, q/q",
+     "prev": "0.6%"
+    },
+    "unemp": {
+     "v": "6.6%",
+     "p": "Oct 2026",
+     "prev": "6.5%"
+    }
+   },
+   "events": [
+    {
+     "date": "2026-12-17",
+     "time": "12:00",
+     "what": "CPI inflation · Nov final",
+     "series": "cpi"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "15:15",
+     "what": "ECB rate decision + projections",
+     "high": true,
+     "series": "rate"
+    },
+    {
+     "date": "2027-01-07",
+     "time": "12:00",
+     "what": "Unemployment · Nov 2026",
+     "series": "unemp"
+    }
+   ],
+   "news": [
+    {
+     "date": "2026-12-07",
+     "h": "Q3 GDP +0.4% q/q, +1.3% y/y",
+     "d": "Employment was stable.",
+     "impact": "med",
+     "src": "Eurostat",
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07122026-ap"
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Markets price ~96% chance of a December ECB hike",
+     "d": "OIS implies a 2.74% deposit rate after 17 Dec.",
+     "impact": "high",
+     "src": "Rate Probability",
+     "url": "https://rateprobability.com/ecb"
+    },
+    {
+     "date": "2026-12-01",
+     "h": "Inflation eases to 3.7% in November (flash)",
+     "d": "Energy inflation fell to 18.1%; core 2.4%.",
+     "impact": "high",
+     "src": "Eurostat",
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    }
+   ],
+   "view": "The hike is priced, but headline inflation is turning and unemployment is rising, so a 'one and done' message is plausible. A dovish hike is the main EUR risk.",
+   "series": {
+    "cpi": {
+     "label": "HICP inflation",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 2,
+     "src": "Eurostat via FRED (CP0000EZ19M086NEST), y/y computed; Nov flash",
+     "url": "https://fred.stlouisfed.org/series/CP0000EZ19M086NEST",
+     "signal": "bear",
+     "meaning": "Inflation surged from ~2% to 4.0% in October, then eased to 3.7%, so the energy peak may be behind us. A turning inflation trend weakens the case for more ECB hikes after December: mildly EUR-bearish.",
+     "rel": [
+      {
+       "r": "Oct final",
+       "d": "2026-11-18",
+       "a": 4.0,
+       "p": 3.8,
+       "f": 4.0,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov flash",
+       "d": "2026-12-01",
+       "a": 3.7,
+       "p": 4.0,
+       "f": 3.9,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov final",
+       "d": "2026-12-17",
+       "a": null,
+       "p": 3.7,
+       "f": 3.7,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       2.4
+      ],
+      [
+       "2025-01",
+       2.5
+      ],
+      [
+       "2025-02",
+       2.3
+      ],
+      [
+       "2025-03",
+       2.2
+      ],
+      [
+       "2025-04",
+       2.2
+      ],
+      [
+       "2025-05",
+       1.9
+      ],
+      [
+       "2025-06",
+       2.0
+      ],
+      [
+       "2025-07",
+       2.0
+      ],
+      [
+       "2025-08",
+       2.0
+      ],
+      [
+       "2025-09",
+       2.2
+      ],
+      [
+       "2025-10",
+       2.1
+      ],
+      [
+       "2025-11",
+       2.1
+      ],
+      [
+       "2025-12",
+       1.9
+      ],
+      [
+       "2026-01",
+       1.6
+      ],
+      [
+       "2026-02",
+       1.9
+      ],
+      [
+       "2026-03",
+       2.5
+      ],
+      [
+       "2026-04",
+       3.0
+      ],
+      [
+       "2026-05",
+       3.1
+      ],
+      [
+       "2026-06",
+       2.7
+      ],
+      [
+       "2026-07",
+       2.9
+      ],
+      [
+       "2026-08",
+       3.2
+      ],
+      [
+       "2026-09",
+       3.8
+      ],
+      [
+       "2026-10",
+       4.0
+      ],
+      [
+       "2026-11",
+       3.7
+      ]
+     ]
+    },
+    "unemp": {
+     "label": "Unemployment rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "avg",
+     "src": "Eurostat via YCharts; Oct from Eurostat release",
+     "url": "https://ycharts.com/indicators/eurozone_unemployment_rate",
+     "signal": "bear",
+     "meaning": "Unemployment rose from 6.2–6.3% to 6.6%, a three-year high, as the labour market cools.",
+     "rel": [
+      {
+       "r": "Sep 2026",
+       "d": "2026-10-30",
+       "a": 6.5,
+       "p": 6.5,
+       "f": 6.4,
+       "ft": "cons"
+      },
+      {
+       "r": "Oct 2026",
+       "d": "2026-12-02",
+       "a": 6.6,
+       "p": 6.5,
+       "f": 6.5,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2027-01-07",
+       "a": null,
+       "p": 6.6,
+       "f": null,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       6.2
+      ],
+      [
+       "2025-01",
+       6.3
+      ],
+      [
+       "2025-02",
+       6.3
+      ],
+      [
+       "2025-03",
+       6.3
+      ],
+      [
+       "2025-04",
+       6.3
+      ],
+      [
+       "2025-05",
+       6.3
+      ],
+      [
+       "2025-06",
+       6.3
+      ],
+      [
+       "2025-07",
+       6.3
+      ],
+      [
+       "2025-08",
+       6.3
+      ],
+      [
+       "2025-09",
+       6.3
+      ],
+      [
+       "2025-10",
+       6.3
+      ],
+      [
+       "2025-11",
+       6.3
+      ],
+      [
+       "2025-12",
+       6.3
+      ],
+      [
+       "2026-01",
+       6.3
+      ],
+      [
+       "2026-02",
+       6.4
+      ],
+      [
+       "2026-03",
+       6.4
+      ],
+      [
+       "2026-04",
+       6.4
+      ],
+      [
+       "2026-05",
+       6.4
+      ],
+      [
+       "2026-06",
+       6.4
+      ],
+      [
+       "2026-07",
+       6.5
+      ],
+      [
+       "2026-08",
+       6.5
+      ],
+      [
+       "2026-09",
+       6.5
+      ],
+      [
+       "2026-10",
+       6.6
+      ]
+     ]
+    },
+    "gdp": {
+     "label": "Real GDP growth",
+     "basis": "% q/q",
+     "freq": "Q",
+     "agg": "avg",
+     "src": "Eurostat via FRED (CLVMNACSCAB1GQEA19), computed",
+     "url": "https://fred.stlouisfed.org/series/CLVMNACSCAB1GQEA19",
+     "signal": "neutral",
+     "meaning": "Growth was 0.0% in Q1, then 0.6% and 0.4%: a modest recovery, not a boom.",
+     "rel": [
+      {
+       "r": "Q3 2nd est.",
+       "d": "2026-11-13",
+       "a": 0.4,
+       "p": 0.6,
+       "f": 0.4,
+       "ft": "cons"
+      },
+      {
+       "r": "Q3 3rd est.",
+       "d": "2026-12-07",
+       "a": 0.4,
+       "p": 0.7,
+       "f": 0.4,
+       "ft": "cons"
+      },
+      {
+       "r": "Q4 flash",
+       "d": "2027-01-29",
+       "a": null,
+       "p": 0.4,
+       "f": null,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2024-10",
+       0.3
+      ],
+      [
+       "2025-01",
+       0.5
+      ],
+      [
+       "2025-04",
+       0.0
+      ],
+      [
+       "2025-07",
+       0.3
+      ],
+      [
+       "2025-10",
+       0.2
+      ],
+      [
+       "2026-01",
+       -0.0
+      ],
+      [
+       "2026-04",
+       0.6
+      ],
+      [
+       "2026-07",
+       0.4
+      ]
+     ]
+    },
+    "rate": {
+     "label": "ECB deposit rate",
+     "basis": "%",
+     "freq": "M",
+     "agg": "last",
+     "src": "ECB decisions (QuarterlyEarnings.info; 2025 history pending verification)",
+     "url": "https://quarterlyearnings.info/rate-decisions",
+     "signal": "neutral",
+     "meaning": "The ECB cut from 3.00% to 2.00% in H1 2025, then hiked to 2.25% (Jun) and 2.50% (Sep 2026); 2.75% is priced for 17 Dec. The real rate is still negative, at about −1.2 points.",
+     "rel": [
+      {
+       "r": "10 Sep",
+       "d": "2026-09-10",
+       "a": 2.5,
+       "p": 2.25,
+       "f": null,
+       "ft": "cons"
+      },
+      {
+       "r": "29 Oct",
+       "d": "2026-10-29",
+       "a": 2.5,
+       "p": 2.5,
+       "f": 2.5,
+       "ft": "cons"
+      },
+      {
+       "r": "17 Dec",
+       "d": "2026-12-17",
+       "a": null,
+       "p": 2.5,
+       "f": 2.75,
+       "ft": "mkt"
+      }
+     ],
+     "pts": [
+      [
+       "2024-12",
+       3.0
+      ],
+      [
+       "2025-01",
+       3.0
+      ],
+      [
+       "2025-02",
+       2.75
+      ],
+      [
+       "2025-03",
+       2.5
+      ],
+      [
+       "2025-04",
+       2.25
+      ],
+      [
+       "2025-05",
+       2.25
+      ],
+      [
+       "2025-06",
+       2.0
+      ],
+      [
+       "2025-07",
+       2.0
+      ],
+      [
+       "2025-08",
+       2.0
+      ],
+      [
+       "2025-09",
+       2.0
+      ],
+      [
+       "2025-10",
+       2.0
+      ],
+      [
+       "2025-11",
+       2.0
+      ],
+      [
+       "2025-12",
+       2.0
+      ],
+      [
+       "2026-01",
+       2.0
+      ],
+      [
+       "2026-02",
+       2.0
+      ],
+      [
+       "2026-03",
+       2.0
+      ],
+      [
+       "2026-04",
+       2.0
+      ],
+      [
+       "2026-05",
+       2.0
+      ],
+      [
+       "2026-06",
+       2.25
+      ],
+      [
+       "2026-07",
+       2.25
+      ],
+      [
+       "2026-08",
+       2.25
+      ],
+      [
+       "2026-09",
+       2.5
+      ],
+      [
+       "2026-10",
+       2.5
+      ],
+      [
+       "2026-11",
+       2.5
+      ]
+     ]
+    }
+   },
+   "bias": {
+    "call": "Mildly bearish",
+    "score": -1,
+    "why": "Inflation is turning (3.7%) and unemployment is rising (6.6%), so the December hike may be the last.",
+    "assets": "Euro Stoxx: banks benefit from higher rates; growth is modest."
+   }
+  }
+ }
+}
