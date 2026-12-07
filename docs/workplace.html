@@ -283,7 +283,7 @@ h1,.pagehead h1{font-family:var(--font-display);font-weight:700}
 <datalist id="pairs"><option value="EUR/USD"></option><option value="GBP/USD"></option><option value="USD/JPY"></option><option value="USD/ZAR"></option><option value="EUR/ZAR"></option><option value="GBP/ZAR"></option><option value="AUD/USD"></option><option value="USD/CAD"></option><option value="USD/CHF"></option><option value="NZD/USD"></option><option value="EUR/GBP"></option><option value="EUR/JPY"></option><option value="GBP/JPY"></option><option value="AUD/ZAR"></option><option value="ZAR/JPY"></option><option value="EUR/AUD"></option><option value="EUR/CAD"></option><option value="EUR/CHF"></option><option value="EUR/NZD"></option><option value="GBP/AUD"></option><option value="GBP/CAD"></option><option value="GBP/CHF"></option><option value="GBP/NZD"></option><option value="AUD/JPY"></option><option value="CAD/JPY"></option><option value="CHF/JPY"></option><option value="NZD/JPY"></option><option value="AUD/CAD"></option><option value="AUD/CHF"></option><option value="AUD/NZD"></option><option value="NZD/CAD"></option><option value="NZD/CHF"></option><option value="CAD/CHF"></option><option value="USD/MXN"></option><option value="USD/CNY"></option><option value="USD/TRY"></option><option value="USD/BRL"></option></datalist>
 <datalist id="commods"><option value="XAU/USD">Gold</option><option value="XAG/USD">Silver</option><option value="XPT/USD">Platinum</option><option value="XPD/USD">Palladium</option><option value="COPPER">Copper</option><option value="BRENT">Brent crude</option><option value="WTI">WTI crude</option><option value="NATGAS">Natural gas</option><option value="IRONORE">Iron ore</option><option value="COAL">Coal (Richards Bay)</option><option value="WHEAT">Wheat</option><option value="CORN">Corn</option><option value="SOYBEANS">Soybeans</option><option value="COFFEE">Coffee</option><option value="SUGAR">Sugar</option><option value="COCOA">Cocoa</option></datalist>
 <script src="assets/vendor/supabase.js"></script>
-<script src="assets/js/align.js?v=1.0"></script>
+<script src="assets/js/align.js?v=1.1"></script>
 <script>
 {
 "use strict";
@@ -877,8 +877,8 @@ setInterval(() => { if (S.phase === "ready") loadSitePicks(); }, 15 * 60000);
 async function loadAligned() {
   try {
     const get = u => fetch(u + "?t=" + Date.now(), { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(u + " " + r.status); return r.json(); });
-    const [g, a, l] = await Promise.all([get("data/macro_global.json"), get("data/scan/macro_assets.json"), get("data/scan/lists.json")]);
-    S.align = window.LRCAlign.build(g, a, l); S.alErr = "";
+    const [g, a, l, x] = await Promise.all([get("data/macro_global.json"), get("data/scan/macro_assets.json"), get("data/scan/lists.json"), get("data/scan/etfs.json")]);
+    S.align = window.LRCAlign.build(g, a, l, x); S.alErr = "";
   } catch (e) { S.alErr = (e && e.message) || "connection problem"; }
   if (S.view === "picks") render();
 }
