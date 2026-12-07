@@ -13,7 +13,13 @@ upcoming events, news, and the LRC currency call. The page draws every chart fro
 - `events[]` {date, time (SA, HH:MM), what, high (true for rate decisions and top-tier data), series (cpi|core|gdp|unemp|rate, optional)}.
 - `news[]` {date, h, d, impact "high"|"med", src, url} — keep the 4–6 most recent market-moving items, paraphrased.
 - `view` (2–3 sentences), `bias` {call: "Bullish"|"Mildly bullish"|"Neutral"|"Mildly bearish"|"Bearish", score 2…-2, why, assets}.
-- `series.<cpi|core|gdp|unemp|rate>`: {label, basis, freq "M"|"Q", agg "avg"|"last", target, src, url, note, signal "bull"|"bear"|"neutral",
+- `heat[]` — the **economic heatmap** rows shown on each economy page: {k (series key to chart, or null), name, date (release date),
+  period, a (actual), f (forecast/consensus or null), p (previous), unit ("%", "k", "m", "" for index points), thr (the usual move:
+  a smaller surprise counts as neutral), dir ("growth" | "slack" | "infl")}. The page works out surprise, currency impact, stocks
+  impact and the scores from these. US rows: GDP, ISM manufacturing & services PMI, retail sales, consumer confidence, CPI m/m,
+  core CPI m/m, PPI, core PCE, wage growth, unemployment, initial jobless claims (latest week), JOLTS, ADP, non-farm payrolls.
+  Update each row on every new release.
+- `series.<key>`: {label, basis, freq "M"|"Q", agg "avg"|"last", target, src, url, note, signal "bull"|"bear"|"neutral",
   meaning, rel[] {r, d, a, p, f, ft "cons"|"TE"|"mkt"}, pts[] ["YYYY-MM", value]}.
   Quarterly points use the quarter's first month (Q3 → "YYYY-07"). Rate points are month-end values.
 
@@ -23,6 +29,11 @@ upcoming events, news, and the LRC currency call. The page draws every chart fro
    set `a`, keep `p` and `f`, and add/update the matching point in `pts`. Then add the next release
    {r, d, a: null, p: the new actual, f: consensus if published (ft "cons"), else a model forecast (ft "TE"), else null}.
    Keep `pts` to the last 24–30 months. Update the tile in `ind` to match.
+2b. Heatmap: update every `heat` row that had a new release (date, period, a, f, p) and the matching `series` (pts and rel).
+   US weekly jobless claims: update the row every Thursday; add the week to the month's average in `series.claims.pts`.
+   Build out the other economies' heatmaps (one or two new indicators per run until done), each with a `series` entry
+   (12–24 months of history where a source has it) and a heat row: manufacturing and services PMIs (HCOB / S&P Global / au Jibun /
+   procure.ch / Absa), retail sales, producer prices, employment change (Canada, Australia), wage growth (UK, Australia, Japan).
 3. Central bank decisions: update `rate`, `rateNow`, `stance`, `lastMove`, `next`, the `rate` series (`pts` for the
    current month) and its `rel`.
 4. `events`: drop items older than 2 days and add newly scheduled decisions and top-tier releases (SA time).

@@ -12,7 +12,8 @@
   const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const MLAB = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const f1 = v => v == null || isNaN(v) ? "—" : (Math.round(v * 100) / 100).toFixed(Math.abs(Math.round(v * 100) % 10) ? 2 : 1);
-  const pc = v => v == null ? "—" : f1(v) + "%";
+  const pc = (v, u) => v == null ? "—" : f1(v) + (u == null ? "%" : u);
+  const uOf = s => s && s.unit != null ? s.unit : "%";
   const sgn = v => (v > 0 ? "+" : "") + f1(v);
   const todaySA = () => new Date(new Date().toLocaleString("en-US", { timeZone: "Africa/Johannesburg" }));
   const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -27,8 +28,22 @@
     core: "Inflation without food and energy: the underlying trend central banks watch most closely.",
     gdp: "How fast the economy is growing. Faster growth supports company earnings and the currency.",
     unemp: "The share of people looking for work who can't find it. Rising unemployment usually leads to lower rates and a weaker currency.",
+    nfp: "How many jobs US employers added (non-farm payrolls). The biggest monthly market mover: strong hiring lifts the dollar and growth stocks.",
+    adp: "Private-sector hiring from payroll firm ADP, out two days before the official jobs report. A preview, not a perfect predictor.",
+    claims: "New unemployment claims each week. Low and falling = few layoffs (strong economy); a rising trend is an early recession warning.",
+    jolts: "How many jobs are open. More openings = strong demand for workers, which supports wages and spending.",
+    retail: "Change in shop sales. Consumers are about 70% of the US economy, so this is a direct read on growth.",
+    ppi: "Prices at the factory gate. They tend to show up in consumer prices a few months later.",
+    pce: "The Fed's preferred inflation measure. Above 2% keeps rates high.",
+    wages: "Pay growth. Faster wages support spending but can keep inflation sticky.",
+    cpimm: "The change in consumer prices from one month to the next. About 0.2% a month is in line with the 2% yearly target.",
+    coremm: "Core prices (no food or energy) month on month. The underlying inflation pulse.",
+    ism_m: "A survey of factory managers. Above 50 = expanding, below 50 = shrinking.",
+    ism_s: "A survey of service companies. Above 50 = expanding, below 50 = shrinking.",
+    conf: "How confident households feel. Confident consumers spend more.",
     rate: "The interest rate the central bank sets. Higher rates attract foreign money (bullish for the currency) but slow the economy and weigh on shares."
   };
+  const DIR_HELP = "Compare each release with the forecast: the bigger the surprise, the bigger the market move. The 'What it means' note above explains which way it pushes.";
   const S = { d: null, tab: "overview", eco: "ZA", ind: "cpi", cmp: "cpi", freq: "M", range: 24, off: {} };
 
   /* ---------- data shaping ---------- */
@@ -64,7 +79,7 @@
     const xi = {}; keys.forEach((k, i) => xi[k] = i);
     const x = i => L + (n === 1 ? (W - L - R) / 2 : i * (W - L - R) / (n - 1)), y = v => T + (hi - v) * (H - T - B) / (hi - lo);
     let g = tk.map(t => `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" class="g-grid"/><text x="${L - 7}" y="${y(t) + 4}" text-anchor="end" class="g-tick">${t}</text>`).join("");
-    if (o.target != null) g += `<line x1="${L}" x2="${W - R}" y1="${y(o.target)}" y2="${y(o.target)}" class="g-target"/><text x="${L + 6}" y="${y(o.target) - 6}" class="g-tick">Target ${o.target}%</text>`;
+    if (o.target != null) g += `<line x1="${L}" x2="${W - R}" y1="${y(o.target)}" y2="${y(o.target)}" class="g-target"/><text x="${L + 6}" y="${y(o.target) - 6}" class="g-tick">${o.unit === "" ? "Line" : "Target"} ${o.target}${o.unit == null ? "%" : o.unit}</text>`;
     if (lo < 0 && hi > 0) g += `<line x1="${L}" x2="${W - R}" y1="${y(0)}" y2="${y(0)}" class="g-zero"/>`;
     const every = Math.ceil(n / (W < 500 ? 4 : 8));
     g += keys.map((k, i) => (i % every === 0 || i === n - 1) && !(i !== n - 1 && n - 1 - i < every / 2) ? `<text x="${x(i)}" y="${H - 9}" text-anchor="middle" class="g-tick">${esc(lab[k])}</text>` : "").join("");
@@ -79,7 +94,7 @@
     if (series.length <= 4) { ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
       g += ends.map(e => `<text x="${e.x + 8}" y="${e.y + 4}" class="g-val">${esc(e.t)}</text>`).join(""); }
     const w = (W - L - R) / Math.max(n - 1, 1);
-    g += keys.map((k, i) => { const rows = series.map(s => { const p = s.pts.find(q => q.k === k); return p ? `${s.name}: ${f1(p.v)}%` : null; }).filter(Boolean);
+    g += keys.map((k, i) => { const rows = series.map(s => { const p = s.pts.find(q => q.k === k); return p ? `${s.name}: ${f1(p.v)}${s.unit == null ? "%" : s.unit}` : null; }).filter(Boolean);
       return `<rect x="${x(i) - w / 2}" y="${T}" width="${w}" height="${H - T - B}" class="g-hit" data-tip="${esc(lab[k] + "\n" + rows.join("\n"))}" data-cx="${x(i)}"/>`; }).join("");
     return `<svg viewBox="0 0 ${W} ${H}" class="g-svg" role="img" aria-label="${esc(o.label || "Line chart")}"><line class="g-cross" x1="0" x2="0" y1="${T}" y2="${H - B}" style="display:none"/>${g}</svg>`;
   }
@@ -96,7 +111,8 @@
     g += ch.map((c, i) => (i % every === 0 || i === n - 1) && !(i !== n - 1 && n - 1 - i < every / 2) ? `<text x="${L + i * bw + bw / 2}" y="${H - 8}" text-anchor="middle" class="g-tick">${esc(c.l)}</text>` : "").join("");
     return `<svg viewBox="0 0 ${W} ${H}" class="g-svg" role="img" aria-label="Change from the previous period">${g}</svg>`;
   }
-  function relChart(rel) {
+  function relChart(rel, u) {
+    u = u == null ? "%" : u;
     const rs = (rel || []).filter(r => r.a != null).slice(-4); if (!rs.length) return `<div class="gm-empty">No releases loaded.</div>`;
     const keys = [["Previous", "p", "g-pv"], ["Forecast", "f", "g-fc"], ["Actual", "a", "g-ac"]], vals = [];
     rs.forEach(r => keys.forEach(([, k]) => r[k] != null && vals.push(r[k])));
@@ -106,15 +122,47 @@
     let g = tk.map(t => `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" class="g-grid"/><text x="${L - 5}" y="${y(t) + 4}" text-anchor="end" class="g-tick">${t}</text>`).join("");
     rs.forEach((r, i) => { const x0 = L + i * gw + (gw - bw * 3 - 4) / 2;
       keys.forEach(([nm, k, cl], j) => { const v = r[k]; if (v == null) return; const y0 = y(0), y1 = y(v), bx = x0 + j * (bw + 2);
-        g += `<rect x="${bx}" y="${Math.min(y0, y1)}" width="${bw}" height="${Math.max(1, Math.abs(y1 - y0))}" rx="2" class="${cl}" data-tip="${esc(r.r)} · ${nm}: ${f1(v)}%"/>`;
+        g += `<rect x="${bx}" y="${Math.min(y0, y1)}" width="${bw}" height="${Math.max(1, Math.abs(y1 - y0))}" rx="2" class="${cl}" data-tip="${esc(r.r)} · ${nm}: ${f1(v)}${u}"/>`;
         if (k === "a") g += `<text x="${bx + bw / 2}" y="${v >= 0 ? Math.min(y0, y1) - 5 : Math.max(y0, y1) + 13}" text-anchor="middle" class="g-val">${f1(v)}</text>`; });
       g += `<text x="${L + i * gw + gw / 2}" y="${H - 8}" text-anchor="middle" class="g-tick">${esc(r.r)}</text>`; });
     if (lo < 0) g += `<line x1="${L}" x2="${W - R}" y1="${y(0)}" y2="${y(0)}" class="g-zero"/>`;
     return `<div class="g-leg">${keys.map(([nm, , cl]) => `<span><i class="${cl}"></i>${nm}</span>`).join("")}</div><svg viewBox="0 0 ${W} ${H}" class="g-svg" role="img" aria-label="Reported versus forecast">${g}</svg>`;
   }
+  function vbar(data, o) {
+    o = o || {}; const n = data.length; if (!n) return `<div class="gm-empty">No history loaded for this view yet.</div>`;
+    const u = o.unit == null ? "%" : o.unit, W = Math.max(340, Math.min(760, (root.clientWidth || 760) - 44)), H = W < 500 ? 220 : 250, L = 42, R = 12, T = 18, B = 30;
+    const vals = data.map(d => d.v).concat(o.target != null ? [o.target] : []); let lo = Math.min(0, ...vals), hi = Math.max(0, ...vals); if (hi === lo) hi = lo + 1;
+    if (o.target != null && lo >= 0 && Math.min(...data.map(d => d.v)) > o.target * 0.5) lo = Math.floor(Math.min(...vals) * 0.9);
+    const tk = ticks(lo, hi * 1.08, 5); lo = Math.min(lo, tk[0]); hi = Math.max(hi * 1.08, tk[tk.length - 1]);
+    const y = v => T + (hi - v) * (H - T - B) / (hi - lo), bw = (W - L - R) / n, gw = Math.min(46, Math.max(2, bw - Math.max(2, bw * 0.22))), base = lo > 0 ? lo : 0;
+    let g = tk.map(t => `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" class="g-grid"/><text x="${L - 7}" y="${y(t) + 4}" text-anchor="end" class="g-tick">${t}</text>`).join("");
+    if (o.target != null) g += `<line x1="${L}" x2="${W - R}" y1="${y(o.target)}" y2="${y(o.target)}" class="g-target"/>`;
+    g += data.map((d, i) => { const y0 = y(base), y1 = y(d.v), last = i === n - 1;
+      return `<rect x="${L + i * bw + (bw - gw) / 2}" y="${Math.min(y0, y1)}" width="${gw}" height="${Math.max(1, Math.abs(y1 - y0))}" rx="2" fill="${d.v < 0 ? "#eb6263" : o.color || "#338ced"}" opacity="${last ? 1 : 0.78}" data-tip="${esc(d.l)}: ${f1(d.v)}${u}"/>` +
+        (last || n <= 12 ? `<text x="${L + i * bw + bw / 2}" y="${d.v >= 0 ? Math.min(y0, y1) - 5 : Math.max(y0, y1) + 13}" text-anchor="middle" class="g-val"${last ? "" : ' style="opacity:.75;font-weight:600;font-size:10.5px"'}>${f1(d.v)}</text>` : ""); }).join("");
+    if (lo < 0) g += `<line x1="${L}" x2="${W - R}" y1="${y(0)}" y2="${y(0)}" class="g-zero"/>`;
+    const every = Math.ceil(n / (W < 500 ? 4 : 8));
+    g += data.map((d, i) => (i % every === 0 || i === n - 1) && !(i !== n - 1 && n - 1 - i < every / 2) ? `<text x="${L + i * bw + bw / 2}" y="${H - 9}" text-anchor="middle" class="g-tick">${esc(d.l)}</text>` : "").join("");
+    return `<svg viewBox="0 0 ${W} ${H}" class="g-svg" role="img" aria-label="${esc(o.label || "Bar chart")}">${g}</svg>`;
+  }
+  function gbar(series, last) {
+    const keys = [...new Set(series.flatMap(s => s.pts.map(p => p.k)))].sort().slice(-(last || 6)); if (!keys.length || !series.length) return `<div class="gm-empty">No data.</div>`;
+    const lab = {}; series.forEach(s => s.pts.forEach(p => lab[p.k] = p.l));
+    const W = Math.max(340, Math.min(760, (root.clientWidth || 760) - 44)), H = 260, L = 42, R = 10, T = 14, B = 30;
+    const vals = series.flatMap(s => s.pts.filter(p => keys.includes(p.k)).map(p => p.v)); let lo = Math.min(0, ...vals), hi = Math.max(0, ...vals); if (hi === lo) hi = 1;
+    const tk = ticks(lo, hi * 1.06, 5); lo = Math.min(lo, tk[0]); hi = Math.max(hi * 1.06, tk[tk.length - 1]);
+    const y = v => T + (hi - v) * (H - T - B) / (hi - lo), gw = (W - L - R) / keys.length, bw = Math.max(2, Math.min(18, (gw - 10) / series.length - 1));
+    let g = tk.map(t => `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" class="g-grid"/><text x="${L - 7}" y="${y(t) + 4}" text-anchor="end" class="g-tick">${t}</text>`).join("");
+    keys.forEach((k, i) => { const x0 = L + i * gw + (gw - series.length * (bw + 1)) / 2;
+      series.forEach((s, j) => { const p = s.pts.find(q => q.k === k); if (!p) return; const y0 = y(0), y1 = y(p.v);
+        g += `<rect x="${x0 + j * (bw + 1)}" y="${Math.min(y0, y1)}" width="${bw}" height="${Math.max(1, Math.abs(y1 - y0))}" rx="1.5" fill="${s.color}" data-tip="${esc(lab[k])} · ${esc(s.name)}: ${f1(p.v)}${s.unit == null ? "%" : s.unit}"/>`; });
+      g += `<text x="${L + i * gw + gw / 2}" y="${H - 9}" text-anchor="middle" class="g-tick">${esc(lab[k])}</text>`; });
+    if (lo < 0) g += `<line x1="${L}" x2="${W - R}" y1="${y(0)}" y2="${y(0)}" class="g-zero"/>`;
+    return `<svg viewBox="0 0 ${W} ${H}" class="g-svg" role="img" aria-label="Grouped bar chart">${g}</svg>`;
+  }
   function hbar(items, o) {
     o = o || {}; if (!items.length) return `<div class="gm-empty">No data.</div>`;
-    const W = 380, rowH = 30, T = 6, B = 22, L = o.wide ? 120 : 46, R = 52, H = T + B + items.length * rowH;
+    const W = o.W || 380, rowH = 30, T = 6, B = 22, L = o.L || (o.wide ? 120 : 46), R = 52, H = T + B + items.length * rowH;
     const vals = items.map(i => i.v); let lo = Math.min(0, ...vals), hi = Math.max(0, ...vals); if (hi === lo) hi = lo + 1;
     const tk = ticks(lo, hi, 4); lo = Math.min(lo, tk[0]); hi = Math.max(hi, tk[tk.length - 1]);
     const x = v => L + (v - lo) * (W - L - R) / (hi - lo);
@@ -165,6 +213,38 @@
   }
   const newsCards = (items, withCcy) => items.length ? `<div class="gm-news">${items.map(n => `<article class="gm-ncard ${n.impact === "high" ? "hi" : ""}"><div class="gm-nmeta">${n.impact === "high" ? '<span class="gm-hi">Market-moving</span>' : '<span class="gm-watch">Watch</span>'}${withCcy ? `<span class="gm-dot" style="background:${COL[n.code]}"></span><b>${esc(n.ccy)}</b>` : ""}<span class="mut">${fmtDate(n.date)}</span></div><h4>${esc(n.h)}</h4>${n.d ? `<p>${esc(n.d)}</p>` : ""}<span class="mut">${link(n.url, n.src)}</span></article>`).join("")}</div>` : `<div class="gm-empty">No news loaded.</div>`;
 
+  /* ---------- heatmap (surprise vs forecast → currency and stocks impact) ---------- */
+  const HC = { up: "#3550d6", dn: "#d9534f", nu: "#4b5163" };
+  function impact(h) {
+    const base = h.f != null ? h.f : h.p; if (h.a == null || base == null) return { s: null, c: 0, k: 0 };
+    const sv = Math.round((h.a - base) * 100) / 100, big = sv !== 0 && Math.abs(sv) >= (h.thr || 0.1) - 1e-9, up = sv > 0; let c = 0, k = 0;
+    if (big) { if (h.dir === "growth") c = k = up ? 1 : -1; else if (h.dir === "slack") c = k = up ? -1 : 1; else if (h.dir === "infl") { c = up ? 1 : -1; k = up ? -1 : 1; } }
+    return { s: sv, c, k, vsPrev: h.f == null };
+  }
+  const hcell = v => `<td class="hm-c" style="background:${v > 0 ? HC.up : v < 0 ? HC.dn : HC.nu}">${v > 0 ? "Bullish" : v < 0 ? "Bearish" : "Neutral"}</td>`;
+  function heatmap(e) {
+    const rows = (e.heat || []).map(h => Object.assign({ im: impact(h) }, h)); if (!rows.length) return "";
+    const cnt = key => { const b = rows.filter(r => r.im[key] > 0).length, s = rows.filter(r => r.im[key] < 0).length; return { b, s, n: rows.length - b - s, pct: b + s ? Math.round(b / (b + s) * 1000) / 10 : null }; };
+    const C = cnt("c"), K = cnt("k");
+    const fmt = (v, u) => v == null ? "—" : f1(v) + (u || "");
+    const tbl = `<div class="gm-tbl hm"><table><thead><tr><th>${esc(e.ccy)} economic data</th><th>Date</th><th class="n">Surprise</th><th class="n">Actual</th><th class="n">Forecast</th><th class="n">Previous</th><th class="c">${esc(e.ccy)} impact</th><th class="c">Stocks impact</th></tr></thead><tbody>${rows.map(r => { const im = r.im, recent = r.date && daysUntil(r.date) >= -7;
+      return `<tr${r.k && e.series[r.k] ? ` class="gm-row" data-act="ind" data-v="${r.k}" data-scroll="1" title="Chart this indicator"` : ""}><td>${esc(r.name)}${r.k && e.series[r.k] ? ' <span class="hm-ch">📈</span>' : ""}<div class="mut sm">${esc(r.period || "")}</div></td><td class="${recent ? "hm-new" : "mut"}">${r.date ? fmtDate(r.date) : "—"}</td>
+        <td class="n hm-s" style="background:${im.k > 0 ? HC.up : im.k < 0 ? HC.dn : HC.nu}">${im.s == null ? "—" : sgn(im.s) + (r.unit || "")}${im.vsPrev && im.s != null ? '<small> vs prev</small>' : ""}</td>
+        <td class="n" style="color:${im.k > 0 ? "#7f95ff" : im.k < 0 ? "#ff8a8d" : "var(--text)"};font-weight:700">${fmt(r.a, r.unit)}</td><td class="n">${fmt(r.f, r.unit)}</td><td class="n mut">${fmt(r.p, r.unit)}</td>${hcell(im.c)}${hcell(im.k)}</tr>`; }).join("")}
+      </tbody><tfoot><tr><td colspan="6" class="mut sm">Share of bullish readings (bullish ÷ bullish + bearish)</td><td class="hm-c" style="background:${C.pct == null ? HC.nu : C.pct >= 50 ? HC.up : HC.dn}">${C.pct == null ? "—" : C.pct + "%"}</td><td class="hm-c" style="background:${K.pct == null ? HC.nu : K.pct >= 50 ? HC.up : HC.dn}">${K.pct == null ? "—" : K.pct + "%"}</td></tr></tfoot></table></div>`;
+    const bars = rows.filter(r => r.im.s != null).map(r => ({ name: r.name.replace(/\s*\(.*?\)\s*/g, " ").trim(), v: Math.max(-5, Math.min(5, Math.round(r.im.s / (r.thr || 0.1) * 10) / 10)), color: r.im.k > 0 ? HC.up : r.im.k < 0 ? HC.dn : HC.nu, tip: `${r.name}: ${sgn(r.im.s)}${r.unit || ""} vs ${r.im.vsPrev ? "previous" : "forecast"} (${f1(r.im.s / (r.thr || 0.1))}× the usual move)` }));
+    return `<div class="gm-card"><div class="gm-phead"><div><h3>${esc(e.name)} economic heatmap</h3><p class="mut sm">Each release against the forecast. Blue = good news for the economy, red = bad. Impact columns show what the surprise means for the ${esc(e.ccy)} and for local shares. Click a row with 📈 to chart it.</p></div>
+        <div class="hm-score"><div style="background:${C.pct == null ? HC.nu : C.pct >= 50 ? HC.up : HC.dn}"><small>${esc(e.ccy)} score</small><b>${C.pct == null ? "—" : C.pct + "%"}</b><span>${C.b} bull · ${C.s} bear · ${C.n} neutral</span></div><div style="background:${K.pct == null ? HC.nu : K.pct >= 50 ? HC.up : HC.dn}"><small>Stocks score</small><b>${K.pct == null ? "—" : K.pct + "%"}</b><span>${K.b} bull · ${K.s} bear · ${K.n} neutral</span></div></div></div>
+      ${tbl}
+      <div class="gm-grid3" style="margin-top:14px">
+        <div><h4>Surprise size <small class="mut">(in "usual moves")</small></h4>${hbar(bars, { L: 150, W: 420, unit: "×", signed: true, label: "Surprise size by indicator" })}</div>
+        <div><h4>${esc(e.ccy)} impact</h4>${donut([{ label: "▲ Bullish", v: C.b, color: HC.up }, { label: "● Neutral", v: C.n, color: HC.nu }, { label: "▼ Bearish", v: C.s, color: HC.dn }], C.pct == null ? "—" : Math.round(C.pct) + "%", "bullish")}</div>
+        <div><h4>Stocks impact</h4>${donut([{ label: "▲ Bullish", v: K.b, color: HC.up }, { label: "● Neutral", v: K.n, color: HC.nu }, { label: "▼ Bearish", v: K.s, color: HC.dn }], K.pct == null ? "—" : Math.round(K.pct) + "%", "bullish")}</div>
+      </div>
+      <p class="gm-how"><b>How it's scored:</b> surprise = actual minus forecast (or minus the previous figure when no forecast was published). A surprise smaller than the usual move counts as neutral. Stronger growth and jobs are bullish for both the currency and shares. Higher inflation is bullish for the currency (rates stay higher) but bearish for shares. Higher unemployment or jobless claims are bearish for both.</p></div>`;
+  }
+  function heatScore(e) { const rows = (e.heat || []).map(impact); const f = key => { const b = rows.filter(r => r[key] > 0).length, s = rows.filter(r => r[key] < 0).length; return b + s ? Math.round(b / (b + s) * 100) : null; }; return { c: f("c"), k: f("k") }; }
+
   /* ---------- views ---------- */
   function tabs() {
     const es = econs();
@@ -194,6 +274,10 @@
       <div class="gm-card"><h3>Policy rates</h3><p class="mut">Where each central bank has set its rate (US: top of the Fed's range).</p>${hbar(pr, { unit: "%", label: "Policy rates" })}</div>
       <div class="gm-card"><h3>Inflation vs target</h3><p class="mut">How far inflation sits above (+) or below (−) each central bank's target, in % points.</p>${hbar(gap, { unit: "", signed: true, label: "Inflation minus target" })}</div>
     </div>
+    <div class="gm-grid2">
+      <div class="gm-card"><h3>Data score: currencies</h3><p class="mut">From each economy's heatmap: the share of recent releases that were bullish for its currency.</p>${hbar(es.map(e => ({ name: e.ccy, code: e.code, v: heatScore(e).c, color: COL[e.code] })).filter(i => i.v != null).sort((a, b) => b.v - a.v), { unit: "%", label: "Currency data score" })}</div>
+      <div class="gm-card"><h3>Data score: stocks</h3><p class="mut">The share of recent releases that were bullish for local shares.</p>${hbar(es.map(e => ({ name: e.ccy, code: e.code, v: heatScore(e).k, color: COL[e.code] })).filter(i => i.v != null).sort((a, b) => b.v - a.v), { unit: "%", label: "Stocks data score" })}</div>
+    </div>
     <div class="gm-card"><h3>Scorecard</h3>${score}</div>
     <h3 class="gm-h">Coming up <small>— rate decisions and data releases, SA time</small></h3>${calendar(es, 25)}
     <h3 class="gm-h">Big themes</h3><div class="gm-themes">${themes}</div>
@@ -216,6 +300,7 @@
     <div class="gm-card"><h3>${esc(label)} <small class="mut">${key === "gdp" ? "% growth (US, Japan, Canada annualised; others q/q)" : "%"}</small></h3>
       ${sel.length ? `<div class="g-leg">${ser.map(s => `<span><i style="background:${s.color}"></i>${esc(s.name)}</span>`).join("")}</div>` + lineChart(ser, { step: key === "rate", label: label + " compared", h: 320 }) : `<div class="gm-empty">Pick at least one economy.</div>`}
       ${howTo(IND_HELP[key])}</div>
+    <div class="gm-card"><h3>${esc(label)}: last 6 periods, bar view</h3>${sel.length ? `<div class="g-leg">${ser.map(s => `<span><i style="background:${s.color}"></i>${esc(s.name)}</span>`).join("")}</div>` + gbar(ser, 6) : ""}</div>
     <div class="gm-grid2"><div class="gm-card"><h3>Latest ${esc(label.toLowerCase())}, ranked</h3>${hbar(rank, { unit: "%", label: "Latest values ranked" })}${key === "gdp" ? '<p class="gm-how">GDP bases differ (annualised vs q/q), so compare direction rather than size.</p>' : ""}</div>
       <div class="gm-card"><h3>Data table</h3>${table}</div></div>`;
   }
@@ -223,21 +308,24 @@
     const s = e.series[key]; let f = S.freq; if (f === "M" && s.freq === "Q") f = "Q";
     const data = resample(s, f, S.range), unit = f === "M" ? "months" : f === "Q" ? "quarters" : "years";
     let tr = ""; if (data.length >= 4) { const d = Math.round((data[data.length - 1].v - data[data.length - 4].v) * 100) / 100;
-      tr = Math.abs(d) < 0.15 ? `<span class="gm-call flat">→ Flat over 3 ${unit}</span>` : `<span class="gm-call warn">${d > 0 ? "↗ Rising" : "↘ Falling"} ${sgn(d)} pts over 3 ${unit}</span>`; }
+      tr = Math.abs(d) < 0.15 ? `<span class="gm-call flat">→ Flat over 3 ${unit}</span>` : `<span class="gm-call warn">${d > 0 ? "↗ Rising" : "↘ Falling"} ${sgn(d)}${uOf(s) === "%" ? " pts" : uOf(s) === "" ? " pts" : uOf(s)} over 3 ${unit}</span>`; }
     const rel = s.rel || [], done = rel.filter(r => r.a != null), last = done[done.length - 1], next = rel.find(r => r.a == null);
-    let sur = ""; if (last && last.f != null) { const d = Math.round((last.a - last.f) * 100) / 100; sur = d === 0 ? `<span class="gm-call flat">Latest: in line with forecast</span>` : `<span class="gm-call gold">Latest: ${d > 0 ? "above" : "below"} forecast by ${sgn(d)}</span>`; }
+    let sur = ""; if (last && last.f != null) { const d = Math.round((last.a - last.f) * 100) / 100; sur = d === 0 ? `<span class="gm-call flat">Latest: in line with forecast</span>` : `<span class="gm-call gold">Latest: ${d > 0 ? "above" : "below"} forecast by ${sgn(d)}${uOf(s) === "%" ? "" : uOf(s)}</span>`; }
     const relT = rel.length ? `<div class="gm-tbl"><table><thead><tr><th>Release</th><th>Date</th><th class="n">Previous</th><th class="n">Forecast</th><th class="n">Actual</th><th class="n">Surprise</th></tr></thead><tbody>${rel.map(r => { const d = r.a != null && r.f != null ? Math.round((r.a - r.f) * 100) / 100 : null;
-      return `<tr${r.a == null ? ' class="next"' : ""}><td>${esc(r.r)}${r.a == null ? ' <span class="gm-watch">Next</span>' : ""}</td><td>${fmtDate(r.d)}</td><td class="n">${pc(r.p)}</td><td class="n">${pc(r.f)}${r.f != null && r.ft === "TE" ? '<small class="mut"> model</small>' : r.f != null && r.ft === "mkt" ? '<small class="mut"> market</small>' : ""}</td><td class="n"><b>${pc(r.a)}</b></td><td class="n">${d == null ? "—" : sgn(d)}</td></tr>`; }).join("")}</tbody></table></div>` : "";
+      return `<tr${r.a == null ? ' class="next"' : ""}><td>${esc(r.r)}${r.a == null ? ' <span class="gm-watch">Next</span>' : ""}</td><td>${fmtDate(r.d)}</td><td class="n">${pc(r.p, uOf(s))}</td><td class="n">${pc(r.f, uOf(s))}${r.f != null && r.ft === "TE" ? '<small class="mut"> model</small>' : r.f != null && r.ft === "mkt" ? '<small class="mut"> market</small>' : ""}</td><td class="n"><b>${pc(r.a, uOf(s))}</b></td><td class="n">${d == null ? "—" : sgn(d)}</td></tr>`; }).join("")}</tbody></table></div>` : "";
     const aggNote = f === s.freq || f === "M" ? "" : s.agg === "last" ? " Quarterly and yearly points are end-of-period values." : " Quarterly and yearly points are averages; * = partial quarter, YTD = year so far.";
     return `<div class="gm-card">
       <div class="gm-phead"><div><h3>${esc(s.label)} <small class="mut">${esc(s.basis)}</small></h3><div class="gm-pills">${sigPill(s.signal, e.ccy)}${tr}${sur}</div></div>
         <div class="gm-crow">${chips("range", RANGES, S.range)}${chips("freq", FREQS.map(([k, l]) => [k, l, s.freq === "Q" && k === "M"]), f)}</div></div>
-      ${lineChart([{ name: e.ccy, code: e.code, color: COL[e.code], pts: data }], { target: s.target, step: s.agg === "last", label: s.label, h: 300 })}
-      <div class="gm-grid2 tight"><div><h4>Change vs previous ${f === "M" ? "month" : f === "Q" ? "quarter" : "year"} <small class="mut">(points)</small></h4>${changeChart(data)}</div><div><h4>Reported vs forecast</h4>${relChart(rel)}</div></div>
+      <div class="gm-vt"><span class="mut sm">Line view</span></div>
+      ${lineChart([{ name: e.ccy, code: e.code, color: COL[e.code], unit: uOf(s), pts: data }], { target: s.target, unit: uOf(s), step: s.agg === "last", label: s.label, h: 280 })}
+      <div class="gm-vt"><span class="mut sm">Bar view</span></div>
+      ${vbar(data, { unit: uOf(s), color: COL[e.code], target: s.target, label: s.label + " bar chart" })}
+      <div class="gm-grid2 tight"><div><h4>Change vs previous ${f === "M" ? "month" : f === "Q" ? "quarter" : "year"} <small class="mut">(points)</small></h4>${changeChart(data)}</div><div><h4>Reported vs forecast</h4>${relChart(rel, uOf(s))}</div></div>
       ${relT}
       <div class="gm-means"><b>What it means:</b> ${esc(s.meaning)}</div>
-      ${howTo(IND_HELP[key])}
-      ${next ? `<p class="mut sm">Next release: ${esc(next.r)} on ${fmtDate(next.d)}${next.f != null ? ` · forecast ${pc(next.f)}${next.ft === "TE" ? " (model)" : next.ft === "mkt" ? " (market pricing)" : ""}` : ""}${next.p != null ? ` · previous ${pc(next.p)}` : ""}.</p>` : ""}
+      ${howTo(IND_HELP[key] || DIR_HELP)}
+      ${next ? `<p class="mut sm">Next release: ${esc(next.r)} on ${fmtDate(next.d)}${next.f != null ? ` · forecast ${pc(next.f, uOf(s))}${next.ft === "TE" ? " (model)" : next.ft === "mkt" ? " (market pricing)" : ""}` : ""}${next.p != null ? ` · previous ${pc(next.p, uOf(s))}` : ""}.</p>` : ""}
       <p class="mut sm">Source: ${link(s.url, s.src)}${s.note ? " · " + esc(String(s.note).replace(/\.$/, "")) : ""}.${aggNote}</p>
       <details class="gm-det"><summary>Show the numbers</summary><div class="gm-tbl"><table><thead><tr><th>Period</th><th class="n">${esc(s.basis)}</th></tr></thead><tbody>${data.slice().reverse().map(d => `<tr><td>${esc(d.l)}</td><td class="n">${f1(d.v)}</td></tr>`).join("")}</tbody></table></div></details>
     </div>`;
@@ -245,14 +333,15 @@
   function viewEconomy() {
     const e = Object.assign({ code: S.eco }, S.d.economies[S.eco]); if (!e.series) return `<div class="gm-empty">No data for this economy.</div>`;
     let key = S.ind; if (!e.series[key]) key = "cpi";
-    const sig = { bull: 0, neutral: 0, bear: 0 }; Object.values(e.series).forEach(s => sig[s.signal || "neutral"]++);
+    const sig = { bull: 0, neutral: 0, bear: 0 }; IND.forEach(([k]) => { const s = e.series[k]; if (s) sig[s.signal || "neutral"]++; });
     const tiles = IND.filter(([k]) => e.series[k]).map(([k, l]) => { const t = k === "rate" ? { v: e.rate, p: e.rateLabel } : (e.ind && e.ind[k]) || {}; const s = e.series[k];
       return `<button class="gm-tile" data-act="ind" data-v="${k}" aria-pressed="${key === k}"><small>${esc(l)}</small><b>${esc(t.v || "—")}</b><span class="mut">${esc(t.p || "")}${t.prev ? " · prev " + esc(t.prev) : ""}</span>${spark(s, COL[e.code])}${sigPill(s.signal, e.ccy)}</button>`; }).join("");
     const b = e.bias;
     const news = (e.news || []).slice().sort((a, c) => c.date.localeCompare(a.date));
     return `<div class="gm-ehead" style="--c:${COL[e.code]}"><div><span class="eyebrow">${esc(e.bank)}</span><h2>${esc(e.name)} <span class="gold">${esc(e.ccy)}</span></h2></div>
       ${b ? `<div class="gm-bias ${callCls(b)}"><b>${esc(e.ccy)} outlook: ${b.score > 0 ? "▲" : b.score < 0 ? "▼" : "●"} ${esc(b.call)}</b><p>${esc(b.why)}</p>${b.assets ? `<p class="mut">${esc(b.assets)}</p>` : ""}<p class="mut sm">LRC research view for the next 1–3 months. Not financial advice.</p></div>` : ""}</div>
-    <p class="mut sm" style="margin:6px 0 10px">Click a figure to chart its history.</p><div class="gm-tiles">${tiles}</div>
+    ${heatmap(e)}
+    <p class="mut sm" style="margin:6px 0 10px" id="gm-chart">Click a figure (or a 📈 heatmap row) to chart its history.</p><div class="gm-tiles">${tiles}</div>
     ${chartPanel(e, key)}
     <div class="gm-grid3">
       <div class="gm-card"><h3>Signal mix</h3><p class="mut">How the five indicators lean for the ${esc(e.ccy)}.</p>${donut([{ label: "▲ Bullish", v: sig.bull, color: "var(--green)" }, { label: "● Neutral", v: sig.neutral, color: "#5C6478" }, { label: "▼ Bearish", v: sig.bear, color: "var(--red)" }], String(sig.bull - sig.bear > 0 ? "+" + (sig.bull - sig.bear) : sig.bull - sig.bear), "net score")}</div>
@@ -288,7 +377,7 @@
     else if (a === "none") S.d.order.forEach(k => S.off[k] = true);
     else if (a === "csv") { const csv = (S._csv || []).map(r => r.map(c => `"${String(c).replace(/"/g, '""')}"`).join(",")).join("\n");
       const url = URL.createObjectURL(new Blob([csv], { type: "text/csv" })), x = document.createElement("a"); x.href = url; x.download = `lrc-macro-${S.cmp}-${S.range}m.csv`; document.body.appendChild(x); x.click(); x.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000); return; }
-    const scroll = a === "tab" || a === "eco" || b.dataset.go; setHash(); render(); if (scroll) root.scrollIntoView({ behavior: "smooth", block: "start" });
+    const scroll = a === "tab" || a === "eco" || b.dataset.go; setHash(); render(); if (scroll) root.scrollIntoView({ behavior: "smooth", block: "start" }); else if (b.dataset.scroll) { const t = document.getElementById("gm-chart"); if (t) t.scrollIntoView({ behavior: "smooth", block: "start" }); }
   });
   window.addEventListener("hashchange", () => { fromHash(); render(); });
   let rw = root.clientWidth, rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { if (Math.abs(root.clientWidth - rw) > 40) { rw = root.clientWidth; render(); } }, 200); });

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:00:00+02:00",
+ "generated": "2026-12-07T18:30:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -704,6 +704,1253 @@
        4.0
       ]
      ]
+    },
+    "nfp": {
+     "label": "Non-farm payrolls",
+     "basis": "k jobs, monthly change",
+     "unit": "k",
+     "freq": "M",
+     "agg": "avg",
+     "src": "BLS via FRED (PAYEMS), change computed; Nov from BLS",
+     "url": "https://fred.stlouisfed.org/series/PAYEMS",
+     "note": "Earlier months may since have been revised.",
+     "signal": "bear",
+     "meaning": "Hiring has slowed sharply: November fell 6k against +90k expected, and earlier months were revised down. A weak jobs trend is the main risk to the Fed's hiking plan, bearish for USD and for shares if it continues.",
+     "pts": [
+      [
+       "2024-12",
+       237
+      ],
+      [
+       "2025-01",
+       -48
+      ],
+      [
+       "2025-02",
+       42
+      ],
+      [
+       "2025-03",
+       67
+      ],
+      [
+       "2025-04",
+       108
+      ],
+      [
+       "2025-05",
+       13
+      ],
+      [
+       "2025-06",
+       -20
+      ],
+      [
+       "2025-07",
+       64
+      ],
+      [
+       "2025-08",
+       -70
+      ],
+      [
+       "2025-09",
+       76
+      ],
+      [
+       "2025-10",
+       -140
+      ],
+      [
+       "2025-11",
+       41
+      ],
+      [
+       "2025-12",
+       -17
+      ],
+      [
+       "2026-01",
+       160
+      ],
+      [
+       "2026-02",
+       -156
+      ],
+      [
+       "2026-03",
+       214
+      ],
+      [
+       "2026-04",
+       148
+      ],
+      [
+       "2026-05",
+       63
+      ],
+      [
+       "2026-06",
+       31
+      ],
+      [
+       "2026-07",
+       -10
+      ],
+      [
+       "2026-08",
+       186
+      ],
+      [
+       "2026-09",
+       60
+      ],
+      [
+       "2026-10",
+       165
+      ],
+      [
+       "2026-11",
+       -6
+      ]
+     ],
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-06",
+       "a": 165,
+       "p": 40,
+       "f": 60,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-04",
+       "a": -6,
+       "p": 144,
+       "f": 90,
+       "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-08",
+       "a": null,
+       "p": -6,
+       "f": null,
+       "ft": "cons"
+      }
+     ]
+    },
+    "adp": {
+     "label": "ADP private payrolls",
+     "basis": "k jobs, monthly change",
+     "unit": "k",
+     "freq": "M",
+     "agg": "avg",
+     "src": "ADP via FRED (ADPMNUSNERSA), change computed",
+     "url": "https://fred.stlouisfed.org/series/ADPMNUSNERSA",
+     "signal": "neutral",
+     "meaning": "Private hiring is steady at about 70–100k a month, stronger than the official payrolls. It suggests the November payrolls drop may partly be noise.",
+     "pts": [
+      [
+       "2024-12",
+       157
+      ],
+      [
+       "2025-01",
+       140
+      ],
+      [
+       "2025-02",
+       14
+      ],
+      [
+       "2025-03",
+       -53
+      ],
+      [
+       "2025-04",
+       -23
+      ],
+      [
+       "2025-05",
+       -24
+      ],
+      [
+       "2025-06",
+       -1
+      ],
+      [
+       "2025-07",
+       77
+      ],
+      [
+       "2025-08",
+       49
+      ],
+      [
+       "2025-09",
+       88
+      ],
+      [
+       "2025-10",
+       20
+      ],
+      [
+       "2025-11",
+       74
+      ],
+      [
+       "2025-12",
+       37
+      ],
+      [
+       "2026-01",
+       11
+      ],
+      [
+       "2026-02",
+       66
+      ],
+      [
+       "2026-03",
+       61
+      ],
+      [
+       "2026-04",
+       105
+      ],
+      [
+       "2026-05",
+       122
+      ],
+      [
+       "2026-06",
+       95
+      ],
+      [
+       "2026-07",
+       44
+      ],
+      [
+       "2026-08",
+       36
+      ],
+      [
+       "2026-09",
+       86
+      ],
+      [
+       "2026-10",
+       67
+      ],
+      [
+       "2026-11",
+       76
+      ]
+     ],
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-04",
+       "a": 67,
+       "p": null,
+       "f": null,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-02",
+       "a": 76,
+       "p": 67,
+       "f": 80,
+       "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-06",
+       "a": null,
+       "p": 76,
+       "f": null,
+       "ft": "cons"
+      }
+     ]
+    },
+    "claims": {
+     "label": "Initial jobless claims",
+     "basis": "k, monthly average of weekly claims",
+     "unit": "k",
+     "freq": "M",
+     "agg": "avg",
+     "src": "US Dept. of Labor via FRED (ICSA)",
+     "url": "https://fred.stlouisfed.org/series/ICSA",
+     "note": "Chart shows each month's average; the heatmap shows the latest week.",
+     "signal": "bull",
+     "meaning": "Claims fell to 181k in the week to 28 Nov, one of the lowest readings in decades. Few layoffs means the labour market is tight, which supports the Fed staying hawkish: bullish USD.",
+     "pts": [
+      [
+       "2026-01",
+       211.8
+      ],
+      [
+       "2026-02",
+       215.8
+      ],
+      [
+       "2026-03",
+       208.0
+      ],
+      [
+       "2026-04",
+       207.8
+      ],
+      [
+       "2026-05",
+       211.6
+      ],
+      [
+       "2026-06",
+       222.5
+      ],
+      [
+       "2026-07",
+       203.2
+      ],
+      [
+       "2026-08",
+       206.0
+      ],
+      [
+       "2026-09",
+       200.5
+      ],
+      [
+       "2026-10",
+       195.8
+      ],
+      [
+       "2026-11",
+       194.0
+      ]
+     ],
+     "rel": [
+      {
+       "r": "w/e 21 Nov",
+       "d": "2026-11-26",
+       "a": 191,
+       "p": 202,
+       "f": null,
+       "ft": "cons"
+      },
+      {
+       "r": "w/e 28 Nov",
+       "d": "2026-12-03",
+       "a": 181,
+       "p": 191,
+       "f": 195,
+       "ft": "cons"
+      },
+      {
+       "r": "w/e 5 Dec",
+       "d": "2026-12-10",
+       "a": null,
+       "p": 181,
+       "f": null,
+       "ft": "cons"
+      }
+     ]
+    },
+    "jolts": {
+     "label": "JOLTS job openings",
+     "basis": "millions",
+     "unit": "m",
+     "freq": "M",
+     "agg": "avg",
+     "src": "BLS via FRED (JTSJOL); Sep–Oct from BLS release",
+     "url": "https://fred.stlouisfed.org/series/JTSJOL",
+     "note": "Aug 2026 not loaded.",
+     "signal": "bull",
+     "meaning": "Job openings rose to 7.74m in October, above forecast. Employers still want staff, so the labour market is not cracking.",
+     "pts": [
+      [
+       "2024-12",
+       7.29
+      ],
+      [
+       "2025-01",
+       7.43
+      ],
+      [
+       "2025-02",
+       7.24
+      ],
+      [
+       "2025-03",
+       6.95
+      ],
+      [
+       "2025-04",
+       7.1
+      ],
+      [
+       "2025-05",
+       7.31
+      ],
+      [
+       "2025-06",
+       7.2
+      ],
+      [
+       "2025-07",
+       7.09
+      ],
+      [
+       "2025-08",
+       6.92
+      ],
+      [
+       "2025-09",
+       7.17
+      ],
+      [
+       "2025-10",
+       7.17
+      ],
+      [
+       "2025-11",
+       6.85
+      ],
+      [
+       "2025-12",
+       6.55
+      ],
+      [
+       "2026-01",
+       7.24
+      ],
+      [
+       "2026-02",
+       6.92
+      ],
+      [
+       "2026-03",
+       6.89
+      ],
+      [
+       "2026-04",
+       7.58
+      ],
+      [
+       "2026-05",
+       7.54
+      ],
+      [
+       "2026-06",
+       7.18
+      ],
+      [
+       "2026-07",
+       7.27
+      ],
+      [
+       "2026-09",
+       7.53
+      ],
+      [
+       "2026-10",
+       7.74
+      ]
+     ],
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-12-01",
+       "a": 7.74,
+       "p": 7.53,
+       "f": 7.45,
+       "ft": "cons"
+      }
+     ]
+    },
+    "retail": {
+     "label": "Retail sales",
+     "basis": "% m/m",
+     "freq": "M",
+     "agg": "avg",
+     "src": "Census Bureau via FRED (RSAFS), change computed",
+     "url": "https://fred.stlouisfed.org/series/RSAFS",
+     "signal": "bull",
+     "meaning": "Consumers keep spending: sales rose 0.2% in October after 0.8% in September. Steady spending supports growth and earnings.",
+     "pts": [
+      [
+       "2024-12",
+       0.9
+      ],
+      [
+       "2025-01",
+       -0.7
+      ],
+      [
+       "2025-02",
+       -0.5
+      ],
+      [
+       "2025-03",
+       1.6
+      ],
+      [
+       "2025-04",
+       0.1
+      ],
+      [
+       "2025-05",
+       -1.4
+      ],
+      [
+       "2025-06",
+       0.9
+      ],
+      [
+       "2025-07",
+       0.9
+      ],
+      [
+       "2025-08",
+       0.3
+      ],
+      [
+       "2025-09",
+       0.0
+      ],
+      [
+       "2025-10",
+       -0.0
+      ],
+      [
+       "2025-11",
+       0.7
+      ],
+      [
+       "2025-12",
+       0.1
+      ],
+      [
+       "2026-01",
+       -0.6
+      ],
+      [
+       "2026-02",
+       0.9
+      ],
+      [
+       "2026-03",
+       1.7
+      ],
+      [
+       "2026-04",
+       0.6
+      ],
+      [
+       "2026-05",
+       1.0
+      ],
+      [
+       "2026-06",
+       0.2
+      ],
+      [
+       "2026-07",
+       -0.4
+      ],
+      [
+       "2026-08",
+       1.5
+      ],
+      [
+       "2026-09",
+       0.8
+      ],
+      [
+       "2026-10",
+       0.2
+      ]
+     ],
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-17",
+       "a": 0.2,
+       "p": 0.8,
+       "f": 0.1,
+       "ft": "cons"
+      }
+     ]
+    },
+    "ppi": {
+     "label": "Producer prices (PPI)",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "src": "BLS via FRED (PPIFIS), y/y computed",
+     "url": "https://fred.stlouisfed.org/series/PPIFIS",
+     "signal": "bull",
+     "meaning": "Factory-gate inflation is 6.5%, driven by energy. It feeds into consumer prices with a lag, keeping pressure on the Fed.",
+     "pts": [
+      [
+       "2024-12",
+       3.4
+      ],
+      [
+       "2025-01",
+       3.8
+      ],
+      [
+       "2025-02",
+       3.4
+      ],
+      [
+       "2025-03",
+       3.2
+      ],
+      [
+       "2025-04",
+       2.4
+      ],
+      [
+       "2025-05",
+       2.7
+      ],
+      [
+       "2025-06",
+       2.4
+      ],
+      [
+       "2025-07",
+       3.2
+      ],
+      [
+       "2025-08",
+       2.7
+      ],
+      [
+       "2025-09",
+       3.0
+      ],
+      [
+       "2025-10",
+       2.8
+      ],
+      [
+       "2025-11",
+       3.1
+      ],
+      [
+       "2025-12",
+       3.1
+      ],
+      [
+       "2026-01",
+       3.0
+      ],
+      [
+       "2026-02",
+       3.4
+      ],
+      [
+       "2026-03",
+       4.3
+      ],
+      [
+       "2026-04",
+       5.7
+      ],
+      [
+       "2026-05",
+       5.9
+      ],
+      [
+       "2026-06",
+       5.6
+      ],
+      [
+       "2026-07",
+       4.8
+      ],
+      [
+       "2026-08",
+       5.5
+      ],
+      [
+       "2026-09",
+       6.3
+      ],
+      [
+       "2026-10",
+       6.5
+      ]
+     ],
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-13",
+       "a": 6.5,
+       "p": 6.3,
+       "f": 6.6,
+       "ft": "cons"
+      }
+     ]
+    },
+    "pce": {
+     "label": "Core PCE prices",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "target": 2,
+     "src": "BEA via FRED (PCEPILFE), y/y computed; Oct from BEA",
+     "url": "https://fred.stlouisfed.org/series/PCEPILFE",
+     "signal": "bull",
+     "meaning": "The Fed's preferred inflation gauge rose to 3.3%, above forecast and well over the 2% target. It supports the case for more hikes.",
+     "pts": [
+      [
+       "2024-12",
+       2.9
+      ],
+      [
+       "2025-01",
+       2.8
+      ],
+      [
+       "2025-02",
+       2.8
+      ],
+      [
+       "2025-03",
+       2.6
+      ],
+      [
+       "2025-04",
+       2.7
+      ],
+      [
+       "2025-05",
+       2.8
+      ],
+      [
+       "2025-06",
+       2.8
+      ],
+      [
+       "2025-07",
+       2.8
+      ],
+      [
+       "2025-08",
+       2.9
+      ],
+      [
+       "2025-09",
+       2.8
+      ],
+      [
+       "2025-10",
+       2.7
+      ],
+      [
+       "2025-11",
+       2.7
+      ],
+      [
+       "2025-12",
+       2.9
+      ],
+      [
+       "2026-01",
+       2.9
+      ],
+      [
+       "2026-02",
+       3.0
+      ],
+      [
+       "2026-03",
+       3.1
+      ],
+      [
+       "2026-04",
+       3.1
+      ],
+      [
+       "2026-05",
+       3.2
+      ],
+      [
+       "2026-06",
+       3.0
+      ],
+      [
+       "2026-07",
+       3.0
+      ],
+      [
+       "2026-08",
+       3.0
+      ],
+      [
+       "2026-09",
+       3.1
+      ],
+      [
+       "2026-10",
+       3.3
+      ]
+     ],
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-25",
+       "a": 3.3,
+       "p": 3.1,
+       "f": 3.2,
+       "ft": "cons"
+      }
+     ]
+    },
+    "wages": {
+     "label": "Average hourly earnings",
+     "basis": "% y/y",
+     "freq": "M",
+     "agg": "avg",
+     "src": "BLS via FRED (CES0500000003), y/y computed",
+     "url": "https://fred.stlouisfed.org/series/CES0500000003",
+     "signal": "neutral",
+     "meaning": "Wage growth cooled to 3.0%, slower than inflation. That limits second-round effects but squeezes household spending power.",
+     "pts": [
+      [
+       "2024-12",
+       4.1
+      ],
+      [
+       "2025-01",
+       4.0
+      ],
+      [
+       "2025-02",
+       4.1
+      ],
+      [
+       "2025-03",
+       4.2
+      ],
+      [
+       "2025-04",
+       3.9
+      ],
+      [
+       "2025-05",
+       4.0
+      ],
+      [
+       "2025-06",
+       3.9
+      ],
+      [
+       "2025-07",
+       4.0
+      ],
+      [
+       "2025-08",
+       4.0
+      ],
+      [
+       "2025-09",
+       3.8
+      ],
+      [
+       "2025-10",
+       3.9
+      ],
+      [
+       "2025-11",
+       3.9
+      ],
+      [
+       "2025-12",
+       3.7
+      ],
+      [
+       "2026-01",
+       3.7
+      ],
+      [
+       "2026-02",
+       3.7
+      ],
+      [
+       "2026-03",
+       3.4
+      ],
+      [
+       "2026-04",
+       3.6
+      ],
+      [
+       "2026-05",
+       3.3
+      ],
+      [
+       "2026-06",
+       3.4
+      ],
+      [
+       "2026-07",
+       3.2
+      ],
+      [
+       "2026-08",
+       3.1
+      ],
+      [
+       "2026-09",
+       3.2
+      ],
+      [
+       "2026-10",
+       3.2
+      ],
+      [
+       "2026-11",
+       3.0
+      ]
+     ],
+     "rel": [
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-04",
+       "a": 3.0,
+       "p": 3.2,
+       "f": 3.0,
+       "ft": "cons"
+      }
+     ]
+    },
+    "cpimm": {
+     "label": "CPI inflation (m/m)",
+     "basis": "% m/m",
+     "freq": "M",
+     "agg": "avg",
+     "src": "BLS via FRED (CPIAUCSL), change computed",
+     "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
+     "note": "BLS published no y/y CPI for Oct 2026 (Oct 2025 was never collected), so the official read is month on month.",
+     "signal": "bull",
+     "meaning": "Prices rose 0.4% in October, above the 0.3% forecast. Monthly inflation this fast keeps the Fed hiking.",
+     "pts": [
+      [
+       "2024-12",
+       0.3
+      ],
+      [
+       "2025-01",
+       0.4
+      ],
+      [
+       "2025-02",
+       0.2
+      ],
+      [
+       "2025-03",
+       0.0
+      ],
+      [
+       "2025-04",
+       0.2
+      ],
+      [
+       "2025-05",
+       0.1
+      ],
+      [
+       "2025-06",
+       0.3
+      ],
+      [
+       "2025-07",
+       0.2
+      ],
+      [
+       "2025-08",
+       0.3
+      ],
+      [
+       "2025-09",
+       0.3
+      ],
+      [
+       "2025-12",
+       0.3
+      ],
+      [
+       "2026-01",
+       0.2
+      ],
+      [
+       "2026-02",
+       0.3
+      ],
+      [
+       "2026-03",
+       0.9
+      ],
+      [
+       "2026-04",
+       0.6
+      ],
+      [
+       "2026-05",
+       0.5
+      ],
+      [
+       "2026-06",
+       -0.4
+      ],
+      [
+       "2026-07",
+       0.1
+      ],
+      [
+       "2026-08",
+       0.4
+      ],
+      [
+       "2026-09",
+       0.6
+      ],
+      [
+       "2026-10",
+       0.4
+      ]
+     ],
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-10",
+       "a": 0.4,
+       "p": 0.6,
+       "f": 0.3,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-10",
+       "a": null,
+       "p": 0.4,
+       "f": null,
+       "ft": "cons"
+      }
+     ]
+    },
+    "coremm": {
+     "label": "Core CPI (m/m)",
+     "basis": "% m/m",
+     "freq": "M",
+     "agg": "avg",
+     "src": "BLS via FRED (CPILFESL), change computed",
+     "url": "https://fred.stlouisfed.org/series/CPILFESL",
+     "signal": "bull",
+     "meaning": "Core prices rose 0.3% in October, a tick above forecast, so price pressure is spreading beyond energy.",
+     "pts": [
+      [
+       "2024-12",
+       0.2
+      ],
+      [
+       "2025-01",
+       0.4
+      ],
+      [
+       "2025-02",
+       0.3
+      ],
+      [
+       "2025-03",
+       0.1
+      ],
+      [
+       "2025-04",
+       0.2
+      ],
+      [
+       "2025-05",
+       0.1
+      ],
+      [
+       "2025-06",
+       0.2
+      ],
+      [
+       "2025-07",
+       0.3
+      ],
+      [
+       "2025-08",
+       0.3
+      ],
+      [
+       "2025-09",
+       0.2
+      ],
+      [
+       "2025-12",
+       0.2
+      ],
+      [
+       "2026-01",
+       0.3
+      ],
+      [
+       "2026-02",
+       0.2
+      ],
+      [
+       "2026-03",
+       0.2
+      ],
+      [
+       "2026-04",
+       0.4
+      ],
+      [
+       "2026-05",
+       0.2
+      ],
+      [
+       "2026-06",
+       -0.0
+      ],
+      [
+       "2026-07",
+       0.2
+      ],
+      [
+       "2026-08",
+       0.3
+      ],
+      [
+       "2026-09",
+       0.3
+      ],
+      [
+       "2026-10",
+       0.3
+      ]
+     ],
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-11-10",
+       "a": 0.3,
+       "p": 0.3,
+       "f": 0.2,
+       "ft": "cons"
+      }
+     ]
+    },
+    "ism_m": {
+     "label": "ISM manufacturing PMI",
+     "basis": "index (50 = no change)",
+     "unit": "",
+     "freq": "M",
+     "agg": "avg",
+     "target": 50,
+     "src": "ISM",
+     "url": "https://www.ismworld.org/",
+     "note": "History builds up from Oct 2026.",
+     "signal": "bull",
+     "meaning": "Above 50 means factories are expanding. At 55.4, manufacturing is strong.",
+     "pts": [
+      [
+       "2026-10",
+       55.5
+      ],
+      [
+       "2026-11",
+       55.4
+      ]
+     ],
+     "rel": [
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-01",
+       "a": 55.4,
+       "p": 55.5,
+       "f": 55.0,
+       "ft": "cons"
+      }
+     ]
+    },
+    "ism_s": {
+     "label": "ISM services PMI",
+     "basis": "index (50 = no change)",
+     "unit": "",
+     "freq": "M",
+     "agg": "avg",
+     "target": 50,
+     "src": "ISM",
+     "url": "https://www.ismworld.org/",
+     "note": "History builds up from Oct 2026.",
+     "signal": "bull",
+     "meaning": "Services, most of the US economy, are expanding fast at 55.8, well above forecast.",
+     "pts": [
+      [
+       "2026-10",
+       54.5
+      ],
+      [
+       "2026-11",
+       55.8
+      ]
+     ],
+     "rel": [
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-03",
+       "a": 55.8,
+       "p": 54.5,
+       "f": 54.6,
+       "ft": "cons"
+      }
+     ]
+    },
+    "conf": {
+     "label": "Consumer confidence",
+     "basis": "index (Conference Board)",
+     "unit": "",
+     "freq": "M",
+     "agg": "avg",
+     "src": "The Conference Board",
+     "url": "https://www.conference-board.org/topics/consumer-confidence",
+     "note": "History builds up from Oct 2026.",
+     "signal": "bull",
+     "meaning": "Confidence jumped to 103.3, far above forecast. Confident consumers keep spending.",
+     "pts": [
+      [
+       "2026-10",
+       91.9
+      ],
+      [
+       "2026-11",
+       103.3
+      ]
+     ],
+     "rel": [
+      {
+       "r": "Nov 2026",
+       "d": "2026-11-24",
+       "a": 103.3,
+       "p": 91.9,
+       "f": 92.1,
+       "ft": "cons"
+      }
+     ]
     }
    },
    "bias": {
@@ -711,7 +1958,219 @@
     "score": 1,
     "why": "Hot growth (4.3%), ~4% inflation and a hiking Fed outweigh soft payrolls.",
     "assets": "Equities: rate-sensitive sectors under pressure, banks benefit. Bonds: bearish."
-   }
+   },
+   "heat": [
+    {
+     "k": "gdp",
+     "name": "GDP growth (q/q annualised)",
+     "date": "2026-11-25",
+     "period": "Q3 2026 2nd est.",
+     "a": 4.3,
+     "f": 3.5,
+     "p": 2.2,
+     "unit": "%",
+     "thr": 0.2,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "ism_m",
+     "name": "ISM manufacturing PMI",
+     "date": "2026-12-01",
+     "period": "Nov 2026",
+     "a": 55.4,
+     "f": 55.0,
+     "p": 55.5,
+     "unit": "",
+     "thr": 0.5,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "ism_s",
+     "name": "ISM services PMI",
+     "date": "2026-12-03",
+     "period": "Nov 2026",
+     "a": 55.8,
+     "f": 54.6,
+     "p": 54.5,
+     "unit": "",
+     "thr": 0.5,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "retail",
+     "name": "Retail sales (m/m)",
+     "date": "2026-11-17",
+     "period": "Oct 2026",
+     "a": 0.2,
+     "f": 0.1,
+     "p": 0.8,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "conf",
+     "name": "Consumer confidence",
+     "date": "2026-11-24",
+     "period": "Nov 2026",
+     "a": 103.3,
+     "f": 92.1,
+     "p": 91.9,
+     "unit": "",
+     "thr": 2,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "cpimm",
+     "name": "CPI inflation (m/m)",
+     "date": "2026-11-10",
+     "period": "Oct 2026",
+     "a": 0.4,
+     "f": 0.3,
+     "p": 0.6,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "coremm",
+     "name": "Core CPI (m/m)",
+     "date": "2026-11-10",
+     "period": "Oct 2026",
+     "a": 0.3,
+     "f": 0.2,
+     "p": 0.3,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "ppi",
+     "name": "Producer prices PPI (y/y)",
+     "date": "2026-11-13",
+     "period": "Oct 2026",
+     "a": 6.5,
+     "f": 6.6,
+     "p": 6.3,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "pce",
+     "name": "Core PCE prices (y/y)",
+     "date": "2026-11-25",
+     "period": "Oct 2026",
+     "a": 3.3,
+     "f": 3.2,
+     "p": 3.1,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "wages",
+     "name": "Wage growth (y/y)",
+     "date": "2026-12-04",
+     "period": "Nov 2026",
+     "a": 3.0,
+     "f": 3.0,
+     "p": 3.2,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "unemp",
+     "name": "Unemployment rate",
+     "date": "2026-12-04",
+     "period": "Nov 2026",
+     "a": 4.0,
+     "f": 4.1,
+     "p": 4.1,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "slack",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "claims",
+     "name": "Initial jobless claims",
+     "date": "2026-12-03",
+     "period": "w/e 28 Nov",
+     "a": 181,
+     "f": 195,
+     "p": 191,
+     "unit": "k",
+     "thr": 5,
+     "dir": "slack",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "jolts",
+     "name": "JOLTS job openings",
+     "date": "2026-12-01",
+     "period": "Oct 2026",
+     "a": 7.74,
+     "f": 7.45,
+     "p": 7.53,
+     "unit": "m",
+     "thr": 0.1,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "adp",
+     "name": "ADP private payrolls",
+     "date": "2026-12-02",
+     "period": "Nov 2026",
+     "a": 76,
+     "f": 80,
+     "p": 67,
+     "unit": "k",
+     "thr": 10,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "nfp",
+     "name": "Non-farm payrolls",
+     "date": "2026-12-04",
+     "period": "Nov 2026",
+     "a": -6,
+     "f": 90,
+     "p": 144,
+     "unit": "k",
+     "thr": 20,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    }
+   ]
   },
   "JP": {
    "name": "Japan",
@@ -1272,7 +2731,51 @@
     "score": 0,
     "why": "BoJ hikes and intervention threats near 160 support the yen, but the gap to the Fed and weak GDP keep carry in USD/JPY. Two-way risk.",
     "assets": "Equities: exporters gain while the yen stays weak. JGB yields: rising."
-   }
+   },
+   "heat": [
+    {
+     "k": "gdp",
+     "name": "GDP growth (q/q annualised)",
+     "date": "2026-11-15",
+     "period": "Q3 prelim.",
+     "a": -0.1,
+     "f": 0.3,
+     "p": 1.7,
+     "unit": "%",
+     "thr": 0.2,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "cpi",
+     "name": "CPI inflation (y/y)",
+     "date": "2026-11-19",
+     "period": "Oct 2026",
+     "a": 2.3,
+     "f": 2.0,
+     "p": 2.1,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "unemp",
+     "name": "Unemployment rate",
+     "date": "2026-11-30",
+     "period": "Oct 2026",
+     "a": 2.4,
+     "f": 2.4,
+     "p": 2.4,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "slack",
+     "src": null,
+     "url": null
+    }
+   ]
   },
   "ZA": {
    "name": "South Africa",
@@ -1809,7 +3312,191 @@
     "score": 1,
     "why": "A ~2% real rate and the S&P upgrade attract inflows. Weak growth, rising unemployment and a hawkish Fed are the risks.",
     "assets": "JSE: banks and SA bonds benefit from the upgrade; retailers are hurt by higher rates."
-   }
+   },
+   "heat": [
+    {
+     "k": "gdp",
+     "name": "GDP growth (q/q)",
+     "date": "2026-12-01",
+     "period": "Q3 2026",
+     "a": 0.4,
+     "f": 0.3,
+     "p": -0.1,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "growth",
+     "src": "Stats SA",
+     "url": "https://www.cnbcafrica.com/2026/south-africas-economy-returns-to-growth-in-third-quarter"
+    },
+    {
+     "k": "unemp",
+     "name": "Unemployment rate (QLFS)",
+     "date": "2026-11-10",
+     "period": "Q3 2026",
+     "a": 33.7,
+     "f": null,
+     "p": 33.6,
+     "unit": "%",
+     "thr": 0.2,
+     "dir": "slack",
+     "src": "Stats SA",
+     "url": "https://www.enca.com/business-top-stories/unemployment-rate-increases-337"
+    },
+    {
+     "k": "cpi",
+     "name": "CPI inflation (y/y)",
+     "date": "2026-11-18",
+     "period": "Oct 2026",
+     "a": 5.2,
+     "f": 5.2,
+     "p": 4.5,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": "Stats SA",
+     "url": "https://www.statssa.gov.za/?p=20108"
+    },
+    {
+     "k": "core",
+     "name": "Core CPI inflation (y/y)",
+     "date": "2026-11-18",
+     "period": "Oct 2026",
+     "a": 4.2,
+     "f": null,
+     "p": 4.0,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": "Stats SA",
+     "url": "https://www.fx.co/en/forex-news/3298493"
+    },
+    {
+     "k": null,
+     "name": "Producer prices PPI (y/y)",
+     "date": "2026-11-26",
+     "period": "Oct 2026",
+     "a": 8.1,
+     "f": 7.6,
+     "p": 6.2,
+     "unit": "%",
+     "thr": 0.2,
+     "dir": "infl",
+     "src": "Stats SA",
+     "url": "https://www.bizcommunity.com/article/producer-inflation-surges-to-81-as-fuel-costs-drive-factory-prices-higher-073105a"
+    },
+    {
+     "k": null,
+     "name": "Absa manufacturing PMI",
+     "date": "2026-12-01",
+     "period": "Nov 2026",
+     "a": 46.6,
+     "f": null,
+     "p": 49.6,
+     "unit": "",
+     "thr": 1.0,
+     "dir": "growth",
+     "src": "Absa / BER",
+     "url": "https://it-online.co.za/2026/12/01/pmi-dips-again-in-november/"
+    },
+    {
+     "k": null,
+     "name": "S&P Global SA PMI (whole economy)",
+     "date": "2026-12-03",
+     "period": "Nov 2026",
+     "a": 48.8,
+     "f": null,
+     "p": 49.0,
+     "unit": "",
+     "thr": 0.5,
+     "dir": "growth",
+     "src": "S&P Global",
+     "url": "https://www.iux24.com/news/south-african-private-sector-contracts-at-fastest-pace-this-year-as-pmi-falls-to-48-8-in-november-20261203/"
+    },
+    {
+     "k": null,
+     "name": "Retail sales (y/y)",
+     "date": "2026-11-18",
+     "period": "Sep 2026",
+     "a": 2.4,
+     "f": null,
+     "p": 3.2,
+     "unit": "%",
+     "thr": 0.5,
+     "dir": "growth",
+     "src": "Stats SA",
+     "url": "https://www.ewn.co.za/sa-retail-sales-up-24-year-on-year-in-september"
+    },
+    {
+     "k": null,
+     "name": "Mining production (y/y)",
+     "date": "2026-11-12",
+     "period": "Sep 2026",
+     "a": -10.7,
+     "f": null,
+     "p": -12.7,
+     "unit": "%",
+     "thr": 1.0,
+     "dir": "growth",
+     "src": "Stats SA",
+     "url": "https://www.riotimesonline.com/south-africa-mining-output-falls-september-2026/"
+    },
+    {
+     "k": null,
+     "name": "Manufacturing production (y/y)",
+     "date": "2026-11-10",
+     "period": "Sep 2026",
+     "a": -3.5,
+     "f": null,
+     "p": -4.3,
+     "unit": "%",
+     "thr": 1.0,
+     "dir": "growth",
+     "src": "Stats SA",
+     "url": "https://www.ewn.co.za/sa-manufacturing-output-drops-35-year-on-year-in-september"
+    },
+    {
+     "k": null,
+     "name": "Trade balance",
+     "date": "2026-11-30",
+     "period": "Oct 2026",
+     "a": 11.6,
+     "f": null,
+     "p": 17.8,
+     "unit": " R bn",
+     "thr": 2.0,
+     "dir": "growth",
+     "src": "SARS",
+     "url": "https://www.riotimesonline.com/south-africa-trade-surplus-october-2026/"
+    },
+    {
+     "k": null,
+     "name": "RMB/BER business confidence",
+     "date": "2026-12-02",
+     "period": "Q4 2026",
+     "a": 34,
+     "f": null,
+     "p": 38,
+     "unit": "",
+     "thr": 2.0,
+     "dir": "growth",
+     "src": "RMB / BER",
+     "url": "https://www.ewn.co.za/sa-businesses-ending-2026-with-pessimistic-operating-environment"
+    },
+    {
+     "k": null,
+     "name": "FNB/BER consumer confidence",
+     "date": "2026-09-17",
+     "period": "Q3 2026",
+     "a": -13,
+     "f": null,
+     "p": -19,
+     "unit": "",
+     "thr": 2.0,
+     "dir": "growth",
+     "src": "FNB / BER",
+     "url": "https://tradingeconomics.com/south-africa/consumer-confidence/news/584526"
+    }
+   ]
   },
   "CA": {
    "name": "Canada",
@@ -2365,7 +4052,65 @@
     "score": 0,
     "why": "The hike is priced and core inflation is cooling. Oil near $93 is the support.",
     "assets": "TSX: energy supported; rate-sensitive stocks capped."
-   }
+   },
+   "heat": [
+    {
+     "k": "gdp",
+     "name": "GDP growth (q/q annualised)",
+     "date": "2026-11-30",
+     "period": "Q3 2026",
+     "a": 2.2,
+     "f": 1.5,
+     "p": 4.1,
+     "unit": "%",
+     "thr": 0.2,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "cpi",
+     "name": "CPI inflation (y/y)",
+     "date": "2026-11-16",
+     "period": "Oct 2026",
+     "a": 3.1,
+     "f": 3.2,
+     "p": 3.1,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "unemp",
+     "name": "Unemployment rate",
+     "date": "2026-12-04",
+     "period": "Nov 2026",
+     "a": 6.4,
+     "f": 6.6,
+     "p": 6.7,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "slack",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": null,
+     "name": "Employment change",
+     "date": "2026-12-04",
+     "period": "Nov 2026",
+     "a": 24,
+     "f": 20,
+     "p": -4.7,
+     "unit": "k",
+     "thr": 10,
+     "dir": "growth",
+     "src": "Statistics Canada",
+     "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+    }
+   ]
   },
   "AU": {
    "name": "Australia",
@@ -2958,7 +4703,79 @@
     "score": -1,
     "why": "Peak-rate risk, unemployment at 4.9% and slowing growth outweigh hot inflation.",
     "assets": "ASX: rate-sensitives and consumer names under pressure."
-   }
+   },
+   "heat": [
+    {
+     "k": "gdp",
+     "name": "GDP growth (q/q)",
+     "date": "2026-12-02",
+     "period": "Q3 2026",
+     "a": 0.3,
+     "f": 0.5,
+     "p": 0.5,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "cpi",
+     "name": "CPI inflation (y/y)",
+     "date": "2026-11-25",
+     "period": "Oct 2026",
+     "a": 4.9,
+     "f": 4.7,
+     "p": 4.3,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "core",
+     "name": "Core inflation (y/y)",
+     "date": null,
+     "period": "2026-10",
+     "a": 3.8,
+     "f": null,
+     "p": 3.6,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "unemp",
+     "name": "Unemployment rate",
+     "date": "2026-11-19",
+     "period": "Oct 2026",
+     "a": 4.9,
+     "f": 4.7,
+     "p": 4.7,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "slack",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": null,
+     "name": "Employment change",
+     "date": "2026-11-19",
+     "period": "Oct 2026",
+     "a": -43.5,
+     "f": 25,
+     "p": -39.3,
+     "unit": "k",
+     "thr": 10,
+     "dir": "growth",
+     "src": "ABS / Babypips",
+     "url": "https://www.babypips.com/news/headline-australia-unemployment-46-aud-slides-rba-doubts-2026-11-19"
+    }
+   ]
   },
   "CH": {
    "name": "Switzerland",
@@ -3404,7 +5221,51 @@
     "score": -1,
     "why": "A 0% rate while peers hike makes CHF a funding currency. Gulf risk-off flows are the main offset.",
     "assets": "SMI: defensive; a weaker CHF helps exporters."
-   }
+   },
+   "heat": [
+    {
+     "k": "gdp",
+     "name": "GDP growth (q/q)",
+     "date": "2026-11-30",
+     "period": "Q3 final",
+     "a": 0.2,
+     "f": 0.2,
+     "p": 1.3,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "cpi",
+     "name": "CPI inflation (y/y)",
+     "date": "2026-12-02",
+     "period": "Nov 2026",
+     "a": 1.4,
+     "f": 1.3,
+     "p": 1.5,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "unemp",
+     "name": "Unemployment rate",
+     "date": "2026-12-07",
+     "period": "Nov 2026",
+     "a": 3.1,
+     "f": 3.0,
+     "p": 3.0,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "slack",
+     "src": null,
+     "url": null
+    }
+   ]
   },
   "GB": {
    "name": "United Kingdom",
@@ -3985,7 +5846,65 @@
     "score": 1,
     "why": "The BoE has started hiking, Q3 growth was strong at 0.7%, and unemployment is falling.",
     "assets": "FTSE 100: a stronger GBP weighs on dollar earners; gilts under pressure."
-   }
+   },
+   "heat": [
+    {
+     "k": "gdp",
+     "name": "GDP growth (q/q)",
+     "date": "2026-11-12",
+     "period": "Q3 prelim.",
+     "a": 0.7,
+     "f": 0.7,
+     "p": 0.5,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "cpi",
+     "name": "CPI inflation (y/y)",
+     "date": "2026-11-18",
+     "period": "Oct 2026",
+     "a": 3.6,
+     "f": 3.7,
+     "p": 3.5,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "core",
+     "name": "Core inflation (y/y)",
+     "date": null,
+     "period": "2026-10",
+     "a": 2.8,
+     "f": null,
+     "p": 2.8,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "unemp",
+     "name": "Unemployment rate",
+     "date": "2026-11-17",
+     "period": "Sep 2026",
+     "a": 4.6,
+     "f": 4.7,
+     "p": 4.7,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "slack",
+     "src": null,
+     "url": null
+    }
+   ]
   },
   "EU": {
    "name": "Euro area",
@@ -4549,7 +6468,51 @@
     "score": -1,
     "why": "Inflation is turning (3.7%) and unemployment is rising (6.6%), so the December hike may be the last.",
     "assets": "Euro Stoxx: banks benefit from higher rates; growth is modest."
-   }
+   },
+   "heat": [
+    {
+     "k": "gdp",
+     "name": "GDP growth (q/q)",
+     "date": "2026-12-07",
+     "period": "Q3 3rd est.",
+     "a": 0.4,
+     "f": 0.4,
+     "p": 0.7,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "growth",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "cpi",
+     "name": "CPI inflation (y/y)",
+     "date": "2026-12-01",
+     "period": "Nov flash",
+     "a": 3.7,
+     "f": 3.9,
+     "p": 4.0,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": null,
+     "url": null
+    },
+    {
+     "k": "unemp",
+     "name": "Unemployment rate",
+     "date": "2026-12-02",
+     "period": "Oct 2026",
+     "a": 6.6,
+     "f": 6.5,
+     "p": 6.5,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "slack",
+     "src": null,
+     "url": null
+    }
+   ]
   }
  }
 }
