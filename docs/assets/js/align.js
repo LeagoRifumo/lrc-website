@@ -1,6 +1,6 @@
 /* LRC Aligned Top Picks — one board that lines up the macro heatmaps, the forex and commodities scan
    and the stock scanner. Works in the browser (window.LRCAlign) and in Node (module.exports).
-   build(G, A, L) -> board   G = data/macro_global.json, A = data/scan/macro_assets.json, L = data/scan/lists.json
+   build(G, A, L, X) -> board   G = data/macro_global.json, A = data/scan/macro_assets.json, L = data/scan/lists.json, X = data/scan/etfs.json
    view(board, ui) -> HTML    ui = {cls, align, q} filters */
 (function (root) {
   "use strict";
@@ -33,19 +33,24 @@
     return out;
   }
   const PREC = /precious/i, GROWTHY = /energy|industrial/i;
-  function build(G, A, L) {
+  /* Index ETFs: which economy's macro drives each one (weights), or null when the macro desk doesn't cover it. */
+  const IDX = { SPY: { US: 1 }, DIA: { US: 1 }, RSP: { US: 1 }, QQQ: { US: 1 }, IWM: { US: 1 }, "STX500.JO": { US: 1 }, "STXNDQ.JO": { US: 1 },
+    "STX40.JO": { ZA: 1 }, "STXCAP.JO": { ZA: 1 }, EZA: { ZA: 1 }, EWJ: { JP: 1 },
+    EFA: { JP: 0.25, GB: 0.15, EU: 0.35, CH: 0.1, AU: 0.08, CA: 0.07 }, "STXWDM.JO": { US: 0.7, JP: 0.06, GB: 0.04, EU: 0.11, CH: 0.03, CA: 0.03, AU: 0.03 } };
+  const IDXG = /broad market|international/i;
+  function build(G, A, L, X) {
     const C = currencies(G), usd = C.USD ? C.USD.score : 0;
     const grow = Object.values(C).map(c => c.stocks).filter(x => x != null), growth = grow.length ? r0(grow.reduce((a, b) => a + b, 0) / grow.length) : 0;
     const items = [];
     const finish = it => {
-      const soft = it.fund && it.macro.dir === 0; /* shares: a mild market backdrop doesn't block alignment */
+      const soft = (it.cls === "jse" || it.cls === "us") && it.macro.dir === 0; /* single shares: a mild market backdrop doesn't block alignment */
       const ds = [it.tech.dir].concat(soft ? [] : [it.macro.dir]).concat(it.fund ? [it.fund.dir] : []).filter(d => d != null);
       const side = it.conv > 0 ? 1 : it.conv < 0 ? -1 : 0;
       const nz = ds.filter(d => d !== 0);
-      it.align = it.macro.dir == null ? "Chart only" : nz.length && nz.every(d => d === nz[0]) && ds.every(d => d !== 0) ? "Agree" : nz.some(d => d === 1) && nz.some(d => d === -1) ? "Conflict" : "Mixed";
+      it.align = it.macro.dir == null ? "Chart only" : nz.length && nz.every(d => d === nz[0]) && ds.every(d => d !== 0) && nz.length >= 2 ? "Agree" : nz.some(d => d === 1) && nz.some(d => d === -1) ? "Conflict" : "Mixed";
       it.side = it.align === "Agree" ? nz[0] : side;
       it.grade = it.align === "Agree" ? (Math.abs(it.conv) >= 45 ? "A" : "B") : it.align === "Conflict" ? "D" : "C";
-      const wind = it.fund && it.macro.score != null && Math.abs(it.macro.score) >= 15 && it.align === "Agree" ? ` The market backdrop is a ${Math.sign(it.macro.score) === it.side ? "tailwind" : "headwind"} (${it.macro.score > 0 ? "+" : ""}${it.macro.score}).` : "";
+      const wind = (it.cls === "jse" || it.cls === "us") && it.macro.score != null && Math.abs(it.macro.score) >= 15 && it.align === "Agree" ? ` The market backdrop is a ${Math.sign(it.macro.score) === it.side ? "tailwind" : "headwind"} (${it.macro.score > 0 ? "+" : ""}${it.macro.score}).` : "";
       it.action = (it.align === "Agree" ? (it.plan ? `${it.side > 0 ? "Long" : "Short"} on the trigger: ${it.plan.how || "entry level"}.` : `${it.side > 0 ? "Long" : "Short"} bias. No setup yet, so wait for one.`)
         : it.align === "Conflict" ? "Stand aside. The macro picture and the chart disagree." : it.align === "Chart only" ? "Chart signal only. Macro data isn't covered for this market." : "Watch. Only part of the picture agrees.") + wind;
       items.push(it);
@@ -76,6 +81,23 @@
       finish({ id: r.cls + ":" + r.code, cls: r.cls, code: r.code, name: r.n, group: r.g, unit: r.unit, px: r.px, chg: r.chg, p1m: r.p1m, date: r.date,
         tech, macro, fund: null, conv, plan: r.plan || null, sup: r.sup, res: r.res });
     });
+    const byCode = {}; Object.values(C).forEach(c => byCode[c.code] = c);
+    ((X && X.rows) || []).filter(r => IDXG.test(r.g || "") && r.kind === "equity").forEach(r => {
+      const map = IDX[r.t], tdir = r.score >= 60 ? 1 : r.score <= 40 ? -1 : 0;
+      let ms = null, why = "Not covered by the macro desk (emerging market)";
+      if (map && Object.keys(map).every(k => byCode[k])) {
+        ms = r0(Object.entries(map).reduce((a, [k, w]) => a + w * byCode[k].stocks, 0));
+        why = Object.keys(map).length === 1 ? `${byCode[Object.keys(map)[0]].name} data for shares ${ms > 0 ? "+" : ""}${ms} · ${byCode[Object.keys(map)[0]].call.toLowerCase()} ${byCode[Object.keys(map)[0]].ccy}` : `Blend of ${Object.keys(map).length} economies' data for shares: ${ms > 0 ? "+" : ""}${ms}`;
+      }
+      const hs = (r.hold || []).filter(h => h.fs != null && h.w != null), wsum = hs.reduce((a, h) => a + h.w, 0);
+      const fsc = hs.length >= 4 && wsum > 0 ? r0(hs.reduce((a, h) => a + h.w * h.fs, 0) / wsum) : null;
+      const fund = fsc == null ? null : { score: fsc, dir: fsc >= 60 ? 1 : fsc <= 40 ? -1 : 0, v: `Top holdings score ${fsc}`, val: "" };
+      const t = (r.score - 50) * 2, conv = ms == null ? r0(0.5 * t + (fund ? 0.2 * (fsc - 50) * 2 : 0)) : r0(fund ? 0.4 * t + 0.3 * (fsc - 50) * 2 + 0.3 * ms : 0.6 * t + 0.4 * ms);
+      const it = { id: "ix:" + r.t, cls: "ix", code: String(r.t).replace(/\.JO$/, ""), name: r.full || r.n, group: `${r.m === "JSE" ? "JSE-listed" : "US-listed"} · ${r.n}`, unit: r.cur, px: r.px, chg: r.chg,
+        tech: { score: r.score, dir: tdir, v: r.v, setup: r.setup, rsi: r.rsi }, fund, macro: { score: ms, dir: ms == null ? null : dirOf(ms), why }, conv,
+        plan: r.plan || null, sup: r.sup, res: r.res, what: r.note && r.note.what };
+      finish(it);
+    });
     const seen = {};
     ["JSE", "US"].forEach(mkt => {
       const ls = (L && L.lists && L.lists[mkt]) || {}, mc = mkt === "JSE" ? C.ZAR : C.USD;
@@ -104,7 +126,7 @@
     const n = k => items.filter(i => i.align === k).length;
     const strong = ccys[0], weak = ccys[ccys.length - 1];
     return { generated: b.generated, asOf: b.asOf, usd, growth, ccys, items, best,
-      top: { fx: { long: top("fx", 1), short: top("fx", -1) }, cm: { long: top("cm", 1), short: top("cm", -1) }, jse: { long: top("jse", 1), short: top("jse", -1) }, us: { long: top("us", 1), short: top("us", -1) } },
+      top: { fx: { long: top("fx", 1), short: top("fx", -1) }, cm: { long: top("cm", 1), short: top("cm", -1) }, ix: { long: top("ix", 1), short: top("ix", -1) }, jse: { long: top("jse", 1), short: top("jse", -1) }, us: { long: top("us", 1), short: top("us", -1) } },
       counts: { Agree: n("Agree"), Mixed: n("Mixed"), Conflict: n("Conflict"), "Chart only": n("Chart only") },
       summary: strong && weak ? `Macro favours ${strong.ccy} (${strong.score > 0 ? "+" : ""}${strong.score}) and leans against ${weak.ccy} (${weak.score > 0 ? "+" : ""}${weak.score}). The US dollar scores ${usd > 0 ? "+" : ""}${usd}, a ${usd > 15 ? "headwind for metals" : usd < -15 ? "tailwind for metals" : "neutral force"}. Global data for shares scores ${growth > 0 ? "+" : ""}${growth}.` : "" };
   }
@@ -114,7 +136,7 @@
   const P = x => x == null || isNaN(x) ? "—" : (x > 0 ? "+" : "") + (x * 100).toFixed(1) + "%";
   const F = x => { if (x == null || isNaN(x)) return "—"; const a = Math.abs(x); return Number(x).toLocaleString("en-US", { maximumFractionDigits: a >= 1000 ? 0 : a >= 100 ? 2 : a >= 10 ? 2 : a >= 1 ? 4 : 5 }); };
   const S = x => x == null ? "—" : (x > 0 ? "+" : "") + x;
-  const CLS = { fx: "Forex", cm: "Commodities", jse: "JSE", us: "US" };
+  const CLS = { fx: "Forex", cm: "Commodities", ix: "Indices", jse: "JSE", us: "US" };
   const sideP = d => d === 1 ? `<span class="pill buy">Bull</span>` : d === -1 ? `<span class="pill sell">Bear</span>` : d === 0 ? `<span class="pill">Neutral</span>` : `<span class="pill outline">n/a</span>`;
   const alP = a => `<span class="pill ${a === "Agree" ? "buy" : a === "Conflict" ? "sell" : a === "Mixed" ? "warn" : "outline"}">${E(a)}</span>`;
   const grP = (g, side) => g === "A" ? `<span class="pill accent" title="All signals agree and the conviction is high">A · ${side > 0 ? "Long" : "Short"}</span>` : g === "B" ? `<span class="pill outline">B · ${side > 0 ? "Long" : "Short"}</span>` : "";
@@ -165,7 +187,7 @@
     const chip = (k, v, l) => `<button class="chip" aria-pressed="${(k === "alcls" ? cls : al) === v}" data-act="${k}" data-f="${v}">${l}</button>`;
     const strong = b.ccys[0], weak = b.ccys[b.ccys.length - 1];
     return `<style>.al-t{font:12px var(--font-body);fill:var(--ink)}.al-m{font:11px var(--font-body);fill:var(--muted)}.al-big{font:700 22px var(--font-display);fill:var(--ink)}.al-donut{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.al-leg{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:13px}.al-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}.al-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px}.al-box h3{margin:0 0 8px;font-size:15px}.al-3{display:grid;grid-template-columns:1.3fr 1fr;gap:12px}@media(max-width:860px){.al-3{grid-template-columns:1fr}}</style>
-    <p class="subtle" style="margin:0">One board for every market. Each instrument is scored three ways: the <b>chart</b> (LRC technical score), the <b>macro</b> (our 8-economy heatmaps and desk calls, plus the interest-rate gap for currency pairs) and, for shares, the <b>fundamentals</b> (LRC investment rating). <b>Agree</b> means every signal points the same way. Built ${d(b.generated)} · macro ${d(b.asOf.macro)} · forex and commodities ${d(b.asOf.fxcm)} · stocks ${d(b.asOf.stocks)}.</p>
+    <p class="subtle" style="margin:0">One board for every market. Each instrument is scored three ways: the <b>chart</b> (LRC technical score), the <b>macro</b> (our 8-economy heatmaps and desk calls, plus the interest-rate gap for currency pairs) and, for shares, the <b>fundamentals</b> (LRC investment rating; for index ETFs, the weighted score of the top holdings). <b>Agree</b> means every signal points the same way. Built ${d(b.generated)} · macro ${d(b.asOf.macro)} · forex and commodities ${d(b.asOf.fxcm)} · stocks and index ETFs ${d(b.asOf.stocks)}.</p>
     <div class="note">${E(b.summary)}</div>
     <div class="tiles">
       <div class="tile"><span>Aligned longs</span><b>${b.items.filter(i => i.align === "Agree" && i.side > 0).length}</b><small>every signal bullish</small></div>
@@ -174,21 +196,22 @@
       <div class="tile"><span>Strongest / weakest</span><b class="mono">${E(strong ? strong.ccy : "—")} / ${E(weak ? weak.ccy : "—")}</b><small>macro currency score</small></div>
     </div>
     <div class="al-3"><div class="al-box"><h3>Top 10 aligned picks, all markets</h3>${topBars(b.best)}<p class="subtle" style="margin:6px 0 0">Conviction runs from −100 (strong short) to +100 (strong long). It blends the chart and the macro, and for shares the fundamentals too.</p></div>
-      <div class="al-box"><h3>How the board lines up</h3>${donut(b.counts)}<p class="subtle" style="margin:8px 0 0">"Mixed" means one signal is neutral. "Chart only" means the pair includes a currency the macro desk doesn't cover yet (NZD, MXN, CNY, TRY, BRL).</p></div></div>
+      <div class="al-box"><h3>How the board lines up</h3>${donut(b.counts)}<p class="subtle" style="margin:8px 0 0">"Mixed" means one signal is neutral. "Chart only" means a currency or market the macro desk doesn't cover yet (NZD, MXN, CNY, TRY, BRL; India, China, Brazil and emerging-market indices).</p></div></div>
     <div class="al-box"><h3>Currency strength from macro</h3>${meter(b.ccys)}<p class="subtle" style="margin:6px 0 0">Half the desk's call for each economy, half its data surprises (from the heatmap). A pair favours the stronger currency, with an extra lift for the higher interest rate (carry).</p></div>
     <div class="grid2">${card("Forex", 1, b.top.fx.long)}${card("Forex", -1, b.top.fx.short)}</div>
     <div class="grid2">${card("Commodities", 1, b.top.cm.long)}${card("Commodities", -1, b.top.cm.short)}</div>
+    <div class="grid2">${card("Indices (ETFs)", 1, b.top.ix.long)}${card("Indices (ETFs)", -1, b.top.ix.short)}</div>
     <div class="grid2">${card("JSE shares", 1, b.top.jse.long)}${card("JSE shares", -1, b.top.jse.short)}</div>
     <div class="grid2">${card("US shares", 1, b.top.us.long)}${card("US shares", -1, b.top.us.short)}</div>
     <h2 style="font-size:19px;margin-bottom:0">Full board</h2>
-    <div class="filters" role="group" aria-label="Market">${chip("alcls", "all", "All markets")}${chip("alcls", "fx", "Forex")}${chip("alcls", "cm", "Commodities")}${chip("alcls", "jse", "JSE")}${chip("alcls", "us", "US")}</div>
+    <div class="filters" role="group" aria-label="Market">${chip("alcls", "all", "All markets")}${chip("alcls", "fx", "Forex")}${chip("alcls", "cm", "Commodities")}${chip("alcls", "ix", "Indices (ETFs)")}${chip("alcls", "jse", "JSE")}${chip("alcls", "us", "US")}</div>
     <div class="filters" role="group" aria-label="Alignment">${chip("alal", "all", "Any alignment")}${chip("alal", "Agree", "Agree")}${chip("alal", "Mixed", "Mixed")}${chip("alal", "Conflict", "Conflict")}${chip("alal", "Chart only", "Chart only")}</div>
     <div class="tblwrap"><table><thead><tr><th>Instrument</th><th>Market</th><th>Chart</th><th>Macro</th><th>Fundamental</th><th>Alignment</th><th>Conviction</th><th>What it means</th></tr></thead><tbody>
     ${rows.length ? rows.map(i => `<tr style="cursor:pointer" data-act="alopen" data-id="${E(i.id)}"><td><b class="mono">${E(i.code)}</b> ${grP(i.grade, i.side)}<div class="subtle" style="white-space:normal">${E(i.name)}</div></td><td>${CLS[i.cls]}<div class="subtle">${E(i.group || "")}</div></td>
       <td>${sideP(i.tech.dir)}<div class="subtle">score ${i.tech.score}${i.tech.setup ? " · " + E(i.tech.setup) : ""}</div></td><td>${sideP(i.macro.dir)}<div class="subtle">${i.macro.score == null ? "not covered" : S(i.macro.score)}</div></td>
       <td>${i.fund ? `${sideP(i.fund.dir)}<div class="subtle">${E(i.fund.v || "")}${i.fund.val ? " · " + E(i.fund.val.toLowerCase()) : ""}</div>` : `<span class="subtle">—</span>`}</td><td>${alP(i.align)}</td><td>${convBar(i.conv)}</td><td style="white-space:normal;min-width:220px">${E(i.action)}</td></tr>`).join("")
       : `<tr><td colspan="8" class="subtle">Nothing matches these filters.</td></tr>`}</tbody></table></div>
-    <p class="subtle">Rules, not opinions: the chart counts 50%, the macro 50% (shares: chart 40%, fundamentals 30%, macro 30%). Grade A = every signal agrees and conviction is 45 or more. A screen for ideas, not advice: a name becomes a trade only through the Work-sheet and the handover desk.</p>`;
+    <p class="subtle">Rules, not opinions: the chart counts 50%, the macro 50% (shares and index ETFs: chart 40%, fundamentals 30%, macro 30%). Grade A = every signal agrees and conviction is 45 or more. A screen for ideas, not advice: a name becomes a trade only through the Work-sheet and the handover desk.</p>`;
   }
   function detail(b, id) {
     const i = b && b.items.find(x => x.id === id); if (!i) return null;
@@ -196,7 +219,7 @@
     const row = (k, v) => `<div><div class="subtle">${k}</div><div>${v}</div></div>`;
     const body = `<div class="idea-h" style="padding:0"><span class="asset">${E(i.code)}</span>${alP(i.align)}${grP(i.grade, i.side)}<span class="pill outline">${CLS[i.cls]}</span></div>
       <div class="subtle">${E(i.name)} · ${E(i.group || "")} · price ${F(i.px)} ${E(i.unit || "")} (${P(i.chg)} on the day)</div>
-      <div class="note">${E(i.action)}</div>
+      ${i.what ? `<p style="margin:0">${E(i.what)}</p>` : ""}<div class="note">${E(i.action)}</div>
       <div class="grid2" style="gap:12px">
         ${row("Chart", `${sideP(i.tech.dir)} score ${i.tech.score} · ${E(i.tech.v || "")}${i.tech.setup ? " · " + E(i.tech.setup) + " setup" : ""}${i.tech.rsi != null ? ` · RSI ${Math.round(i.tech.rsi)}` : ""}`)}
         ${row("Macro", `${sideP(i.macro.dir)} ${i.macro.score == null ? "not covered" : S(i.macro.score)}<div class="subtle">${E(i.macro.why || "")}</div>`)}
