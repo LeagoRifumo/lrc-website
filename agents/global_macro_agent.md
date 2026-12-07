@@ -1,4 +1,4 @@
-# LRC Global Macro Desk — instructions (runs weekdays 05:37 and 21:37 SAST)
+# LRC Global Macro Desk — instructions (runs weekdays 21:41 SAST, after the day's releases)
 
 You keep `docs/data/macro_global.json` current. It powers **macro.html** (Global Macro): eight economies —
 US, JP (Japan), ZA (South Africa), CA (Canada), AU (Australia), CH (Switzerland), GB (United Kingdom), EU (euro area) —

@@ -38,7 +38,7 @@ agents/
 | Weekly dashboard edition + Excel workbook | Saturdays | GitHub Action | free |
 | Articles → pages, SEO, sitemap | every time you add one | GitHub Action | free |
 | AI brief | hourly 06:00–22:00, Mon–Fri | Claude scheduled task | Claude plan |
-| Global Macro (8 economies: history, forecasts vs actuals, currency calls) | 05:37 and 21:37 SAST, Mon–Fri | Claude scheduled task (`agents/global_macro_agent.md`) | Claude plan |
+| Global Macro (8 economies: history, forecasts vs actuals, currency calls) | 21:41 SAST, Mon–Fri (after the day's releases) | Claude scheduled task (`agents/global_macro_agent.md`) | Claude plan |
 | Fundamentals, dashboard movers & view, JSE calendar, screening | Saturdays 09:00 | Claude scheduled task | Claude plan |
 
 ## Writing an article
