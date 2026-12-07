@@ -1,6 +1,6 @@
 {
  "note": "JSE company announcements (SENS) recorded by the LRC JSE Announcements job every weekday. results = published results with headline earnings per share (HEPS) vs the same period last year; trading_statements = expected HEPS change ranges; dividends = declared dividends with the JSE dates. Amounts in cents. Every entry carries its source.",
- "updated": "2026-12-04T18:45+02:00",
+ "updated": "2026-12-07T19:00+02:00",
  "results": [
   {
    "t": "CLS.JO",
@@ -432,7 +432,7 @@
    "heps_prior": 10510.0,
    "unit": "c",
    "dps": 2000.0,
-   "source": "Nampak Limited SENS — Annual results for the year ended 30 September 2026 and dividend declaration (2 Dec 2026), as reported by the Daily Star https://dailystar.co.za/2026/12/02/nampak-announces-first-dividend-in-more-than-ten-years/ (headline earnings R568 million vs R872 million; gross dividend 2 000c per share, 1 600c net; dividend timetable not stated in the report read)"
+   "source": "Nampak Limited SENS — Annual results for the year ended 30 September 2026 and dividend declaration (2 Dec 2026), as reported by the Daily Star https://dailystar.co.za/2026/12/02/nampak-announces-first-dividend-in-more-than-ten-years/ (headline earnings R568 million vs R872 million; gross dividend 2 000c per share, 1 600c net; dividend timetable not stated in the report read) ; timetable and headline figures confirmed from the SENS announcement via Listcorp https://www.listcorp.com/jse/npk/nampak-limited/news/audited-consolidated-financial-results-for-the-year-ended-30-september-2026-and-dividend-declaration-3446545.html (headline EPS, continuing operations, 6 771c vs 10 510.0c)"
   },
   {
    "t": "EMN.JO",
@@ -974,6 +974,17 @@
    "record": "2027-01-08",
    "pay": "2027-01-11",
    "source": "Burstone Group — Dividend declaration for the six months ended 30 September 2026 (2 Dec 2026), as reported by MarketScreener https://www.marketscreener.com/news/burstone-group-limited-declares-dividend-for-the-six-months-ended-30-september-2026-payable-on-11-j-ce7851dcd880f521 (48.70670c per share)"
+  },
+  {
+   "t": "NPK.JO",
+   "period": "Final",
+   "declared": "2026-12-02",
+   "amount_c": 2000.0,
+   "ldt": "2026-12-21",
+   "ex": "2026-12-22",
+   "record": "2026-12-24",
+   "pay": "2026-12-28",
+   "source": "Nampak Limited SENS — Audited consolidated financial results for the year ended 30 September 2026 and dividend declaration (2 Dec 2026), via Listcorp https://www.listcorp.com/jse/npk/nampak-limited/news/audited-consolidated-financial-results-for-the-year-ended-30-september-2026-and-dividend-declaration-3446545.html (gross 2 000.00c per ordinary share; 1 600c net of 20% dividend withholding tax)"
   }
  ]
 }
