@@ -211,6 +211,23 @@ tr:last-child td{border-bottom:0}
 .dialog header h2{font-size:19px}
 .dialog .body{padding:18px 20px;overflow:auto;display:flex;flex-direction:column;gap:14px}
 .dialog footer{padding:12px 20px;border-top:1px solid var(--line);display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+/* modal: fits the screen, scrolls inside, drag by the title bar, full-screen toggle */
+.dialog{overflow:hidden;max-height:min(92vh,calc(100dvh - 24px))}
+.dialog.wide{width:min(980px,calc(100% - 24px))}
+.dialog>form{display:flex;flex-direction:column;min-height:0;flex:1 1 auto;max-height:inherit}
+.dialog header{flex:none;cursor:move;user-select:none;touch-action:none}
+.dialog header h2{min-width:0;overflow-wrap:anywhere}
+.dialog .mbtns{display:flex;gap:6px;flex:none}
+.dialog .body{flex:1 1 auto;min-height:0;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;overflow-wrap:anywhere}
+.dialog footer{flex:none}
+.dialog .body>*{flex-shrink:0}
+.dialog .body .tblwrap{overflow-x:auto;max-width:100%}
+.dialog .body svg{max-width:100%;height:auto}
+.dialog .body .levels{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+.dialog .body .grid2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.dialog.max{top:8px!important;left:8px!important;transform:none!important;width:calc(100% - 16px)!important;max-height:calc(100dvh - 16px)!important;height:calc(100dvh - 16px)}
+.dialog.dragging{transition:none;opacity:.96}
+@media (max-width:640px){.dialog,.dialog.wide,.dialog.max{top:0!important;left:0!important;transform:none!important;width:100%!important;height:100dvh;max-height:100dvh!important;border-radius:0;border:0}.dialog header{cursor:default}.dialog .mbtns .mfull{display:none}.dialog .body{padding:14px}.dialog .body .levels{grid-template-columns:1fr 1fr}}
 .form-error:empty{display:none}
 .handover-sum{background:var(--surface-2);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
 #stage{position:fixed;inset:0;z-index:50;background:#050807;color:#f4f6f5;display:flex;flex-direction:column}
@@ -1274,13 +1291,28 @@ function viewTeam() {
 /* ---------- modal + forms ---------- */
 function openModal({ title, body, buttons, onSubmit, onInput, wide }) {
   const m = $("#modal");
-  m.innerHTML = `<div class="scrim" data-close></div><div class="dialog ${wide ? "wide" : ""}" role="dialog" aria-modal="true" aria-labelledby="mtitle"><form id="mform"><header><h2 id="mtitle">${title}</h2><button type="button" class="btn ghost sm" data-close>Close</button></header>
+  m.innerHTML = `<div class="scrim" data-close></div><div class="dialog ${wide ? "wide" : ""}" role="dialog" aria-modal="true" aria-labelledby="mtitle"><form id="mform"><header title="Drag to move"><h2 id="mtitle">${title}</h2><div class="mbtns"><button type="button" class="btn ghost sm mfull" data-mfull aria-pressed="false">Full screen</button><button type="button" class="btn ghost sm" data-close>Close</button></div></header>
     <div class="body">${body}<p class="note bad form-error" id="merr"></p></div><footer><button type="button" class="btn" data-close>Cancel</button>${buttons}</footer></form></div>`;
   const form = $("#mform");
+  modalMove(m.querySelector(".dialog"));
   form.addEventListener("submit", async e => { e.preventDefault(); const btns = form.querySelectorAll("footer button"); btns.forEach(b => b.disabled = true); $("#merr").textContent = "";
     const res = await onSubmit(form, e.submitter ? e.submitter.value : ""); if (res) { $("#merr").textContent = res; btns.forEach(b => b.disabled = false); if (onInput) onInput(form); } else closeModal(); });
   if (onInput) { form.addEventListener("input", () => onInput(form)); form.addEventListener("change", () => onInput(form)); onInput(form); }
   const first = form.querySelector(".body input:not([type=hidden]), .body select, .body textarea"); if (first) first.focus();
+}
+function modalMove(dlg) {
+  const hd = dlg.querySelector("header"), full = dlg.querySelector("[data-mfull]");
+  full.addEventListener("click", () => { const on = dlg.classList.toggle("max"); full.setAttribute("aria-pressed", on); full.textContent = on ? "Exit full screen" : "Full screen"; if (on) { dlg.style.left = ""; dlg.style.top = ""; dlg.style.transform = ""; } });
+  hd.addEventListener("dblclick", e => { if (!e.target.closest("button")) full.click(); });
+  hd.addEventListener("pointerdown", e => {
+    if (e.button !== 0 || e.target.closest("button") || dlg.classList.contains("max") || window.innerWidth <= 640) return;
+    const r = dlg.getBoundingClientRect(), dx = e.clientX - r.left, dy = e.clientY - r.top;
+    dlg.style.left = r.left + "px"; dlg.style.top = r.top + "px"; dlg.style.transform = "none"; dlg.classList.add("dragging");
+    hd.setPointerCapture(e.pointerId);
+    const move = ev => { const w = dlg.offsetWidth; dlg.style.left = Math.min(Math.max(ev.clientX - dx, 8 - w + 120), window.innerWidth - 120) + "px"; dlg.style.top = Math.min(Math.max(ev.clientY - dy, 0), window.innerHeight - 60) + "px"; };
+    const up = () => { dlg.classList.remove("dragging"); hd.removeEventListener("pointermove", move); hd.removeEventListener("pointerup", up); hd.removeEventListener("pointercancel", up); };
+    hd.addEventListener("pointermove", move); hd.addEventListener("pointerup", up); hd.addEventListener("pointercancel", up);
+  });
 }
 function closeModal() { $("#modal").innerHTML = ""; if (S.pending) render(true); }
 document.addEventListener("keydown", e => { if (e.key === "Escape" && $("#modal").innerHTML) closeModal(); });
