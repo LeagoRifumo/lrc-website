@@ -1,6 +1,6 @@
 {
  "note": "JSE company announcements (SENS) recorded by the LRC JSE Announcements job every weekday. results = published results with headline earnings per share (HEPS) vs the same period last year; trading_statements = expected HEPS change ranges; dividends = declared dividends with the JSE dates. Amounts in cents. Every entry carries its source.",
- "updated": "2026-12-07T19:00+02:00",
+ "updated": "2026-12-08T19:00+02:00",
  "results": [
   {
    "t": "CLS.JO",
@@ -473,6 +473,36 @@
    "heps_prior": 661.3,
    "unit": "c",
    "source": "The SPAR Group SENS — Audited group results for the 52 weeks ended 26 September 2026 (4 Dec 2026), via Listcorp https://www.listcorp.com/jse/spp/spar-group-limited/news/audited-group-results-for-the-52-weeks-ended-26-september-2026-3447763.html (continuing operations, reported HEPS 369.7c vs 661.3c, down 44.1%; comparable HEPS 397.2c vs 795.8c, down 50.1%; no dividend declared; the headline says 26 September, the text says 25 September)"
+  },
+  {
+   "t": "AXX.JO",
+   "name": "Araxi",
+   "date": "2026-12-08",
+   "period": "Six months to 30 Sep 2026",
+   "heps": 3.03,
+   "heps_prior": 7.82,
+   "unit": "c",
+   "source": "Investing.com — Araxi H1 FY'27 results presentation report (8 Dec 2026) https://www.investing.com/news/company-news/araxi-h1-fy27-slides-heps-drops-61-as-terminal-sales-slump-93CH-5073084 ; The National — Araxi earnings fall on weak payments division performance (8 Dec 2026) https://thenational.co.za/news/2026-12-08-araxi-earnings-fall-on-weak-payments-division-performance/ (no interim dividend declared)"
+  },
+  {
+   "t": "ZZD.JO",
+   "name": "Zeda",
+   "date": "2026-11-24",
+   "period": "Year to 30 Sep 2026",
+   "heps": 295.5,
+   "unit": "c",
+   "dps": 80.0,
+   "source": "Business Day — Zeda gets state contract relief as Chinese brands hurt used car sales, annual results for the year ended 30 September 2026 (25 Nov 2026) https://www.businessday.co.za/companies/earnings/2026-11-25-zeda-gets-state-contract-relief-as-chinese-brands-hurt-used-car-sales/"
+  },
+  {
+   "t": "AME.JO",
+   "name": "African Media Entertainment",
+   "date": "2026-11-26",
+   "period": "Six months to 30 Sep 2026",
+   "heps": 281.0,
+   "unit": "c",
+   "dps": 120.0,
+   "source": "African Media Entertainment SENS — Unaudited interim results and declaration of interim dividend no. 27 for the six months ended 30 September 2026 (26 Nov 2026), via Listcorp https://www.listcorp.com/jse/ame/african-media-entertainment/news/unaudited-interim-results-and-declaration-of-interim-dividend-no-27-for-the-six-months-ended-30-september-2026-3443448.html"
   }
  ],
  "trading_statements": [
@@ -985,6 +1015,35 @@
    "record": "2026-12-24",
    "pay": "2026-12-28",
    "source": "Nampak Limited SENS — Audited consolidated financial results for the year ended 30 September 2026 and dividend declaration (2 Dec 2026), via Listcorp https://www.listcorp.com/jse/npk/nampak-limited/news/audited-consolidated-financial-results-for-the-year-ended-30-september-2026-and-dividend-declaration-3446545.html (gross 2 000.00c per ordinary share; 1 600c net of 20% dividend withholding tax)"
+  },
+  {
+   "t": "AME.JO",
+   "period": "Interim",
+   "declared": "2026-11-26",
+   "amount_c": 120.0,
+   "ldt": "2026-12-08",
+   "ex": "2026-12-09",
+   "record": "2026-12-11",
+   "pay": "2026-12-14",
+   "source": "African Media Entertainment SENS — Unaudited interim results and declaration of interim dividend no. 27 for the six months ended 30 September 2026 (26 Nov 2026), via Listcorp https://www.listcorp.com/jse/ame/african-media-entertainment/news/unaudited-interim-results-and-declaration-of-interim-dividend-no-27-for-the-six-months-ended-30-september-2026-3443448.html"
+  },
+  {
+   "t": "INP.JO",
+   "period": "Interim",
+   "declared": "2026-11-19",
+   "amount_c": 417.0,
+   "ldt": "2026-12-08",
+   "ex": "2026-12-09",
+   "record": "2026-12-11",
+   "pay": "2026-12-31",
+   "source": "Investec plc — Ordinary share dividend announcement, dividend no. 48 (19 Nov 2026), via 6ix https://6ix.com/news/investec-ordinary-share-dividend-announcement-investec-plc-ordinary-share-dividend-48 (18.5p; SA register gross 417c)"
+  },
+  {
+   "t": "ZZD.JO",
+   "period": "Final",
+   "declared": "2026-11-24",
+   "amount_c": 80.0,
+   "source": "Business Day — Zeda gets state contract relief as Chinese brands hurt used car sales, annual results for the year ended 30 September 2026 (25 Nov 2026) https://www.businessday.co.za/companies/earnings/2026-11-25-zeda-gets-state-contract-relief-as-chinese-brands-hurt-used-car-sales/"
   }
  ]
 }
