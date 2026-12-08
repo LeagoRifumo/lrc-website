@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T21:45:00+02:00",
+ "generated": "2026-12-08T21:45:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -21,7 +21,7 @@
   },
   {
    "h": "Central bank super-fortnight",
-   "d": "RBA (8 Dec), BoC and Fed (9 Dec), SNB (10 Dec), BoE and ECB (17 Dec), BoJ (18 Dec). Markets price hikes from the Fed, BoC, ECB and BoJ, and holds from the RBA, SNB and BoE.",
+   "d": "The RBA held at 4.85% on 8 Dec. Still to come: BoC and Fed (9 Dec), SNB (10 Dec), BoE and ECB (17 Dec), BoJ (18 Dec). Markets price hikes from the Fed, BoC, ECB and BoJ, and holds from the SNB and BoE.",
    "src": "Admiral Markets",
    "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
   },
@@ -2200,8 +2200,8 @@
      "prev": "2.1%"
     },
     "gdp": {
-     "v": "-0.1%",
-     "p": "Q3 2026, annualised",
+     "v": "-0.8%",
+     "p": "Q3 2026 final, annualised",
      "prev": "1.7%"
     },
     "unemp": {
@@ -2211,12 +2211,6 @@
     }
    },
    "events": [
-    {
-     "date": "2026-12-08",
-     "time": "01:50",
-     "what": "GDP · Q3 final",
-     "series": "gdp"
-    },
     {
      "date": "2026-12-18",
      "time": "01:30",
@@ -2229,9 +2223,23 @@
      "what": "BoJ policy decision",
      "high": true,
      "series": "rate"
+    },
+    {
+     "date": "2027-02-15",
+     "time": "01:50",
+     "what": "GDP · Q4 prelim.",
+     "series": "gdp"
     }
    ],
    "news": [
+    {
+     "date": "2026-12-08",
+     "h": "Q3 GDP revised down to −0.8% annualised",
+     "d": "The Cabinet Office cut its Q3 estimate to −0.2% q/q (−0.8% annualised) from a near-flat first reading, below the forecast of no change. The BoJ is still expected to hike to 1.5% on 18 Dec.",
+     "impact": "med",
+     "src": "Xinhua, 8 Dec 2026",
+     "url": "https://english.news.cn/asiapacific/20261208/983bdc6a10554e328498ca58d4c6c777/c.html"
+    },
     {
      "date": "2026-12-06",
      "h": "BoJ tells government it plans to hike to 1.5% next week",
@@ -2529,7 +2537,7 @@
      "src": "Cabinet Office via FRED (JPNRGDPEXP), computed",
      "url": "https://fred.stlouisfed.org/series/JPNRGDPEXP",
      "signal": "bear",
-     "meaning": "Growth stalled at −0.1% annualised in Q3 after a firm first half. A weak economy limits how far the BoJ can go, which caps yen upside.",
+     "meaning": "Q3 was revised to a −0.8% annualised contraction (from −0.1%), the first fall in four quarters. A weaker economy limits how far the BoJ can go, which caps yen upside.",
      "rel": [
       {
        "r": "Q2 final",
@@ -2550,9 +2558,17 @@
       {
        "r": "Q3 final",
        "d": "2026-12-07",
-       "a": null,
+       "a": -0.8,
        "p": -0.1,
        "f": 0.0,
+       "ft": "cons"
+      },
+      {
+       "r": "Q4 prelim.",
+       "d": "2027-02-15",
+       "a": null,
+       "p": -0.8,
+       "f": null,
        "ft": "cons"
       }
      ],
@@ -2587,7 +2603,7 @@
       ],
       [
        "2026-07",
-       -0.1
+       -0.8
       ]
      ]
     },
@@ -2736,11 +2752,11 @@
     {
      "k": "gdp",
      "name": "GDP growth (q/q annualised)",
-     "date": "2026-11-15",
-     "period": "Q3 prelim.",
-     "a": -0.1,
-     "f": 0.3,
-     "p": 1.7,
+     "date": "2026-12-08",
+     "period": "Q3 final",
+     "a": -0.8,
+     "f": 0.0,
+     "p": -0.1,
      "unit": "%",
      "thr": 0.2,
      "dir": "growth",
@@ -4128,12 +4144,12 @@
    "rateLabel": "Cash rate target",
    "rate": "4.85%",
    "rateNow": 4.85,
-   "stance": "Hiking (pause expected)",
-   "lastMove": "+25bp to 4.85% on 3 Nov 2026 (6–3 vote): the fifth hike of 2026 and the highest since 2008.",
+   "stance": "On hold (restrictive)",
+   "lastMove": "Held at 4.85% on 8 Dec 2026 (unanimous), after +25bp on 3 Nov, the fifth hike of 2026.",
    "next": {
-    "date": "2026-12-08",
+    "date": "2027-02-09",
     "time": "05:30",
-    "expect": "A hold at 4.85% is widely expected; the statement tone is key."
+    "expect": "First 2027 meeting, after Q4 CPI. A hold is the base case; the RBA has not ruled out another hike."
    },
    "markets": "",
    "ind": {
@@ -4160,13 +4176,6 @@
    },
    "events": [
     {
-     "date": "2026-12-08",
-     "time": "05:30",
-     "what": "RBA cash rate decision",
-     "high": true,
-     "series": "rate"
-    },
-    {
      "date": "2026-12-17",
      "time": "02:30",
      "what": "Jobs report · Nov 2026",
@@ -4177,9 +4186,24 @@
      "time": "02:30",
      "what": "CPI inflation · Nov 2026",
      "series": "cpi"
+    },
+    {
+     "date": "2027-02-09",
+     "time": "05:30",
+     "what": "RBA cash rate decision",
+     "high": true,
+     "series": "rate"
     }
    ],
    "news": [
+    {
+     "date": "2026-12-08",
+     "h": "RBA holds at 4.85% in a unanimous decision",
+     "d": "The Board said inflation is elevated and broadly based, will stay above 3% for most of 2027, and that conditions should remain restrictive for a time. Next meeting 9 Feb 2027.",
+     "impact": "high",
+     "src": "ABC News, 8 Dec 2026",
+     "url": "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602"
+    },
     {
      "date": "2026-12-03",
      "h": "Q3 GDP slows to 0.3%; RBA seen on extended hold",
@@ -4213,7 +4237,7 @@
      "url": "https://rbawatch.com.au/"
     }
    ],
-   "view": "With inflation and unemployment both at 4.9%, the mix looks like stagflation. A hold is the base case. A hawkish hold supports AUD; any hint that the cycle is over weakens it.",
+   "view": "With inflation and unemployment both at 4.9%, the mix looks like stagflation. The RBA held at 4.85% and expects inflation above 3% for most of 2027, so cuts look far off. A hawkish hold supports AUD; a softer labour market weakens it.",
    "series": {
     "cpi": {
      "label": "CPI inflation (monthly)",
@@ -4587,7 +4611,7 @@
      "src": "RBA decisions (Lendology; 2025 history pending verification)",
      "url": "https://www.lendology.com.au/blog/rba-cash-rate/",
      "signal": "neutral",
-     "meaning": "Five hikes in 2026 (3.60%→4.85%) took the rate to its highest since 2008. The cycle is near its peak, and markets price a hold.",
+     "meaning": "Five hikes in 2026 (3.60%→4.85%) took the rate to its highest since 2008. The RBA held unanimously on 8 Dec and said policy will stay restrictive for a time; the next move is open.",
      "rel": [
       {
        "r": "29 Sep",
@@ -4608,9 +4632,17 @@
       {
        "r": "8 Dec",
        "d": "2026-12-08",
-       "a": null,
+       "a": 4.85,
        "p": 4.85,
        "f": 4.85,
+       "ft": "mkt"
+      },
+      {
+       "r": "9 Feb",
+       "d": "2027-02-09",
+       "a": null,
+       "p": 4.85,
+       "f": null,
        "ft": "mkt"
       }
      ],
@@ -4709,6 +4741,10 @@
       ],
       [
        "2026-11",
+       4.85
+      ],
+      [
+       "2026-12",
        4.85
       ]
      ]
