@@ -1,34 +1,28 @@
 {
- "edition": "Morning brief · Tuesday 8 December 2026 07:18",
- "generated": "2026-12-08T07:18+02:00",
- "covers": "Monday's US and JSE sessions and overnight news to Tuesday morning",
+ "edition": "Midday update · Tuesday 8 December 2026 13:15",
+ "generated": "2026-12-08T13:15+02:00",
+ "covers": "Tuesday morning to early afternoon in South Africa, with Monday's US close",
  "agent": "LRC News Desk",
- "headline": "Northern Star rejects Gold Fields' revised bid; Wall Street falls as Tesla drops 10% and Nvidia 6% ahead of the Fed",
- "summary": "Northern Star's board has rejected Gold Fields' revised takeover proposal, after the JSE All Share closed 0.3% higher on Monday and the rand traded near R17.40 per dollar early on Tuesday (Northern Star, 8 Dec 2026; LRC Market Dashboard and LRC Forex & Commodities scan, 7–8 Dec 2026). On Wall Street the S&P 500 fell 1.0% and the Nasdaq 1.5% on Monday (Associated Press figures via KRMG, 7 Dec 2026). Brent crude slipped to $89.34 early on Tuesday, and the next big event is the US Federal Reserve rate decision on Wednesday (PiQ Markets, 8 Dec 2026; CNBC Africa, 7 Dec 2026).",
+ "headline": "US sends South Africa a new AGOA letter; JSE slips and the rand holds steady ahead of the Fed",
+ "summary": "South Africa has a new US letter on AGOA trade benefits, which are due to end on 1 January 2027, while the JSE All Share was 0.3% lower and the rand at R17.37 per dollar at 13:13 (SA People, 8 Dec 2026; LRC Market Dashboard, 8 Dec 2026). US futures pointed higher after Monday's 1.0% fall in the S&P 500, with the Federal Reserve decision due on Wednesday (Yahoo Finance, 8 Dec 2026; Associated Press via KRMG, 7 Dec 2026). Brent crude was at $90.83 after another tanker attack near the Strait of Hormuz, and gold futures at $3,806.50 (LRC Market Dashboard and The Thursday Times, 8 Dec 2026).",
  "sections": [
   {
    "name": "Breaking",
    "items": [
     {
-     "title": "Northern Star rejects Gold Fields' revised takeover proposal",
-     "summary": "The board unanimously found the proposal not compelling enough for further talks and will not share non-public information. Northern Star put the implied value at A$27.62 a share, including an extra A$2.50 in cash compared with September; the share ratio is unchanged at 0.3125 Gold Fields shares. Gold Fields (LRC rating HOLD) closed 3.1% higher at R655.00 on Monday, before the announcement. The rating is unchanged.",
-     "source": "Northern Star ASX announcement, 8 Dec 2026; LRC Stock Scanner, 7 Dec 2026",
-     "url": "https://www.nsrltd.com/media/zr4d0so2/northern-star-rejects-gold-fields-revised-proposal-08-12-2026.pdf",
-     "tickers": ["GFI.JO"]
+     "title": "US sends South Africa a new letter on AGOA trade benefits",
+     "summary": "The letter sets out outstanding issues on eligibility under the African Growth and Opportunity Act (AGOA), which gives duty-free access to the US market. South Africa is due to lose these benefits on 1 January 2027 unless Washington reverses course. Trade Minister Parks Tau said on Tuesday that the letter had just arrived and had not yet been reviewed. The report puts the exports covered at about $1.7 billion, or 10% of shipments to the US.",
+     "source": "SA People, 8 Dec 2026; National Law Review (US decision announced 2 Nov 2026)",
+     "url": "https://www.sapeople.com/news/south-africa-new-united-states-demands-24-days-left-on-agoa-parks-tau/"
     },
     {
-     "title": "Tesla drops 10% as SpaceX merger talks end",
-     "summary": "A Tesla filing said the two companies had called off talks and the board committee handling them had been dissolved. Tesla (LRC rating HOLD) closed 10.4% lower at $368.12. The rating is unchanged.",
-     "source": "PBS NewsHour, 7 Dec 2026; LRC Stock Scanner, 7 Dec 2026",
-     "url": "https://www.pbs.org/newshour/economy/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms",
-     "tickers": ["TSLA"]
-    },
-    {
-     "title": "Nvidia falls further; late quarterly report due Wednesday",
-     "summary": "Nvidia filed a late-filing notice on 4 December that disclosed material weaknesses in its financial reporting controls. It said these had not caused errors in its published financial statements. The extended deadline for the 10-Q quarterly report is 9 December. Nvidia (LRC rating HOLD) closed 5.7% lower at $130.87 on Monday. The rating is unchanged.",
-     "source": "StockAnalysis, 4 Dec 2026; LRC Stock Scanner, 7 Dec 2026",
-     "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/",
-     "tickers": ["NVDA"]
+     "title": "Gold Fields says it is considering Northern Star's rejection",
+     "summary": "Gold Fields said Northern Star had declined to engage on the improved proposal, that it will stay disciplined and that it remains open to constructive talks. Northern Star's board said the offer undervalues the company. Gold Fields (LRC rating HOLD) was 0.7% higher at R659.61 at 12:58 on Tuesday. The rating is unchanged.",
+     "source": "Business Day, 8 Dec 2026; LRC live quotes, 8 Dec 2026 12:58",
+     "url": "https://www.businessday.co.za/companies/2026-12-08-not-sweet-enough-northern-star-rejects-gold-fields-revised-offer/",
+     "tickers": [
+      "GFI.JO"
+     ]
     }
    ]
   },
@@ -36,22 +30,16 @@
    "name": "US markets",
    "items": [
     {
+     "title": "US futures point higher after two days of tech selling",
+     "summary": "At about 11:14 SAST on Tuesday Nasdaq-100 futures were up 0.9%, S&P 500 futures 0.5% and Dow futures 0.2%, with chip shares recovering. The Federal Reserve starts a two-day meeting, with its decision on Wednesday; traders expect a rate rise of at least 0.25 percentage points.",
+     "source": "Yahoo Finance, 8 Dec 2026",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
      "title": "Wall Street closes lower on Monday",
      "summary": "The S&P 500 fell 1.0% to 7,222.54, the Dow 0.7% to 50,420.61 and the Nasdaq 1.5% to 23,826.04. The Russell 2000 index of smaller companies fell 1.7%.",
      "source": "Associated Press via KRMG, 7 Dec 2026",
      "url": "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
-    },
-    {
-     "title": "Doubts about AI spending weigh on tech before the Fed",
-     "summary": "A midday report linked the Nasdaq's fall to weakness in technology shares and questions about whether spending on AI infrastructure will pay off, ahead of Wednesday's rate decision.",
-     "source": "The Motley Fool, 7 Dec 2026",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/"
-    },
-    {
-     "title": "Bitcoin bounces from its weekend low",
-     "summary": "Bitcoin was up 3% at about $47,700 on Monday after touching about $40,900 on Saturday. The slide has been driven by fears that quantum computers could one day break its security. Fortune reported a pledge by firms including BlackRock and Fidelity to back upgrades, which it could not verify.",
-     "source": "Fortune, 7 Dec 2026",
-     "url": "https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/"
     }
    ]
   },
@@ -59,16 +47,16 @@
    "name": "South Africa",
    "items": [
     {
-     "title": "JSE All Share closes 0.3% higher",
-     "summary": "The All Share ended Monday at 110,163 against 109,827 on Friday, and the Top 40 at 102,242.",
-     "source": "LRC Market Dashboard, 7 Dec 2026",
+     "title": "JSE slips in midday trade",
+     "summary": "At 13:13 SAST the All Share was at 109,786, 0.3% lower than Monday's close, and the Top 40 at 101,907, 0.3% lower. Sasol was 3.5% lower at R207.07 at 12:58.",
+     "source": "LRC Market Dashboard and LRC live quotes, 8 Dec 2026",
      "url": "https://www.leagorifumocapital.co.za/dashboard.html"
     },
     {
-     "title": "Rand steady as markets wait for the Fed",
-     "summary": "The rand was at R17.40 per dollar early on Tuesday. On Monday afternoon the yield on the 2035 government bond was down 2.5 basis points (hundredths of a percentage point) at 8.605%. An Investec economist said a US rate rise was fully priced in.",
-     "source": "CNBC Africa, 7 Dec 2026; LRC Forex & Commodities scan, 8 Dec 2026 07:03",
-     "url": "https://www.cnbcafrica.com/2026/south-african-rand-firms-as-focus-turns-to-fed-rates-decision"
+     "title": "Rand little changed ahead of the Fed",
+     "summary": "The rand was at R17.37 per dollar at 13:13 SAST. Earlier on Tuesday the yield on the 2035 government bond was steady at 8.6%. Markets put a 95% chance on a 0.25 percentage point US rate rise this week.",
+     "source": "CNBC Africa, 8 Dec 2026; LRC Market Dashboard, 8 Dec 2026 13:13",
+     "url": "https://www.cnbcafrica.com/2026/south-african-rand-treads-water-as-focus-turns-to-fed-decision"
     },
     {
      "title": "Foreign reserves lower in November",
@@ -88,16 +76,16 @@
    "name": "Forex & commodities",
    "items": [
     {
-     "title": "Oil falls for a fourth session",
-     "summary": "At 01:15 GMT on Tuesday Brent was down 0.6% at $89.34 and US crude (WTI) 0.7% at $81.01. Signs of supply running ahead of demand in some regions outweighed concern about tanker attacks in the Strait of Hormuz.",
-     "source": "PiQ Markets, 8 Dec 2026",
-     "url": "https://piqmarkets.com/story/brent-falls-0-61-to-89-34-as-supply-surplus-signs-outweigh-hormuz-risk"
+     "title": "LNG tanker set on fire leaving the Strait of Hormuz",
+     "summary": "A projectile hit a liquefied natural gas tanker off Oman on Monday evening, causing a fire; all crew were reported safe. Officials had not named the ship or said who fired. It was the second LNG carrier hit in about a week.",
+     "source": "The Thursday Times, 8 Dec 2026",
+     "url": "https://thursdaytimes.com/2026/12/08/news/international/lng-tanker-fire-projectile-strike-strait-of-hormuz/"
     },
     {
-     "title": "Gold eases from a two-week high",
-     "summary": "At 11:28 GMT on Monday spot gold was down 0.5% at $3,770.91 after touching $3,822.83, its highest since 18 November. Platinum was up 0.4% at $1,383.22 and silver down 1.3% at $45.61.",
-     "source": "Reuters via MarketScreener, 7 Dec 2026",
-     "url": "https://www.marketscreener.com/news/gold-steadies-after-touching-two-week-high-fed-meeting-in-spotlight-ce7851d3d881f127"
+     "title": "Oil, gold and platinum at midday",
+     "summary": "At 13:13 SAST Brent crude was at $90.83 a barrel, gold futures at $3,806.50 an ounce and platinum futures at $1,343.50.",
+     "source": "LRC Market Dashboard, 8 Dec 2026 13:13",
+     "url": "https://www.leagorifumocapital.co.za/dashboard.html"
     },
     {
      "title": "Euro, pound and copper",
@@ -117,31 +105,68 @@
    "name": "Our coverage",
    "items": [
     {
+     "title": "EU puts Amazon and Microsoft cloud services under its big-tech law",
+     "summary": "The European Commission designated Amazon Web Services and Microsoft Azure as 'gatekeepers' under the Digital Markets Act, giving the companies six months to comply. Amazon said it will appeal, and Microsoft criticised the decision. Amazon (LRC rating HOLD) and Microsoft (LRC rating BUY) ratings are unchanged.",
+     "source": "European Commission, 8 Dec 2026; StockAnalysis, 8 Dec 2026",
+     "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+     "tickers": [
+      "AMZN",
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Nvidia's late quarterly report is due Wednesday",
+     "summary": "Nvidia filed a late-filing notice on 4 December that disclosed material weaknesses in its financial reporting controls. It said these had not caused errors in its published financial statements. The extended deadline for the 10-Q quarterly report is 9 December. Nvidia (LRC rating HOLD) closed 5.7% lower at $130.87 on Monday. The rating is unchanged.",
+     "source": "StockAnalysis, 4 Dec 2026; LRC Stock Scanner, 7 Dec 2026",
+     "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/",
+     "tickers": [
+      "NVDA"
+     ]
+    },
+    {
+     "title": "Tesla drops 10% as SpaceX merger talks end",
+     "summary": "A Tesla filing said the two companies had called off talks and the board committee handling them had been dissolved. Tesla (LRC rating HOLD) closed 10.4% lower at $368.12. The rating is unchanged.",
+     "source": "PBS NewsHour, 7 Dec 2026; LRC Stock Scanner, 7 Dec 2026",
+     "url": "https://www.pbs.org/newshour/economy/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms",
+     "tickers": [
+      "TSLA"
+     ]
+    },
+    {
      "title": "Micron and AMD (both LRC rating HOLD) slide",
      "summary": "Micron closed 6.7% lower at $678.12 and AMD 5.0% lower at $428.69 on Monday. Micron reports results on 17 December. The ratings are unchanged.",
      "source": "LRC Stock Scanner, 7 Dec 2026",
      "url": "https://www.leagorifumocapital.co.za/scanner.html",
-     "tickers": ["MU", "AMD"]
+     "tickers": [
+      "MU",
+      "AMD"
+     ]
     },
     {
      "title": "Meta (LRC rating HOLD) rises against the trend",
      "summary": "Meta closed 4.0% higher at $650.60, above the $636.60 retest level on the scanner. The rating is unchanged.",
      "source": "LRC Stock Scanner, 7 Dec 2026",
      "url": "https://www.leagorifumocapital.co.za/scanner.html",
-     "tickers": ["META"]
+     "tickers": [
+      "META"
+     ]
     },
     {
      "title": "Coinbase (LRC rating SELL) rebounds; Strategy (HOLD) edges up",
      "summary": "Coinbase closed 7.9% higher at $98.55, just back above the $97.38 breakdown level on the scanner. Strategy rose 1.0% to $65.07, still below its $70.96 level. The ratings are unchanged.",
      "source": "LRC Stock Scanner, 7 Dec 2026",
      "url": "https://www.leagorifumocapital.co.za/scanner.html",
-     "tickers": ["COIN", "MSTR"]
+     "tickers": [
+      "COIN",
+      "MSTR"
+     ]
     }
    ]
   }
  ],
  "watch_today": [
-  "Gold Fields on the JSE: reaction to Northern Star's rejection",
+  "South Africa's response to the US AGOA letter",
+  "Wall Street open at 16:30 SAST: whether the chip share rebound holds",
   "Wednesday: US Federal Reserve rate decision and SA October retail sales",
   "Wednesday: Nvidia's 10-Q deadline and Broadcom results",
   "Thursday: US inflation for November, SA mining and manufacturing output"
