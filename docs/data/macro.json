@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T17:50:08+02:00",
+  "generated": "2026-12-08T17:55:26+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -66,7 +66,7 @@
           "actual": 4.2,
           "forecast": null,
           "previous": 4.0,
-          "next_release": null,
+          "next_release": "2026-12-15",
           "source": "Stats SA",
           "url": "https://www.fx.co/en/forex-news/3298493"
         },
@@ -146,7 +146,7 @@
           "actual": 2.4,
           "forecast": null,
           "previous": 3.2,
-          "next_release": null,
+          "next_release": "2026-12-09",
           "source": "Stats SA",
           "url": "https://www.ewn.co.za/sa-retail-sales-up-24-year-on-year-in-september"
         },
@@ -162,7 +162,7 @@
           "actual": -10.7,
           "forecast": null,
           "previous": -12.7,
-          "next_release": null,
+          "next_release": "2026-12-10",
           "source": "Stats SA",
           "url": "https://www.riotimesonline.com/south-africa-mining-output-falls-september-2026/"
         },
@@ -178,7 +178,7 @@
           "actual": -3.5,
           "forecast": null,
           "previous": -4.3,
-          "next_release": null,
+          "next_release": "2026-12-10",
           "source": "Stats SA",
           "url": "https://www.ewn.co.za/sa-manufacturing-output-drops-35-year-on-year-in-september"
         },
@@ -226,7 +226,7 @@
           "actual": -13,
           "forecast": null,
           "previous": -19,
-          "next_release": "2026-12-04",
+          "next_release": "2026-12-10",
           "source": "FNB / BER",
           "url": "https://tradingeconomics.com/south-africa/consumer-confidence/news/584526"
         }
@@ -245,7 +245,7 @@
           "period": "Q3 2026 (second estimate)",
           "release_date": "2026-11-25",
           "actual": 4.3,
-          "forecast": null,
+          "forecast": 3.5,
           "previous": 2.2,
           "next_release": "2026-12-23",
           "source": "BEA",
@@ -295,7 +295,7 @@
           "actual": 181,
           "forecast": 195,
           "previous": 191,
-          "next_release": null,
+          "next_release": "2026-12-10",
           "source": "US Department of Labor",
           "url": "https://kfgo.com/2026/12/03/us-weekly-jobless-claims-decline-further-3/"
         },
@@ -421,7 +421,7 @@
           "period": "Oct 2026",
           "release_date": "2026-11-17",
           "actual": 0.2,
-          "forecast": null,
+          "forecast": 0.2,
           "previous": 0.8,
           "next_release": "2026-12-16",
           "source": "US Census Bureau",
@@ -455,7 +455,7 @@
           "actual": 103.3,
           "forecast": 92.1,
           "previous": 91.9,
-          "next_release": null,
+          "next_release": "2026-12-22",
           "source": "The Conference Board",
           "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-surged-in-november-302949447.html"
         }
