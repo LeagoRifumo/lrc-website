@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:45:00+02:00",
+ "generated": "2026-12-09T21:55:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -21,9 +21,9 @@
   },
   {
    "h": "Central bank super-fortnight",
-   "d": "The RBA held at 4.85% on 8 Dec. Still to come: BoC and Fed (9 Dec), SNB (10 Dec), BoE and ECB (17 Dec), BoJ (18 Dec). Markets price hikes from the Fed, BoC, ECB and BoJ, and holds from the SNB and BoE.",
-   "src": "Admiral Markets",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/central-bank-decisions-december-2026-dates-times"
+   "d": "The RBA held at 4.85% on 8 Dec; on 9 Dec the BoC hiked to 2.75% and the Fed to 4.00–4.25%, with dots pointing to two more US hikes in 2027. Still to come: SNB (10 Dec), BoE and ECB (17 Dec), BoJ (18 Dec). Markets price hikes from the ECB and BoJ and a hold from the SNB.",
+   "src": "Federal Reserve / Bank of Canada, 9 Dec 2026",
+   "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
   },
   {
    "h": "Yen back at the 160 line",
@@ -45,14 +45,14 @@
    "ccy": "USD",
    "bank": "Federal Reserve (FOMC)",
    "rateLabel": "Fed funds target range",
-   "rate": "3.75–4.00%",
-   "rateNow": 4.0,
+   "rate": "4.00–4.25%",
+   "rateNow": 4.25,
    "stance": "Hiking",
-   "lastMove": "+25bp to 3.75–4.00% on 16 Sep 2026 (first hike since 2023); held on 28 Oct in a 10–2 vote.",
+   "lastMove": "+25bp to 4.00–4.25% on 9 Dec 2026 in a 12–0 vote, the second hike of the cycle (first on 16 Sep).",
    "next": {
-    "date": "2026-12-09",
+    "date": "2027-01-27",
     "time": "21:00",
-    "expect": "A 25bp hike to 4.00–4.25% is fully priced; new dot plot."
+    "expect": "First 2027 meeting. The December projections show a median of 4.6% for end-2027, i.e. two more 25bp hikes."
    },
    "markets": "Brent ~$92.6, gold ~$3,773 (7 Dec). Treasury yields fell after the weak payrolls report.",
    "ind": {
@@ -102,9 +102,24 @@
      "what": "Jobs report · Dec 2026",
      "high": true,
      "series": "unemp"
+    },
+    {
+     "date": "2027-01-27",
+     "time": "21:00",
+     "what": "FOMC rate decision",
+     "high": true,
+     "series": "rate"
     }
    ],
    "news": [
+    {
+     "date": "2026-12-09",
+     "h": "Fed hikes to 4.00–4.25%, dots signal two more in 2027",
+     "d": "A unanimous 12–0 vote; the statement says inflation \"remains elevated\". The median projection for end-2027 rose to 4.6% from 4.1% in September.",
+     "impact": "high",
+     "src": "Federal Reserve / StockAnalysis",
+     "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
+    },
     {
      "date": "2026-12-04",
      "h": "Payrolls fall 6,000 in November; unemployment 4.0%",
@@ -138,7 +153,7 @@
      "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
     }
    ],
-   "view": "Hawkish. The hike is priced, so the market move comes from the dot plot. Payrolls at −6k with downward revisions point to 'one and watch'. Dots showing more 2027 hikes would be USD-positive and a near-term headwind for the rand and JSE rate-sensitives.",
+   "view": "Hawkish. The Fed hiked to 4.00–4.25% unanimously and the new median dot points to two more hikes in 2027, despite November's −6k payrolls. That keeps US yields high and is USD-positive, a near-term headwind for the rand and JSE rate-sensitives. Tomorrow's November CPI is the next test.",
    "series": {
     "cpi": {
      "label": "CPI inflation",
@@ -577,9 +592,9 @@
      "freq": "M",
      "agg": "last",
      "src": "Federal Reserve decisions (2025 history pending verification)",
-     "url": "https://cambridgecurrencies.com/next-federal-reserve-interest-rate-decision/",
+     "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
      "signal": "bull",
-     "meaning": "The Fed cut to 3.50–3.75% by Dec 2025, then reversed with a hike in Sep 2026. A December hike would confirm a tightening cycle, which is bullish USD against low-yielders (JPY, CHF).",
+     "meaning": "The Fed cut to 3.50–3.75% by Dec 2025, then reversed with hikes in Sep and Dec 2026 to 4.00–4.25%. The median dot sees two more hikes in 2027, which is bullish USD against low-yielders (JPY, CHF) and the rand.",
      "rel": [
       {
        "r": "16 Sep",
@@ -600,9 +615,17 @@
       {
        "r": "9 Dec",
        "d": "2026-12-09",
-       "a": null,
+       "a": 4.25,
        "p": 4.0,
        "f": 4.25,
+       "ft": "mkt"
+      },
+      {
+       "r": "27 Jan",
+       "d": "2027-01-27",
+       "a": null,
+       "p": 4.25,
+       "f": null,
        "ft": "mkt"
       }
      ],
@@ -702,6 +725,10 @@
       [
        "2026-11",
        4.0
+      ],
+      [
+       "2026-12",
+       4.25
       ]
      ]
     },
@@ -1956,7 +1983,7 @@
    "bias": {
     "call": "Mildly bullish",
     "score": 1,
-    "why": "Hot growth (4.3%), ~4% inflation and a hiking Fed outweigh soft payrolls.",
+    "why": "Hot growth (4.3%), ~4% inflation and a Fed still signalling hikes in 2027 outweigh soft payrolls.",
     "assets": "Equities: rate-sensitive sectors under pressure, banks benefit. Bonds: bearish."
    },
    "heat": [
@@ -3520,14 +3547,14 @@
    "ccy": "CAD",
    "bank": "Bank of Canada",
    "rateLabel": "Overnight rate target",
-   "rate": "2.50%",
-   "rateNow": 2.5,
+   "rate": "2.75%",
+   "rateNow": 2.75,
    "stance": "Hiking",
-   "lastMove": "+25bp to 2.50% on 28 Oct 2026, the first hike since 2023.",
+   "lastMove": "+25bp to 2.75% on 9 Dec 2026, a second straight hike (after 2.50% on 28 Oct). Guidance is now data-dependent.",
    "next": {
-    "date": "2026-12-09",
+    "date": "2027-01-27",
     "time": "16:45",
-    "expect": "~94% priced for a hike to 2.75%."
+    "expect": "First 2027 decision, with a new Monetary Policy Report. Forecasters are split on whether 2.75% is the peak."
    },
    "markets": "",
    "ind": {
@@ -3571,9 +3598,24 @@
      "time": "15:30",
      "what": "Jobs report · Dec 2026",
      "series": "unemp"
+    },
+    {
+     "date": "2027-01-27",
+     "time": "16:45",
+     "what": "Bank of Canada rate decision + MPR",
+     "high": true,
+     "series": "rate"
     }
    ],
    "news": [
+    {
+     "date": "2026-12-09",
+     "h": "Bank of Canada hikes to 2.75%, gives no hint of more",
+     "d": "The Bank cited resilient growth, 3.1% inflation and higher producer and import prices; it said the future path will be guided by incoming data. Deposit rate 2.70%.",
+     "impact": "high",
+     "src": "Bank of Canada",
+     "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/"
+    },
     {
      "date": "2026-12-04",
      "h": "Jobs +24,000; unemployment falls to 6.4%",
@@ -3607,7 +3649,7 @@
      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm"
     }
    ],
-   "view": "A hike to 2.75% is almost fully priced. Cooling core inflation supports the 'last for a while' hint, so a dovish hike is the risk for CAD. Oil near $93 is the support.",
+   "view": "The BoC hiked to 2.75%, citing resilient growth (2.4% over three quarters), 3.1% inflation and rising producer and import costs, but gave no signal of more. With core inflation cooling and new US tariffs expected to slow Q4, a pause in January is plausible; oil near $93 is the CAD support.",
    "series": {
     "cpi": {
      "label": "CPI inflation",
@@ -3950,9 +3992,9 @@
      "freq": "M",
      "agg": "last",
      "src": "Bank of Canada decisions (2025 history pending verification)",
-     "url": "https://www.retiresmarter.ca/blog/bank-of-canada-2026-every-rate-decision-2027-dates/",
+     "url": "https://www.bankofcanada.ca/2026/12/bank-of-canada-interest-rate-announcement-2026-12-9/",
      "signal": "neutral",
-     "meaning": "The BoC cut from 3.25% to 2.25% in 2025 and made its first hike, to 2.50%, in Oct 2026; 2.75% is expected on 9 Dec. It is still a low yielder, so carry appeal is limited.",
+     "meaning": "The BoC cut from 3.25% to 2.25% in 2025, then hiked in Oct and Dec 2026 to 2.75%. Guidance is now data-dependent, and it is still a low yielder, so carry appeal is limited.",
      "rel": [
       {
        "r": "28 Oct",
@@ -3965,9 +4007,17 @@
       {
        "r": "9 Dec",
        "d": "2026-12-09",
-       "a": null,
+       "a": 2.75,
        "p": 2.5,
        "f": 2.75,
+       "ft": "mkt"
+      },
+      {
+       "r": "27 Jan",
+       "d": "2027-01-27",
+       "a": null,
+       "p": 2.75,
+       "f": null,
        "ft": "mkt"
       }
      ],
@@ -4067,6 +4117,10 @@
       [
        "2026-11",
        2.5
+      ],
+      [
+       "2026-12",
+       2.75
       ]
      ]
     }
@@ -4074,7 +4128,7 @@
    "bias": {
     "call": "Neutral",
     "score": 0,
-    "why": "The hike is priced and core inflation is cooling. Oil near $93 is the support.",
+    "why": "The hike was priced and guidance is now neutral; core inflation is cooling. Oil near $93 is the support.",
     "assets": "TSX: energy supported; rate-sensitive stocks capped."
    },
    "heat": [
