@@ -24,4 +24,4 @@ jobs:
       - name: Forex scorecard + COT tracker
         run: python agents/tools/fx_edge.py
       - name: Publish
-        run: bash agents/tools/publish.sh "Forex scorecard: new economic data"
+        run: bash agents/tools/publish.sh "Forex scorecard - new economic data"
