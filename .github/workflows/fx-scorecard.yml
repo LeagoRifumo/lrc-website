@@ -1,0 +1,27 @@
+# LRC Forex Scorecard: rescores every pair as soon as the Global Macro Desk records new economic releases
+# or central-bank decisions (a push to docs/data/macro_global.json). The scheduled Forex & Commodities scan
+# also rescores it (weekdays 06:57 and 11:47, Sunday 15:47, Saturday 08:17 for the new COT report).
+# Files are only committed when something actually changed.
+name: LRC Forex Scorecard (on new economic data)
+on:
+  push:
+    branches: [main]
+    paths: ['docs/data/macro_global.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: lrc-push
+  cancel-in-progress: false
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Forex scorecard + COT tracker
+        run: python agents/tools/fx_edge.py
+      - name: Publish
+        run: bash agents/tools/publish.sh "Forex scorecard: new economic data"

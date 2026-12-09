@@ -58,6 +58,18 @@ COT_MKTS = [
 COT_URL = 'https://publicreporting.cftc.gov/resource/6dca-aqww.json'
 
 
+def save_if_changed(path, obj, ignore=('generated',)):
+    """Write the file only when something other than the timestamps changed (no empty commits)."""
+    try:
+        old = json.load(open(path))
+        strip = lambda o: {k: v for k, v in o.items() if k not in ignore}
+        if strip(old) == strip(json.loads(json.dumps(obj))):
+            print('  unchanged:', os.path.basename(path)); return False
+    except Exception:
+        pass
+    json.dump(obj, open(path, 'w'), indent=1); return True
+
+
 def http_json(url, tries=3):
     err = None
     for k in range(tries):
@@ -228,8 +240,8 @@ def main():
     OFF = os.environ.get('FX_OFFLINE')
     cot, miss = ([], []) if OFF else fetch_cot()
     if cot:
-        json.dump({'generated': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), 'source': 'CFTC Commitments of Traders, legacy futures-only report (publicreporting.cftc.gov). Non-commercial = large speculators; commercial = hedgers. Positions as of Tuesday, published Friday.',
-                   'rows': cot, 'missing': miss}, open(D('cot.json'), 'w'), indent=1)
+        save_if_changed(D('cot.json'), {'generated': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), 'source': 'CFTC Commitments of Traders, legacy futures-only report (publicreporting.cftc.gov). Non-commercial = large speculators; commercial = hedgers. Positions as of Tuesday, published Friday.',
+                   'rows': cot, 'missing': miss})
     else:
         try: cot = json.load(open(D('cot.json')))['rows']; print('  COT: using last saved file')
         except Exception: cot = []
@@ -289,7 +301,7 @@ def main():
            'agent': 'LRC Forex Scorecard', 'asOf': {'macro': G.get('generated'), 'scan': A.get('generated'), 'cot': cot[0]['date'] if cot else None},
            'cols': [['trend', 'Trend'], ['season', 'Seasonality'], ['cot', 'COT']] + [list(c) for c in COLS[:7]] + [['rates', 'Interest Rates']] + [list(c) for c in COLS[7:]],
            'method': __doc__.strip(), 'prevScores': prev, 'rows': rows}
-    json.dump(out, open(D('scan', 'fx_edge.json'), 'w'), indent=1)
+    save_if_changed(D('scan', 'fx_edge.json'), out, ignore=('generated', 'asOf'))
     print(f'fx_edge: {len(rows)} instruments, COT {len(cot)} markets')
     for x in rows[:5] + rows[-3:]: print(f"  {x['label']:10s} {x['score']:+3d} {x['bias']}")
 
