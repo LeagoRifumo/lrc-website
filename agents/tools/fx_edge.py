@@ -104,6 +104,9 @@ def fetch_cot(weeks=60):
                     'longPct': round(100 * last['L'] / (last['L'] + last['S']), 1) if last['L'] + last['S'] else None,
                     'netOI': round(100 * last['net'] / last['oi'], 1) if last['oi'] else None,
                     'commNet': last['cnet'], 'oi': last['oi'], 'cotIndex': idx,
+                    'dLong': (last['L'] - prev['L']) if prev else None, 'dShort': (last['S'] - prev['S']) if prev else None,
+                    'dOI': (last['oi'] - prev['oi']) if prev and last['oi'] is not None and prev['oi'] is not None else None,
+                    'dLongPct': round(100 * last['L'] / (last['L'] + last['S']) - 100 * prev['L'] / (prev['L'] + prev['S']), 2) if prev and (prev['L'] + prev['S']) and (last['L'] + last['S']) else None,
                     'hist': [{'d': h['d'], 'net': h['net']} for h in hist[-26:]]})
         print(f'  COT {key:9s} {last["d"]} net {last["net"]:+,.0f} chg {chg if chg is not None else 0:+,.0f} index {idx}')
     return out, miss
