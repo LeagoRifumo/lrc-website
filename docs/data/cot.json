@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T20:52:42+00:00",
+ "generated": "2026-12-09T21:03:45+00:00",
  "source": "CFTC Commitments of Traders, legacy futures-only report (publicreporting.cftc.gov). Non-commercial = large speculators; commercial = hedgers. Positions as of Tuesday, published Friday.",
  "rows": [
   {
@@ -19,6 +19,10 @@
    "commNet": -14615.0,
    "oi": 52686.0,
    "cotIndex": 73,
+   "dLong": -1915.0,
+   "dShort": -1266.0,
+   "dOI": -1189.0,
+   "dLongPct": 0.07,
    "hist": [
     {
      "d": "2026-06-09",
@@ -143,6 +147,10 @@
    "commNet": 62808.0,
    "oi": 914133.0,
    "cotIndex": 19,
+   "dLong": 3998.0,
+   "dShort": -23812.0,
+   "dOI": -11956.0,
+   "dLongPct": 2.08,
    "hist": [
     {
      "d": "2026-06-09",
@@ -267,6 +275,10 @@
    "commNet": 53955.0,
    "oi": 281929.0,
    "cotIndex": 76,
+   "dLong": -463.0,
+   "dShort": -1061.0,
+   "dOI": 23641.0,
+   "dLongPct": 0.08,
    "hist": [
     {
      "d": "2026-06-09",
@@ -391,6 +403,10 @@
    "commNet": -78376.0,
    "oi": 458509.0,
    "cotIndex": 84,
+   "dLong": -42021.0,
+   "dShort": 7082.0,
+   "dOI": -18766.0,
+   "dLongPct": -5.0,
    "hist": [
     {
      "d": "2026-06-09",
@@ -515,6 +531,10 @@
    "commNet": 17254.0,
    "oi": 138982.0,
    "cotIndex": 90,
+   "dLong": -10977.0,
+   "dShort": -6760.0,
+   "dOI": -6700.0,
+   "dLongPct": -4.4,
    "hist": [
     {
      "d": "2026-06-09",
@@ -639,6 +659,10 @@
    "commNet": 76434.0,
    "oi": 353774.0,
    "cotIndex": 53,
+   "dLong": -41148.0,
+   "dShort": -11024.0,
+   "dOI": -41694.0,
+   "dLongPct": -9.01,
    "hist": [
     {
      "d": "2026-06-09",
@@ -763,6 +787,10 @@
    "commNet": 166413.0,
    "oi": 492351.0,
    "cotIndex": 6,
+   "dLong": -15052.0,
+   "dShort": -32499.0,
+   "dOI": 1428.0,
+   "dLongPct": -1.47,
    "hist": [
     {
      "d": "2026-06-09",
@@ -887,6 +915,10 @@
    "commNet": 63515.0,
    "oi": 168951.0,
    "cotIndex": 8,
+   "dLong": -1352.0,
+   "dShort": -5808.0,
+   "dOI": -1065.0,
+   "dLongPct": 0.0,
    "hist": [
     {
      "d": "2026-06-09",
@@ -1011,6 +1043,10 @@
    "commNet": -6534.0,
    "oi": 39692.0,
    "cotIndex": 29,
+   "dLong": 3611.0,
+   "dShort": 3441.0,
+   "dOI": 2049.0,
+   "dLongPct": -6.84,
    "hist": [
     {
      "d": "2026-06-09",
@@ -1135,6 +1171,10 @@
    "commNet": -171590.0,
    "oi": 349733.0,
    "cotIndex": 0,
+   "dLong": 2295.0,
+   "dShort": 8406.0,
+   "dOI": -23830.0,
+   "dLongPct": -2.49,
    "hist": [
     {
      "d": "2026-06-09",
@@ -1259,6 +1299,10 @@
    "commNet": -26201.0,
    "oi": 107794.0,
    "cotIndex": 0,
+   "dLong": 162.0,
+   "dShort": 1474.0,
+   "dOI": -8784.0,
+   "dLongPct": -1.6,
    "hist": [
     {
      "d": "2026-06-09",
@@ -1383,6 +1427,10 @@
    "commNet": -6935.0,
    "oi": 108726.0,
    "cotIndex": 0,
+   "dLong": -1181.0,
+   "dShort": 582.0,
+   "dOI": 5132.0,
+   "dLongPct": -1.48,
    "hist": [
     {
      "d": "2026-06-09",
@@ -1507,6 +1555,10 @@
    "commNet": -7890.0,
    "oi": 287487.0,
    "cotIndex": 0,
+   "dLong": -3149.0,
+   "dShort": -1741.0,
+   "dOI": -5694.0,
+   "dLongPct": -0.43,
    "hist": [
     {
      "d": "2026-06-09",
@@ -1631,6 +1683,10 @@
    "commNet": -55915.0,
    "oi": 1850112.0,
    "cotIndex": 0,
+   "dLong": -7103.0,
+   "dShort": 3742.0,
+   "dOI": 26563.0,
+   "dLongPct": -0.98,
    "hist": [
     {
      "d": "2026-06-09",
@@ -1755,6 +1811,10 @@
    "commNet": -83684.0,
    "oi": 2093279.0,
    "cotIndex": 77,
+   "dLong": -6746.0,
+   "dShort": -17582.0,
+   "dOI": -84075.0,
+   "dLongPct": 0.72,
    "hist": [
     {
      "d": "2026-06-09",
@@ -1879,6 +1939,10 @@
    "commNet": -40241.0,
    "oi": 311327.0,
    "cotIndex": 57,
+   "dLong": -5405.0,
+   "dShort": -6737.0,
+   "dOI": -5532.0,
+   "dLongPct": 0.93,
    "hist": [
     {
      "d": "2026-06-09",
@@ -2003,6 +2067,10 @@
    "commNet": -4734.0,
    "oi": 87978.0,
    "cotIndex": 58,
+   "dLong": 516.0,
+   "dShort": 3975.0,
+   "dOI": 4289.0,
+   "dLongPct": -10.46,
    "hist": [
     {
      "d": "2026-06-09",
@@ -2127,6 +2195,10 @@
    "commNet": 13649.0,
    "oi": 452051.0,
    "cotIndex": 65,
+   "dLong": -11372.0,
+   "dShort": 9354.0,
+   "dOI": -14243.0,
+   "dLongPct": -4.43,
    "hist": [
     {
      "d": "2026-06-09",
@@ -2251,6 +2323,10 @@
    "commNet": 1009032.0,
    "oi": 4014936.0,
    "cotIndex": 74,
+   "dLong": 37446.0,
+   "dShort": 133020.0,
+   "dOI": -169283.0,
+   "dLongPct": -0.34,
    "hist": [
     {
      "d": "2026-06-09",
@@ -2375,6 +2451,10 @@
    "commNet": 816609.0,
    "oi": 6256437.0,
    "cotIndex": 39,
+   "dLong": 118526.0,
+   "dShort": -98010.0,
+   "dOI": -338965.0,
+   "dLongPct": 4.59,
    "hist": [
     {
      "d": "2026-06-09",
@@ -2499,6 +2579,10 @@
    "commNet": -122913.0,
    "oi": 1888190.0,
    "cotIndex": 98,
+   "dLong": -4410.0,
+   "dShort": -6474.0,
+   "dOI": -102655.0,
+   "dLongPct": 0.24,
    "hist": [
     {
      "d": "2026-06-09",
