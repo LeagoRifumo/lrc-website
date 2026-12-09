@@ -1,9 +1,56 @@
 {
- "generated": "2026-12-09T13:56+02:00",
+ "generated": "2026-12-09T14:13+02:00",
  "agent": "LRC Live Wire",
- "sources_ok": 15,
- "sources_failed": [],
+ "sources_ok": 14,
+ "sources_failed": [
+  "Google News: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
+  {
+   "title": "Brent crude oil price on Dec 10, 2026 at 5:00 PM EST",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT3VnblBzZzVRZ0hPNjZRMWlnamctNTUySnE3RzJHVlVtRm8tU21mMVUtVWhsVnRQaFRlSEFVSDQ3dGNEc2JxSjJmWnpYdlJVR2txWVFaczRMZzNtWklQYlhEVkNLUG16cXRqZ2Y2V0UtMDF2NUpsRGNhNWhzN2x1Q3dETDF5SFFldG15aHNXU2ZWRElfYVZ0Umw2ODdQSk5MWkFKQ0dGY2dTZjdTMEdmd2tuLV9NWHZjVlpVRmZGZklwTm5TOUFVejdn?oc=5",
+   "source": "Robinhood",
+   "region": "FX",
+   "published": "2026-12-09T14:09+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+   "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-09T14:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+   "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-09T14:00+02:00",
+   "breaking": true,
+   "tickers": []
+  },
+  {
+   "title": "South African economic momentum weakens as household budgets tighten",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWGNJZlY1MVlUUUx0ell0bDAtQTM2MFkzU3ZjUXhJV1lJSUtmU2g4T0w4bWJsYjRma2VpcndyMkpnS2hPX1BqdU54MEkxdERHSmhxX25OcnM4RjhxUTFZUkZUV2VDMHNRcUoxbHdwTjUtMU5OMW82LXgtS1phX2hLMmh2cTJNRlZTSktsSDJKSnFRZEk3VW01dl93?oc=5",
+   "source": "thenational.co.za",
+   "region": "SA",
+   "published": "2026-12-09T14:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Daily Maverick Events",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNMVdVMk1zNGZTc3Q5U08td0lpT2ZacDdDSmlNX1M3Sm1jRWFBMXFoSk4xaWRJRTBocnZaY0pqcTE0SEw4WVBQNGY2UXRaZHZkOXFyd0l4NUdtU0g2dkxBX2w4T1dGTTlJeHpYTjk4UFNiN0pfMHBUX3A5eVVqbG1Ea0ppUjZueVVUdGFzT1RKbUx0S2NzaWtUNFhkOElHa09DVFd4MEZBZ2t2RmxEZmJ3WUk3ci0yNnAtVjZJQVctSWk3MUVzVnN5bGZWUVl3UGd3OUtjSmNjeXdhV05VdTFDR3VrY0dUMklkc2NLMl9LLVNTQTczMUZxeVhuUEM1VDFUbEJKdFR0ZUhWRVJyMFRRam1zV3hlNWV4c1N3SXY0R0VaZUE?oc=5",
+   "source": "Daily Maverick Events",
+   "region": "SA",
+   "published": "2026-12-09T13:57+02:00",
+   "breaking": false,
+   "tickers": []
+  },
   {
    "title": "Gold price today: a $1.6 billion warning emerges just hours before Fed decision",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYU9BUjNEQlNiY0JnRzJORHZyWWFVRDJHWURZSk0wSmZEWVY4ejdCcjBtN1RtV1BRUXhMdTQ3UTRIT2lleTBPdUdkYTZHWnlyQzRnMG9VSllueWRRN3AtSFZsaDlaMlpBWE1YeEgxS2lDX1FlZ2Z6X1hPVURSbmszMlJXSEZNQ3R5T0pUU1M1STF2aURVNjdacjEtbVRuZ1FFVjJvU04tMWlQWFZRNFZoMUtYUQ?oc=5",
@@ -239,28 +286,10 @@
    "tickers": []
   },
   {
-   "title": "Namibia holds rates as it allows October hike time to work through economy",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUnZqS3BpdURNTFNaYmU5eERqQVhJSzRKMUpDNDg3ODdwTEh4aVpOajJ2dVg0enBEVVJGNFBrbHptWTZqZjVvbWhRVzZLalA0VXctMFFyS3FaWV8xYmxJMjRDWDhNc3Q3bm1GREpuUXVxYlluSzRwUXdqU0l2R3Nhajh1WHVDcWVfb2p0dE84ZVdCUmhlcUJUUnN2M1RHNG93ZXowTHhISUQxZmRZMjkxWWtwUkRVcC1Z?oc=5",
-   "source": "Reuters",
-   "region": "SA",
-   "published": "2026-12-09T12:35+02:00",
-   "breaking": true,
-   "tickers": []
-  },
-  {
    "title": "Northern Star rejects improved Gold Fields offer",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdE9kZ3FWQUtwb3VLUFcwSUt2UDdWRUNtZzcteEVLcGEyUmNpbldycVA2Sk8xdXNkZEV0b2g1MWlBaEdENzBrNGFEcEJfMEdBc2hDWVVIN1MxVTlHNjhhYmZCX0duWEczd2tkUzdZTkdrV2NUYmhSYXFLS1hjYzUyczJLcWowTlJ3NkYtTG5xaU9qSVdyRWc?oc=5",
    "source": "thenational.co.za",
    "region": "SA",
-   "published": "2026-12-09T12:30+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Gold Rate Prediction in India for 2026, 2027 and Next 5 Years (XAU/INR)",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGk0cTF4RlY4U3dDbVZkT0VfcElNbTU4UTVOWUFIdnFzRWlWUl9kbVlQRV9nRkJsckg5aC0wT2sybjI4QVZ1a0ZRYmNqZnExSzlrdS05ZlFRWGllSHpnTW5tLVRodTF3S1J3aFhtMVBQR1RRS1hZYXo5SmFyOGFHSnJzcGZ6N25SMk1ueVFaUWZodw?oc=5",
-   "source": "LiteFinance",
-   "region": "FX",
    "published": "2026-12-09T12:30+02:00",
    "breaking": false,
    "tickers": []
@@ -275,7 +304,7 @@
    "tickers": []
   },
   {
-   "title": "JSE fines Putprop R500 000 with public censure",
+   "title": "Putprop public censure: JSE fines property firm R500 000",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSGN1emZfTHQzekRNQ0RRNFkzdEU2R3lDMkJXVGQzcnBEWlNRTGpxRG9YTUhEMHhGdno4VTY0ZXh3aVdzMGNiQXhoS2VXV250SjJjekExNzJ6eks5NjNITFFfUHp0TkJxR3RLSktvRnh2YTRMSjhVekI5VG1oaXJrRnptVnJEWFVpdTM5OElvWnFwNUdWM3I5ajJ1TlQ3Z2tIZ3Y1NmJqNzV3M0hOT1A0QUY4SDkxd0pyTThLQzhUcm10UWFNMmhkSmE3Zw?oc=5",
    "source": "businessnewssouthafrica.co.za",
    "region": "SA",
@@ -293,29 +322,11 @@
    "tickers": []
   },
   {
-   "title": "Global Markets Steady as Fed Decision Looms, Options Brace for Volatility Crush and Guidance Shock",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNURQWm1BWmJwTXBYWmNjMXBtSXdSYTlEN3l5ZW5IS2drUm9seXZVeDJtXzdPRVo0ZHBiRTFTVy1reU93Ui1ESVNIYkFreHBoalBHOGFkUi1CZmpCcVFRVmVtMUNRN3NaUXU2SHYtNkVyRXdMenVzSlNHczdtdThrZ1E3UDgxWHhTcnFCeDZsTlVsNUtQOTUzTklrVTNxdWMzUEdnLWREWkNEYWpJaHFlQWVoRktzMURZS1JEbUw3R1FqZGZBTFVsbkktWTFEem1tdjNVWWFNZWJYRms?oc=5",
-   "source": "VT Markets",
-   "region": "SA",
-   "published": "2026-12-09T12:20+02:00",
-   "breaking": true,
-   "tickers": []
-  },
-  {
    "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
    "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "region": "US",
    "published": "2026-12-09T12:15+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Brent crude oil price on Dec 10, 2026 at 5:00 PM EST Commodities Prediction Market",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUTVBeG9uWm1Vc212SWZJcjlJTXFEZFRRMlZhZWNrQ3pZWnZ6NTdpanVoOUEyS09tUF9MT1BPNjh2bXAzNzg4MEM3bkNlTy0tVE5oWFZhNkZEY2E2MGpqcjR1dG03NVdPdkdJQXRZS25yeld5ZmRrTGs3MmxHRTd6TU0tV0ZOYWRjX2lyVVFHd19LWndRTnc0cFdnTUlkeFV3YjZXTjRKTnBUd1pBWXFHZTFVLVZuWmEzTXQ5WWh3TmE3aHdxNi0ySlJ3?oc=5",
-   "source": "Robinhood",
-   "region": "FX",
-   "published": "2026-12-09T12:11+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -326,6 +337,15 @@
    "region": "SA",
    "published": "2026-12-09T12:02+02:00",
    "breaking": true,
+   "tickers": []
+  },
+  {
+   "title": "Tanzania is not yet uhuru — it is time for the region to act",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRG5lbVZac3l1QnUtUjA2UTNxXzdqLWJEdGtZNWQxejRsZENpRHF6QWJLd05OZUQ1UnZGWHpUd2VDN1RkOFFIWDhHeFRFX1RhVVJjZ2ZrMWlZaV9GZUJEdE5NWGJmcmFYejlmTVlGUUc0R3NCLXNFSEV0c3NiQ1BsOUs0dkFOWUxFSWVRN3E4Z0xxc2xiZlFEZFJYTnhIbndiRjYtOUZtcWxiYXo1dVBOMkotUDdQcE0?oc=5",
+   "source": "Daily Maverick",
+   "region": "SA",
+   "published": "2026-12-09T12:02+02:00",
+   "breaking": false,
    "tickers": []
   },
   {
@@ -344,15 +364,6 @@
    "region": "SA",
    "published": "2026-12-09T12:00+02:00",
    "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Repo rate maintained at 7% Business Reporter REPAYMENT of interest on mortgages and other loans will remain steady after the Bank of Namibia’s Monetary Policy Committee (MPC) announced that the monetary policy rate would remain unchanged at 7%.",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UNUlCQ0F0N01MQUJSbzM5YnJOU05kaXVoN2RrWjdCMHRvQVRGN0dPTExXVGtQWU1VSUw5Q1IwVU9GQm1oWFFJNV9GRWFqZmg4ZXc?oc=5",
-   "source": "Instagram",
-   "region": "SA",
-   "published": "2026-12-09T12:00+02:00",
-   "breaking": true,
    "tickers": []
   },
   {
@@ -446,15 +457,6 @@
    "tickers": []
   },
   {
-   "title": "REPORT: Microsoft, Meta Outages Lead Africa’s 2026 Digital Disruptions, Ookla Report Finds",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UdkxtZGJrRU9YUkVjakpGVEVnQWZtbDVQclkyM2FwN0VBbkg2emx0VlEyUDRZMUlteXFPcHE3LV8zdnFGMjBBZGctQ2N0bU1xREVwdUxmU0k2ZFVQWnRhRGJnamJfaTQ?oc=5",
-   "source": "Techeconomy",
-   "region": "SA",
-   "published": "2026-12-09T11:37+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "S&P lifts South Africa ratings on improving fiscal position",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2ljTzdPOVR3XzJvbm9scHdocC1KLXhvdk5QN1BJUjJta3NFN1Mxbmw5a0xHVzNfU1BWdjl1cEJ0b2tjTXBpeVFQR1E2YThtanB5ZnA1WVhNcGpiemlWMHEtMzBXOEZNU1piQndvc1R1Q1ZiRDU3X0NFc3piU2k1ZERWMDZrcnlxa25ObkFaQW90bjlJRUFzZy1hbnNRQXViU0dSRmlncHoxc1Fm?oc=5",
    "source": "Jamaica Gleaner",
@@ -492,7 +494,7 @@
   },
   {
    "title": "Voices silenced, lives extinguished — what anti-corruption reforms fail to address",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONmtzYl9zcjRNNGxlUnRzVVUxaFpkNFpMTGVZQjZJVndHX3R5OVBtMzJXSmpOLV9fUzJyc2lVdlhydWxfVV9mbzZmclNZMXRfRC03Z0s4aFBUV28yVzI4aFJqSGYwTEt1dWhya2hIUkpXVWxJVUlUSW5TMjExbmZKaXlSOW5XSUtpSGtVWVNneDBrT0dkMnhZZ3U0ZHE4OUR2VmxzaHdPQmVZN3ZqMUdfMWF2eGhvSnZnMUQzNVZWb2hxMy1nNElZTENGTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNOFRtb1ZDLW90N1ZlSGZNTnNpRDVvMld5R2tnMDZ2bFdBSnhyS3h4YlBPcWVVemwwRzFPb2VhWm9WWWx3UWtkXzlwS2lxVXV2OXU2cHEzRWZHbFpnQS0yVkstLV9rbTlGVWpFa251X0xFdFlJTmFXSk9TRVhBRzJCekhBWUxHZFFhbmdjX0lEX012V1E2eW5OZmQtdVB1ZkhxRmpQUGwtd1dLX0NzX3I2N1E1bEFDeHRacE5IVTN4MWFDM3hrTzg0M2FTcWo2QjJqWGwtSkdOaWlSZk1HZGRQbXdFazZsVE5CaFk4VVhYY2F4Q1hyQkVmUzhBaGJMd3dJUFV3VV84Qmtwb2EtWmpuLUJ4N0tZTHUwYzZPQ2FEUFRmN2RWbDQ3eFF6Ym45ZTFET3NnMw?oc=5",
    "source": "Daily Maverick",
    "region": "SA",
    "published": "2026-12-09T11:27+02:00",
@@ -518,15 +520,6 @@
    "tickers": []
   },
   {
-   "title": "The rand in 2026: How global markets, political shifts and economic uncertainty shaped your international transactions",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQSUoySG9qQkRybl9FNTNTanFkd0RoQ3FVTl9DYXF6bDNEbEpfeENLR0NGMmd4c3QxdVNPeXkzbk93UElSRE1uWXlib2lHdDNGMlVQb2tCbTU1RFBIVko1eDJLVE9Ydi1rWkZtXzE0M3NTX0xNcDFXZVQtLWhLVzJYaGdBd3NOTXA2REZTQmpIc0ZPRlgwNkEyTVhXT1kwNUNrbnNTWkdVSTlaZU9iOWlCNTNfRnlZcFJTay1LOFppaXo0ZmZQR3JOR0tFUGo2RHh3a1dzdGthb0RZdUxlc21TMGp5VW82MXFKZ29YRUZlQS1UbURqaFJ6TUxCSmlHckZyU0J1cWgxOWw3dw?oc=5",
-   "source": "Lifestyle & Tech",
-   "region": "SA",
-   "published": "2026-12-09T11:18+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Euro yields hold near 4-month lows ahead of Fed rate call",
    "url": "https://www.investing.com/news/forex-news/euro-yields-hold-near-4month-lows-ahead-of-fed-rate-call-5075615",
    "source": "Investing.com Forex",
@@ -541,6 +534,15 @@
    "source": "IOL Business",
    "region": "SA",
    "published": "2026-12-09T11:12+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Articles by Joe Phadima",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpeE5ubmZMRHNOelp6VWRCMXFtQU42bHhPNFNvaTY0QWZtQ25yd2tWNXBCOG1QdUxyUWROcDIzRnRUMjFqLWZTLVNxYkdwQmhCcUxJMTUwVmlQODhZMW1kcA?oc=5",
+   "source": "Daily Maverick",
+   "region": "SA",
+   "published": "2026-12-09T11:11+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -572,38 +574,11 @@
    "tickers": []
   },
   {
-   "title": "SA’s plan to prevent nature loss is too cautious to attract the necessary finance",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVFNUUWVaTV9BQzc5cXlVNTNfVVBjSUxGSVozMDYtckJwbE5uUzJ6dlFUNlRWekJQcDFhcWZnRW1yZUVOUVVrRlAxWk1XX3pCUG5CSU9NbWFUdW9sZTJCcnFNRVViRkk4eVdfTzFaa3hpOVJJU24xSHlOcDBuVEtJUTBpbTVydjFfanZld3JSa2ZUYk83NkhTTGNGam9jTDV0N0g4UFNxalEyNXpoUVFxZUdSdlVacmIwN09EVW9B?oc=5",
-   "source": "Daily Maverick",
-   "region": "SA",
-   "published": "2026-12-09T11:02+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "In the face of rape crisis, Eastern Cape principals refuse to become powerless",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOak1GOUh2RGwza211dENVQnNmV0VaWlNSNS1HQlRSR0VmY3lwdnNOZXBRQVhDWEkwSURMOHZGN2R5UXNTOHh1QnkzT2Npd21YV0k3MlBaWXBucWxIb1pjcnpNWGptT205dHFmS0ZUc0hKNlBya0lEd3F5bTBkRjZMLVFqMzFlQk5DREYyaHhkMDVVOEFnWmQyMW44VWFWX3lmZDJpZU9nWXVXYW5UY3UxaGw2RURyaEswNmJNcngwcWhROTlDQVJqU3lOWXFxZw?oc=5",
-   "source": "Daily Maverick",
-   "region": "SA",
-   "published": "2026-12-09T11:02+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Trump’s net worth drops by more than $100m in 2026 low",
    "url": "https://www.moneyweb.co.za/moneyweb-crypto/bitcoin/trumps-net-worth-drops-by-more-than-100m-in-2026-low/",
    "source": "Moneyweb",
    "region": "SA",
    "published": "2026-12-09T11:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Rand under pressure ahead of Federal, local retail sales data in focus",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObTlpSTc0X25OS2NSVHBxZkxpeHVuMXFhdVYwaFVsOG55NHJIcnVtTzdHM2duWWNXM1E0ZEpSWGM4OEI0aTJBc3JJbWdMVnZwVFlYc0NFaDhWdEUyb1FrOFY5a3daR1l0ODZWcUJya0F1cWtjNnpBdzNHWEl5SUZGeWhzdENmb0ZocHZuN3RkQUFNRmd0dFdZT05yMFd4NHZRaXBSVHZCY19qdW5nSDNpYTY5aXhtb01KNTBFSDdn?oc=5",
-   "source": "Channel Africa",
-   "region": "SA",
-   "published": "2026-12-09T10:59+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -662,15 +637,6 @@
    "tickers": []
   },
   {
-   "title": "NetDragon Partners with MTN Ghana to Deliver AI Game Development Bootcamp",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUV9LXzVzMmdxcHptV2FaZHNJT1dleFB4SDlqQkFuZm5kNTJJUF8tQWJ2R29RVUxrd3ZMbUtQRndQMU5TOGVUYS1aRkpobmV0eUNHdUpmZlZQbUNNS2Y3UnpKTHY1eWtKcGg4S2JZQTRXUHA1bDlpcF92VDUwNGl0R0M3anAxbzRSRVkzcGxHNndlSUVwU3dRTnFKby1nN3FKWkF0MWVIdnhHaEJ4MlBNT1duMk02OWVm?oc=5",
-   "source": "The Malaysian Reserve",
-   "region": "SA",
-   "published": "2026-12-09T10:36+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Ethiopian Airlines to manage Mozambique’s national carrier",
    "url": "https://www.moneyweb.co.za/news/africa/ethiopian-airlines-to-manage-mozambiques-national-carrier/",
    "source": "Moneyweb",
@@ -698,20 +664,11 @@
    "tickers": []
   },
   {
-   "title": "Why the rand is facing another difficult stretch",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMDhnT2xNVFItUVlNdmdZN29pRE1KU0hpeGh2VWtqSkhuN01rX28tTnpnYmFiRjkyVktsa25xazMyUnZVQlRqSVBhdlprWnhPVzZhanllX2RiM21aNXVMcFpkV1Uxc1poMktaVVN2blVjNXFnc0N2LVJyOS1qV2dLcktDV2pKdDJvbW5RdmJRR3FMWmM?oc=5",
-   "source": "African Insider",
-   "region": "SA",
-   "published": "2026-12-09T10:02+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Why markets are betting on a US Fed rate hike",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSHV1S2tzVGVZSzBPTC13YlBOUHVBbms3VE1LdTVXUkhLZ3FzbERZbDF2Z0g4a2IxTURQQnhrNnd3dUt0MkkzOTZYZDNRY0FyXzIwREVwS3VLWmE1RWMxNjhNUkMxSW9lb0s4Y252QzlFc2hRQkhleFF1VDVhWUNxZmwzYTM0X2dZTG9yaGRvbw?oc=5",
+   "title": "EFF goes to battle over Tshwane’s R56 billion budget",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEx1NXN6OHktQUQtNlNOOEFpU3hQMGM1a2VRbFU1XzBtTG51YUYwUEo3VHJxalJVbzA2MDNzV0tvV0FKcWdqQl93cEo4eU9hWFJ3ZW9DdGV5VXVfLXhkb09kZWJyUVlWdmJVWW1mMzVBQWxUajJqeG1lZVcydFh4OEo3TTVxV1Nhc1RXLVZiTlFiTFBTZHlFZUtqc1MxQQ?oc=5",
    "source": "IOL",
    "region": "SA",
-   "published": "2026-12-09T10:01+02:00",
+   "published": "2026-12-09T10:03+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -734,24 +691,6 @@
    "tickers": []
   },
   {
-   "title": "MTN's sovereign rating constraints ease, says S&P",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc3hhZTd1QkxhZ3N2U3ZSTFBlT21TTnhTUmM3VVdSTURxY1VqRk1NSjliN2Zzb2Jka3h6eGZKTVhWNmd1YVprQk1tcExrc05sbnY3djh1aDhaQ0JDN1VzTlN1Y1Y3Zmp2SV9FbFU5U3BWSU9YQnRiWmR1RV9FLURUcTg4aF8wLXNWMTRZeXpoQndFbU41eXc?oc=5",
-   "source": "thenational.co.za",
-   "region": "SA",
-   "published": "2026-12-09T10:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "EFF goes to battle over Tshwane’s R56 billion budget",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEx1NXN6OHktQUQtNlNOOEFpU3hQMGM1a2VRbFU1XzBtTG51YUYwUEo3VHJxalJVbzA2MDNzV0tvV0FKcWdqQl93cEo4eU9hWFJ3ZW9DdGV5VXVfLXhkb09kZWJyUVlWdmJVWW1mMzVBQWxUajJqeG1lZVcydFh4OEo3TTVxV1Nhc1RXLVZiTlFiTFBTZHlFZUtqc1MxQQ?oc=5",
-   "source": "IOL",
-   "region": "SA",
-   "published": "2026-12-09T09:33+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "British American Tobacco shuts down South Africa’s biggest cigarette factory, and VW under siege",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRm9jOFNzTXUxNm9MbTNkek5wSjdMY2x0Q0ROenhaUE1HZUZfMk55NF9RUGxQOTUyMVprYjFSbnBpdjUtYUlweUx4MTFoRVlvU2t6MXJ2NEozRi04UXhJNUJSTDU5VmJfdlNJNlpqQ25PUXFKT0lxeUkzUS1Ed2d0Qzdjd19SLXNDVjhYY1lpU3NoaklrSG04QXpvejc4M0RBV25RcUV1TTBSNVB5YW1qLXAtOHhIVTRuSHVoak9wWFRWTURaU3FzOFNxTEJDSDdBNEdkSg?oc=5",
    "source": "Daily Investor",
@@ -770,6 +709,15 @@
    "tickers": []
   },
   {
+   "title": "Gold Rate Prediction in India for 2026, 2027 and Next 5 Years (XAU/INR)",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGk0cTF4RlY4U3dDbVZkT0VfcElNbTU4UTVOWUFIdnFzRWlWUl9kbVlQRV9nRkJsckg5aC0wT2sybjI4QVZ1a0ZRYmNqZnExSzlrdS05ZlFRWGllSHpnTW5tLVRodTF3S1J3aFhtMVBQR1RRS1hZYXo5SmFyOGFHSnJzcGZ6N25SMk1ueVFaUWZodw?oc=5",
+   "source": "LiteFinance",
+   "region": "FX",
+   "published": "2026-12-09T09:27+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "South Africa’s 0.4% GDP growth: What is driving the economy?",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1d3UkxmcTc3aUctQzgxRVpCVHdLYkVnQ3RvalBueS1oMVNQT2F3MzZhQ2xuZzBBbFNCR3dxOS0yMUlaaWpJLTBVTzQ1YTlHRlc2b2I3c0NORkRwSW1mSHNZVURqNTJZSTBGc24wRnVBbUwtbzZmZ2Z3SjhNZTV1NkQxVTA1bXpnYzBISVFBSW91TUgxTmFicEdBS3h2TERDTmdpdFJxZUhaRVV4Nmc?oc=5",
    "source": "IOL",
@@ -784,15 +732,6 @@
    "source": "Polity.org.za",
    "region": "SA",
    "published": "2026-12-09T09:14+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Gold price 22k today 10 gram Chennai: Latest city rates ahead of US Fed interest rate hike outcome announcement tonight",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOU1XT2h5ajloZTgwSkh6aXduaEFXQS12NFdqRF95NDNTdS1FaVhDdlJENGViRU1BZHBsLUtpVGtnR0F6UWRIR3poSUNnSzhTZHBUZm1reC1oVXRUVmFoWTlDTEFMSkNPUHNkTjB4NVh3RU96M0k0M1lpd0c4RnVMTnpyMGxVek9KVlBEYUhMbVZmdEJMQzgyNi15cTdlcEtDRjZhZldaRTQwYVQ0UnJBTWd6NkV0bmFGRjRZYVZ3TEdfS3lNMDJfOTlacktEYVF0VzZGUGlSVmRzMDhDYnZNd0VYbmU1TTJ1UkVYMzlKTXN0cXE1SFNhSXA3ME1pQdIBgwJBVV95cUxQMnM5aFgzSXhITXVrU0szbktNaVFQOXFDckdKa1FjNTZSYk8zZUV4aGZLbkdLVWNtbVFicDFkUmdyNG9pWmxJSmFtQS1qVVJtcTd5cXVVN3dDOGVlNktwS2trY0Z1SDVtNkVIcGxVOXFrdk8xS0VobDVVSjd4a3RHaXg2N1R3bDZUbmhicFZQV25NdURWOFZ3bXdIb2Z1SU0xY1JFSE1pb3VWSnVNRVBEN3lSMUlkTHdmSkpBVGczV0Q2dGhPTDg3c05SbEZWWHo4VWVfbXdBZ3gwbnpyT3RDbHFEUl90SmVieWlWQWh0U3M3dTV6S2txNVlpV3ZKM3hhbDZF?oc=5",
-   "source": "Livemint",
-   "region": "FX",
-   "published": "2026-12-09T09:13+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -860,24 +799,6 @@
    "tickers": []
   },
   {
-   "title": "South Africa's Policy Uncertainty Index Climbs to 77 in Fourth Quarter, NWU Business School Reports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGhVcDRvRWEtZmxmY3FkLUFMWG5CdHVVUkJhVTVHUEhvRTV0UlJwMldpYk5QNERqODBib3hyeWJvdUNFc3ROWUJRMUx4bmdkMjFNQnkwM296WlNoV1dBb1NDTkxzazhoTjBCdENFcmwtTkNRemU3cFBoS0JCMTZuemdKS2pBVWJjZDZRaXFn?oc=5",
-   "source": "Wisevoter",
-   "region": "SA",
-   "published": "2026-12-09T08:54+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oando Seeks ₦203.8bn From Shareholders To Fund Oil, Gas Expansion",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWktBUXlTM1VBNWl4OE5qVnR3NW9RX0FpV085U21DWXN2cW5WQm9CSjNIempWTDNHNWhfUGlhOUZ5RV91V0trdnd0V1ZUTzFKdjRSb2JQRVduOFc2WlZwNEtyMEM4N3lCVzgxUXR4QWpFcmRnVFlRUDg4VnNCUWxXWjFfM1cxaHEydVo3SnpRMHA3MTVvaXR1YVRfT0w?oc=5",
-   "source": "TVC News",
-   "region": "SA",
-   "published": "2026-12-09T08:39+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Competition Commission annual report: 344 mergers",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUkdwdGc2c0RvYmJ1YWgxaVlVUVZpQU1JaU94T0dvSEo1eGlpZGppSkRwZ1RrYzlfbnh1LWFqTVRnTVV0TE00NVJXM241SVVUelFMTU9xQTY5T2EwWHBnMWhuOVVoUlVKdEtaak9XLWNqa3FtckNrWUV4Z1NFUzgtVXZZakV3MFhpOWZ0UzFDUjc3VEk3ODVPcGdVenFTSEpPOTFzRmVkVmw2Z056bDRKRzRCTTh4NGU0ZEhpN2w0T2FpYzZQcU53OGJKTFFZYVc5NWZFal9SeXZKWklRaUpibTllR2RMQkFwUnBxRl9IZzR2eUVWVWh2aGxR?oc=5",
    "source": "businessnewssouthafrica.co.za",
@@ -905,6 +826,15 @@
    "tickers": []
   },
   {
+   "title": "S&P upgrades Eskom’s credit rating to ‘zaA+’",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORmlBbE92bHJqQUZHdHlVbzdMOFo0ZWtiZ3EybnE5end0ajhIcHNqeWtiRko0TzJNQk9DZnpyR1dfQ2ZRYllVWVVBekNsTU1MS2VjeGNpVU1PeWFLNXByTWhYM2trSmVhQjFCWTJ4akdDT0ZtbXRJY0pXeVc2Nm96ZnJ3QlphTkNnMlhRN09Jc3UxU281U0E?oc=5",
+   "source": "Africa Business Communities",
+   "region": "SA",
+   "published": "2026-12-09T08:11+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Analyst points former Scotia holders to AI and dividend stocks",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdlhaYXJMbjVaQUxLZE1ldnMwdU45elJtVjEtVXVxR0FiMFllSXBmWGNYT3prUnlfSzNkbTlHQTNDNlpXSGV2V19SLXRqaV85Q3RaeGwwVUdtcHlTcHBGMGtNQmI2RUNkSDJERlYzN2Z2NV8tcmU2bHdRcEVxYWowZFBzdFZsNElzTkpORU1SRTFxU2lhbE1EeklxVUM3Y0tBMk90NTRTbDFCWGhXMHR3RzJR?oc=5",
    "source": "Jamaica Gleaner",
@@ -917,15 +847,6 @@
    "title": "The 5 best things that happened in South Africa in the last seven days 1–7 December 2026",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ3JERHlvMU15OUM3WXhkMkdIUXBXQng4NUgtbmx2Q3ROTHRsX2VSdkRFZEJyc0hUS3J1MjNmaUprNmVQc0dyYzM5QTU4NlVVdFBfQjlmTXZCOEhzclNhcFJFRkNhTzdiemJid01walVORzYxbEhWYW1qbUZTYTRqVVNUNndOSE5hN01xSFltRlRrOGQwSzE1dnUzdDJQYUtVUUwxMzdWeTlERlBnUmVpQWxJZ1ZSZ0k3OUE?oc=5",
    "source": "SA Good News",
-   "region": "SA",
-   "published": "2026-12-09T08:03+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "S&P upgrades Eskom’s credit rating to ‘zaA+’",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORmlBbE92bHJqQUZHdHlVbzdMOFo0ZWtiZ3EybnE5end0ajhIcHNqeWtiRko0TzJNQk9DZnpyR1dfQ2ZRYllVWVVBekNsTU1MS2VjeGNpVU1PeWFLNXByTWhYM2trSmVhQjFCWTJ4akdDT0ZtbXRJY0pXeVc2Nm96ZnJ3QlphTkNnMlhRN09Jc3UxU281U0E?oc=5",
-   "source": "Africa Business Communities",
    "region": "SA",
    "published": "2026-12-09T08:03+02:00",
    "breaking": false,
@@ -960,18 +881,9 @@
   },
   {
    "title": "Policy uncertainty rises further in the fourth quarter – NWU Business School",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWUo0aWNaai1oN2FOVHpQTllMWENfZGpLcmhxQnNGeXM2czFoUENMN2tPUGZwOUFNX2FpNTY3MDJRekdBTXZQcFd3djlZWVctZ2duTDR0eVlDUkQ3OVctbHZNQTZaX1l3Z3R0MUpRSE5FUmxyS0R5M1RaR3J5TGQ0TGhMTG9sSUtTdFdEWS13OURuRDdOdEx3YVJiNGdYQmNocktzSXJwbndSZnVma2MxQ3NDdWZRZEhJNnlYWjhZNDUtYmZNS3c?oc=5",
-   "source": "Engineering News",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSXRTbkUxOFpRMnJsZ3M2eFpCNF9NSGdVdld1RVFmUlRRMXY4WWZCZEhHbUctZmdSYVNwY3hBVUJ4V3dobkVXbF9VWnh6aTA4OUl2UmJ2VXAxRGFFcjdJaUFDOEdBTHlrSWRaSVE3WTZvNWtyYnZQeFJlRG9tdVpkdTJ0RWZveTVmeEVKNWpyY3hzMmU0YzByS3FGUkJxYlBPSkEzWVI3T2tBUTY2YjlLa3lkUkNTbE43ekM4?oc=5",
+   "source": "Polity.org.za",
    "region": "SA",
-   "published": "2026-12-09T08:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDFYR21LbXBpLThQWTJ0Ylc0cndoX0hsc2NVREExSXdyVFNYUENpNGZ5NkdtMEVLMmYtVHo3RzdYMDhncE5CSTZ5V2tHeTJ3RUZLVFNHZ1FaektQekFoRlk5ZVN4MlpFajV6NEZjWGxPbFV3UXYzWmJhUFRLQkVHaTJld2M1NGZNdXBBYjlvOG1CYWwyQ3JtWVJZNlVMdUZKbGpWRE13cVJUeU9TOUFFbNIBtgFBVV95cUxOZDRDZXpMRXZoQmhMUzgwSmJTelhpR0ktNHNXYmpJNW5yRHhTT3hoaGNVdEhJdFRnMDZTaE5ULVQtM0lUcDlqay1ZeEtzb1NtY0VNWHU1eVZ0YWZLOXR6aHZoY2VlcEhXekpRQ0lnWnVJNkN2aThOQWJfZjhCdm5FT0NDWFAyMmFMRXA1RE14ektRWXllVHlBMmVBRXloSW10Y0RTZHN3YVlCamZZcm9Zb1R4eHZ0Zw?oc=5",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "region": "FX",
    "published": "2026-12-09T08:00+02:00",
    "breaking": false,
    "tickers": []
@@ -980,6 +892,15 @@
    "title": "Gold Price Forecast: Fed Decision and US CPI Data to Drive XAUUSD",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGJfejlrQW03ZWVRT1lyc08wWXFDZlgzV3hJSjRiUU5PMFlfNUc0TzZiYUxxY2xFdHQzZ2tadU5lMm5fT2plWkkxakZJUUNCcmcwazZ1RG0xS09paXlEU0owVW1qVlYzbFd1N3JncEVGdGZMOXNzc1N1cjVvWGdwVkk3dTlhV04yeXFCSFl0WFRjTE9JTUdVanFn?oc=5",
    "source": "FXLeaders",
+   "region": "FX",
+   "published": "2026-12-09T08:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDFYR21LbXBpLThQWTJ0Ylc0cndoX0hsc2NVREExSXdyVFNYUENpNGZ5NkdtMEVLMmYtVHo3RzdYMDhncE5CSTZ5V2tHeTJ3RUZLVFNHZ1FaektQekFoRlk5ZVN4MlpFajV6NEZjWGxPbFV3UXYzWmJhUFRLQkVHaTJld2M1NGZNdXBBYjlvOG1CYWwyQ3JtWVJZNlVMdUZKbGpWRE13cVJUeU9TOUFFbNIBtgFBVV95cUxOZDRDZXpMRXZoQmhMUzgwSmJTelhpR0ktNHNXYmpJNW5yRHhTT3hoaGNVdEhJdFRnMDZTaE5ULVQtM0lUcDlqay1ZeEtzb1NtY0VNWHU1eVZ0YWZLOXR6aHZoY2VlcEhXekpRQ0lnWnVJNkN2aThOQWJfZjhCdm5FT0NDWFAyMmFMRXA1RE14ektRWXllVHlBMmVBRXloSW10Y0RTZHN3YVlCamZZcm9Zb1R4eHZ0Zw?oc=5",
+   "source": "Crude Oil Prices Today | OilPrice.com",
    "region": "FX",
    "published": "2026-12-09T08:00+02:00",
    "breaking": false,
@@ -1040,6 +961,15 @@
    "tickers": []
   },
   {
+   "title": "Platinum price needs a new momentum– Forecast today – 9-12-2026",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZDd2X2tNb2hrZ2RwVnoyREx4LUxKZi1GWnlfRFMyNGlCN2phVHdyUnFUcmxYZ0xsZWFkNkZWRTQ4cjVraDJSeE5iTmJpUUs4elh2TEpxTTFHZkswS0pieHZaMXZ6UzFhOEgyVzRpZGxLcE1VNDU5YkNNbWhkNi1xb3R6V21sR0pSY0duejJZbHZERzlMR0hUMkxHbTY5YlJIZlJpNnBuM1Q3THRkMWwwbi1hV2p5d3BlaVVxaHNzdjZuVXBVdzB6RzIzVHFLclRSc1BzZlB1eGpBZw?oc=5",
+   "source": "Economies.com",
+   "region": "FX",
+   "published": "2026-12-09T07:30+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "South African businesses now build software as well as the global leaders – for a fraction of the price",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdjhrQ2d4RlE3S0hvcHJSUW1OVFRMYVZOVDU5XzcwTEVkbkp1T2xJcE9vTEZ4SHEwZ0txekJQTGNNRW5JbVByVW13RnZUNk4wanA4LU83TUlLWjlkX2pXUzU1YWJSU0daZk55Y2otYmRNcXctVWhCZ3BabnlXNUtyVWRxVGthUC13WHRCc1ROOWE2VE1LM2hxcXZPbnduWGQxZVppZ3JHbTRXUm4wRFh3RHJuSW05eHQ4RkdQbFpuejB6YUpuMXhEN3BIWWdiX2hEZUtNaHNfdF83NmM3MnM1Tk40Yw?oc=5",
    "source": "Daily Investor",
@@ -1058,15 +988,6 @@
    "tickers": []
   },
   {
-   "title": "Wednesday Morning Spice",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92eElaN0JCNUZBU1BUU2FqdmxVeVVqUGZWQngwa28tc1JaWmhCUW04SV9EaXNZZGpSNnpQS3JPdmFmSF9XQWU2R2VVTDhvSkk2Nk1LYlEtdm1VVmdfNHg3WnhzUFBHSGdNQ2htbnBfUFA4d3I5?oc=5",
-   "source": "2oceansvibe News",
-   "region": "SA",
-   "published": "2026-12-09T07:03+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Brent Crude Oil Price Falls Below $91; 5 Reasons Behind the Decline in Oil Prices Today",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMVBKN2l6UldkbWVoUExNbEt0MVdJc0ROeFZPXzZudU96aUFMUHJ2eURaMnBYRFMwYTE5MTN6VVdia2pkQ3dLTG5iaVhFRVlpblRBaEhuSTd3WTR0YzJQVnZTU2p0emNaMzJES0pFSUhfWGhzdlpSN2RuRlhjam9iQ1FQMkpqVWV0ZzdWdkZxdjZmX3U4WW5YcHRReHRJOWZ2WFJ1MUZvWTBCMGdnSXc?oc=5",
    "source": "Kotak Neo",
@@ -1076,11 +997,92 @@
    "tickers": []
   },
   {
+   "title": "ADB: Average oil price to be close to $100 this year",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaDJ5Q2J5WWszbjB3Yi1RY3BjNF9LcDJ4LWVEUEliazVGeUJ6SWxZMkxYMDZIX3dUbkFPRnBTbElDaWhoaU00UXNveGV1OWRON2s2d3A5dlA0UHpqVWdJZVJORXFlY2JxS1haSzNST3VROUZiTE96b042NFBXWDhpWXd0N2J4SUxwMEFnd185OEFjbF9ONjZTQWxjWQ?oc=5",
+   "source": "Apa.az",
+   "region": "FX",
+   "published": "2026-12-09T07:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
    "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
    "source": "CNBC",
    "region": "US",
    "published": "2026-12-09T06:59+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "India Gold price today: FXStreet data show prices rising",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWDI5dEdqNWJaRHZOLUgybi0tMXVOMkgyNTBZaUhwQXFLcmxqdHBqUnpBX2lmY0JGeEl5YVJBeGVQaG1Da1RJTnNLY0NzQ2lqdWt2ZE82SWlWUTNDYnV6TnhvazkzRWRQWU4tNk9oQnJIZzJxWGZxaEl2ZDEzbldHelFTWUl1MWJEU3dJamdUQzdaSTliNWRlYzB0cjFKVWpQMlF5ZWhKMThYbmVoRDRYZHNFY0lXR0R0Q1Q5LWVuMWRzWmpmX2c?oc=5",
+   "source": "www.tmgm.com",
+   "region": "FX",
+   "published": "2026-12-09T06:52+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold Price Forecast Australia 2026, 2027 and Next 5 Years (XAU/AUD)",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemtycFFiMEFNdmh2RW9VWTdwRG51M0kyNGpjTXFGbjY3TkZDb3dZMmM3dWJhQ3NBQnQtMTlVNzhhWU9LWXZtZkx0N0o4UjVNeFVJS2FMNzBfZ3RzSURHWW5SZmVBS2hHLUY5dlVXTExucS00T212VUVUTUxQUURFUnNEb0toREdZVmZNNlc3OFUxaW9za3NV?oc=5",
+   "source": "LiteFinance",
+   "region": "FX",
+   "published": "2026-12-09T06:50+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold price in India: Rates on December 9",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjRLczJzSVp3X3JSUVA4UnoxSnVDZ3F4ZlJqQnE4c01UQmxvNHk0R2VUY0toVmFEejRqbEl4UmtzeWt0Q3E0U0ZMYXl6cVN4V05xN212SjZpZHpaR2RVbmRyMGs1RG9tT2JYS0JUM3g3VWFaMi1lMU1wYkpST0h0UHZTSlROQWFYWE41Z2ZYMWh0dVpCLXpxdV9lUFdaNDY4MnFSMFF3?oc=5",
+   "source": "FXStreet",
+   "region": "FX",
+   "published": "2026-12-09T06:35+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Has Naspers (JSE:NPN) Fallen Far Enough To Be A Bargain?",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRzdwSmhSSDdPb2RhTm13R2U4dmZwdVRFdGF6V2dobno2Zmg5Y0FKQ1lBMk5SZzZlYWlEMTF0Unp4S0pBSVRqTEVHX1UzRmNIeWc1SW1iUC0yM0hkb19TVFBPVWJtbXN3VnM4TFNGOTY1bmRNcGphMWN0eXR1YzZjZlE5VHpsbWRtT0xkUDZxbUQ4SnhrakdGamN5M0hlaFo5ajNNTFUwT0dXbVhIZTN5TVV1eGQ1bkY5SG5B0gHAAUFVX3lxTE93QlpKVDZka0pNWGs5NklYVWZmSmNrZ21UY2xaLUkzamRCU2pELU12SlZidG5waGE3RWN6ZFlZRzZTdXJmN3dMbkF6WmktaWQwMnJ5QUk2VnVDT0ZMZFNBbUxvdE1jeURkVkNQTVAwUkxkWVlwLVNiS3JtcjFVS0dVb2lSMW5VR2VXdXRjMGxiLWlWNmtUZjZxeW1sa1ZzOUh6ejBJNHZoMFE5TTYtZ2lTeDlFaDhWY0RfcmhQNTZ1cg?oc=5",
+   "source": "Simply Wall St",
+   "region": "SA",
+   "published": "2026-12-09T06:24+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "How to stop money anxiety from ruining your holidays",
+   "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "published": "2026-12-09T06:08+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "The iconic family-owned business founded with R1,000 now has 15 stores across South Africa and is worth R1 billion",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQS2tNNmVwQW4yTHN5ek5LUUtMeTJraEpWRy1YN05fSFZEdDVrLThIWkV4WGRDb2dtZmJudEMxMl81Q193V19CbFNfMTY1a0YxekhBS2dUMlJZVmF4VHdob2FzNHo4MjFHcW5RU2pyQk9TN3hRLWdZUVk5SC05YUlIYXRSS3pEbUxPY0lnbm9XWEktWnpTUWpKbWJQZVBhMndJYy1uUFRRVzFZRlIzeGZrclJ6V1I4YWFhbDIyUHptQ3Z1OWNGY1FVTGNSUTE3TjNhWHQ5ZTZXWmhoa3luMkpGUkZvZkstbmRVUEx3OQ?oc=5",
+   "source": "Daily Investor",
+   "region": "SA",
+   "published": "2026-12-09T06:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+   "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-09T05:58+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold Price on 08 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GTkR4bk5HTEZvVEZfUjFqVXhKY1NCajVyMU83YlE1aGdyeXJSUEJKek1KcVQyTE5FbTV0OGxzZ0kzT2VQa2FUWTFfSTBxSmU5NGU4WDY4UlRHU2hZb2c?oc=5",
+   "source": "Gold Price",
+   "region": "FX",
+   "published": "2026-12-09T05:44+02:00",
    "breaking": false,
    "tickers": []
   }
