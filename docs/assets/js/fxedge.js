@@ -24,6 +24,10 @@
 .fxe-chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
 .fxe-chips button{background:transparent;border:1px solid rgba(217,169,62,.45);color:#e9e3d4;border-radius:999px;padding:5px 12px;font-size:12.5px;cursor:pointer}
 .fxe-chips button.on{background:#d9a93e;color:#0f1626;border-color:#d9a93e;font-weight:700}
+.fxe-box.fxe-max{position:fixed;inset:0;z-index:9999;background:#0b0f19;padding:14px 20px;overflow:auto}
+.fxe-box.fxe-max .fxe-wrap{max-height:calc(100vh - 170px);overflow:auto}
+.fxe-box.fxe-max .fxe{font-size:14px}.fxe-box.fxe-max .fxe td{padding:9px 6px}
+.fxe-fs{margin-left:auto;background:#d9a93e!important;color:#0f1626!important;border-color:#d9a93e!important;font-weight:700}
 .fxe-note{font-size:12.5px;color:#8b93a1;line-height:1.5;margin:8px 0 0}
 .cot{border-collapse:separate;border-spacing:0 2px;width:100%;font-size:13.5px;min-width:1100px}
 .cot th{color:#d9a93e;font-size:11.5px;text-align:right;padding:8px 10px;white-space:nowrap;font-weight:700;letter-spacing:.3px}
@@ -57,10 +61,10 @@
       <td class="l sym" data-act="${esc(o.rowAct || "fxeRow")}" data-cls="${r.kind === "metal" ? "cm" : "fx"}" data-code="${esc(r.code)}">${esc(r.label)}<small>${esc(r.n || "")}</small></td>
       <td><span class="fxe-b ${biasCls(r.bias)}">${esc(r.bias)}</span></td><td class="sc">${r.score > 0 ? "+" : ""}${r.score}</td>
       ${cols.map(c => { const v = (r.cells || {})[c[0]]; const t = c[0] === "season" && r.season ? ` title="Last ${r.season.years} years: up ${Math.round(r.season.up * 100)}% of the time, average ${(r.season.avg * 100).toFixed(2)}% over the next month"` : ""; return `<td class="${cellCls(v)}"${t}>${sgn(v)}</td>`; }).join("")}</tr>`).join("");
-    const chips = `<div class="fxe-chips" role="group">${GROUPS.map(([k, l]) => `<button class="${g === k ? "on" : ""}" data-act="${esc(o.filterAct || "fxeFilter")}" data-f="${k}">${l} · ${d.rows.filter(r => inGroup(r, k)).length}</button>`).join("")}</div>`;
+    const chips = `<div class="fxe-chips" role="group">${GROUPS.map(([k, l]) => `<button class="${g === k ? "on" : ""}" data-act="${esc(o.filterAct || "fxeFilter")}" data-f="${k}">${l} · ${d.rows.filter(r => inGroup(r, k)).length}</button>`).join("")}${fsBtn()}</div>`;
     const legend = `<div class="fxe-legend"><span class="k c2">+2</span><span class="k c1">+1</span> bullish for the pair · <span class="k c0">0</span> neutral · <span class="k cm1">−1</span><span class="k cm2">−2</span> bearish · <span class="k cna">·</span> no data yet</div>`;
-    return chips + legend + `<div class="fxe-wrap"><table class="fxe"><thead>${head}</thead><tbody>${body}</tbody></table></div>
-      <p class="fxe-note"><b>How it scores.</b> Each column is −2 to +2 for the pair (base currency minus quote currency): <b>Trend</b> = LRC chart trend · <b>Seasonality</b> = how often the pair rose over the next month in the last 10 years (70%+ = +1) · <b>COT</b> = speculators net long/short and adding/cutting (CFTC) · <b>economic columns</b> = latest release vs forecast (beat = +1 for that currency; hot inflation counts as bullish because it means higher rates; higher unemployment or claims bearish) · <b>Interest Rates</b> = central-bank stance plus the rate gap. Gold and silver use the US reading inverted. <b>Bias:</b> 7+ Very Bullish · 4 to 6 Bullish · −3 to 3 Neutral · −4 to −6 Bearish · −7 or less Very Bearish. Crowd sentiment is not included (no reliable free feed). Built ${date(d.generated)} · macro ${date(d.asOf && d.asOf.macro)} · chart scan ${date(d.asOf && d.asOf.scan)} · COT ${date(d.asOf && d.asOf.cot)}. Research and education, not financial advice.</p>`;
+    return `<div class="fxe-box${MAX ? " fxe-max" : ""}">` + chips + legend + `<div class="fxe-wrap"><table class="fxe"><thead>${head}</thead><tbody>${body}</tbody></table></div>
+      <p class="fxe-note"><b>How it scores.</b> Each column is −2 to +2 for the pair (base currency minus quote currency): <b>Trend</b> = LRC chart trend · <b>Seasonality</b> = how often the pair rose over the next month in the last 10 years (70%+ = +1) · <b>COT</b> = speculators net long/short and adding/cutting (CFTC) · <b>economic columns</b> = latest release vs forecast (beat = +1 for that currency; hot inflation counts as bullish because it means higher rates; higher unemployment or claims bearish) · <b>Interest Rates</b> = central-bank stance plus the rate gap. Gold and silver use the US reading inverted. <b>Bias:</b> 7+ Very Bullish · 4 to 6 Bullish · −3 to 3 Neutral · −4 to −6 Bearish · −7 or less Very Bearish. Crowd sentiment is not included (no reliable free feed). Built ${date(d.generated)} · macro ${date(d.asOf && d.asOf.macro)} · chart scan ${date(d.asOf && d.asOf.scan)} · COT ${date(d.asOf && d.asOf.cot)}. Research and education, not financial advice.</p></div>`;
   }
 
   const COT_G = ["Currencies", "Metals & energy", "US indices", "US Treasuries"];
@@ -74,7 +78,7 @@
     o = o || {};
     if (!d || !(d.rows || []).length) return `<div class="fxe-note">COT data arrives after the next run (the CFTC publishes every Friday).</div>`;
     const g = o.group || "all";
-    const chips = `<div class="fxe-chips" role="group">${[["all", "All markets"]].concat(COT_G.map(x => [x, x])).map(([k, l]) => `<button class="${g === k ? "on" : ""}" data-act="${esc(o.groupAct || "cotGroup")}" data-f="${esc(k)}">${esc(l)}</button>`).join("")}</div>`;
+    const chips = `<div class="fxe-chips" role="group">${[["all", "All markets"]].concat(COT_G.map(x => [x, x])).map(([k, l]) => `<button class="${g === k ? "on" : ""}" data-act="${esc(o.groupAct || "cotGroup")}" data-f="${esc(k)}">${esc(l)}</button>`).join("")}${fsBtn()}</div>`;
     const tbl = grp => { const rs = d.rows.filter(r => r.group === grp); if (!rs.length) return "";
       return `<div class="cot-g">${esc(grp.toUpperCase())} <span style="color:#8b93a1;font-weight:500;font-size:12px;letter-spacing:0">· report of ${date(rs[0].date)}</span></div><div class="fxe-wrap" style="background:transparent;border:0"><table class="cot"><thead><tr><th class="l">Market</th><th>Long</th><th>Short</th><th>Δ Long</th><th>Δ Short</th><th>Long % / Short %</th><th>Δ Long %</th><th>Net position</th><th>Δ Net</th><th>Open interest</th><th>Δ OI</th><th class="l">COT index (52 wk)</th><th class="l">Net, last 26 weeks</th></tr></thead><tbody>
       ${rs.map(r => `<tr><td class="l"><b>${esc(r.name)}</b><small>${esc(r.key)}</small></td><td>${big(r.long)}</td><td>${big(r.short)}</td>
@@ -84,8 +88,20 @@
         <td class="${r.net > 0 ? "pos" : r.net < 0 ? "neg" : ""}"><b>${signed(r.net)}</b><small class="sub">${r.netOI == null ? "" : (r.netOI > 0 ? "+" : "") + r.netOI.toFixed(1) + "% of OI"}</small></td><td class="${r.chg > 0 ? "pos" : r.chg < 0 ? "neg" : ""}">${signed(r.chg)}</td>
         <td>${big(r.oi)}</td><td class="${r.dOI > 0 ? "pos" : r.dOI < 0 ? "neg" : ""}">${signed(r.dOI)}</td>
         <td class="l"><span class="bar"><i style="left:calc(${r.cotIndex}% - 2px)"></i></span>${r.cotIndex}${r.cotIndex >= 90 ? ` <span class="pos">52-wk high</span>` : r.cotIndex <= 10 ? ` <span class="neg">52-wk low</span>` : ""}</td><td class="l">${spark(r.hist)}</td></tr>`).join("")}</tbody></table></div>`; };
-    return chips + (g === "all" ? COT_G.map(tbl).join("") : tbl(g)) +
-      `<p class="fxe-note"><b>How to read it.</b> Positions of <b>non-commercial traders</b> (large speculators such as hedge funds) in US futures, from the CFTC Commitments of Traders report. Positions are as of Tuesday and published on Friday. <b>Net</b> = long minus short contracts. <b>Δ</b> = change since last week's report (more longs = green, more shorts = red). <b>Δ OI</b> = change in open interest: rising open interest with a move shows new money behind it. <b>COT index</b> = where this week's net position sits in its 52-week range (0 = most short of the year, 100 = most long); readings above 90 or below 10 are crowded and can mean a reversal is near. For currencies, a long position is a bet on that currency against the US dollar. Latest report ${date(d.rows[0].date)} · source: CFTC (publicreporting.cftc.gov). Research and education, not financial advice.</p>`;
+    return `<div class="fxe-box${MAX ? " fxe-max" : ""}">` + chips + (g === "all" ? COT_G.map(tbl).join("") : tbl(g)) +
+      `<p class="fxe-note"><b>How to read it.</b> Positions of <b>non-commercial traders</b> (large speculators such as hedge funds) in US futures, from the CFTC Commitments of Traders report. Positions are as of Tuesday and published on Friday. <b>Net</b> = long minus short contracts. <b>Δ</b> = change since last week's report (more longs = green, more shorts = red). <b>Δ OI</b> = change in open interest: rising open interest with a move shows new money behind it. <b>COT index</b> = where this week's net position sits in its 52-week range (0 = most short of the year, 100 = most long); readings above 90 or below 10 are crowded and can mean a reversal is near. For currencies, a long position is a bet on that currency against the US dollar. Latest report ${date(d.rows[0].date)} · source: CFTC (publicreporting.cftc.gov). Research and education, not financial advice.</p></div>`;
   }
-  window.LRCFX = { scorecard, cot };
+  // full screen: fixed overlay over the whole window (and the browser's full-screen mode where allowed)
+  let MAX = false;
+  function fsBtn() { return `<button class="fxe-fs" onclick="LRCFX.full(this)">${MAX ? "✕ Exit full screen" : "⤢ Full screen"}</button>`; }
+  function full(btn) {
+    MAX = !MAX;
+    const box = btn.closest(".fxe-box"); if (box) box.classList.toggle("fxe-max", MAX);
+    document.querySelectorAll(".fxe-fs").forEach(b => b.textContent = MAX ? "✕ Exit full screen" : "⤢ Full screen");
+    document.body.style.overflow = MAX ? "hidden" : "";
+    try { if (MAX && !document.fullscreenElement && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(() => {}); else if (!MAX && document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch (e) {}
+  }
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && MAX) { const b = document.querySelector(".fxe-fs"); if (b) full(b); } });
+  document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement && MAX) { const b = document.querySelector(".fxe-fs"); if (b) full(b); } });
+  window.LRCFX = { scorecard, cot, full };
 })();
