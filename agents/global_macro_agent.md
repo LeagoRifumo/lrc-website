@@ -34,6 +34,11 @@ upcoming events, news, and the LRC currency call. The page draws every chart fro
    Build out the other economies' heatmaps (one or two new indicators per run until done), each with a `series` entry
    (12–24 months of history where a source has it) and a heat row: manufacturing and services PMIs (HCOB / S&P Global / au Jibun /
    procure.ch / Absa), retail sales, producer prices, employment change (Canada, Australia), wage growth (UK, Australia, Japan).
+   The **Forex Scorecard** (Workplace → Top picks → Forex, built by `agents/tools/fx_edge.py`) scores each currency on these
+   columns, so every economy should carry, where the country publishes it: GDP, manufacturing PMI, services PMI, retail sales,
+   consumer confidence, CPI, PPI, core inflation, employment change, unemployment rate (plus US claims, ADP, JOLTS). A row
+   only scores when it has both `a` and `f` (consensus): always fill `f` from a published consensus and leave rows you cannot
+   source out rather than guessing. Name rows plainly (e.g. "Services PMI", "Consumer confidence") so the scorecard can match them.
 3. Central bank decisions: update `rate`, `rateNow`, `stance`, `lastMove`, `next`, the `rate` series (`pts` for the
    current month) and its `rel`.
 4. `events`: drop items older than 2 days and add newly scheduled decisions and top-tier releases (SA time).
