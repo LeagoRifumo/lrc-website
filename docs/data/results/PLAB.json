@@ -1,1 +1,135 @@
-{"t":"PLAB","name":"Photronics, Inc.","m":"US","reports":[{"date":"2026-12-09","quarter":"","filing":{"form":"8-K","filed":"2026-12-09","items":"2.02,9.01","index":"https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/0001140361-26-047453-index.htm","docs":[{"type":"EX-99.1","desc":"EXHIBIT 99.1","url":"https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/ef20087395_ex99-1.htm"},{"type":"EX-99.2","desc":"EXHIBIT 99.2","url":"https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/ef20087395_ex99-2.htm"}]},"title":"Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results","auto":{"revenue":null,"guidance":{"heading":"First Quarter Fiscal 2027 Guidance","section":["For the first quarter of fiscal 2027, Photronics expects:","• | Revenue to be between $203 million and $223 million,","• | Operating margin to be between 14% and 18%, and","• | Non-GAAP diluted EPS attributable to Photronics, Inc. shareholders to be between $0.26 and $0.39 per share."],"lines":[],"status":"given"}},"read":"2026-12-09T15:57+02:00"}]}
+{
+ "t": "PLAB",
+ "name": "Photronics, Inc.",
+ "m": "US",
+ "reports": [
+  {
+   "date": "2026-12-09",
+   "quarter": "",
+   "filing": {
+    "form": "8-K",
+    "filed": "2026-12-09",
+    "items": "2.02,9.01",
+    "index": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/0001140361-26-047453-index.htm",
+    "docs": [
+     {
+      "type": "EX-99.1",
+      "desc": "EXHIBIT 99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/ef20087395_ex99-1.htm"
+     },
+     {
+      "type": "EX-99.2",
+      "desc": "EXHIBIT 99.2",
+      "url": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/ef20087395_ex99-2.htm"
+     }
+    ]
+   },
+   "title": "Photronics Reports Full Year and Fourth Quarter Fiscal 2026 Results",
+   "auto": {
+    "revenue": null,
+    "guidance": {
+     "heading": "First Quarter Fiscal 2027 Guidance",
+     "section": [
+      "For the first quarter of fiscal 2027, Photronics expects:",
+      "• | Revenue to be between $203 million and $223 million,",
+      "• | Operating margin to be between 14% and 18%, and",
+      "• | Non-GAAP diluted EPS attributable to Photronics, Inc. shareholders to be between $0.26 and $0.39 per share."
+     ],
+     "lines": [],
+     "status": "given"
+    }
+   },
+   "read": "2026-12-09T15:57+02:00",
+   "desk": {
+    "by": "LRC Research",
+    "written": "2026-12-09T16:30+02:00",
+    "period": "Q4 fiscal 2026 (quarter to 31 Oct 2026)",
+    "headline": "Revenue up 2.1% to $220.3m, adjusted EPS $0.55 beat estimates; Q1 revenue guided to $203–223m",
+    "numbers": {
+     "currency": "USD",
+     "revenue": 220300000,
+     "revenue_est": 216949000,
+     "eps": 0.55,
+     "eps_prior": 0.6,
+     "eps_est": 0.4767,
+     "eps_basis": "non-GAAP diluted",
+     "other": [
+      {
+       "label": "Operating margin",
+       "value": "20.6%",
+       "change": "vs 24.1% a year ago"
+      },
+      {
+       "label": "GAAP diluted EPS",
+       "value": "$0.33",
+       "change": "from $1.07"
+      },
+      {
+       "label": "FY26 revenue",
+       "value": "$871.4m",
+       "change": "+2.6% y/y"
+      },
+      {
+       "label": "FY26 capex",
+       "value": "$257.6m",
+       "change": ""
+      }
+     ]
+    },
+    "results": [
+     "Revenue of $220.3m was up 2.1% on last year and 2.0% on the prior quarter; IC revenue was $158.2m and flat-panel display revenue $62.1m (+6.5%).",
+     "Operating margin fell to 20.6% from 24.1% a year ago.",
+     "GAAP EPS of $0.33 compares with $1.07 last year; non-GAAP EPS was $0.55 against $0.60.",
+     "Full year: revenue $871.4m, non-GAAP EPS $2.09 (prior year $2.01); operating cash flow $302.2m."
+    ],
+    "guidance": {
+     "status": "given",
+     "summary": "For Q1 fiscal 2027 Photronics expects revenue of $203–223m, operating margin of 14–18% and non-GAAP EPS of $0.26–0.39.",
+     "items": [
+      {
+       "metric": "Revenue",
+       "period": "Q1 FY27",
+       "new": "$203–223m",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      },
+      {
+       "metric": "Operating margin",
+       "period": "Q1 FY27",
+       "new": "14–18%",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      },
+      {
+       "metric": "Non-GAAP EPS",
+       "period": "Q1 FY27",
+       "new": "$0.26–0.39",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      }
+     ]
+    },
+    "call": {
+     "points": [
+      "The CEO said high-end IC revenue hit record levels in the quarter (from the release).",
+      "He said tight memory conditions are disrupting emerging-market electronics and limiting near-term visibility (from the release).",
+      "He expects the US share of revenue to rise in 2027 after first shipments from the Allen expansion and positioning of Boise (from the release)."
+     ],
+     "tone": "cautious",
+     "source": "CEO comments in the earnings release; no call coverage found"
+    },
+    "watch": [
+     "Q1 margin, guided well below the Q4 level",
+     "Memory-market conditions affecting demand visibility",
+     "Ramp of the Allen, Texas and Boise facilities"
+    ],
+    "sources": [
+     {
+      "title": "8-K Exhibit 99.1 — press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/810136/000114036126047453/ef20087395_ex99-1.htm"
+     }
+    ]
+   }
+  }
+ ]
+}

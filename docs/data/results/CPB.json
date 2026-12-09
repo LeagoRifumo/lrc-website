@@ -1,1 +1,147 @@
-{"t":"CPB","name":"The Campbell's Company","m":"US","reports":[{"date":"2026-12-08","quarter":"Oct/2026","tries":6},{"date":"2026-12-09","quarter":"Oct/2026","filing":{"form":"8-K","filed":"2026-12-09","items":"2.02,9.01","index":"https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/0000016732-26-000040-index.htm","docs":[{"type":"EX-99.1","desc":"EX-99.1","url":"https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/exhibit991-q12027.htm"}]},"title":"CAMPBELL'S REPORTS FIRST QUARTER FISCAL 2027 RESULTS;","auto":{"revenue":{"rev":2643000000.0,"rev_prior":2677000000.0,"label":"Net sales","checked_vs_estimate":true},"guidance":{"heading":"Full-Year Fiscal 2027 Guidance","section":["The company is reaffirming its previously provided fiscal 2027 outlook, which continues to reflect expectations of a volatile external environment and elevated inflation, as well as the benefits from pricing, productivity and cost savings, which are expected to build through the year supporting margins. The acquisition of La Regina is expected to contribute a modest benefit to net sales and be neutral to adjusted EPS.","This guidance reflects our current understanding of trade policy and tariffs, and does not assume any impact from recently proposed changes or contemplate any further changes to existing tariff rates.","The company's full-year fiscal 2027 guidance ranges are set forth in the table below:","($ in millions, except per share) | FY26 Results | FY27 Guidance\nNet Sales | $9,744 | (4)% to (2)%\nOrganic Net Sales Growth1 | (4)% to (2)%\nAdjusted EBIT* | $1,181 | (12)% to (7)%\nAdjusted EPS* | $2.17 | (24)% to (17)%","1 Excludes the impact of acquisitions, divestitures, currency or an extra week, when applicable.","Key assumptions supporting our guidance can be found in the accompanying prepared remarks and investor presentation available at https://investor.thecampbellscompany.com/events-presentations.","Changes to Presentation of Consolidated Statements of Earnings","Beginning in fiscal 2027, Selling, general and administrative expenses represents the previously disaggregated Marketing and Selling expenses, Administrative expenses, and Research and Development expenses. Reclassifications to the previously reported financial information were made to conform to the current period presentation."],"lines":[],"status":"reaffirmed"}},"read":"2026-12-09T15:57+02:00"}]}
+{
+ "t": "CPB",
+ "name": "The Campbell's Company",
+ "m": "US",
+ "reports": [
+  {
+   "date": "2026-12-08",
+   "quarter": "Oct/2026",
+   "tries": 6
+  },
+  {
+   "date": "2026-12-09",
+   "quarter": "Oct/2026",
+   "filing": {
+    "form": "8-K",
+    "filed": "2026-12-09",
+    "items": "2.02,9.01",
+    "index": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/0000016732-26-000040-index.htm",
+    "docs": [
+     {
+      "type": "EX-99.1",
+      "desc": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/exhibit991-q12027.htm"
+     }
+    ]
+   },
+   "title": "CAMPBELL'S REPORTS FIRST QUARTER FISCAL 2027 RESULTS;",
+   "auto": {
+    "revenue": {
+     "rev": 2643000000.0,
+     "rev_prior": 2677000000.0,
+     "label": "Net sales",
+     "checked_vs_estimate": true
+    },
+    "guidance": {
+     "heading": "Full-Year Fiscal 2027 Guidance",
+     "section": [
+      "The company is reaffirming its previously provided fiscal 2027 outlook, which continues to reflect expectations of a volatile external environment and elevated inflation, as well as the benefits from pricing, productivity and cost savings, which are expected to build through the year supporting margins. The acquisition of La Regina is expected to contribute a modest benefit to net sales and be neutral to adjusted EPS.",
+      "This guidance reflects our current understanding of trade policy and tariffs, and does not assume any impact from recently proposed changes or contemplate any further changes to existing tariff rates.",
+      "The company's full-year fiscal 2027 guidance ranges are set forth in the table below:",
+      "($ in millions, except per share) | FY26 Results | FY27 Guidance\nNet Sales | $9,744 | (4)% to (2)%\nOrganic Net Sales Growth1 | (4)% to (2)%\nAdjusted EBIT* | $1,181 | (12)% to (7)%\nAdjusted EPS* | $2.17 | (24)% to (17)%",
+      "1 Excludes the impact of acquisitions, divestitures, currency or an extra week, when applicable.",
+      "Key assumptions supporting our guidance can be found in the accompanying prepared remarks and investor presentation available at https://investor.thecampbellscompany.com/events-presentations.",
+      "Changes to Presentation of Consolidated Statements of Earnings",
+      "Beginning in fiscal 2027, Selling, general and administrative expenses represents the previously disaggregated Marketing and Selling expenses, Administrative expenses, and Research and Development expenses. Reclassifications to the previously reported financial information were made to conform to the current period presentation."
+     ],
+     "lines": [],
+     "status": "reaffirmed"
+    }
+   },
+   "read": "2026-12-09T15:57+02:00",
+   "desk": {
+    "by": "LRC Research",
+    "written": "2026-12-09T16:30+02:00",
+    "period": "Q1 fiscal 2027 (quarter to 1 Nov 2026)",
+    "headline": "Sales down 1.3% to $2.64bn, adjusted EPS $0.45 beat estimates but fell 42%; full-year outlook reaffirmed",
+    "numbers": {
+     "currency": "USD",
+     "revenue": 2643000000,
+     "revenue_prior": 2677000000,
+     "revenue_est": 2562159500,
+     "eps": 0.45,
+     "eps_prior": 0.77,
+     "eps_est": 0.4156,
+     "eps_basis": "adjusted",
+     "other": [
+      {
+       "label": "Adjusted EBIT",
+       "value": "$279m",
+       "change": "-27.2% y/y"
+      },
+      {
+       "label": "Adjusted gross margin",
+       "value": "26.2%",
+       "change": "-370bp"
+      },
+      {
+       "label": "Snacks net sales",
+       "value": "$897m",
+       "change": "-8.3% y/y"
+      },
+      {
+       "label": "Diluted EPS (GAAP)",
+       "value": "$0.30",
+       "change": "from $0.65"
+      }
+     ]
+    },
+    "results": [
+     "Organic sales fell 1.5%, driven by lower volume and mix; Meals & Beverages grew 2.8% (US soup +2.7%) while Snacks fell 8.3%.",
+     "Adjusted gross margin fell 370bp, mainly on cost inflation and supply chain costs, partly offset by productivity and savings.",
+     "About $30m of cost savings were realised in the quarter, under a programme targeting $500m by fiscal 2030.",
+     "Operating cash flow was $162m (prior year $224m); it paid $119m in dividends."
+    ],
+    "guidance": {
+     "status": "reaffirmed",
+     "summary": "Campbell's reaffirmed its fiscal 2027 outlook: sales and organic sales down 2–4%, with adjusted profit down sharply from fiscal 2026. The outlook assumes current tariffs only.",
+     "items": [
+      {
+       "metric": "Net sales",
+       "period": "FY27",
+       "new": "-4% to -2%",
+       "prior": "-4% to -2%",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      },
+      {
+       "metric": "Adjusted EBIT",
+       "period": "FY27",
+       "new": "-12% to -7%",
+       "prior": "-12% to -7%",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      },
+      {
+       "metric": "Adjusted EPS",
+       "period": "FY27",
+       "new": "$1.65–1.80",
+       "prior": "$1.65–1.80",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      }
+     ]
+    },
+    "call": {
+     "points": [
+      "CEO Mick Beekhuizen said first-quarter results slightly exceeded the company's expectations (from the release).",
+      "He said the focus is improving sales, rebuilding margins and strengthening the balance sheet (from the release)."
+     ],
+     "tone": "steady",
+     "source": "CEO comments in the earnings release; no call coverage found"
+    },
+    "watch": [
+     "Whether pricing and savings lift margins as the company expects through the year",
+     "Snacks volume trend after an 8.3% decline",
+     "Tariff and inflation effects, which the outlook only partly assumes"
+    ],
+    "sources": [
+     {
+      "title": "8-K Exhibit 99.1 — press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/exhibit991-q12027.htm"
+     }
+    ]
+   }
+  }
+ ]
+}
