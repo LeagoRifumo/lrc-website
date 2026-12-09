@@ -12,9 +12,9 @@
 .fxe td{padding:7px 6px;text-align:center;border-radius:4px;color:#e9e3d4;white-space:nowrap;font-variant-numeric:tabular-nums}
 .fxe td.sym{font-weight:800;color:#fff;cursor:pointer}.fxe td.sym small{display:block;color:#8b93a1;font-weight:500;font-size:11px}
 .fxe tr:hover td.sym{color:#d9a93e}
-.fxe .c2{background:#15803d;color:#fff;font-weight:700}.fxe .c1{background:#1f9d55;color:#fff}
-.fxe .c0{background:#2a3040;color:#aab1bf}.fxe .cm1{background:#c2413b;color:#fff}.fxe .cm2{background:#991b1b;color:#fff;font-weight:700}
-.fxe .cna{background:#161c29;color:#4b5363}
+.fxe .c2,.fxe-legend .c2{background:#15803d;color:#fff;font-weight:700}.fxe .c1,.fxe-legend .c1{background:#1f9d55;color:#fff}
+.fxe .c0,.fxe-legend .c0{background:#2a3040;color:#aab1bf}.fxe .cm1,.fxe-legend .cm1{background:#c2413b;color:#fff}.fxe .cm2,.fxe-legend .cm2{background:#991b1b;color:#fff;font-weight:700}
+.fxe .cna,.fxe-legend .cna{background:#161c29;color:#4b5363}
 .fxe .sc{font-weight:800;font-size:15px}.fxe .d1p{color:#22c55e;font-weight:700}.fxe .d1n{color:#ef4444;font-weight:700}
 .fxe-b{display:inline-block;padding:3px 10px;border-radius:999px;font-weight:700;font-size:12px}
 .fxe-b.vb{background:#15803d;color:#fff}.fxe-b.b{background:rgba(34,197,94,.18);color:#4ade80;border:1px solid rgba(34,197,94,.45)}
@@ -25,12 +25,12 @@
 .fxe-chips button{background:transparent;border:1px solid rgba(217,169,62,.45);color:#e9e3d4;border-radius:999px;padding:5px 12px;font-size:12.5px;cursor:pointer}
 .fxe-chips button.on{background:#d9a93e;color:#0f1626;border-color:#d9a93e;font-weight:700}
 .fxe-note{font-size:12.5px;color:#8b93a1;line-height:1.5;margin:8px 0 0}
-.cot{border-collapse:separate;border-spacing:0 2px;width:100%;font-size:13.5px;min-width:980px}
+.cot{border-collapse:separate;border-spacing:0 2px;width:100%;font-size:13.5px;min-width:860px}
 .cot th{color:#d9a93e;font-size:11.5px;text-align:right;padding:8px 10px;white-space:nowrap;font-weight:700;letter-spacing:.3px}
 .cot td{padding:9px 10px;text-align:right;background:#111827;color:#e9e3d4;white-space:nowrap;font-variant-numeric:tabular-nums}
 .cot th.l,.cot td.l{text-align:left}.cot td.l b{color:#fff}.cot td.l small{display:block;color:#8b93a1;font-size:11px}
 .cot .pos{color:#4ade80}.cot .neg{color:#f87171}
-.cot .bar{position:relative;width:120px;height:10px;background:#2a3040;border-radius:6px;display:inline-block;vertical-align:middle;margin-right:6px}
+.cot .bar{position:relative;width:80px;height:10px;background:#2a3040;border-radius:6px;display:inline-block;vertical-align:middle;margin-right:6px}
 .cot .bar i{position:absolute;top:-3px;width:4px;height:16px;border-radius:2px;background:#d9a93e}
 .cot-g{color:#d9a93e;font-weight:800;font-size:14px;letter-spacing:.5px;margin:18px 0 6px}
 `;
@@ -75,11 +75,11 @@
     const g = o.group || "all";
     const chips = `<div class="fxe-chips" role="group">${[["all", "All markets"]].concat(COT_G.map(x => [x, x])).map(([k, l]) => `<button class="${g === k ? "on" : ""}" data-act="${esc(o.groupAct || "cotGroup")}" data-f="${esc(k)}">${esc(l)}</button>`).join("")}</div>`;
     const tbl = grp => { const rs = d.rows.filter(r => r.group === grp); if (!rs.length) return "";
-      return `<div class="cot-g">${esc(grp.toUpperCase())}</div><div class="fxe-wrap" style="background:transparent;border:0"><table class="cot"><thead><tr><th class="l">Market</th><th>Report date</th><th>Speculators long</th><th>Speculators short</th><th>Net position</th><th>Change on week</th><th>% long</th><th>Net % of open interest</th><th class="l">52-week COT index</th><th class="l">Net, last 26 weeks</th></tr></thead><tbody>
-      ${rs.map(r => `<tr><td class="l"><b>${esc(r.name)}</b><small>${esc(r.key)}</small></td><td>${date(r.date)}</td><td>${big(r.long)}</td><td>${big(r.short)}</td>
+      return `<div class="cot-g">${esc(grp.toUpperCase())} <span style="color:#8b93a1;font-weight:500;font-size:12px;letter-spacing:0">· report of ${date(rs[0].date)}</span></div><div class="fxe-wrap" style="background:transparent;border:0"><table class="cot"><thead><tr><th class="l">Market</th><th>Speculators long</th><th>Speculators short</th><th>Net position</th><th>Change on week</th><th>% long</th><th>Net % of OI</th><th class="l">COT index (52 wk)</th><th class="l">Net, last 26 weeks</th></tr></thead><tbody>
+      ${rs.map(r => `<tr><td class="l"><b>${esc(r.name)}</b><small>${esc(r.key)}</small></td><td>${big(r.long)}</td><td>${big(r.short)}</td>
         <td class="${r.net > 0 ? "pos" : r.net < 0 ? "neg" : ""}"><b>${signed(r.net)}</b></td><td class="${r.chg > 0 ? "pos" : r.chg < 0 ? "neg" : ""}">${signed(r.chg)}</td>
         <td>${r.longPct == null ? "—" : r.longPct.toFixed(1) + "%"}</td><td class="${r.netOI > 0 ? "pos" : r.netOI < 0 ? "neg" : ""}">${r.netOI == null ? "—" : (r.netOI > 0 ? "+" : "") + r.netOI.toFixed(1) + "%"}</td>
-        <td class="l"><span class="bar"><i style="left:calc(${r.cotIndex}% - 2px)"></i></span>${r.cotIndex}${r.cotIndex >= 90 ? ` <span class="pos">extreme long</span>` : r.cotIndex <= 10 ? ` <span class="neg">extreme short</span>` : ""}</td><td class="l">${spark(r.hist)}</td></tr>`).join("")}</tbody></table></div>`; };
+        <td class="l"><span class="bar"><i style="left:calc(${r.cotIndex}% - 2px)"></i></span>${r.cotIndex}${r.cotIndex >= 90 ? ` <span class="pos">52-wk high</span>` : r.cotIndex <= 10 ? ` <span class="neg">52-wk low</span>` : ""}</td><td class="l">${spark(r.hist)}</td></tr>`).join("")}</tbody></table></div>`; };
     return chips + (g === "all" ? COT_G.map(tbl).join("") : tbl(g)) +
       `<p class="fxe-note"><b>How to read it.</b> Positions of <b>non-commercial traders</b> (large speculators such as hedge funds) in US futures, from the CFTC Commitments of Traders report. Positions are as of Tuesday and published on Friday. <b>Net</b> = long minus short contracts. <b>COT index</b> = where this week's net position sits in its 52-week range (0 = most short of the year, 100 = most long); readings above 90 or below 10 are crowded and can mean a reversal is near. For currencies, a long position is a bet on that currency against the US dollar. Latest report ${date(d.rows[0].date)} · source: CFTC (publicreporting.cftc.gov). Research and education, not financial advice.</p>`;
   }
