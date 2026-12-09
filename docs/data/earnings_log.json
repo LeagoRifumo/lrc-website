@@ -6196,7 +6196,13 @@
 "eps_yago": 1.14,
 "n_est": 16,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 1.29,
+"eps_est": 1.319,
+"surprise": -0.0221,
+"result": "miss",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "ASR|2026-10-22": {
 "t": "ASR",
@@ -7078,7 +7084,13 @@
 "eps_yago": 0.44,
 "n_est": 20,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.59,
+"eps_est": 0.2478,
+"surprise": 1.381,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "AVA|2026-11-03": {
 "t": "AVA",
@@ -7814,7 +7826,13 @@
 "eps_yago": 31.04,
 "n_est": 21,
 "rcur": "USD",
-"qend": "2026-11-30"
+"qend": "2026-11-30",
+"eps_actual": 56.05,
+"eps_est": 53.89,
+"surprise": 0.0401,
+"result": "beat",
+"quarter_end": "2026-08-31",
+"result_done": true
 },
 "AZTA|2026-11-10": {
 "t": "AZTA",
@@ -11488,7 +11506,13 @@
 "eps_yago": 1.21,
 "n_est": 2,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 1.48,
+"eps_est": 1.465,
+"surprise": 0.0102,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "BRK-A|2026-11-07": {
 "t": "BRK-A",
@@ -11806,7 +11830,13 @@
 "eps_yago": 0.06,
 "n_est": 20,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.19,
+"eps_est": 0.1555,
+"surprise": 0.222,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "BR|2026-11-03": {
 "t": "BR",
@@ -13530,7 +13560,13 @@
 "eps_yago": 5.53,
 "n_est": 18,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 7.37,
+"eps_est": 6.818,
+"surprise": 0.0809,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "CATY|2026-10-21": {
 "t": "CATY",
@@ -16868,7 +16904,13 @@
 "eps_yago": 0.7189,
 "n_est": 11,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.94,
+"eps_est": 0.8948,
+"surprise": 0.0505,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "CNOB|2027-01-28": {
 "t": "CNOB",
@@ -17919,7 +17961,13 @@
 "eps_yago": 0.77,
 "n_est": 15,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.39,
+"eps_est": 0.3872,
+"surprise": 0.0073,
+"result": "inline",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "CPB|2026-12-09": {
 "t": "CPB",
@@ -30630,7 +30678,13 @@
 "eps_yago": 1.9,
 "n_est": 4,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 1.53,
+"eps_est": 1.426,
+"surprise": 0.0731,
+"result": "beat",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "GILD|2026-10-29": {
 "t": "GILD",
@@ -31056,7 +31110,13 @@
 "eps_yago": 0.24,
 "n_est": 3,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.27,
+"eps_est": 0.27,
+"surprise": 0,
+"result": "inline",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "GM|2026-10-20": {
 "t": "GM",
@@ -39426,7 +39486,13 @@
 "eps_yago": 1.33,
 "n_est": 6,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 1.42,
+"eps_est": 1.36,
+"surprise": 0.0438,
+"result": "beat",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "KGC|2026-10-28": {
 "t": "KGC",
@@ -43270,7 +43336,13 @@
 "eps_yago": 2.59,
 "n_est": 26,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 2.92,
+"eps_est": 1.788,
+"surprise": 0.6334,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "LULU|2026-12-10": {
 "t": "LULU",
@@ -48525,7 +48597,13 @@
 "eps_yago": 0.14,
 "n_est": 13,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.05,
+"eps_est": 0.03913,
+"surprise": 0.2778,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "NAVN|2026-12-14": {
 "t": "NAVN",
@@ -52543,7 +52621,13 @@
 "eps_yago": 0.75,
 "n_est": 14,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.8,
+"eps_est": 0.7777,
+"surprise": 0.0287,
+"result": "beat",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "OLLI|2026-12-09": {
 "t": "OLLI",
@@ -61784,7 +61868,13 @@
 "eps_yago": 0.08,
 "n_est": 24,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.09,
+"eps_est": 0.07907,
+"surprise": 0.1382,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "SAIL|2026-12-15": {
 "t": "SAIL",
@@ -65172,7 +65262,13 @@
 "eps_yago": 2.9,
 "n_est": 16,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 3.91,
+"eps_est": 3.673,
+"surprise": 0.0644,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "SNPS|2026-12-09": {
 "t": "SNPS",
@@ -67067,7 +67163,13 @@
 "eps_yago": 1.168,
 "n_est": 5,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 1.18,
+"eps_est": 1.034,
+"surprise": 0.1409,
+"result": "beat",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "SUNB|2026-12-09": {
 "t": "SUNB",
@@ -69454,7 +69556,13 @@
 "eps_yago": 0.41,
 "n_est": 13,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.03,
+"eps_est": 0.1083,
+"surprise": -0.7229,
+"result": "miss",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "TH|2026-11-05": {
 "t": "TH",
@@ -70355,7 +70463,13 @@
 "eps_yago": 4.58,
 "n_est": 14,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 2.97,
+"eps_est": 2.943,
+"surprise": 0.0092,
+"result": "inline",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "TOP|2026-10-28": {
 "t": "TOP",
@@ -72702,7 +72816,13 @@
 "eps_yago": -0.0543,
 "n_est": 2,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": -0.12,
+"eps_est": -0.05,
+"surprise": -1.4,
+"result": "miss",
+"quarter_end": "2026-07-31",
+"result_done": true
 },
 "UEC|2026-12-09": {
 "t": "UEC",
@@ -73264,7 +73384,13 @@
 "eps_yago": 0.56,
 "n_est": 8,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 0.81,
+"eps_est": 0.6802,
+"surprise": 0.1908,
+"result": "beat",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "UNF|2026-10-21": {
 "t": "UNF",
@@ -77423,7 +77549,13 @@
 "eps_yago": 1.1,
 "n_est": 1,
 "rcur": "USD",
-"qend": "2026-10-31"
+"qend": "2026-10-31",
+"eps_actual": 1.19,
+"eps_est": 1.24,
+"surprise": -0.0403,
+"result": "miss",
+"quarter_end": "2026-10-31",
+"result_done": true
 },
 "WMB|2026-11-02": {
 "t": "WMB",
