@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T21:55:00+02:00",
+ "generated": "2026-12-10T21:50:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -54,15 +54,17 @@
     "time": "21:00",
     "expect": "First 2027 meeting. The December projections show a median of 4.6% for end-2027, i.e. two more 25bp hikes."
    },
-   "markets": "Brent ~$92.6, gold ~$3,773 (7 Dec). Treasury yields fell after the weak payrolls report.",
+   "markets": "Dollar index ~104.7; dollar dipped then recovered after in-line CPI, Treasury yields edged higher (10 Dec).",
    "ind": {
     "cpi": {
-     "v": "4.1%",
-     "p": "Oct 2026 (est.)"
+     "v": "3.7%",
+     "p": "Nov 2026",
+     "prev": "3.7% (Sep)"
     },
     "core": {
-     "v": "2.8%",
-     "p": "Oct 2026 (est.)"
+     "v": "2.9%",
+     "p": "Nov 2026",
+     "prev": "2.6% (Sep)"
     },
     "gdp": {
      "v": "4.3%",
@@ -104,6 +106,13 @@
      "series": "unemp"
     },
     {
+     "date": "2027-01-13",
+     "time": "15:30",
+     "what": "CPI inflation · Dec 2026",
+     "high": true,
+     "series": "cpi"
+    },
+    {
      "date": "2027-01-27",
      "time": "21:00",
      "what": "FOMC rate decision",
@@ -112,6 +121,14 @@
     }
    ],
    "news": [
+    {
+     "date": "2026-12-10",
+     "h": "November CPI 3.7%, in line; core rises to 2.9%",
+     "d": "Prices fell 0.1% on the month as gasoline dropped almost 9%; core rose 0.2%. All four readings matched forecasts. Separately, jobless claims rose to 193k from 181k.",
+     "impact": "high",
+     "src": "BLS / CBS News",
+     "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
+    },
     {
      "date": "2026-12-09",
      "h": "Fed hikes to 4.00–4.25%, dots signal two more in 2027",
@@ -153,7 +170,7 @@
      "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
     }
    ],
-   "view": "Hawkish. The Fed hiked to 4.00–4.25% unanimously and the new median dot points to two more hikes in 2027, despite November's −6k payrolls. That keeps US yields high and is USD-positive, a near-term headwind for the rand and JSE rate-sensitives. Tomorrow's November CPI is the next test.",
+   "view": "Hawkish. The Fed hiked to 4.00–4.25% on 9 Dec and the median dot points to two more hikes in 2027. November CPI came in exactly as forecast (3.7% headline, 2.9% core), so it neither adds to nor removes from that path. That keeps US yields high and is USD-positive, a near-term headwind for the rand and JSE rate-sensitives.",
    "series": {
     "cpi": {
      "label": "CPI inflation",
@@ -163,9 +180,9 @@
      "target": 2,
      "src": "BLS via FRED (CPIAUCSL), y/y computed",
      "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
-     "note": "Oct 2025 index never published (shutdown); Oct 2026 y/y is an estimate (4.1%).",
+     "note": "Oct 2025 index never published (shutdown), so BLS gave no y/y for Oct 2026; the Oct 2026 point (4.1%) is an estimate.",
      "signal": "bull",
-     "meaning": "Inflation is back above 4% (est.) after bottoming near 2.4% in 2025: the energy shock reversed two years of progress. That keeps the Fed hiking, which is bullish for USD and bearish for bonds and rate-sensitive stocks.",
+     "meaning": "Inflation was 3.7% in November, in line with forecasts, as gasoline fell almost 9% on the month. It is still far above the 2% target after bottoming near 2.4% in 2025, which keeps the Fed on its hiking path: supportive for USD, a headwind for bonds and rate-sensitive stocks.",
      "rel": [
       {
        "r": "Aug 2026",
@@ -186,9 +203,17 @@
       {
        "r": "Nov 2026",
        "d": "2026-12-10",
-       "a": null,
+       "a": 3.7,
        "p": null,
        "f": 3.7,
+       "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-13",
+       "a": null,
+       "p": 3.7,
+       "f": null,
        "ft": "cons"
       }
      ],
@@ -280,6 +305,10 @@
       [
        "2026-10",
        4.1
+      ],
+      [
+       "2026-11",
+       3.7
       ]
      ]
     },
@@ -291,9 +320,9 @@
      "target": 2,
      "src": "BLS via FRED (CPILFESL), y/y computed",
      "url": "https://fred.stlouisfed.org/series/CPILFESL",
-     "note": "Oct 2026 y/y is an estimate.",
-     "signal": "neutral",
-     "meaning": "Core at 2.8% is rising but sits far below headline, so most of the shock is energy. If core keeps climbing, more 2027 hikes get priced, which would add to USD strength.",
+     "note": "Oct 2026 y/y is an estimate (BLS published none).",
+     "signal": "bull",
+     "meaning": "Core rose to 2.9% in November (forecast 2.9%), up from 2.6% in September. It is climbing steadily but stays well below headline. Further rises would firm up the 2027 hikes in the Fed projections, adding to USD support.",
      "pts": [
       [
        "2024-12",
@@ -382,6 +411,10 @@
       [
        "2026-10",
        2.8
+      ],
+      [
+       "2026-11",
+       2.9
       ]
      ]
     },
@@ -1011,9 +1044,9 @@
      "agg": "avg",
      "src": "US Dept. of Labor via FRED (ICSA)",
      "url": "https://fred.stlouisfed.org/series/ICSA",
-     "note": "Chart shows each month's average; the heatmap shows the latest week.",
+     "note": "Chart shows each month's average (Dec 2026 so far: one week); the heatmap shows the latest week.",
      "signal": "bull",
-     "meaning": "Claims fell to 181k in the week to 28 Nov, one of the lowest readings in decades. Few layoffs means the labour market is tight, which supports the Fed staying hawkish: bullish USD.",
+     "meaning": "Claims rose to 193k in the week to 5 Dec (forecast 191k) from 181k; the 4-week average eased to 191.75k. Layoffs remain very low, so the labour market is still tight despite weak payrolls: supportive for USD.",
      "pts": [
       [
        "2026-01",
@@ -1058,6 +1091,10 @@
       [
        "2026-11",
        194.0
+      ],
+      [
+       "2026-12",
+       193.0
       ]
      ],
      "rel": [
@@ -1080,8 +1117,16 @@
       {
        "r": "w/e 5 Dec",
        "d": "2026-12-10",
-       "a": null,
+       "a": 193,
        "p": 181,
+       "f": 191,
+       "ft": "cons"
+      },
+      {
+       "r": "w/e 12 Dec",
+       "d": "2026-12-17",
+       "a": null,
+       "p": 193,
        "f": null,
        "ft": "cons"
       }
@@ -1668,8 +1713,8 @@
      "src": "BLS via FRED (CPIAUCSL), change computed",
      "url": "https://fred.stlouisfed.org/series/CPIAUCSL",
      "note": "BLS published no y/y CPI for Oct 2026 (Oct 2025 was never collected), so the official read is month on month.",
-     "signal": "bull",
-     "meaning": "Prices rose 0.4% in October, above the 0.3% forecast. Monthly inflation this fast keeps the Fed hiking.",
+     "signal": "neutral",
+     "meaning": "Prices fell 0.1% in November, as forecast, on a near-9% drop in gasoline. Food still rose 0.5%. One soft month on energy does not change the Fed path.",
      "pts": [
       [
        "2024-12",
@@ -1754,6 +1799,10 @@
       [
        "2026-10",
        0.4
+      ],
+      [
+       "2026-11",
+       -0.1
       ]
      ],
      "rel": [
@@ -1768,8 +1817,16 @@
       {
        "r": "Nov 2026",
        "d": "2026-12-10",
-       "a": null,
+       "a": -0.1,
        "p": 0.4,
+       "f": -0.1,
+       "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-13",
+       "a": null,
+       "p": -0.1,
        "f": null,
        "ft": "cons"
       }
@@ -1868,6 +1925,10 @@
       [
        "2026-10",
        0.3
+      ],
+      [
+       "2026-11",
+       0.2
       ]
      ],
      "rel": [
@@ -1877,6 +1938,22 @@
        "a": 0.3,
        "p": 0.3,
        "f": 0.2,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-10",
+       "a": 0.2,
+       "p": 0.3,
+       "f": 0.2,
+       "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-13",
+       "a": null,
+       "p": 0.2,
+       "f": null,
        "ft": "cons"
       }
      ]
@@ -2060,11 +2137,11 @@
     {
      "k": "cpimm",
      "name": "CPI inflation (m/m)",
-     "date": "2026-11-10",
-     "period": "Oct 2026",
-     "a": 0.4,
-     "f": 0.3,
-     "p": 0.6,
+     "date": "2026-12-10",
+     "period": "Nov 2026",
+     "a": -0.1,
+     "f": -0.1,
+     "p": 0.4,
      "unit": "%",
      "thr": 0.1,
      "dir": "infl",
@@ -2074,9 +2151,9 @@
     {
      "k": "coremm",
      "name": "Core CPI (m/m)",
-     "date": "2026-11-10",
-     "period": "Oct 2026",
-     "a": 0.3,
+     "date": "2026-12-10",
+     "period": "Nov 2026",
+     "a": 0.2,
      "f": 0.2,
      "p": 0.3,
      "unit": "%",
@@ -2144,11 +2221,11 @@
     {
      "k": "claims",
      "name": "Initial jobless claims",
-     "date": "2026-12-03",
-     "period": "w/e 28 Nov",
-     "a": 181,
-     "f": 195,
-     "p": 191,
+     "date": "2026-12-10",
+     "period": "w/e 5 Dec",
+     "a": 193,
+     "f": 191,
+     "p": 181,
      "unit": "k",
      "thr": 5,
      "dir": "slack",
@@ -4892,13 +4969,13 @@
    "rate": "0.00%",
    "rateNow": 0.0,
    "stance": "On hold",
-   "lastMove": "Cut to 0% in June 2025; held at every 2026 assessment.",
+   "lastMove": "Held at 0% on 10 Dec 2026; last move a cut to 0% in June 2025.",
    "next": {
-    "date": "2026-12-10",
-    "time": "11:00",
-    "expect": "A hold at 0% is expected; Nomura sees no hike before 2028."
+    "date": "2027-03-18",
+    "time": "10:30",
+    "expect": "Next quarterly assessment. The SNB says it will adjust policy if necessary; its forecast assumes 0% throughout."
    },
-   "markets": "CHF weakening vs USD as the policy gap widens (7 Dec).",
+   "markets": "Franc slipped after the SNB hold and its no-rush signal (10 Dec).",
    "ind": {
     "cpi": {
      "v": "1.4%",
@@ -4928,9 +5005,24 @@
      "what": "SNB policy decision",
      "high": true,
      "series": "rate"
+    },
+    {
+     "date": "2027-03-18",
+     "time": "10:30",
+     "what": "SNB policy decision",
+     "high": true,
+     "series": "rate"
     }
    ],
    "news": [
+    {
+     "date": "2026-12-10",
+     "h": "SNB holds at 0%; sees inflation under 1% through 2028",
+     "d": "Conditional forecast 0.7% (2026), 0.9% (2027), 0.9% (2028); growth seen at 1.7% in 2026 and about 1.5% in 2027. The SNB stays willing to intervene in FX markets.",
+     "impact": "high",
+     "src": "Swiss National Bank",
+     "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+    },
     {
      "date": "2026-12-07",
      "h": "Franc weakens vs dollar ahead of Fed and SNB",
@@ -4956,7 +5048,7 @@
      "url": "https://www.seco.admin.ch/en/newnsb/u8yX5hRNMGol"
     }
    ],
-   "view": "At 0% with core inflation at 0.6%, the SNB is the clear outlier as peers hike. That favours CHF as a funding currency; Gulf risk-off flows are the main offset.",
+   "view": "The SNB held at 0% on 10 Dec and projects inflation below 1% through 2028, so it is the clear outlier as peers hike. That favours CHF as a funding currency; Gulf risk-off flows are the main offset.",
    "series": {
     "cpi": {
      "label": "Inflation (HICP)",
@@ -5203,7 +5295,7 @@
      "src": "SNB decisions (2025 history pending verification)",
      "url": "https://brokeralarab.com/en/interest-rates/snb",
      "signal": "bear",
-     "meaning": "The SNB cut to 0% in June 2025 and has held since, while peers hike. The widest rate gap in years makes CHF a funding currency: bearish CHF vs USD, EUR and GBP.",
+     "meaning": "The SNB held at 0% on 10 Dec and forecasts inflation of only 0.9% in 2027 and 2028 at that rate, while peers hike. The wide rate gap keeps CHF a funding currency: bearish CHF vs USD, EUR and GBP.",
      "rel": [
       {
        "r": "24 Sep",
@@ -5216,9 +5308,17 @@
       {
        "r": "10 Dec",
        "d": "2026-12-10",
-       "a": null,
+       "a": 0.0,
        "p": 0.0,
        "f": 0.0,
+       "ft": "mkt"
+      },
+      {
+       "r": "18 Mar",
+       "d": "2027-03-18",
+       "a": null,
+       "p": 0.0,
+       "f": null,
        "ft": "mkt"
       }
      ],
@@ -5317,6 +5417,10 @@
       ],
       [
        "2026-11",
+       0.0
+      ],
+      [
+       "2026-12",
        0.0
       ]
      ]
