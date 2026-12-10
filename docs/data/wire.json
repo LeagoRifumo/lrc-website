@@ -1,18 +1,51 @@
 {
- "generated": "2026-12-10T21:42+02:00",
+ "generated": "2026-12-10T21:56+02:00",
  "agent": "LRC Live Wire",
- "sources_ok": 13,
- "sources_failed": [
-  "CNBC: HTTP Error 403: Forbidden",
-  "CNBC Markets: HTTP Error 403: Forbidden"
- ],
+ "sources_ok": 15,
+ "sources_failed": [],
  "items": [
+  {
+   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T21:51+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
+   "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T21:45+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T21:42+02:00",
+   "breaking": true,
+   "tickers": []
+  },
   {
    "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
    "url": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "region": "US",
    "published": "2026-12-10T21:40+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+   "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T21:35+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -62,12 +95,39 @@
    "tickers": []
   },
   {
+   "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+   "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T21:09+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Here's the inflation breakdown for November 2026 — in one chart",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T21:05+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
    "url": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "region": "US",
    "published": "2026-12-10T21:03+02:00",
    "breaking": true,
+   "tickers": []
+  },
+  {
+   "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
+   "url": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T21:01+02:00",
+   "breaking": false,
    "tickers": []
   },
   {
@@ -94,6 +154,15 @@
    "source": "Daily Maverick",
    "region": "SA",
    "published": "2026-12-10T20:55+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+   "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T20:48+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -143,6 +212,24 @@
    "tickers": []
   },
   {
+   "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T20:25+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+   "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T20:22+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Could you stomach a bitcoin-funded retirement right now?",
    "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
    "source": "MarketWatch",
@@ -161,11 +248,56 @@
    "tickers": []
   },
   {
+   "title": "Stocks making the biggest moves Thursday: Caterpillar, Ciena, Strategy, Broadcom & more",
+   "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T20:18+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
+   "url": "https://www.cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T20:15+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "‘I work full time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "region": "US",
    "published": "2026-12-10T20:15+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
+   "url": "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T20:07+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "My biggest investing mistake of 2026 — and what I learned from it",
+   "url": "https://www.cnbc.com/investingclub/2026/12/10/cramer-my-biggest-investing-mistake-of-2026-and-what-i-learned-from-it.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T20:07+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+   "url": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T20:05+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -193,6 +325,15 @@
    "source": "OilPrice.com",
    "region": "FX",
    "published": "2026-12-10T20:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Ukraine adopts $160bn budget for 2027, with $32.6bn still to find",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN1pqQVlLZk9ISkdVa2JjVVpkbVNjV2R1MElDTno2a0Y1RXpqQ2JXdmVEbVNYcTJKOVR2R0tnMzVrSDhqeldGaDJhMlRaR2ZLdWpCZHFwZjdoTHg4c000V3NZNlhkczRFZVpUdEg5dHN4S25hVnc5OVNRb0U3RkZfX1JhMGhEMmJienFadHppOFliLUM0Wnc?oc=5",
+   "source": "IntelliNews",
+   "region": "SA",
+   "published": "2026-12-10T19:56+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -229,6 +370,15 @@
    "source": "Moneyweb",
    "region": "SA",
    "published": "2026-12-10T19:45+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+   "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T19:43+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -296,6 +446,15 @@
    "tickers": []
   },
   {
+   "title": "Nvidia’s China problem: A map through the indictments",
+   "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T19:31+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Unilever Foods acquisition, OTT review, and credit fee reforms",
    "url": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/unilever-foods-acquisition-ott-review-and-credit-fee-reforms/",
    "source": "Moneyweb",
@@ -350,6 +509,15 @@
    "tickers": []
   },
   {
+   "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+   "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T19:06+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Orion ends local carbon black production in another blow to South Africa's auto industry",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU2dvOEtEYnZQazVyblByNlA2T3dPWnBCOHVYTkNtTS1zQ29PUC1jaXBvUktid19iRUNYWW1Yc2FSOEVtNF85UlpyQ0dNOWtLWTdRMWc4VXNWSU5QMUpfTk1fTFY0X0k3LU9xRk5Zc2haX1ZPYUlIOGl4di1aVzRFMGdJUnd3UDVlZWNqSlg1NFZXeng3Yzc2V3lOaDZMS3VZTkY1Q0hYNGRRVl94QVZRT1hkZEloWFFfcVYzU01qUnFURThHV1VqNlBRRldNYmc?oc=5",
    "source": "IOL",
@@ -359,11 +527,56 @@
    "tickers": []
   },
   {
+   "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+   "url": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T19:01+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Airlines Face a Costly Battle to Decarbonize by 2050",
    "url": "https://oilprice.com/Energy/Energy-General/Airlines-Face-a-Costly-Battle-to-Decarbonize-by-2050.html",
    "source": "OilPrice.com",
    "region": "FX",
    "published": "2026-12-10T19:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
+   "url": "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T18:59+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Congress tries to squeeze chip export controls through year-end logjam",
+   "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T18:53+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+   "url": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T18:52+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "source": "CNBC Markets",
+   "region": "US",
+   "published": "2026-12-10T18:51+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -404,6 +617,15 @@
    "tickers": []
   },
   {
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T18:34+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Dow drops 1,000 points, S&P 500 and Nasdaq skid: live updates",
    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=5f955e1d-2f4c-4b31-9b82-94a15a8092a4&mod=mw_rss_bulletins",
    "source": "MarketWatch Bulletins",
@@ -440,6 +662,33 @@
    "tickers": []
   },
   {
+   "title": "Earn up to 100,000 points on holiday spending with these credit card welcome bonuses",
+   "url": "https://www.cnbc.com/select/credit-card-welcome-bonuses-holiday-spending/",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T18:16+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+   "url": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T18:11+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Mangione's state murder case may proceed despite federal plea, judge rules",
+   "url": "https://www.cnbc.com/2026/12/10/luigi-mangione-state-murder-case.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T18:08+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "South Africa’s October data shows higher export values but weaker real wholesale sales",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQnpiVU0yRzNzR3dMMndLdncweXBscDJ5X3IzaVlXU3hZdkREV2ZhcEZXcWZQektGU0tmQXZxVjU1VXV3X0NJSFhubG5QTTBIRkMzQVV3M3BGWEQyNXhrVERtTFBNVTh3NTZ6STRuRjEyQnJ0QWhNaFJJRF9VazIxcjhPNExXQjNyVzl5bnVVTmg0VW5yX01iQVFNb0x6OTRSQ2lBQTNjM3ltRzY1QktfZ2JpZDVBZ1BTb3g5WWZ0NUg2Q2Y0ZnQ4?oc=5",
    "source": "IOL",
@@ -463,6 +712,15 @@
    "source": "OilPrice.com",
    "region": "FX",
    "published": "2026-12-10T17:48+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Affordability stress doesn’t stay at home. Employers need to do more about it, CFP's CEO says",
+   "url": "https://www.cnbc.com/2026/12/10/financial-planning-employee-benefits.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T17:46+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -516,6 +774,15 @@
    "url": "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html",
    "source": "OilPrice.com",
    "region": "FX",
+   "published": "2026-12-10T17:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Articles by Philip Harrison",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQWYzdm9iZy1LaWQxcFhCUzEwNGZMNkI4c2h5S2s1cGdEQTEtNGtQTmhlTmlWOVd4TGdiQnVoTi02Z0JKZjlwZDZKd1gzbDdISjVRUHpUb1k1WGY3MHZ1RVBrb0ZZTktubkIyTS1FTjVHV0lQQTFWalh3N2xCM1FTbXVhX19RVFhqTFNBMXdUaVJNcjZIY1ZlV2Mzako0RWVwNFkycUtSc2pjRE9XSHV6aENQaFdkb0Q5QkNqdzVfLW41V2dN?oc=5",
+   "source": "Daily Maverick",
+   "region": "SA",
    "published": "2026-12-10T17:00+02:00",
    "breaking": false,
    "tickers": []
@@ -634,15 +901,6 @@
    "source": "Moneyweb",
    "region": "SA",
    "published": "2026-12-10T16:15+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Indignity and inequality is not normal: To see or not to see",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVY5aGpZb18tT3l3SWgzc2pFY1Q1ZWFQSS1tRk12NkdISVpjRVlQQkwzSXc2Y3AySW05RGtEQzFXR3RiRHFsYXlOZzhRcHAzbDNyNk8yOVkyTkhnTHpOMVRjTjhPUEJ1WUx4cG1FMTdfeEtSbEFieG1PM1o0S21MZmdfeENlTHpSY3BhdmRNbkdlTG1sZC1JZVlhVHdtSndBU1ktajFTNHZMd3JzM1hhNg?oc=5",
-   "source": "Daily Maverick",
-   "region": "SA",
-   "published": "2026-12-10T16:10+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -791,6 +1049,15 @@
    "tickers": []
   },
   {
+   "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+   "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-10T15:26+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Standard Bank says South African consumers are feeling the pain",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNnRfSzVpNXVsTGFFdmozQ3JPNi1vN0JWaVUxeWlyY1ZMTzdpZ0hRSFg1T1lpT0k2NEt5bHdMQ1h0NFdKcDV5UWttZ2o4N2p5WDVQNmdfS2FsOWxEcHNqVGVXR0xQMTE4MVotOTVCbmtqamFjMURqaVlPSG5FV0toMEI2Z3RUMDhVOXVneDIwWFNfaENEUW1aeTlVbzNTWE9GZEdjd1EyOGo?oc=5",
    "source": "Daily Investor",
@@ -814,276 +1081,6 @@
    "source": "The Cryptonomist",
    "region": "FX",
    "published": "2026-12-10T15:15+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "All-important inflation report just minutes away — see it here first",
-   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=c95ba703-6f6f-4975-8267-0f4923130106&mod=mw_rss_bulletins",
-   "source": "MarketWatch Bulletins",
-   "region": "US",
-   "published": "2026-12-10T15:03+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "From Cape Town to the world: Counder Conference 2027 brings diverse perspectives together",
-   "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZjBSR0FsamlkV0xYU3dtWE5PQjVZRTVFaGNGVnF5TFFhaU8wRmg0YW4zYmpiWHRlTlhHMkRkd0RHUnIyWDR2eWwwSElKSEo1bVctQ2RqNUZRaTRheU5yRl9JcG1tSmthdHdPNmg2VkhUV29INVZTci04bF8zTVkzNVRhS3hWZ1o1WnphMERiVFYteUUzQ1h6SVlRWDloREFwOXpfUWFlWE52WU1BTTdGcFZlcHBvLXB1VzVGZXhxdERqRWVOa1hjZEdtSlpEVTdxNGVRSklxeGt0M29rX19JOFZpenVwV2t3X2VkOHNNQnRpM0hhODJ2NzBRbkdlOWVtaWZ5MDZtR1Zjd1licjlUN1dQTzNuZVpRWEJwb3hGZFg2Mzgxd2dXR0NiY18waDJSOEJxZGN6Z0RUeUNJS3p5N3dFQURsRk16dzhhc2RWeE9Yc28?oc=5",
-   "source": "Daily Maverick",
-   "region": "SA",
-   "published": "2026-12-10T15:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Gold price prediction for 2027",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tNUpkeVJIcW1VcUI2VXBzQVN4cEstdDA5TzNNckRoMFpTQkVhUUo5NnJERHlZaExWMW5uVzlOb01XcVlQd2JCYTYzNU1NYk8xSnpDWlFJYjQ0OWItbTdfZQ?oc=5",
-   "source": "Finbold",
-   "region": "FX",
-   "published": "2026-12-10T14:54+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "JSE Monitoring Report Finds Errors Needing Correction in 27% of Reviewed Cases",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbV9QcGszQ3lLQkVJMVIxYU8zNUFRNnhacGRhaEFKSG82LVJiVERnTGZueGxqTERWUzVzV2hqN19OOWRjNXp0cUhhVDhaRXRwaTBCMlMzeDBWU1dpS19nWTBWMXI2cDJSdXdVbnNublpJU2lobXBoSUFIckZEUGN2bDN5SFRpbkRld0lPeW9xT28tMHBZS3UyNURxSQ?oc=5",
-   "source": "Wisevoter",
-   "region": "SA",
-   "published": "2026-12-10T14:45+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Gold price forecast: Hotter U.S. CPI could threaten $3,760 support",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSFNiQXRGcWtfcE1adnhlYTNod0tCTzdHZWEwNzZNbHo3LXBCUGNKaThidmpoRTVDR0tWeHJaTzJZSnIwOHdWQlBDdVFKQjF5QjZTOEVuRHZISmM1NFZMTFdIOWJnODByMV9Jd1VDWEV2VmhTRUlEeF9jdlhwZkNESzFsTG5lNVJPZlE?oc=5",
-   "source": "Traders Union",
-   "region": "FX",
-   "published": "2026-12-10T14:34+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Harley-Davidson’s electric motorcycle business LiveWire files for bankruptcy",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXF0N3p4R3J5UzVjdVVTSkxTZkVONHZ6NGUwVlpsek01YV9oblBWYk8wVHcycjlEdEo3cGJuMHBtTm1SZnRDSjFxMWZjcE1EQXNYMlZRYVkzeDVBaHM1aU00Ykh6ZjVvWm16eDNVMzFSTjdfZTJUallKd3BSS1p5UFVtWmZvTEIwaUpNbXdGWERhRWVwMi1jRm5hNzBTeDBXR2IzUklxSVFwclBwMG14T2I0cTZIZXQ1NnozZWRqb2xNQQ?oc=5",
-   "source": "TimesLIVE",
-   "region": "SA",
-   "published": "2026-12-10T14:33+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Cheaper Fuel Likely Pulled U.S. Inflation Down 0.1% in November",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjFva3VQNkQ2UDQ5MGdUZ25hNnl1d200dDVxLWRXNEtTU21jTHdPY1ptcjR0dThjT0tHZHRESHlOb0FlT0Z0bDVJb3NtWGI4UDlEZ3dOeVdZUjRxNUJpR21pZGRjZmQzQXFGMmhNbGtIMWtydGloTXNWTHdVSHNPU2R6NkhMM1JrUmdOckdKaHByWW5Qc1BIc0hlbVpaOGR2Z3V4cjJJYWpiSndmQzNhRE5uNjRVUdIBuwFBVV95cUxPTFpvOEN4aUw0dWRza21ELVBlRkdGT3BONmFZRzZSeFNFLVRwZ2h3OXdPMTRtTzQ1R1VZUnVMTzZLQlljaUp4NV81MjFSb2lCVDVVS0w3UXZraHRORkxralBaVlhodjI2Wmx6M1ZKMzZxLTREVTY5RlFtdWp6dmIzcmR5MGlub2lQWVFPbVowMjFQTy1IQndjTEtUakRJbUN1WGFxMURYc0hJOUJ6R3l2Wlpfc01BTnB2SUJB?oc=5",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "region": "FX",
-   "published": "2026-12-10T14:30+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Economic calendar: CPI data at 8:30 a.m. Eastern",
-   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=2b6e2131-66eb-432f-b339-1121e7e86bda&mod=mw_rss_bulletins",
-   "source": "MarketWatch Bulletins",
-   "region": "US",
-   "published": "2026-12-10T14:24+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Gold Price Forecast: Fed Hike Risks Slow Recovery Ahead of CPI",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUc4VXp4SDl1LXFXXzBkSEdqdTdVZ0hZMXpHTW5LSjBMem1sZENPeXJhNGJDRlRsS0hieEhZSWlzam1LUHYwcFp6MVZ0RXFyRFN5M0FvT2o0X3RNT1A0eTdQb3BMYlhkVjZNWlNxTGpJOW5ubkVhQkJTNEFSbnhVRjcxZFlHYWQ5TWNYNXVBUjJYblhQYVVIZ3BtbDE0RkNOSDVWb3lrRW1FODUzUkNjTGtR?oc=5",
-   "source": "FXEmpire",
-   "region": "FX",
-   "published": "2026-12-10T14:23+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Canadian dollar weakens as BoC signals pause",
-   "url": "https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-boc-signals-pause-5079062",
-   "source": "Investing.com Forex",
-   "region": "FX",
-   "published": "2026-12-10T14:12+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "SA fruit exporters face bigger threat from rand strength than loss of Agoa",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUN3bXNWb3p2bXB5Y0xFQWU4czVacnJ2elNFWUpPSzBJSTUtbmZfdGxpVTdJN2d6U2xweUctZzZLVEN3Nk80VTFXZmpYbjRwS1lBWUxDS1c5SVJqQ1JyWFRHdWFjeExzaUtNN3k2TDRtRktDM3FYaHJuckphU21ieGZVWm9ob0dlclQ2cDdJekQ1UTc1b3RrVENuYVhiMW51bks0bzZzTmZmNFROMlhZ?oc=5",
-   "source": "Johannesburg Sunday World",
-   "region": "SA",
-   "published": "2026-12-10T14:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Growth returns to South Africa, but mining remains under pressure",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNekw2dXpWSHhhcmtTOFVCUExJVC10WVFRZE5vbW5GY3RNeG1KTm1qOHI2c21NZDhPWnQ1T05ZMnk3cXJ3SE9yY0htWE4tTDU4MllHMVdIajNJa2lRYVpReEJBSmhRV0p0dU9DczQzM1hBWHRMUTF2QklSeWZuTHozcXVHWFdTWHFxWDE5elZuY0t0aFJ6QVk4?oc=5",
-   "source": "African Insider",
-   "region": "SA",
-   "published": "2026-12-10T13:57+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Fibertime taps into Ackermans' nationwide retail network to expand internet access",
-   "url": "https://iol.co.za/business-report/companies/2026-12-10-fibertime-taps-into-ackermans-nationwide-retail-network-to-expand-internet-access/",
-   "source": "IOL Business",
-   "region": "SA",
-   "published": "2026-12-10T13:53+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "South Africa's October trade figures show mixed signals for business activity",
-   "url": "https://iol.co.za/business-report/economy/2026-12-10-south-africas-october-trade-figures-show-mixed-signals-for-business-activity/",
-   "source": "IOL Business",
-   "region": "SA",
-   "published": "2026-12-10T13:53+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Cape Winelands Airport targets 2027 construction after key development approvals",
-   "url": "https://iol.co.za/business-report/companies/2026-12-10-cape-winelands-airport-targets-2027-construction-after-key-development-approvals/",
-   "source": "IOL Business",
-   "region": "SA",
-   "published": "2026-12-10T13:52+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "SA's R45bn stokvel market challenges festive retail strategies",
-   "url": "https://iol.co.za/business-report/companies/2026-12-10-sas-r45bn-stokvel-market-challenges-festive-retail-strategies/",
-   "source": "IOL Business",
-   "region": "SA",
-   "published": "2026-12-10T13:49+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Morning Bid: Fed delivers lump of coal",
-   "url": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
-   "source": "Investing.com Commodities",
-   "region": "FX",
-   "published": "2026-12-10T13:49+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "South Africa's October manufacturing output falls 4.2% y/y",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMG9hZ0lNbkR3VzFkM2FyWnZrdVdTNi1ORXc3LUVQTVY3MC00cERES2dfX0QyQzZJNWo2UURwd2NZXy1QNWRHUTBneW5sZU1YMkpFYmJRYkFUM01CU2lnZ1NGeFQ1Y2hZOXNsMWhWZ2NnZ3MyU3prWmE5VVRXQ0hmRWh4bE11Slp0RXc3Yk5PYUM0M3JxS2pHYTVOSEI?oc=5",
-   "source": "Zawya",
-   "region": "SA",
-   "published": "2026-12-10T13:46+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Former Springbok Faf de Klerk opens up about his fight to regain R41.5 million and the impact it has had on his business",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcXlyWHdZd0xLQkVXLXVjN3dvcE5HQlhISFBtTjd4Z3ZxOVVjMDEtb09XcFhpREMxLUQwUjZVaHk5cGwydm5Mb0VYMjJHUDB4ZnIxWUExLUxNeFc3dDBIeld4cWpZQ1JoWXhDV3k4MXNRcjZ0dWRKT1pSU2NtVk9JVFNNYzNvOW5Jb1VzRUQxamhJQmlwcE5CSGRWVGh3UEdHQXN3bFBldm5pMGhTY1lqVmJiZ2dDSGdhdmxtRjRkcEFSamU1cC1nS2ZkdGRqbTh5elhWRk5vZ3dhTVdvR3RjMTE2N3Z2RzJycEpfODNMTDdFOUR3?oc=5",
-   "source": "Daily Investor",
-   "region": "SA",
-   "published": "2026-12-10T13:41+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "European Gas Prices Hover Near Two-Month Lows as LNG Floods In",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Hover-Near-Two-Month-Lows-as-LNG-Floods-In.html",
-   "source": "OilPrice.com",
-   "region": "FX",
-   "published": "2026-12-10T13:30+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Eskom chairman says Oman makes itself more attractive than South Africa as an investment destination",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNnJhbDV6ZUJHc1FWSXpKUFc3WEVPZmZDUEx4RDRHdDRlT25BUTR4ZDZIZm12WUxFaGhmYktnT19tZFlRTTR4a2k3X18xZE8yUkhMNXdCdW51dHdoWXJHNmtnYjktSnd4Z2Jqd1RhUDVtcVJ5NzRndGFKR0ZPanJmUnVJOW9yRm5MRTNVT0VnUWFTNXFNRU1OdGNnZ2dEUVNodGpyeXJVYk1RWW9IQjVNS3pmcllCYXZmOGRMUFNnalowOUtPWFVROWRpZENBdTN2SGh6NkotTm50UQ?oc=5",
-   "source": "newsday.co.za",
-   "region": "SA",
-   "published": "2026-12-10T13:23+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Thai Gold Price (Baht) by LifeHack Trader — Indicator by seono1",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3hNczhKclVtSmZHUkNQcW1ad2NkVFF6QnFiX01KRWFZOWE5bmw0azEzdFZYQU5uTm1LWFY3NEpXWDMxSzZ3UHNSQU1zT0NJZ2ViWGt3SDhRcWh2OEo4QjlZel84V3Ywa3VUb2pPSklwOFBHd1hCNVhtRU9pNTFNZG1wRFBwVGxhcEpHLQ?oc=5",
-   "source": "TradingView",
-   "region": "FX",
-   "published": "2026-12-10T13:12+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Crude Oil Price Today: Brent Falls Below $90 as Gulf Shipments Recover",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUE5oZVY0MjVuekEzM0FhM0hqNm1USjRnQ25zbzhPM0FHeG9iWWwteWYxcTFKVEJrWHBMVXJMNTAxeHdpQ3plSEtOeDZMUlVVX0IyNWo0aWVBN1hJeVU3RmRiaWdGb1pRdUQ4Yl9Vb2llVThXRXFfaEpyQUhlaEF0M1ltSXliX1pXZHcydnBEU2IzM2wyTTN4aHFpSkM4Q29DVnpaN0hNN2x4bUNl0gGyAUFVX3lxTE5sYnlYaXFZVlJLZXl6RWNlRzZRbFVxZ2Y4Y040c2RkandBcnFKbnNIbDZ3ZHJGdlpqT19JRGF6MDVfMnllLWZkV1JaamI1enF0Q0pkNlNaTXZ1LXZTa0I4bjUyN3ZhMDk1RnlzOEVsVkJQUS1qb0xVSUdFM0lpOUdFX3hkYTJ2Sk9DZzNhbkEyazdYTURTZDhnWHRDNVNHV1VYRDZhcGZsdTNxeUpTN2tLd3c?oc=5",
-   "source": "Coinpedia",
-   "region": "FX",
-   "published": "2026-12-10T13:09+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Two new special coins for South Africa",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYm9Wamt6WGFENUwzZ281WmpwY2tTX3FZWTgwUlBkVjZlbGlVYVliZ21wZURmbDJyb2V3R0pRSXJ5Y1RFeEl2UzZha0RydHpNQ1N1bmxPWFJaQTg4Z2JkRXZhdFdPd2pmSGVzaG00NlgzVmZacGREbDZNOU5ycVFwdXFwTnA5X1lTaHB1Y2F3?oc=5",
-   "source": "Daily Investor",
-   "region": "SA",
-   "published": "2026-12-10T13:04+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
-   "url": "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735",
-   "source": "Investing.com Forex",
-   "region": "FX",
-   "published": "2026-12-10T12:49+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "$1bn plan to get South Africa's passenger trains moving faster",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR3hFRmU2eTVNdFhrcEVLd1BhVHZTa3ZwTkdpcjZIZUZKSnhUelBnZnJkYkNhLUJ1ajlNbTZQaXJDa0VPWlp3Wk9YenJOMlp3SmJoN3V5aUp4bjJIc1Ntc0F4MmVzVVNxdDRYdWltLWpWRHk4QWdIUkhUYzdIck1PWk9JT2tNX1pVNDBtR09qY0hhaUJOZE5nNXZyaGMwdW5E?oc=5",
-   "source": "IOL",
-   "region": "SA",
-   "published": "2026-12-10T12:47+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "US House passes energy-permitting bill fixes, sending to Trump",
-   "url": "https://www.investing.com/news/commodities-news/us-house-passes-energypermitting-bill-fixes-sending-to-trump-5077952",
-   "source": "Investing.com Commodities",
-   "region": "FX",
-   "published": "2026-12-10T12:43+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "BofA warns ECB may tighten EUR liquidity with reserve requirement rise",
-   "url": "https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713",
-   "source": "Investing.com Forex",
-   "region": "FX",
-   "published": "2026-12-10T12:35+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Watch live: Navi Pillay receives the 2026 Nobel Peace Prize",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzdMdUF5Q216VDhUOTZLQ1FPLUlaalpPMUlGMDY5UWRLX1hmMVFOSERQTVgtVVFvMWo3Ym9VOGhjSUNPU0wzNFZTaGgteUh5TUd3OVFjdlI0a2pJV1FIZ1F0aTBpTVd0a0ZSYTIyM2RoSkdvRUpxWU9zX0JjX3lKNWV0RFR5WGxtNFJ5NjZmd1hvNHZwNmFjVFBWckZoWWl4SzJz?oc=5",
-   "source": "thenational.co.za",
-   "region": "SA",
-   "published": "2026-12-10T12:30+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "SARS planning to track and trace all cigarettes in South Africa",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWlTbDhIT2pPNTllQlhvd3ZIajlyLWFqaTd0ZjBUdjlSUHgzdGkwbXh5ck94LVlELXF5Q3YtS1JOTHEyTnZMN1hTN29BanBIWTU0aU5nTURBTGVfeFZQcE9ycVF3d1hEUjRkUFlKemZ0MHhlVnlvdlFxY2RoWDhnZXlJbmgzV1ZGYjN0YmpXcjBpaXBZU3M0Mnp2cDh5SThaMHVaWXBzdTNVbGlnbDRWR3FR?oc=5",
-   "source": "BusinessTech",
-   "region": "SA",
-   "published": "2026-12-10T12:27+02:00",
    "breaking": false,
    "tickers": []
   }
