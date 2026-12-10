@@ -1,1 +1,132 @@
-{"t":"AVGO","name":"Broadcom Inc.","m":"US","reports":[{"date":"2026-12-09","quarter":"Oct/2026","filing":{"form":"8-K","filed":"2026-12-09","items":"2.02,8.01,9.01","index":"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm","docs":[{"type":"EX-99.1","desc":"EX-99.1","url":"https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"}]},"title":"Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend","auto":{"revenue":{"rev":35442000000.0,"rev_prior":18015000000.0,"label":"Revenue","checked_vs_estimate":true},"guidance":{"heading":"First Quarter Fiscal Year 2027 Business Outlook","section":["Based on current business trends and conditions, the outlook for the first quarter of fiscal year 2027, ending January 31, 2027, is expected to be as follows:","•First quarter revenue guidance of approximately $38.7 billion;","•First quarter non-GAAP operating income guidance of approximately 66 percent of projected revenue."],"lines":[],"status":"given"}},"read":"2026-12-10T06:03+02:00"}]}
+{
+ "t": "AVGO",
+ "name": "Broadcom Inc.",
+ "m": "US",
+ "reports": [
+  {
+   "date": "2026-12-09",
+   "quarter": "Oct/2026",
+   "filing": {
+    "form": "8-K",
+    "filed": "2026-12-09",
+    "items": "2.02,8.01,9.01",
+    "index": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
+    "docs": [
+     {
+      "type": "EX-99.1",
+      "desc": "EX-99.1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+     }
+    ]
+   },
+   "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+   "auto": {
+    "revenue": {
+     "rev": 35442000000.0,
+     "rev_prior": 18015000000.0,
+     "label": "Revenue",
+     "checked_vs_estimate": true
+    },
+    "guidance": {
+     "heading": "First Quarter Fiscal Year 2027 Business Outlook",
+     "section": [
+      "Based on current business trends and conditions, the outlook for the first quarter of fiscal year 2027, ending January 31, 2027, is expected to be as follows:",
+      "•First quarter revenue guidance of approximately $38.7 billion;",
+      "•First quarter non-GAAP operating income guidance of approximately 66 percent of projected revenue."
+     ],
+     "lines": [],
+     "status": "given"
+    }
+   },
+   "read": "2026-12-10T06:03+02:00",
+   "desk": {
+    "period": "Q4 fiscal 2026 (quarter to 1 Nov 2026)",
+    "headline": "Revenue up 97% to $35.4bn, above estimates; Q1 revenue guide of about $38.7bn",
+    "numbers": {
+     "currency": "USD",
+     "revenue": 35442000000,
+     "revenue_prior": 18015000000,
+     "revenue_est": 34893761030,
+     "eps": 3.91,
+     "eps_prior": 1.95,
+     "eps_est": 3.828,
+     "eps_basis": "adjusted (non-GAAP)",
+     "other": [
+      {
+       "label": "GAAP diluted EPS",
+       "value": "$3.22",
+       "change": "vs $1.74"
+      },
+      {
+       "label": "Semiconductor solutions revenue",
+       "value": "$26.5bn",
+       "change": "+140% y/y"
+      },
+      {
+       "label": "Infrastructure software revenue",
+       "value": "$8.9bn",
+       "change": "+28% y/y"
+      },
+      {
+       "label": "Free cash flow",
+       "value": "$13.3bn",
+       "change": "+79% y/y"
+      }
+     ]
+    },
+    "results": [
+     "Revenue of $35.4bn was almost double last year's $18.0bn; analysts' average was about $34.9bn.",
+     "Chips drove it: semiconductor revenue rose 140% to $26.5bn, with AI semiconductor revenue of $22.3bn, up 245%.",
+     "Adjusted operating income was $23.6bn, up 98%; adjusted EPS of $3.91 compares with $3.83 expected.",
+     "Free cash flow was $13.3bn (38% of revenue); cash ended the quarter at $28.6bn.",
+     "Full year: revenue $106.5bn (+67%), adjusted EPS $11.72. Quarterly dividend raised 11% to $0.72; buyback authorisation of up to $20bn through end-2027."
+    ],
+    "guidance": {
+     "status": "given",
+     "summary": "For Q1 fiscal 2027 Broadcom expects revenue of about $38.7bn (double last year) and an adjusted operating margin of about 66%. The CEO also pointed to AI semiconductor revenue of $26.0bn.",
+     "items": [
+      {
+       "metric": "Revenue",
+       "period": "Q1 FY27",
+       "new": "~$38.7bn",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      },
+      {
+       "metric": "Adjusted operating income",
+       "period": "Q1 FY27",
+       "new": "~66% of revenue",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      },
+      {
+       "metric": "AI semiconductor revenue",
+       "period": "Q1 FY27",
+       "new": "$26.0bn",
+       "consensus": "n/a",
+       "vs_consensus": "n/a"
+      }
+     ]
+    },
+    "call": {
+     "points": [],
+     "tone": "steady",
+     "source": "No call coverage found"
+    },
+    "watch": [
+     "Whether AI semiconductor revenue reaches the $26.0bn flagged for Q1 FY27.",
+     "Infrastructure software growth (+28% this quarter) and the adjusted operating margin holding near 66%.",
+     "Free cash flow and use of the new $20bn buyback authorisation."
+    ],
+    "by": "LRC Research",
+    "written": "2026-12-10T06:30+02:00",
+    "sources": [
+     {
+      "title": "8-K Exhibit 99.1 — press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+     }
+    ]
+   }
+  }
+ ]
+}
