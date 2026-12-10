@@ -2,7 +2,7 @@
  "week_ending": "2026-12-11",
  "title": "Live — as of Thu 10 Dec 2026",
  "live": true,
- "generated": "2026-12-10T06:58+02:00",
+ "generated": "2026-12-10T07:12+02:00",
  "agent": "LRC Market Dashboard",
  "groups": [
   {
@@ -33,7 +33,7 @@
     {
      "name": "USD / ZAR",
      "unit": "rand per $",
-     "latest": 17.3826,
+     "latest": 17.3813,
      "week_ago": 17.37,
      "year_ago": 17.0279,
      "as_of": "2026-12-10",
@@ -44,7 +44,7 @@
     {
      "name": "EUR / ZAR",
      "unit": "rand per €",
-     "latest": 18.9059,
+     "latest": 18.9167,
      "week_ago": 18.7797,
      "year_ago": 19.811,
      "as_of": "2026-12-10",
@@ -55,7 +55,7 @@
     {
      "name": "GBP / ZAR",
      "unit": "rand per £",
-     "latest": 22.6515,
+     "latest": 22.6524,
      "week_ago": 22.5321,
      "year_ago": 22.6644,
      "as_of": "2026-12-10",
@@ -175,11 +175,11 @@
     {
      "name": "Gold",
      "unit": "$/oz",
-     "latest": 3820.1,
+     "latest": 3820.0,
      "week_ago": 3783.3,
-     "year_ago": 4236.2002,
-     "as_of": "2026-12-09",
-     "source": "Yahoo Finance GC=F daily close (2026-12-09; week-ago 2026-12-04; year-ago 2025-12-09)",
+     "year_ago": 4224.7002,
+     "as_of": "2026-12-10",
+     "source": "Yahoo Finance GC=F daily close (2026-12-10; week-ago 2026-12-04; year-ago 2025-12-10)",
      "note": "",
      "carried": false
     },
@@ -188,31 +188,31 @@
      "unit": "$/oz",
      "latest": 1349.3,
      "week_ago": 1351.1,
-     "year_ago": 1695.1,
-     "as_of": "2026-12-09",
-     "source": "Yahoo Finance PL=F daily close (2026-12-09; week-ago 2026-12-04; year-ago 2025-12-09)",
+     "year_ago": 1641.8,
+     "as_of": "2026-12-10",
+     "source": "Yahoo Finance PL=F daily close (2026-12-10; week-ago 2026-12-04; year-ago 2025-12-10)",
      "note": "",
      "carried": false
     },
     {
      "name": "Brent crude",
      "unit": "$/bbl",
-     "latest": 87.93,
+     "latest": 87.86,
      "week_ago": 91.63,
-     "year_ago": 61.94,
-     "as_of": "2026-12-09",
-     "source": "Yahoo Finance BZ=F daily close (2026-12-09; week-ago 2026-12-04; year-ago 2025-12-09)",
+     "year_ago": 62.21,
+     "as_of": "2026-12-10",
+     "source": "Yahoo Finance BZ=F daily close (2026-12-10; week-ago 2026-12-04; year-ago 2025-12-10)",
      "note": "",
      "carried": false
     },
     {
      "name": "Copper",
      "unit": "$/t",
-     "latest": 12415.3175,
+     "latest": 12409.806,
      "week_ago": 12297.3705,
-     "year_ago": 11553.3111,
-     "as_of": "2026-12-09",
-     "source": "Yahoo Finance HG=F daily close (2026-12-09; week-ago 2026-12-04; year-ago 2025-12-09) — converted $/lb × 2,204.62 to $/t",
+     "year_ago": 11630.4724,
+     "as_of": "2026-12-10",
+     "source": "Yahoo Finance HG=F daily close (2026-12-10; week-ago 2026-12-04; year-ago 2025-12-10) — converted $/lb × 2,204.62 to $/t",
      "note": "",
      "carried": false
     },
@@ -232,6 +232,6 @@
  ],
  "movers": [],
  "market_view": "",
- "auto_view": "The JSE All Share moved +1.2% on the week to 111,170 and the rand weakened 0.1% to R17.38/$. In New York the S&P 500 moved -0.5% and the Nasdaq -0.5%, with the US 10-year at 4.94%. Commodities: gold +1.0%, platinum -0.1%, Brent -4.0%, copper +1.0%.",
+ "auto_view": "The JSE All Share moved +1.2% on the week to 111,170 and the rand weakened 0.1% to R17.38/$. In New York the S&P 500 moved -0.5% and the Nasdaq -0.5%, with the US 10-year at 4.94%. Commodities: gold +1.0%, platinum -0.1%, Brent -4.1%, copper +0.9%.",
  "missing": []
 }
