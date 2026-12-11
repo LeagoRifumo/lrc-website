@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T18:00:00+02:00",
+  "generated": "2026-12-11T19:00:00+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -221,14 +221,14 @@
           "better": "higher",
           "threshold": 2.0,
           "frequency": "quarterly",
-          "period": "Q3 2026",
-          "release_date": "2026-09-17",
-          "actual": -13,
+          "period": "Q4 2026",
+          "release_date": "2026-12-10",
+          "actual": -11,
           "forecast": null,
-          "previous": -19,
-          "next_release": "2026-12-10",
+          "previous": -13,
+          "next_release": null,
           "source": "FNB / BER",
-          "url": "https://tradingeconomics.com/south-africa/consumer-confidence/news/584526"
+          "url": "https://www.ber.ac.za/Documents/Index/FNBBER-Consumer-Confidence-Index"
         }
       ]
     },
