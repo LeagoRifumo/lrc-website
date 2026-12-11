@@ -233,7 +233,7 @@
    "lists": [
     "Investment BUY"
    ],
-   "idea": "Score leaders",
+   "idea": null,
    "v": "HOLD",
    "iv": "BUY",
    "lrc_rating": null,
@@ -462,14 +462,12 @@
     "to": "2026-11-10"
    },
    "t": "OMN.JO",
-   "lists": [
-    "Trading BUY"
-   ],
+   "lists": [],
    "idea": null,
    "v": "BUY",
    "iv": "HOLD",
    "lrc_rating": null,
-   "covered": true
+   "covered": false
   },
   {
    "date": "2026-11-09",
@@ -706,7 +704,7 @@
    "lists": [
     "Investment BUY"
    ],
-   "idea": "Score leaders",
+   "idea": null,
    "v": "HOLD",
    "iv": "BUY",
    "lrc_rating": null,
@@ -832,7 +830,7 @@
    "lists": [
     "Investment BUY"
    ],
-   "idea": "Score leaders",
+   "idea": null,
    "v": "HOLD",
    "iv": "BUY",
    "lrc_rating": null,
@@ -1050,7 +1048,7 @@
    "lists": [
     "Investment BUY"
    ],
-   "idea": "Score leaders",
+   "idea": null,
    "v": "HOLD",
    "iv": "BUY",
    "lrc_rating": null,
@@ -1278,6 +1276,47 @@
   },
   {
    "date": "2026-11-19",
+   "ticker": "LEW",
+   "name": "Lewis Group",
+   "when": "Not stated",
+   "period": "Six months to 30 Sep 2026",
+   "quarter": "",
+   "eps_forecast": "",
+   "market_cap_bn": null,
+   "reported": true,
+   "result": null,
+   "eps_actual": null,
+   "eps_est": null,
+   "surprise": null,
+   "heps": 720.0,
+   "heps_prior": null,
+   "unit": "c",
+   "change": null,
+   "measure": "HEPS",
+   "dps": 375.0,
+   "source": "Lewis Group SENS — Summary unaudited financial statements for the six months ended 30 September 2026 and cash dividend declaration (19 Nov 2026), via InsidEntity https://www.insidentity.com/lewis-group-summary-unaudited-financial-statements-for-the-six-months-ended-30-september-2026-and-cash-dividend-declaration/ (HEPS up 11.2% to 720c; EPS up 11.0% to 687c; interim dividend up 11.3% to 375c; prior-period HEPS value not shown in the source read)",
+   "has_res": true,
+   "desk": true,
+   "rev_actual": 5197000000,
+   "g": "given",
+   "headline": "HEPS up 11% to 720c and interim dividend up 11% to 375c; spending seen staying constrained",
+   "px_move": {
+    "move": -0.0035,
+    "from": "2026-11-18",
+    "to": "2026-11-20"
+   },
+   "t": "LEW.JO",
+   "lists": [
+    "Trading BUY"
+   ],
+   "idea": "Technical setups",
+   "v": "STRONG BUY",
+   "iv": "BUY",
+   "lrc_rating": null,
+   "covered": true
+  },
+  {
+   "date": "2026-11-19",
    "ticker": "SPP",
    "name": "Spar",
    "when": "Not stated",
@@ -1414,45 +1453,6 @@
    "idea": null,
    "v": "HOLD",
    "iv": "HOLD",
-   "lrc_rating": null,
-   "covered": false
-  },
-  {
-   "date": "2026-11-19",
-   "ticker": "LEW",
-   "name": "Lewis Group",
-   "when": "Not stated",
-   "period": "Six months to 30 Sep 2026",
-   "quarter": "",
-   "eps_forecast": "",
-   "market_cap_bn": null,
-   "reported": true,
-   "result": null,
-   "eps_actual": null,
-   "eps_est": null,
-   "surprise": null,
-   "heps": 720.0,
-   "heps_prior": null,
-   "unit": "c",
-   "change": null,
-   "measure": "HEPS",
-   "dps": 375.0,
-   "source": "Lewis Group SENS — Summary unaudited financial statements for the six months ended 30 September 2026 and cash dividend declaration (19 Nov 2026), via InsidEntity https://www.insidentity.com/lewis-group-summary-unaudited-financial-statements-for-the-six-months-ended-30-september-2026-and-cash-dividend-declaration/ (HEPS up 11.2% to 720c; EPS up 11.0% to 687c; interim dividend up 11.3% to 375c; prior-period HEPS value not shown in the source read)",
-   "has_res": true,
-   "desk": true,
-   "rev_actual": 5197000000,
-   "g": "given",
-   "headline": "HEPS up 11% to 720c and interim dividend up 11% to 375c; spending seen staying constrained",
-   "px_move": {
-    "move": -0.0035,
-    "from": "2026-11-18",
-    "to": "2026-11-20"
-   },
-   "t": "LEW.JO",
-   "lists": [],
-   "idea": null,
-   "v": "BUY",
-   "iv": "BUY",
    "lrc_rating": null,
    "covered": false
   },
@@ -2047,7 +2047,7 @@
     "Trading BUY"
    ],
    "idea": null,
-   "v": "BUY",
+   "v": "STRONG BUY",
    "iv": "BUY",
    "lrc_rating": null,
    "covered": true
@@ -2089,7 +2089,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "HOLD",
+   "iv": "SELL",
    "lrc_rating": null,
    "covered": false
   },
@@ -2314,10 +2314,11 @@
    },
    "t": "CPR.JO",
    "lists": [
+    "Trading SELL",
     "Investment SELL"
    ],
    "idea": null,
-   "v": "HOLD",
+   "v": "SELL",
    "iv": "STRONG SELL",
    "lrc_rating": null,
    "covered": true
@@ -2661,7 +2662,6 @@
    },
    "t": "APF.JO",
    "lists": [
-    "Trading SELL",
     "Investment SELL"
    ],
    "idea": null,
@@ -2835,6 +2835,11 @@
    "measure": null,
    "dps": null,
    "source": null,
+   "px_move": {
+    "move": -0.0217,
+    "from": "2026-12-09",
+    "to": "2026-12-11"
+   },
    "t": "SBK.JO",
    "lists": [],
    "idea": null,
@@ -2854,7 +2859,7 @@
    "auto": true,
    "t": "KRO.JO",
    "lists": [],
-   "idea": null,
+   "idea": "Technical setups",
    "v": "HOLD",
    "iv": "HOLD",
    "rev_est": 1685406240,
@@ -2875,7 +2880,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 5.6,
+   "market_cap_bn": 5.3,
    "auto": true,
    "t": "LSK.JO",
    "lists": [],
@@ -2900,7 +2905,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 4.1,
+   "market_cap_bn": 4.2,
    "auto": true,
    "t": "SAP.JO",
    "lists": [],
@@ -2931,7 +2936,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 2202.7,
+   "market_cap_bn": 2206.8,
    "auto": true,
    "t": "BTI.JO",
    "lists": [],
@@ -2949,7 +2954,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 230.7,
+   "market_cap_bn": 223.9,
    "auto": true,
    "t": "S32.JO",
    "lists": [],
@@ -2962,6 +2967,6 @@
   }
  ],
  "note": "Partial list; December and early January are a quiet reporting period. In the 5 Dec 2026 - 9 Jan 2027 window: Glencore's annual investor update (7 Dec) and Standard Bank's FY26 pre-close call, moved to 10 Dec at 17:00 SAST per the company's investor calendar (previously listed as 14 Dec). Already released before this window: FirstRand's interim trading update (3 Dec), Nedbank and Resilient pre-close updates (1 Dec), Sabvest's trading statement (2 Dec; results mid-to-late March 2027). Just after the window: Tharisa Q1 production (12 Jan, indicative) and Richemont Q3 sales (14 Jan). No company-published date in the window was found for the other LRC watchlist names, Anglo American, Sasol, Sappi, Investec, Capitec, Mr Price, Cashbuild, Alphamin or ArcelorMittal SA.",
- "synced": "2026-12-11T08:51+02:00",
+ "synced": "2026-12-11T10:01+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
