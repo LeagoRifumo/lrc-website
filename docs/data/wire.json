@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T23:43+02:00",
+ "generated": "2026-12-11T23:57+02:00",
  "agent": "LRC Live Wire",
  "sources_ok": 15,
  "sources_failed": [],
@@ -7,6 +7,15 @@
   {
    "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
    "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-11T23:55+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+   "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
    "source": "CNBC",
    "region": "US",
    "published": "2026-12-11T23:42+02:00",
@@ -19,6 +28,33 @@
    "source": "CNBC",
    "region": "US",
    "published": "2026-12-11T23:41+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "published": "2026-12-11T23:41+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Oil plummets 6% to lowest since August as Iran war risk premium fades",
+   "url": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
+   "source": "Investing.com Commodities",
+   "region": "FX",
+   "published": "2026-12-11T23:39+02:00",
+   "breaking": true,
+   "tickers": []
+  },
+  {
+   "title": "Kyiv car bomb kills general, 25 people dead in ’insane’ bus strikes",
+   "url": "https://www.investing.com/news/commodities-news/kyiv-blast-kills-general-ukraine-calls-attack-terrorism-5082272",
+   "source": "Investing.com Commodities",
+   "region": "FX",
+   "published": "2026-12-11T23:36+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -221,11 +257,11 @@
    "tickers": []
   },
   {
-   "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-   "url": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2026-12-11T22:15+02:00",
+   "title": "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUdhMUNTaUZxTEF1V0ZDSzZLa1M3YTM5RnBjbnRoVDFqNmRPYlVtVWxCVjNjWFphOWZVcGRvRTNWQlBBYjcxMk5KQldubHBXY2JBX2hNa1JCQUx6ZzkyRFluYUZ0ckRZUUNlS0ctWUZYZWZfSzZXRklieklNTDgzYmtsXzFDY0ZqeDJnOEhGUS1CVG1DMVpteDJGcHc0QXFSbXZLUk5JSlFmVlBlemFERA?oc=5",
+   "source": "Bloomberg",
+   "region": "FX",
+   "published": "2026-12-11T22:23+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -338,30 +374,12 @@
    "tickers": []
   },
   {
-   "title": "Wall Street bounces back as oil price slump powers AI recovery",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdy1Ra1NZNk0yNWlya2VTQmVzcDl4LXVyYUNJMWQ2WVg2b2Y3LWdsYXNuaHJNUzNDY0xBckluYmE3V2M1ci1OLTBvWFlkcER0X2xrOXFnVkR3UU9RTGpLWXJGNG1VVlRyZ3piUEpiSEVXQURKTFhHbHRmVTNjdkIxNGlwN0p0cVZ4OGxMOXB0bGEtWF94ZWtsd1VtR0xXeDRVTlVKcnhXVVZRS3lPN2ZXREF2TWdYSk1JY2ZsaGZuaTlNYk5KNE10N3hFcG5SMkNZOGJV?oc=5",
-   "source": "The Detroit News",
-   "region": "FX",
-   "published": "2026-12-11T21:10+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGtyVEt3WmYzM0tzaHl6TUJFcEZSZHhZR1c0Q2RBcXd6ek0tOW5lRFpWYV8tcHdXbEs4RUg2UFlLZUh2MXJhRV9RLU5sVTQwS1l2T0JRR2FlT1lRck5TNndZOUxUbXlraFZKdGZTenI1aGVQckRDTHVwRjVHOFNjeFVyTFNkRTFhV2VyNl9QRk55ZFVxMVpUOFUxdjA5dE5lRnhyS2ppNnhWbktPTmc1bXBqX0ZGZEhOaEJCUzhZVVQ4LVFkU2U1aw?oc=5",
    "source": "www.stonex.com",
    "region": "FX",
    "published": "2026-12-11T21:07+02:00",
    "breaking": true,
-   "tickers": []
-  },
-  {
-   "title": "Kyiv blast kills general, Ukraine calls attack terrorism",
-   "url": "https://www.investing.com/news/commodities-news/kyiv-blast-kills-general-ukraine-calls-attack-terrorism-5082272",
-   "source": "Investing.com Commodities",
-   "region": "FX",
-   "published": "2026-12-11T21:06+02:00",
-   "breaking": false,
    "tickers": []
   },
   {
@@ -388,7 +406,7 @@
    "source": "CNBC Africa",
    "region": "SA",
    "published": "2026-12-11T20:52+02:00",
-   "breaking": true,
+   "breaking": false,
    "tickers": []
   },
   {
@@ -442,15 +460,6 @@
    "source": "CNBC",
    "region": "US",
    "published": "2026-12-11T20:22+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
-   "url": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "region": "US",
-   "published": "2026-12-11T20:15+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -937,15 +946,6 @@
    "source": "New Era",
    "region": "SA",
    "published": "2026-12-11T16:21+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oil tumbles 5% to lowest since August as Iran war risk premium fades",
-   "url": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834",
-   "source": "Investing.com Commodities",
-   "region": "FX",
-   "published": "2026-12-11T16:18+02:00",
    "breaking": false,
    "tickers": []
   },
