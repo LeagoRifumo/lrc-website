@@ -32,7 +32,7 @@
    },
    "t": "ANH.JO",
    "lists": [],
-   "idea": "Technical setups",
+   "idea": null,
    "v": "HOLD",
    "iv": "HOLD",
    "lrc_rating": null,
@@ -233,7 +233,7 @@
    "lists": [
     "Investment BUY"
    ],
-   "idea": null,
+   "idea": "Score leaders",
    "v": "HOLD",
    "iv": "BUY",
    "lrc_rating": null,
@@ -426,7 +426,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "STRONG SELL",
+   "iv": "SELL",
    "lrc_rating": null,
    "covered": false
   },
@@ -462,12 +462,14 @@
     "to": "2026-11-10"
    },
    "t": "OMN.JO",
-   "lists": [],
+   "lists": [
+    "Trading BUY"
+   ],
    "idea": null,
    "v": "BUY",
    "iv": "HOLD",
    "lrc_rating": null,
-   "covered": false
+   "covered": true
   },
   {
    "date": "2026-11-09",
@@ -622,7 +624,7 @@
     "Trading BUY"
    ],
    "idea": "Technical setups",
-   "v": "BUY",
+   "v": "STRONG BUY",
    "iv": "HOLD",
    "lrc_rating": null,
    "covered": true
@@ -704,7 +706,7 @@
    "lists": [
     "Investment BUY"
    ],
-   "idea": null,
+   "idea": "Score leaders",
    "v": "HOLD",
    "iv": "BUY",
    "lrc_rating": null,
@@ -830,7 +832,7 @@
    "lists": [
     "Investment BUY"
    ],
-   "idea": null,
+   "idea": "Score leaders",
    "v": "HOLD",
    "iv": "BUY",
    "lrc_rating": null,
@@ -866,7 +868,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "HOLD",
+   "iv": "BUY",
    "lrc_rating": null,
    "covered": false
   },
@@ -980,7 +982,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "HOLD",
+   "iv": "BUY",
    "lrc_rating": null,
    "covered": false
   },
@@ -1048,45 +1050,11 @@
    "lists": [
     "Investment BUY"
    ],
-   "idea": null,
+   "idea": "Score leaders",
    "v": "HOLD",
    "iv": "BUY",
    "lrc_rating": null,
    "covered": true
-  },
-  {
-   "date": "2026-11-17",
-   "ticker": "RNI",
-   "name": "Reinet",
-   "when": "Not stated",
-   "period": "Expected date (market data feed) — confirm on SENS",
-   "quarter": "",
-   "eps_forecast": "",
-   "market_cap_bn": 85.6,
-   "reported": true,
-   "result": null,
-   "eps_actual": null,
-   "eps_est": null,
-   "surprise": null,
-   "heps": null,
-   "heps_prior": null,
-   "unit": null,
-   "change": null,
-   "measure": null,
-   "dps": null,
-   "source": null,
-   "px_move": {
-    "move": 0.0242,
-    "from": "2026-11-16",
-    "to": "2026-11-18"
-   },
-   "t": "RNI.JO",
-   "lists": [],
-   "idea": null,
-   "v": "HOLD",
-   "iv": "HOLD",
-   "lrc_rating": null,
-   "covered": false
   },
   {
    "date": "2026-11-17",
@@ -1122,10 +1090,46 @@
     "to": "2026-11-18"
    },
    "t": "CML.JO",
-   "lists": [],
+   "lists": [
+    "Trading SELL"
+   ],
    "idea": null,
    "v": "SELL",
    "iv": "SELL",
+   "lrc_rating": null,
+   "covered": true
+  },
+  {
+   "date": "2026-11-17",
+   "ticker": "RNI",
+   "name": "Reinet",
+   "when": "Not stated",
+   "period": "Expected date (market data feed) — confirm on SENS",
+   "quarter": "",
+   "eps_forecast": "",
+   "market_cap_bn": 85.6,
+   "reported": true,
+   "result": null,
+   "eps_actual": null,
+   "eps_est": null,
+   "surprise": null,
+   "heps": null,
+   "heps_prior": null,
+   "unit": null,
+   "change": null,
+   "measure": null,
+   "dps": null,
+   "source": null,
+   "px_move": {
+    "move": 0.0242,
+    "from": "2026-11-16",
+    "to": "2026-11-18"
+   },
+   "t": "RNI.JO",
+   "lists": [],
+   "idea": null,
+   "v": "HOLD",
+   "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
   },
@@ -1304,7 +1308,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "SELL",
+   "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
   },
@@ -1497,49 +1501,6 @@
   },
   {
    "date": "2026-11-23",
-   "ticker": "NTC",
-   "name": "Netcare",
-   "when": "Not stated",
-   "period": "Year to 30 Sep 2026",
-   "quarter": "",
-   "eps_forecast": "",
-   "market_cap_bn": 21.8,
-   "reported": true,
-   "result": null,
-   "eps_actual": null,
-   "eps_est": null,
-   "surprise": null,
-   "heps": null,
-   "heps_prior": null,
-   "unit": "c",
-   "change": null,
-   "measure": "HEPS",
-   "dps": 56.0,
-   "source": "Netcare SENS — Annual results for the year ended 30 September 2026 and cash dividend declaration (23 Nov 2026), via InsidEntity https://www.insidentity.com/netcare-annual-results-for-the-year-ended-30-september-2026-and-cash-dividend-declaration/ (adjusted HEPS up 17.1% to 160.6c; unadjusted HEPS not shown in the source read; final dividend 56.0c, total dividends for the year 100.0c)",
-   "has_res": true,
-   "desk": true,
-   "rev_actual": 27440000000,
-   "rev_prior": 26344000000,
-   "g": "given",
-   "headline": "Adjusted HEPS up 17.1% to 160.6c on revenue up 4.2% to R27.4bn; dividend up 17.6% to 100c; qualitative outlook only",
-   "rev_yoy": 0.0416,
-   "px_move": {
-    "move": 0.0461,
-    "from": "2026-11-20",
-    "to": "2026-11-24"
-   },
-   "t": "NTC.JO",
-   "lists": [
-    "Trading BUY"
-   ],
-   "idea": null,
-   "v": "BUY",
-   "iv": "HOLD",
-   "lrc_rating": null,
-   "covered": true
-  },
-  {
-   "date": "2026-11-23",
    "ticker": "ARL",
    "name": "Astral Foods",
    "when": "Not stated",
@@ -1611,6 +1572,47 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
+   "iv": "HOLD",
+   "lrc_rating": null,
+   "covered": false
+  },
+  {
+   "date": "2026-11-23",
+   "ticker": "NTC",
+   "name": "Netcare",
+   "when": "Not stated",
+   "period": "Year to 30 Sep 2026",
+   "quarter": "",
+   "eps_forecast": "",
+   "market_cap_bn": 21.8,
+   "reported": true,
+   "result": null,
+   "eps_actual": null,
+   "eps_est": null,
+   "surprise": null,
+   "heps": null,
+   "heps_prior": null,
+   "unit": "c",
+   "change": null,
+   "measure": "HEPS",
+   "dps": 56.0,
+   "source": "Netcare SENS — Annual results for the year ended 30 September 2026 and cash dividend declaration (23 Nov 2026), via InsidEntity https://www.insidentity.com/netcare-annual-results-for-the-year-ended-30-september-2026-and-cash-dividend-declaration/ (adjusted HEPS up 17.1% to 160.6c; unadjusted HEPS not shown in the source read; final dividend 56.0c, total dividends for the year 100.0c)",
+   "has_res": true,
+   "desk": true,
+   "rev_actual": 27440000000,
+   "rev_prior": 26344000000,
+   "g": "given",
+   "headline": "Adjusted HEPS up 17.1% to 160.6c on revenue up 4.2% to R27.4bn; dividend up 17.6% to 100c; qualitative outlook only",
+   "rev_yoy": 0.0416,
+   "px_move": {
+    "move": 0.0461,
+    "from": "2026-11-20",
+    "to": "2026-11-24"
+   },
+   "t": "NTC.JO",
+   "lists": [],
+   "idea": null,
+   "v": "BUY",
    "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
@@ -1925,7 +1927,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "SELL",
+   "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
   },
@@ -2395,7 +2397,7 @@
    },
    "t": "VKE.JO",
    "lists": [],
-   "idea": "Score leaders",
+   "idea": "Technical setups",
    "v": "HOLD",
    "iv": "BUY",
    "lrc_rating": null,
@@ -2700,7 +2702,7 @@
    "lists": [],
    "idea": null,
    "v": "BUY",
-   "iv": "BUY",
+   "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
   },
@@ -2739,7 +2741,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "SELL",
+   "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
   },
@@ -2844,7 +2846,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "BUY",
+   "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
   },
@@ -2911,7 +2913,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "STRONG SELL",
+   "iv": "SELL",
    "rev_est": 0,
    "rev_est_low": 0,
    "rev_est_high": 0,
@@ -2967,6 +2969,6 @@
   }
  ],
  "note": "Partial list; December and early January are a quiet reporting period. In the 5 Dec 2026 - 9 Jan 2027 window: Glencore's annual investor update (7 Dec) and Standard Bank's FY26 pre-close call, moved to 10 Dec at 17:00 SAST per the company's investor calendar (previously listed as 14 Dec). Already released before this window: FirstRand's interim trading update (3 Dec), Nedbank and Resilient pre-close updates (1 Dec), Sabvest's trading statement (2 Dec; results mid-to-late March 2027). Just after the window: Tharisa Q1 production (12 Jan, indicative) and Richemont Q3 sales (14 Jan). No company-published date in the window was found for the other LRC watchlist names, Anglo American, Sasol, Sappi, Investec, Capitec, Mr Price, Cashbuild, Alphamin or ArcelorMittal SA.",
- "synced": "2026-12-12T06:19+02:00",
+ "synced": "2026-12-12T06:55+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
