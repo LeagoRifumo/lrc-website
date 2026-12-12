@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-12T02:55:48+00:00",
+ "generated": "2026-12-12T06:23:49+00:00",
  "date": "2026-12-12",
  "agent": "LRC Forex Scorecard",
  "asOf": {
   "macro": "2026-12-11T21:45:00+02:00",
-  "scan": "2026-12-12T04:54+02:00",
+  "scan": "2026-12-12T08:23+02:00",
   "cot": "2026-12-08"
  },
  "cols": [
@@ -117,8 +117,8 @@
    "sym": "CHF=X",
    "g": "Majors",
    "kind": "fx",
-   "px": 0.863,
-   "chg": 0.011237,
+   "px": 0.8625,
+   "chg": -0.002948,
    "cells": {
     "trend": 2,
     "season": 0,
@@ -265,8 +265,8 @@
    "sym": "GBPCHF=X",
    "g": "Crosses",
    "kind": "fx",
-   "px": 1.1148,
-   "chg": 0.001042,
+   "px": 1.1147,
+   "chg": -0.001639,
    "cells": {
     "trend": 2,
     "season": 0,
@@ -302,8 +302,8 @@
    "sym": "CADCHF=X",
    "g": "Commodity crosses",
    "kind": "fx",
-   "px": 0.5999,
-   "chg": -0.000866,
+   "px": 0.5993,
+   "chg": -0.001865,
    "cells": {
     "trend": 2,
     "season": 0,
@@ -488,7 +488,7 @@
    "g": "Commodity crosses",
    "kind": "fx",
    "px": 0.5623,
-   "chg": -0.001704,
+   "chg": 0.001211,
    "cells": {
     "trend": -1,
     "season": 0,
@@ -524,8 +524,8 @@
    "sym": "EURAUD=X",
    "g": "Crosses",
    "kind": "fx",
-   "px": 1.6524,
-   "chg": 0.001497,
+   "px": 1.6522,
+   "chg": -0.003174,
    "cells": {
     "trend": 1,
     "season": 0,
@@ -783,8 +783,8 @@
    "sym": "EURCAD=X",
    "g": "Crosses",
    "kind": "fx",
-   "px": 1.5501,
-   "chg": -0.003798,
+   "px": 1.5507,
+   "chg": 0.000284,
    "cells": {
     "trend": -2,
     "season": 0,
@@ -968,8 +968,8 @@
    "sym": "SI=F",
    "g": "Precious metals",
    "kind": "metal",
-   "px": 43.885,
-   "chg": -0.00041,
+   "px": 43.682,
+   "chg": -0.005034,
    "cells": {
     "trend": -2,
     "season": 1,
@@ -1005,8 +1005,8 @@
    "sym": "GC=F",
    "g": "Precious metals",
    "kind": "metal",
-   "px": 3753.4,
-   "chg": 0.002029,
+   "px": 3743.7,
+   "chg": -0.000561,
    "cells": {
     "trend": -2,
     "season": 1,
@@ -1043,7 +1043,7 @@
    "g": "Rand",
    "kind": "fx",
    "px": 18.794,
-   "chg": -0.005304,
+   "chg": -0.009628,
    "cells": {
     "trend": -1,
     "season": -1,
