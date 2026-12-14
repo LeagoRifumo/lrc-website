@@ -409,7 +409,13 @@
     const pos = Math.max(0, Math.min(100, 50 + (gap * -1) * 125)); // price vs value: left = cheap
     const lo = Math.min(tg.low ?? blend, price), hi = Math.max(tg.high ?? blend, price), span = (hi - lo) || 1;
     const X = v => ((v - lo) / span * 100).toFixed(1);
-    const verdict = gap >= 0.2 ? ['cheap', `looks <b>cheap</b>: our model estimate is ${pc(gap, 0)} above today's price`] : gap <= -0.2 ? ['exp', `looks <b>expensive</b>: today's price is ${pc(-gap, 0).replace('+', '')} above our model estimate`] : ['fair', `looks <b>fairly priced</b>: today's price is within 20% of our model estimate (${pc(gap, 0)})`];
+    // the sentence follows the same verdict as the header badge (r.val), which needs more than a 20% gap
+    const V_ = r.val || (gap >= 0.2 ? 'UNDERVALUED' : gap <= -0.2 ? 'OVERVALUED' : 'FAIR');
+    const verdict = V_ === 'UNDERVALUED' ? ['cheap', `looks <b>cheap</b>: our model estimate is ${pc(gap, 0)} above today's price`]
+      : V_ === 'OVERVALUED' ? ['exp', gap < 0 ? `looks <b>expensive</b>: today's price is ${pc(-gap, 0).replace('+', '')} above our model estimate` : `looks <b>expensive</b> for its sector on the ratios, even though the model estimate is ${pc(gap, 0)} from today's price`]
+      : gap >= 0.2 ? ['fair', `is classed <b>fairly priced</b>: the model estimate is ${pc(gap, 0)} above today's price, but not all of our cheapness checks agree (see the note below)`]
+      : gap <= -0.2 ? ['fair', `is classed <b>fairly priced</b>: the price is ${pc(-gap, 0).replace('+', '')} above the model estimate, but the ratios do not confirm it is expensive`]
+      : ['fair', `looks <b>fairly priced</b>: today's price is within 20% of our model estimate (${pc(gap, 0)})`];
     const rows = meth.map(([k, l, pl, an]) => `<div class="az-m"><div class="az-m-top"><b>${l}</b><span>${px(tg[k], c)}</span><em class="${tg[k] >= price ? 'up' : 'dn'}">${pc(tg[k] / price - 1, 0)}</em></div><p>${P() ? pl : an}</p></div>`).join('');
     const rev = ok(tg.implied_growth) ? `<div class="az-m az-rev"><div class="az-m-top"><b>Reverse DCF — what today's price assumes</b><span>${pp(tg.implied_growth, 0)} a year</span></div><p>${P() ? `To be worth today's price, ${esc(r.n)} would need to grow its spare cash by about <b>${pp(tg.implied_growth, 0)} a year</b> for five years. ${ok(inp.rev_cagr) ? `Over the last five years its sales grew about ${pp(inp.rev_cagr, 0)} a year. ` : ''}If the needed growth is much higher than what it has achieved, the market is being optimistic.` : `Solves for the 5-year FCF growth that equates DCF value to price, at r = ${pp(inp.r, 1)} and g∞ = ${pp(inp.g_term, 1)}. Shown, not averaged.${ok(inp.rev_cagr) ? ` 5-yr revenue CAGR: ${pp(inp.rev_cagr, 1)}.` : ''}`}</p></div>` : '';
     const assum = ok(inp.r) ? (P() ? `<details class="az-learn"><summary>What goes into these models?</summary><ul>
@@ -477,12 +483,12 @@
     const has = k => (rows[k] || []).some(ok);
     const show = lines.filter(l => has(l[0]) && (l[0] !== 'nii' || FIN(r)) && (!P() || KEY_LINES[FSV.st].includes(l[0])));
     const yr = s => per === 'annual' ? s.slice(0, 4) : s.slice(0, 7);
-    const n = dates.length, from = P() ? Math.max(0, n - 5) : 0;
-    const dd = dates.slice(from);
+    const n = dates.length, used = dates.map((_, i) => i).filter(i => show.some(([k]) => ok((rows[k] || [])[i])));   // skip periods with no figures for these lines
+    const cols = P() ? used.slice(-5) : used, dd = cols.map(i => dates[i]);
     const yAgo = (() => { const t = new Date(dates[n - 1]) - 365 * 864e5; let j = -1, best = 50 * 864e5; dates.forEach((x, i) => { const g = Math.abs(new Date(x) - t); if (g < best) { best = g; j = i; } }); return j; })();
     const tbl = `<div class="az-tw"><table class="az-tbl az-fst"><thead><tr><th>${per === 'annual' ? 'Year ending' : 'Period ending'}</th>${dd.map(x => `<th>${yr(x)}</th>`).join('')}${!P() && n > 1 ? '<th title="Latest period vs the same period a year earlier">Y/Y</th>' : ''}</tr></thead><tbody>` +
-      show.map(([k, l]) => { const v = rows[k].slice(from), last = rows[k][n - 1], prev = yAgo >= 0 ? rows[k][yAgo] : null;
-        const ex = LX[k] ? LX[k][P() ? 0 : 1] : '';
+      show.map(([k, l]) => { const v = cols.map(i => rows[k][i]), last = rows[k][n - 1], prev = yAgo >= 0 ? rows[k][yAgo] : null;
+        const dk = ((fs.derived || {})[per] || {})[k], ex = (LX[k] ? LX[k][P() ? 0 : 1] : '') + (dk && dk.length && (fs.derived_note || {})[k] ? ` <i>Some periods worked out by LRC: ${esc(fs.derived_note[k])}.</i>` : '');
         const fmt = x => !ok(x) ? '—' : /^eps/.test(k) ? px(x, c) : k === 'shares' || k === 'so' ? NF(x / 1e6, 0) + ' m' : big(x, c);
         return `<tr data-k="${k}"><td><details><summary>${esc(l)}</summary><p>${ex}</p></details></td>${v.map(x => `<td class="n${ok(x) && x < 0 ? ' neg' : ''}">${fmt(x)}</td>`).join('')}${!P() && n > 1 ? `<td class="n">${ok(last) && ok(prev) && prev !== 0 ? pc((last - prev) / Math.abs(prev), 0) : '—'}</td>` : ''}</tr>`; }).join('') + '</tbody></table></div>';
     const chartK = FSV.st === 'is' ? (has('rev') ? 'rev' : 'ni') : FSV.st === 'bs' ? 'eq' : 'fcf';
@@ -532,7 +538,7 @@
     return `<div class="az-chart"><div class="az-leg"><span><i class="b1"></i>${esc(names[k1] || k1)}</span><span><i class="b2"></i>${esc(names[k2] || k2)}</span></div><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(names[k1])} and ${esc(names[k2])} by period"><line x1="${pad}" x2="${W}" y1="${y0}" y2="${y0}" class="ax"/>${g}<text x="2" y="14" class="lab">${big(mx, c)}</text></svg></div>`;
   }
   function ratioHistory(fs, c) {
-    const A = fs.annual, R = A.rows, n = A.dates.length, from = Math.max(0, n - 8), D = A.dates.slice(from);
+    const A = fs.annual, R = A.rows, n = A.dates.length, from = Math.max(0, n - 8), D = A.dates.slice(from);   // (empty years are dropped below)
     const v = (k, i) => (R[k] || [])[i];
     const div = (a, b) => ok(a) && ok(b) && b !== 0 ? a / b : null;
     const RH = [
@@ -548,13 +554,15 @@
       ['Cash conversion', i => v('ni', i) > 0 ? div(v('cfo', i), v('ni', i)) : null, 'x', 'CFO ÷ net income; ≥ 1 = earnings backed by cash'],
       ['FCF margin', i => div(v('fcf', i), v('rev', i)), 'p', 'Free cash flow ÷ revenue'],
       ['Capex / revenue', i => ok(v('capex', i)) ? div(Math.abs(v('capex', i)), v('rev', i)) : null, 'p', 'Capital intensity'],
-      ['Share-based pay / revenue', i => div(v('sbc', i), v('rev', i)), 'p', 'Dilution cost hidden from FCF'],
+      ['Share-based pay / revenue', i => ok(v('sbc', i)) ? div(Math.abs(v('sbc', i)), v('rev', i)) : null, 'p', 'Dilution cost hidden from FCF'],
       ['Payout (cash)', i => v('ni', i) > 0 && ok(v('div', i)) ? Math.abs(v('div', i)) / v('ni', i) : null, 'p', 'Dividends paid ÷ net income'],
-      ['Share count change', i => i > 0 && ok(v('shares', i)) && ok(v('shares', i - 1)) && v('shares', i - 1) ? v('shares', i) / v('shares', i - 1) - 1 : null, 'c', 'Y/Y change in diluted shares; negative = buybacks']
-    ];
+      ['Share count change', i => { const k = ok(v('shares', i)) && ok(v('shares', i - 1)) ? 'shares' : 'so'; return i > 0 && ok(v(k, i)) && ok(v(k, i - 1)) && v(k, i - 1) ? v(k, i) / v(k, i - 1) - 1 : null; }, 'c', 'Y/Y change in diluted shares (shares in issue where the feed has no diluted count); negative = buybacks']
+    ].filter(x => !FIN(CUR.d.row) || !['Gross margin', 'Debt / equity', 'Net debt / EBITDA', 'Interest cover', 'Current ratio', 'FCF margin'].includes(x[0]));   // not meaningful for banks and insurers
     const f = (x, t) => !ok(x) ? '—' : t === 'p' ? pp(x, 1) : t === 'c' ? pc(x, 1) : NF(x, 2) + 'x';
-    const body = RH.map(([l, fn, t, hlp]) => { const vals = D.map((_, j) => fn(from + j)); if (!vals.some(ok)) return ''; return `<tr><td><details><summary>${l}</summary><p>${hlp}</p></details></td>${vals.map(x => `<td class="n">${f(x, t)}</td>`).join('')}</tr>`; }).join('');
-    return body ? `<h4 class="az-h4">Ratio history (computed from the statements)</h4><div class="az-tw"><table class="az-tbl az-fst"><thead><tr><th>Year</th>${D.map(x => `<th>${x.slice(0, 4)}</th>`).join('')}</tr></thead><tbody>${body}</tbody></table></div><p class="az-note">Year-end balances (not averages); may differ slightly from the scanner's trailing-12-month ratios.</p>` : '';
+    const M = RH.map(([l, fn, t, hlp]) => [l, D.map((_, j) => fn(from + j)), t, hlp]);
+    const keepC = D.map((_, j) => M.some(x => ok(x[1][j])));
+    const body = M.map(([l, vals, t, hlp]) => { if (!vals.some(ok)) return ''; return `<tr><td><details><summary>${l}</summary><p>${hlp}</p></details></td>${vals.map((x, j) => keepC[j] ? `<td class="n">${f(x, t)}</td>` : '').join('')}</tr>`; }).join('');
+    return body ? `<h4 class="az-h4">Ratio history (computed from the statements)</h4><div class="az-tw"><table class="az-tbl az-fst"><thead><tr><th>Year</th>${D.map((x, j) => keepC[j] ? `<th>${x.slice(0, 4)}</th>` : '').join('')}</tr></thead><tbody>${body}</tbody></table></div><p class="az-note">Year-end balances (not averages); may differ slightly from the scanner's trailing-12-month ratios.</p>` : '';
   }
 
   /* ---------- price & chart ---------- */

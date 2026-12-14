@@ -50,14 +50,25 @@ def main():
         report.append({'name': name, 'file': f, 'age_hours': round(h, 1) if h is not None else None, 'limit_hours': lim, 'ok': okay})
         if not okay: problems.append(f'- **{name}** (`docs/data/{f}`) — last updated {"never / unreadable" if h is None else f"{h:.0f} hours ago"} (limit {lim} h). Runs from: {who}.')
     # financial statements: most companies refreshed in the last 9 days
-    fs = glob.glob(P('docs', 'data', 'fs', '*.json')); cut = (NOW.date() - dt.timedelta(days=9)).isoformat(); fresh = 0
+    fs = glob.glob(P('docs', 'data', 'fs', '*.json')); cut = (NOW.date() - dt.timedelta(days=9)).isoformat(); fresh = 0; has_rev = n_fs = 0
     for p in fs:
-        try: fresh += (json.load(open(p)).get('updated') or '') >= cut
+        try:
+            j = json.load(open(p)); fresh += (j.get('updated') or '') >= cut
+            R = (j.get('annual') or {}).get('rows') or {}
+            if R: n_fs += 1; has_rev += (R.get('rev') or [None])[-1] is not None
         except Exception: pass
     sc = load('scan/stocks.json') or {}; n = len(sc.get('rows') or [])
     ok_fs = n and fresh >= 0.70 * n
     report.append({'name': 'Financial statements', 'fresh': fresh, 'companies': n, 'ok': bool(ok_fs)})
     if not ok_fs: problems.append(f'- **Financial statements** — only {fresh} of {n} companies refreshed in the last 9 days. Runs from: statements.yml (daily 05:23).')
+    # content, not just freshness: Yahoo silently dropped revenue / EPS in Dec 2026 and the files stayed "fresh"
+    ok_rev = n_fs and has_rev >= 0.85 * n_fs
+    report.append({'name': 'Statements: latest revenue present', 'with_revenue': has_rev, 'files': n_fs, 'ok': bool(ok_rev)})
+    if not ok_rev: problems.append(f'- **Financial statements content** — only {has_rev} of {n_fs} companies have revenue for their latest year. The data feed may have renamed or dropped a line: run statements.py --probe AAPL. Runs from: statements.yml.')
+    n_us = sum(1 for r in sc.get('rows') or [] if r.get('m') == 'US')
+    ok_n = n_us >= 1800   # normally ~2,400 New York companies; far fewer means a listing feed failed (Dec 2026: NYSE dropped out)
+    report.append({'name': 'Scanner coverage', 'us_companies': n_us, 'ok': bool(ok_n)})
+    if not ok_n: problems.append(f'- **Scanner coverage** — only {n_us} New York companies scored (normally ~2,400). A listing feed probably failed (universe.py). Runs from: scanner.yml.')
     # track record snapshot
     snaps = sorted(glob.glob(P('docs', 'data', 'track', 'snap', '*.json')))
     last = os.path.basename(snaps[-1])[:10] if snaps else ''

@@ -330,7 +330,7 @@ def main():
         v = {k: f.get(k) for k in ('fpe', 'tpe', 'peg', 'ps', 'pb', 'pfcf', 'ev_ebitda', 'rev_growth', 'eps_growth', 'eps_growth_fwd', 'eps_growth_next',
                                     'gross_margin', 'op_margin', 'profit_margin', 'roe', 'roa', 'de', 'current_ratio', 'quick_ratio', 'fcf_margin',
                                     'net_cash_pct', 'div_yield', 'payout', 'short_float', 'insiders', 'inst', 'beta')}
-        v.update({'rev_cagr3': cagr3(ts.get('annualTotalRevenue')), 'eps_cagr3': cagr3(ts.get('annualDilutedEPS')),
+        v.update({'rev_cagr3': cagr3(ts.get('annualTotalRevenue')), 'eps_cagr3': cagr3(ts.get('annualDilutedEPS')) or cagr3(ts.get('annualNetIncome')),   # feed dropped EPS in Dec 2026: profit growth stands in
                   'rec_mean': f.get('rec_mean') if f.get('n_analysts') else None,
                   'tgt_up': (f['target_median'] / t['price'] - 1) if f.get('target_median') and f.get('n_analysts') else None,
                   'net_upgrades': (sum(a.get('action') == 'up' for a in acts) - sum(a.get('action') == 'down' for a in acts)) if acts else None,

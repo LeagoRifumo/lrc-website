@@ -29,10 +29,17 @@ def http(url, data=None, headers=None, timeout=40):
 def us_nasdaq():
     """Nasdaq screener: all US-listed stocks with market cap. Returns {symbol: name}."""
     out = {}
+    us_nasdaq.failed = []
     for ex in ('nasdaq', 'nyse', 'amex'):
         try:
-            j = json.loads(http(f'https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=10000&exchange={ex}&download=true',
-                                headers={'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'}))
+            for k in range(3):   # the screener times out now and then: retry before giving up on an exchange
+                try:
+                    j = json.loads(http(f'https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=10000&exchange={ex}&download=true',
+                                        headers={'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'}, timeout=90))
+                    break
+                except Exception:
+                    if k == 2: raise
+                    time.sleep(10 * (k + 1))
             rows = (j.get('data') or {}).get('rows') or []
             for r in rows:
                 s = (r.get('symbol') or '').strip().upper().replace('/', '-').replace('^', '')
@@ -47,7 +54,7 @@ def us_nasdaq():
                     out[s] = (nm, cap, (r.get('sector') or '').strip())
             print(f'  nasdaq screener {ex}: {len(rows)} listed')
         except Exception as e:
-            print('  nasdaq screener failed', ex, repr(e)[:120])
+            print('  nasdaq screener failed', ex, repr(e)[:120]); us_nasdaq.failed.append(ex)
     ranked = sorted(out.items(), key=lambda kv: -kv[1][1])[:US_MAX]
     return {s: v[0] for s, v in ranked}
 
@@ -93,6 +100,12 @@ def build(y, cfg):
                     us.setdefault(sym.upper().replace('.', '-'), name.strip())
             except Exception as e: print('  list failed', url, repr(e)[:80])
     if len(us) < 400 and old.get('US'): us = old['US']; print('  using the cached US list')
+    elif old.get('US') and (getattr(us_nasdaq, 'failed', None) or len(us) < 0.85 * len(old['US'])):
+        # one exchange failed (Dec 2026: NYSE timed out and ~1,000 companies, JPM among them, vanished for a run):
+        # keep last run's names so a feed hiccup never deletes companies from the scanner
+        n0 = len(us)
+        for s_, n_ in old['US'].items(): us.setdefault(s_, n_)
+        print(f'  screener incomplete ({getattr(us_nasdaq, "failed", [])}); kept {len(us) - n0} names from the cached list')
     jse = {s: n for s, n, sec in cfg['jse']}
     found = jse_yahoo(y)
     for s, n in found.items(): jse.setdefault(s, n)

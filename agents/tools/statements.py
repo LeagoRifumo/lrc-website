@@ -18,7 +18,7 @@ OUT = P('docs', 'data', 'fs')
 
 # (key, label, statement, yahoo type, kind) kind: m = money, e = per share, s = share count
 LINES = [
-    ('rev', 'Revenue', 'is', 'TotalRevenue', 'm'),
+    ('rev', 'Revenue', 'is', ['TotalRevenue', 'OperatingRevenue'], 'm'),
     ('cogs', 'Cost of revenue', 'is', 'CostOfRevenue', 'm'),
     ('gp', 'Gross profit', 'is', 'GrossProfit', 'm'),
     ('sga', 'Selling, general & admin', 'is', 'SellingGeneralAndAdministration', 'm'),
@@ -30,10 +30,10 @@ LINES = [
     ('pti', 'Profit before tax', 'is', 'PretaxIncome', 'm'),
     ('tax', 'Tax', 'is', 'TaxProvision', 'm'),
     ('ni', 'Net income (to shareholders)', 'is', 'NetIncomeCommonStockholders', 'm'),
-    ('ebitda', 'EBITDA', 'is', 'EBITDA', 'm'),
+    ('ebitda', 'EBITDA', 'is', ['EBITDA', 'NormalizedEBITDA'], 'm'),
     ('eps', 'EPS (diluted)', 'is', 'DilutedEPS', 'e'),
     ('eps_b', 'EPS (basic)', 'is', 'BasicEPS', 'e'),
-    ('shares', 'Diluted shares', 'is', 'DilutedAverageShares', 's'),
+    ('shares', 'Diluted shares', 'is', ['DilutedAverageShares', 'BasicAverageShares'], 's'),
     ('cash', 'Cash & short-term investments', 'bs', 'CashCashEquivalentsAndShortTermInvestments', 'm'),
     ('recv', 'Receivables', 'bs', 'AccountsReceivable', 'm'),
     ('inv', 'Inventory', 'bs', 'Inventory', 'm'),
@@ -92,8 +92,14 @@ def load(p, d=None):
     except Exception: return d
 
 
+# Yahoo type names per line: the first is preferred, later ones fill gaps. In Dec 2026 Yahoo stopped publishing
+# TotalRevenue, EBITDA, DilutedEPS, BasicEPS and the average share counts; OperatingRevenue and NormalizedEBITDA still come through.
+YT = lambda l: l[3] if isinstance(l[3], list) else [l[3]]
+DERIVED_NOTE = {'ebitda': 'operating income + depreciation & amortisation', 'eps': 'net income ÷ shares in issue (the feed no longer publishes EPS)'}
+
+
 def yahoo_fs(y, sym):
-    types = [pre + l[3] for pre in ('annual', 'quarterly') for l in LINES]
+    types = [pre + t for pre in ('annual', 'quarterly') for l in LINES for t in YT(l)]
     out = {}
     for i in range(0, len(types), 24):
         chunk = types[i:i + 24]
@@ -136,9 +142,11 @@ def build(sym, ys, sec, prev=None):
     for per in ('annual', 'quarterly'):
         table = {}
         for key, label, st, yt, kind in LINES:
-            for d, v, c in ys.get(per + yt, []):
-                table.setdefault(key, {})[d] = v
-                if kind == 'm' and c: curs[c] = curs.get(c, 0) + 1
+            for t_ in (yt if isinstance(yt, list) else [yt]):
+                for d, v, c in ys.get(per + t_, []):
+                    if d in table.get(key, {}): continue   # an earlier (preferred) type already has this date
+                    table.setdefault(key, {})[d] = v
+                    if kind == 'm' and c: curs[c] = curs.get(c, 0) + 1
         if per == 'annual' and sec:
             yd = sorted({d for r in table.values() for d in r})
             added = False
@@ -153,12 +161,27 @@ def build(sym, ys, sec, prev=None):
                     table.setdefault(key, {})[end] = v; added = True
             if added: out['src'].append('SEC EDGAR 10-K filings (older years)')
         if prev and (prev.get(per) or {}).get('dates'):
-            pd_ = prev[per]['dates']; have = sorted({d for r in table.values() for d in r})
-            for i, d in enumerate(pd_):
-                if have and d >= have[0]: continue   # only years older than what we have now
-                if any(abs((dt.date.fromisoformat(d) - dt.date.fromisoformat(x)).days) <= 20 for x in have): continue
+            # keep what the sources no longer return: older years, and any line the feed has dropped for a period we
+            # still have (fresh figures always win; derived lines are worked out again below)
+            pder = (prev.get('derived') or {}).get(per) or {}
+            skip = {(k, d) for k, ds in (pder.items() if isinstance(pder, dict) else []) for d in ds}
+            have = sorted({d for r in table.values() for d in r})
+            for i, d in enumerate(prev[per]['dates']):
+                near = [x for x in have if abs((dt.date.fromisoformat(d) - dt.date.fromisoformat(x)).days) <= 20]
+                at = min(near, key=lambda x: abs((dt.date.fromisoformat(d) - dt.date.fromisoformat(x)).days)) if near else d
                 for k, vals in prev[per]['rows'].items():
-                    if i < len(vals) and vals[i] is not None: table.setdefault(k, {})[d] = vals[i]
+                    if (k, d) in skip or i >= len(vals) or vals[i] is None: continue
+                    if at not in table.get(k, {}): table.setdefault(k, {})[at] = vals[i]
+        # lines the feed no longer publishes, worked out from the statements (flagged in the file so the page can say so)
+        der = {}
+        for d in sorted({d for r in table.values() for d in r}):
+            g = lambda k: table.get(k, {}).get(d)
+            if g('ebitda') is None and g('op') is not None and g('da') is not None:
+                table.setdefault('ebitda', {})[d] = g('op') + abs(g('da')); der.setdefault('ebitda', []).append(d)
+            sh = g('shares') or g('so')
+            if g('eps') is None and g('ni') is not None and sh:
+                table.setdefault('eps', {})[d] = round(g('ni') / sh, 4); der.setdefault('eps', []).append(d)
+        if der: out.setdefault('derived', {})[per] = der
         dates = sorted({d for r in table.values() for d in r})
         keep = 10 if per == 'annual' else 8
         # drop date columns that only have one or two lines (stray restatements)
@@ -167,6 +190,7 @@ def build(sym, ys, sec, prev=None):
         out[per] = {'dates': dates, 'rows': rows}
     out['cur'] = max(curs, key=curs.get) if curs else None
     out['lines'] = [[k, l, st, kind] for k, l, st, yt, kind in LINES]
+    if out.get('derived'): out['derived_note'] = {k: DERIVED_NOTE[k] for k in sorted({k for v in out['derived'].values() for k in v})}
     return out
 
 
@@ -191,7 +215,10 @@ def main():
     age = {}
     for t, m in uni:
         o = load(os.path.join(OUT, t + '.json'))
-        age[t] = ((o or {}).get('updated') or '') if (o or {}).get('px_m') else ''   # files without monthly prices are refreshed first
+        R = ((o or {}).get('annual') or {}).get('rows') or {}
+        holes = bool(R) and ((R.get('rev') or [None])[-1] is None or (R.get('ni') or [None])[-1] is None)
+        # files without monthly prices, or missing the latest revenue / profit, are refreshed first
+        age[t] = ((o or {}).get('updated') or '') if (o or {}).get('px_m') and not holes else ''
     week = (dt.date.today() - dt.timedelta(days=6)).isoformat()
     need = sorted([x for x in uni if age[x[0]] < week], key=lambda x: age[x[0]])[:a.per_run]
     try: ciks = SECQ.cik_map()
@@ -206,7 +233,9 @@ def main():
         sec = None
         prev = load(os.path.join(OUT, t + '.json'))
         # SEC older years only change once a year: fetch them when missing or older than 90 days (keeps the run light)
-        sec_due = not prev or (prev.get('sec_date') or '') < (dt.date.today() - dt.timedelta(days=90)).isoformat()
+        pa = (prev or {}).get('annual') or {}
+        gap = any(all(((pa.get('rows') or {}).get(k) or [None] * (i + 1))[i] is None for k in ('rev', 'ni')) for i in range(len(pa.get('dates') or [])))
+        sec_due = not prev or (prev.get('sec_date') or '') < (dt.date.today() - dt.timedelta(days=7 if gap else 90)).isoformat()   # a year with no revenue or profit: retry SEC weekly
         if m == 'US' and t in ciks and sec_due:
             try: sec = sec_annual(ciks[t])
             except Exception as e: sec = None

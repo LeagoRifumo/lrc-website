@@ -78,13 +78,18 @@ class Yahoo:
 
     def timeseries(self, symbol):
         types = ['quarterlyTotalRevenue', 'quarterlyNetIncome', 'quarterlyOperatingIncome', 'quarterlyDilutedEPS',
-                 'annualTotalRevenue', 'annualNetIncome', 'annualOperatingIncome', 'annualFreeCashFlow', 'annualDilutedEPS']
+                 'annualTotalRevenue', 'annualNetIncome', 'annualOperatingIncome', 'annualFreeCashFlow', 'annualDilutedEPS',
+                 'quarterlyOperatingRevenue', 'annualOperatingRevenue']
         u = (f'https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{urllib.parse.quote(symbol)}?symbol={urllib.parse.quote(symbol)}'
              f'&type={",".join(types)}&period1=1577836800&period2={int(time.time())}&crumb={urllib.parse.quote(self.ensure_crumb())}')
         out = {}
         for x in json.loads(self.get(u))['timeseries']['result']:
             k = x['meta']['type'][0]
             out[k] = [{'date': v['asOfDate'], 'value': (v.get('reportedValue') or {}).get('raw'), 'currency': v.get('currencyCode')} for v in (x.get(k) or []) if v]
+        # Dec 2026: Yahoo stopped publishing TotalRevenue; OperatingRevenue carries the same top line
+        for per in ('annual', 'quarterly'):
+            alt = out.pop(per + 'OperatingRevenue', None)
+            if alt and not [z for z in out.get(per + 'TotalRevenue') or [] if z.get('value') is not None]: out[per + 'TotalRevenue'] = alt
         return out
 
 
