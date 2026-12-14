@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T21:45:00+02:00",
+ "generated": "2026-12-14T21:55:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -11,7 +11,7 @@
   "GB",
   "EU"
  ],
- "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months.",
+ "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) is from a release calendar, not yet confirmed by Statistics Canada.",
  "themes": [
   {
    "h": "Energy shock still driving inflation",
@@ -78,20 +78,6 @@
     }
    },
    "events": [
-    {
-     "date": "2026-12-09",
-     "time": "21:00",
-     "what": "FOMC rate decision + dot plot",
-     "high": true,
-     "series": "rate"
-    },
-    {
-     "date": "2026-12-10",
-     "time": "15:30",
-     "what": "CPI inflation · Nov 2026",
-     "high": true,
-     "series": "cpi"
-    },
     {
      "date": "2026-12-15",
      "time": "15:30",
@@ -2372,6 +2358,14 @@
    ],
    "news": [
     {
+     "date": "2026-12-14",
+     "h": "BoJ Tankan: big manufacturers' mood +27, highest since 1991",
+     "d": "Up from +24 and above the +26 forecast, a seventh straight rise; large non-manufacturers +36 (forecast +35). Firms expect conditions to soften in early 2027 (outlook +23) and plan 11.4% higher capex. It backs the expected 25bp hike on 18 Dec.",
+     "impact": "high",
+     "src": "Investing.com, 14 Dec 2026",
+     "url": "https://www.investing.com/news/economic-indicators/japan-business-sentiment-hits-35year-high-in-december-quarter-tankan-survey-5084292"
+    },
+    {
      "date": "2026-12-08",
      "h": "Reuters Tankan: factory mood slips from five-year high",
      "d": "Manufacturers fell to +23 from +27; non-manufacturers held at +35, a softening ahead of the BoJ Tankan on 14 Dec and the 18 Dec policy meeting.",
@@ -2410,14 +2404,6 @@
      "impact": "med",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/11/20/japan-inflation-cpi-october.html"
-    },
-    {
-     "date": "2026-11-16",
-     "h": "Economy shrinks 0.1% annualised in Q3",
-     "d": "Bad weather hurt consumption and energy imports dragged on trade.",
-     "impact": "med",
-     "src": "Admiral Markets",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/japan-gdp-q3-2026-yen-usdjpy-160"
     }
    ],
    "view": "The 1.50% hike looks pre-announced, so the yen's reaction depends on guidance toward 1.75–2.0%. With the Fed also hiking, the rate gap barely narrows. Intervention risk above 160–162 caps USD/JPY upside.",
@@ -2937,6 +2923,20 @@
      "dir": "slack",
      "src": null,
      "url": null
+    },
+    {
+     "k": null,
+     "name": "Business confidence (Tankan large manufacturers)",
+     "date": "2026-12-14",
+     "period": "Q4 2026",
+     "a": 27,
+     "f": 26,
+     "p": 24,
+     "unit": "",
+     "thr": 2,
+     "dir": "growth",
+     "src": "Bank of Japan via Investing.com",
+     "url": "https://www.investing.com/news/economic-indicators/japan-business-sentiment-hits-35year-high-in-december-quarter-tankan-survey-5084292"
     }
    ]
   },
@@ -3687,13 +3687,13 @@
    "next": {
     "date": "2027-01-27",
     "time": "16:45",
-    "expect": "First 2027 decision, with a new Monetary Policy Report. Forecasters are split on whether 2.75% is the peak."
+    "expect": "First 2027 decision, with a new Monetary Policy Report. After November CPI fell to 2.4% (core near 2%), markets price a hold and push the next hike to around September."
    },
-   "markets": "",
+   "markets": "USD/CAD ~1.443 after the CPI miss; 2-year yield 3.11% (14 Dec).",
    "ind": {
     "cpi": {
-     "v": "3.1%",
-     "p": "Oct 2026",
+     "v": "2.4%",
+     "p": "Nov 2026",
      "prev": "3.1%"
     },
     "core": {
@@ -3714,13 +3714,6 @@
    },
    "events": [
     {
-     "date": "2026-12-09",
-     "time": "16:45",
-     "what": "Bank of Canada rate decision",
-     "high": true,
-     "series": "rate"
-    },
-    {
      "date": "2026-12-14",
      "time": "15:30",
      "what": "CPI inflation · Nov 2026",
@@ -3733,6 +3726,12 @@
      "series": "unemp"
     },
     {
+     "date": "2027-01-18",
+     "time": "15:30",
+     "what": "CPI inflation · Dec 2026",
+     "series": "cpi"
+    },
+    {
      "date": "2027-01-27",
      "time": "16:45",
      "what": "Bank of Canada rate decision + MPR",
@@ -3741,6 +3740,14 @@
     }
    ],
    "news": [
+    {
+     "date": "2026-12-14",
+     "h": "CPI slows sharply to 2.4% in November, below forecasts",
+     "d": "Prices fell 0.6% m/m as gasoline dropped 13.6%; the Reuters poll expected 2.6%. CPI-trim eased to 1.7% and CPI-median held at 2.0%. The loonie slipped to about C$1.443 per USD, 2-year yields fell 6.6bp, and markets pushed the next priced hike to September from July.",
+     "impact": "high",
+     "src": "Reuters via Investing.com, 14 Dec 2026",
+     "url": "https://www.investing.com/news/economy-news/canadas-annual-inflation-rate-falls-sharply-to-24-in-november-5085378"
+    },
     {
      "date": "2026-12-09",
      "h": "Bank of Canada hikes to 2.75%, gives no hint of more",
@@ -3782,7 +3789,7 @@
      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm"
     }
    ],
-   "view": "The BoC hiked to 2.75%, citing resilient growth (2.4% over three quarters), 3.1% inflation and rising producer and import costs, but gave no signal of more. With core inflation cooling and new US tariffs expected to slow Q4, a pause in January is plausible; oil near $93 is the CAD support.",
+   "view": "The BoC hiked to 2.75% on 9 Dec, but November CPI fell to 2.4% with CPI-trim and CPI-median at or below 2%, so the energy-led inflation scare is fading. A January hold looks likely and the hiking cycle may be over; the CAD leans on oil and the US rate gap is widening against it.",
    "series": {
     "cpi": {
      "label": "CPI inflation",
@@ -3792,8 +3799,8 @@
      "target": 2,
      "src": "Statistics Canada via YCharts",
      "url": "https://ycharts.com/indicators/canada_inflation_rate",
-     "signal": "bull",
-     "meaning": "Inflation climbed from 1.7% (mid-2025) to 3.1%, above the 1–3% band, almost all from energy (core 1.8%). The BoC is hiking on pass-through risk, which is modestly CAD-positive.",
+     "signal": "neutral",
+     "meaning": "Inflation fell to 2.4% in November from 3.1% as gasoline dropped 13.6% m/m; CPI-trim 1.7% and CPI-median 2.0% sit at target. Energy drove the rise and is now driving it down, which weakens the case for more BoC hikes.",
      "rel": [
       {
        "r": "Sep 2026",
@@ -3814,10 +3821,18 @@
       {
        "r": "Nov 2026",
        "d": "2026-12-14",
-       "a": null,
+       "a": 2.4,
        "p": 3.1,
        "f": 3.1,
        "ft": "TE"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-18",
+       "a": null,
+       "p": 2.4,
+       "f": null,
+       "ft": "cons"
       }
      ],
      "pts": [
@@ -3912,6 +3927,10 @@
       [
        "2026-10",
        3.1
+      ],
+      [
+       "2026-11",
+       2.4
       ]
      ]
     },
@@ -4259,10 +4278,10 @@
     }
    },
    "bias": {
-    "call": "Neutral",
-    "score": 0,
-    "why": "The hike was priced and guidance is now neutral; core inflation is cooling. Oil near $93 is the support.",
-    "assets": "TSX: energy supported; rate-sensitive stocks capped."
+    "call": "Mildly bearish",
+    "score": -1,
+    "why": "Inflation undershot (2.4% vs 2.6%) with core at target, and markets pushed the next hike to September while the Fed signals more. The gap to US rates is widening; oil is the main support.",
+    "assets": "TSX: rate-sensitive stocks helped by lower yields; energy tied to oil. CAD: softer against USD."
    },
    "heat": [
     {
@@ -4282,16 +4301,16 @@
     {
      "k": "cpi",
      "name": "CPI inflation (y/y)",
-     "date": "2026-11-16",
-     "period": "Oct 2026",
-     "a": 3.1,
-     "f": 3.2,
+     "date": "2026-12-14",
+     "period": "Nov 2026",
+     "a": 2.4,
+     "f": 2.6,
      "p": 3.1,
      "unit": "%",
      "thr": 0.1,
      "dir": "infl",
-     "src": null,
-     "url": null
+     "src": "Statistics Canada via Reuters",
+     "url": "https://www.investing.com/news/economy-news/canadas-annual-inflation-rate-falls-sharply-to-24-in-november-5085378"
     },
     {
      "k": "unemp",
@@ -5055,13 +5074,6 @@
     }
    },
    "events": [
-    {
-     "date": "2026-12-10",
-     "time": "11:00",
-     "what": "SNB policy decision",
-     "high": true,
-     "series": "rate"
-    },
     {
      "date": "2027-03-18",
      "time": "10:30",
