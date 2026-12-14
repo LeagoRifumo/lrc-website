@@ -1,0 +1,29 @@
+# Temporary diagnostic: what Yahoo returns for the statement lines (no writes).
+name: FS probe
+on:
+  workflow_dispatch:
+    inputs:
+      syms: { default: 'AAPL,MSFT,NPN.JO' }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          cd agents/tools && python - <<'PY'
+          import json, time, urllib.parse
+          from yahoo import Yahoo
+          import statements as S
+          y = Yahoo()
+          for s in "${{ inputs.syms }}".split(','):
+              for types in (['annualTotalRevenue','annualDilutedEPS','annualDilutedAverageShares','annualEBITDA','annualGrossProfit'], ['annualTotalRevenue'], ['annualOperatingRevenue','annualDilutedEPS']):
+                  u = (f'https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{s}?symbol={s}&type={",".join(types)}&period1=1262304000&period2={int(time.time())}&crumb={urllib.parse.quote(y.ensure_crumb())}')
+                  r = json.loads(y.get(u))['timeseries']['result']
+                  for x in r:
+                      k = x['meta']['type'][0]; v = x.get(k)
+                      print(s, len(types), k, 'n=', len(v or []), json.dumps((v or [None])[-1])[:200])
+              ys = S.yahoo_fs(y, s)
+              print(s, 'FULL keys', len(ys), sorted(k for k in ys if k.startswith('annual')))
+          PY
