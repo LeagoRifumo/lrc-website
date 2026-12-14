@@ -2,7 +2,7 @@
  "week_ending": "2026-12-18",
  "title": "Live — as of Mon 14 Dec 2026",
  "live": true,
- "generated": "2026-12-14T16:27+02:00",
+ "generated": "2026-12-14T16:41+02:00",
  "agent": "LRC Market Dashboard",
  "groups": [
   {
@@ -11,7 +11,7 @@
     {
      "name": "JSE All Share (J203)",
      "unit": "index",
-     "latest": 108635.61,
+     "latest": 108480.84,
      "week_ago": 108683.7031,
      "year_ago": 113301.7969,
      "as_of": "2026-12-14",
@@ -22,7 +22,7 @@
     {
      "name": "JSE Top 40 (J200)",
      "unit": "index",
-     "latest": 100659.44,
+     "latest": 100494.61,
      "week_ago": 100823.0,
      "year_ago": 105735.2969,
      "as_of": "2026-12-14",
@@ -33,7 +33,7 @@
     {
      "name": "USD / ZAR",
      "unit": "rand per $",
-     "latest": 17.5862,
+     "latest": 17.6425,
      "week_ago": 17.6436,
      "year_ago": 16.8517,
      "as_of": "2026-12-14",
@@ -44,7 +44,7 @@
     {
      "name": "EUR / ZAR",
      "unit": "rand per €",
-     "latest": 18.9272,
+     "latest": 18.9663,
      "week_ago": 18.9767,
      "year_ago": 19.7833,
      "as_of": "2026-12-14",
@@ -55,7 +55,7 @@
     {
      "name": "GBP / ZAR",
      "unit": "rand per £",
-     "latest": 22.6542,
+     "latest": 22.6983,
      "week_ago": 22.7753,
      "year_ago": 22.5676,
      "as_of": "2026-12-14",
@@ -104,22 +104,22 @@
     {
      "name": "S&P 500",
      "unit": "index",
-     "latest": 7066.17,
-     "week_ago": 7066.17,
-     "year_ago": 6901.0,
-     "as_of": "2026-12-11",
-     "source": "Yahoo Finance ^GSPC daily close (2026-12-11; week-ago 2026-12-11; year-ago 2025-12-11)",
+     "latest": 7112.96,
+     "week_ago": 7066.1699,
+     "year_ago": 6827.4102,
+     "as_of": "2026-12-14",
+     "source": "Yahoo Finance ^GSPC daily close (2026-12-14; week-ago 2026-12-11; year-ago 2025-12-12)",
      "note": "",
      "carried": false
     },
     {
      "name": "Nasdaq Composite",
      "unit": "index",
-     "latest": 23587.96,
-     "week_ago": 23587.96,
-     "year_ago": 23593.8594,
-     "as_of": "2026-12-11",
-     "source": "Yahoo Finance ^IXIC daily close (2026-12-11; week-ago 2026-12-11; year-ago 2025-12-11)",
+     "latest": 23835.436,
+     "week_ago": 23587.9609,
+     "year_ago": 23195.1699,
+     "as_of": "2026-12-14",
+     "source": "Yahoo Finance ^IXIC daily close (2026-12-14; week-ago 2026-12-11; year-ago 2025-12-12)",
      "note": "",
      "carried": false
     },
@@ -175,7 +175,7 @@
     {
      "name": "Gold",
      "unit": "$/oz",
-     "latest": 3723.8,
+     "latest": 3715.6,
      "week_ago": 3743.7,
      "year_ago": 4328.2998,
      "as_of": "2026-12-14",
@@ -186,7 +186,7 @@
     {
      "name": "Platinum",
      "unit": "$/oz",
-     "latest": 1287.3,
+     "latest": 1283.9,
      "week_ago": 1288.2,
      "year_ago": 1757.1,
      "as_of": "2026-12-14",
@@ -197,7 +197,7 @@
     {
      "name": "Brent crude",
      "unit": "$/bbl",
-     "latest": 85.48,
+     "latest": 85.26,
      "week_ago": 84.77,
      "year_ago": 61.12,
      "as_of": "2026-12-14",
@@ -208,7 +208,7 @@
     {
      "name": "Copper",
      "unit": "$/t",
-     "latest": 11821.1724,
+     "latest": 11818.9678,
      "week_ago": 11880.697,
      "year_ago": 11648.1102,
      "as_of": "2026-12-14",
@@ -232,6 +232,6 @@
  ],
  "movers": [],
  "market_view": "",
- "auto_view": "The JSE All Share moved -0.0% on the week to 108,636 and the rand firmed 0.3% to R17.59/$. In New York the S&P 500 moved +0.0% and the Nasdaq +0.0%, with the US 10-year at 4.87%. Commodities: gold -0.5%, platinum -0.1%, Brent +0.8%, copper -0.5%.",
+ "auto_view": "The JSE All Share moved -0.2% on the week to 108,481 and the rand firmed 0.0% to R17.64/$. In New York the S&P 500 moved +0.7% and the Nasdaq +1.0%, with the US 10-year at 4.87%. Commodities: gold -0.8%, platinum -0.3%, Brent +0.6%, copper -0.5%.",
  "missing": []
 }
