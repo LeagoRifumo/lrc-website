@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T19:00:00+02:00",
+  "generated": "2026-12-14T17:46:00+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -82,7 +82,7 @@
           "actual": 8.1,
           "forecast": 7.6,
           "previous": 6.2,
-          "next_release": null,
+          "next_release": "2026-12-17",
           "source": "Stats SA",
           "url": "https://www.bizcommunity.com/article/producer-inflation-surges-to-81-as-fuel-costs-drive-factory-prices-higher-073105a"
         },
@@ -311,9 +311,9 @@
           "actual": 3.7,
           "forecast": 3.7,
           "previous": null,
-          "next_release": null,
+          "next_release": "2027-01-13",
           "source": "BLS",
-          "url": "https://unusualwhales.com/news/november-cpi-falls-core-below-forecast-2026-12-10"
+          "url": "https://www.bls.gov/news.release/cpi.htm"
         },
         {
           "key": "core_cpi",
@@ -327,9 +327,9 @@
           "actual": 2.9,
           "forecast": 2.9,
           "previous": null,
-          "next_release": null,
+          "next_release": "2027-01-13",
           "source": "BLS",
-          "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
+          "url": "https://www.bls.gov/news.release/cpi.htm"
         },
         {
           "key": "ppi",
@@ -375,7 +375,7 @@
           "actual": 4.25,
           "forecast": null,
           "previous": 4.0,
-          "next_release": null,
+          "next_release": "2027-01-27",
           "source": "Federal Reserve",
           "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
         },
@@ -391,7 +391,7 @@
           "actual": 55.4,
           "forecast": 55.0,
           "previous": 55.5,
-          "next_release": null,
+          "next_release": "2027-01-05",
           "source": "ISM",
           "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/"
         },
