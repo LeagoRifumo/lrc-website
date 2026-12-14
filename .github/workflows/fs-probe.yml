@@ -18,7 +18,7 @@ jobs:
           import statements as S
           y = Yahoo()
           for s in "${{ inputs.syms }}".split(','):
-              for types in (['annualTotalRevenue','annualDilutedEPS','annualDilutedAverageShares','annualEBITDA','annualGrossProfit'], ['annualTotalRevenue'], ['annualOperatingRevenue','annualDilutedEPS']):
+              for types in ([t] for t in ['annualOperatingRevenue','annualTotalRevenue','annualEBITDA','annualNormalizedEBITDA','annualEBIT','annualDilutedEPS','annualBasicEPS','annualDilutedAverageShares','annualBasicAverageShares','annualNetIncome','annualDilutedNIAvailtoComStockholders','annualReconciledDepreciation','annualInterestExpenseNonOperating','quarterlyOperatingRevenue','quarterlyDilutedEPS','quarterlyEBITDA','quarterlyTotalRevenue']):
                   u = (f'https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{s}?symbol={s}&type={",".join(types)}&period1=1262304000&period2={int(time.time())}&crumb={urllib.parse.quote(y.ensure_crumb())}')
                   r = json.loads(y.get(u))['timeseries']['result']
                   for x in r:
