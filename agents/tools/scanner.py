@@ -240,7 +240,10 @@ def main():
         with ThreadPoolExecutor(3) as ex: summ.update(dict(ex.map(get_sum, bad)))
     print(f'fundamentals: {sum(not isinstance(v, Exception) for v in summ.values())} ok ({time.time() - t0:.0f}s)')
     week_ago = (dt.date.today() - dt.timedelta(days=7)).isoformat()
-    need_ts = [s for s, _ in stocks if (cache.get(s, {}).get('ts_date') or '') < week_ago][:800]
+    no_rev = lambda s: not [x for x in ((cache.get(s, {}).get('ts') or {}).get('annualTotalRevenue') or []) if x.get('value') is not None]
+    # stale first by age; names whose cached financials have no revenue (Yahoo dropped TotalRevenue in Dec 2026) go first
+    need_ts = sorted([s for s, _ in stocks if (cache.get(s, {}).get('ts_date') or '') < week_ago or no_rev(s)],
+                     key=lambda s: (not no_rev(s), cache.get(s, {}).get('ts_date') or ''))[:800]
     def get_ts(s):
         try: return s, y.timeseries(s)
         except Exception as e: return s, e
