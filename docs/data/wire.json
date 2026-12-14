@@ -1,12 +1,66 @@
 {
- "generated": "2026-12-14T21:41+02:00",
+ "generated": "2026-12-14T21:57+02:00",
  "agent": "LRC Live Wire",
  "sources_ok": 15,
  "sources_failed": [],
  "items": [
   {
-   "title": "Principal Financial says customers can log in and view their accounts after outage",
+   "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
    "url": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-14T21:53+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Trump says US working on deal to send oil to China",
+   "url": "https://www.investing.com/news/commodities-news/trump-says-he-is-working-on-oil-deal-with-china-5085707",
+   "source": "Investing.com Commodities",
+   "region": "FX",
+   "published": "2026-12-14T21:48+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+   "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-14T21:47+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-14T21:46+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-14T21:46+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Senators push for immediate halt of Nvidia chip sales to China, Southeast Asia",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=d68be03e-f613-4538-b16a-cb281a50ae8e&mod=mw_rss_bulletins",
+   "source": "MarketWatch Bulletins",
+   "region": "US",
+   "published": "2026-12-14T21:44+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
    "source": "CNBC",
    "region": "US",
    "published": "2026-12-14T21:41+02:00",
@@ -33,27 +87,18 @@
   },
   {
    "title": "Imports destroying local production in SA’s renewable industry",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPX2ozbDZBdXd4QzgxekFCS0xQUHBnb2w2VGVobXZGZlVLSVVleVV4emtiLTFwUmZYbjh6S0J2NTVUb1liM1NiWTR6dzFQdUREWTNXcUFFSTlXajJyeUVPRFZYaHZ3VFEtTjR5M2ljOENRT2ZYQ1RJS0hhQ0FpLUpxUUpERFE3UjN6S0xLN0ZzdjJaSmtqTmIzTnZtRGpxVERlei14akpKMnZFYVN5WFY3Y0c4UWlXMng2cXpCRTR3eFNoaktnWkw0NjYzM05oRjlkeW5jTm5UTGZPMGhYS0lLSXd5dGJkZHlnWDFyejVzbmU3REo2Q09ycFpDQm1wNE5SRUZqdm9lQUhkMTQtVkd3RVhUXzdVSnNvT2JhYVgzUF9yMmhtWnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeER0cWEyWVYzM1BJMGIzUlRpMHI3VThuaEUwQ2VHbHZXUDlreTNLbHo3R0QxSDdtQXlCQ3ZfYlh3SEg5US1WN1czM2lHOEpaaVlBQXRzM2RpNU1pbFZVbjZla3ZRLVRmdHBHd0F4eUhHVWRlXzJ4aGNFVDR6V3NXMlAzZWhrLUlFc0dELVVmcDkyTHVYbFY0Y2VNRXJqTzdjTjhMajVjMGdreThlLWFTM1FITWZpSWxI?oc=5",
    "source": "Daily Maverick",
    "region": "SA",
-   "published": "2026-12-14T21:37+02:00",
+   "published": "2026-12-14T21:36+02:00",
    "breaking": false,
    "tickers": []
   },
   {
-   "title": "Barclays reviewing return to office policy after staff backlash, memo shows",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQUFFFUDdOT19Ld3I1UUpNY29wdGlwWDg1aVFVUlFDTXdMZ09iZ0UtLThYR2VnbE9sT2ZVVWdWVWluMEdRaHExVF9VSlVmYVpQbGZrazBpb0RpSkdRdUsxN0tObV9wMkw1SzZJQlVhbVFrb3JEVXQ1UHdadXN5b09GcnlqWHgwSHdJZkRZRWRFTE04MW5iVXBBMTByVmk3eElQbE9YM196R3I1S1JmMmJTbURmMHZKM3IxdWFmeDVNQlloZjNPbTUtbjV5N2pRSlhKZjFEQ1BJNkd3MTZZWVozX2ZCeE9ST3hQS1VoODFqc3BSQVRkQUxEaEFOZXlsUFdncVlacHZBb3NnUk0yaXFQVUZYei1YTDdYcUs3aWUxSzE0LS1MSTJvMWRnUkF2Zw?oc=5",
-   "source": "Daily Maverick",
+   "title": "Tech’s biggest wins and failures of 2026",
+   "url": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/techs-biggest-wins-and-failures-of-2026/",
+   "source": "Moneyweb",
    "region": "SA",
-   "published": "2026-12-14T21:37+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-   "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-   "source": "CNBC",
-   "region": "US",
    "published": "2026-12-14T21:35+02:00",
    "breaking": false,
    "tickers": []
@@ -96,7 +141,7 @@
   },
   {
    "title": "A right to healthcare means nothing when the medicine isn’t on the shelf",
-   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPeURpV2ZPVGVZRDluVlBQRmRVRVZvUkRfeUZlaUJmRmhVc3A0NzVieEJrUkFWZkp3UnpoOVVudlhzWENxVTBxaTI2NnVZZ3NGQkxGS01iWHVVVzR0RWF3Vk05U0hmSmFMMVJNMHdDSU45dFlqbVYxUmYyWk5HUS1jdHRqbndUY2tFWEpnVjF6bHVJNDI3TExnQ2hwcXpsTlhreUJNSXlwcElYRjdQamViWWFld1JLVnhBeUhCNllZdWp1NDlSWFhjQkk2RjhUMGFhM0RTbmVpUlNObXpaMjBEU1dOUkVKbFRvNEExREZiODNIRlc2TmFuZ1VLNTFGVEZqYTVtNXUxWldYUHZxX3RVd3otaGNXcGZmNTZTSVA5ZXRTc3dsTHBOcFdMMVVkUlhLazhfREp3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQa19OV0Q0RUo3SjJ6NlNzdndGb2lQUkIwMVRSbGJOVHlkb1Q0VVBiQVRBbzVjNTJRQWlJWnBvRW9TcHcyWEVFZ0tGOVlab0M4ZGdiaFZKb0k0OC10UjZSRjVKeE9OQnk4ZDNDaEhlSS1VX3d4d21NOWhrcFFlUEh3bEVrQTJ1WHphMzhEcW5iemcxVktXZWd6dmk4NE5wcHp1TkxvSjlLZjBrSGdDQ2pvcngtMENuY1U4UkpxYlR6WDJKbEZFR0hDMg?oc=5",
    "source": "Daily Maverick",
    "region": "SA",
    "published": "2026-12-14T21:31+02:00",
@@ -140,20 +185,20 @@
    "tickers": []
   },
   {
+   "title": "It’s rubbish — Joburg residents hit by service delivery failures on multiple fronts",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT1U4ckdOb1VsMEJKZ2VsX1gyVTY2MVlmR0NVRTd0b0FHWnY0QjhFcTEzSFRwQkdXUDFzQ0FJN1VzQlRXVlczX0VoMzZTdURfTmx4eEdWUHl1MXEzUkpDRUtrSkJIWF9OZ1BNZGpJS21sV1drYktRMUJYLUo1RHc0cHRzSzQ0T0FjM09lcUhwMnVxZDNNd1M4dE1TS0FOem9jUWE1cGd0TGJ4aVBoR0d2Q1JLb3lvZnpPSEpQVUJUUURZTzRnak8yZUx5eF8?oc=5",
+   "source": "Daily Maverick",
+   "region": "SA",
+   "published": "2026-12-14T21:16+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
    "url": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "region": "US",
    "published": "2026-12-14T21:15+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Trump says US working on deal to send oil to China",
-   "url": "https://www.investing.com/news/commodities-news/trump-says-he-is-working-on-oil-deal-with-china-5085707",
-   "source": "Investing.com Commodities",
-   "region": "FX",
-   "published": "2026-12-14T21:12+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -194,29 +239,20 @@
    "tickers": []
   },
   {
+   "title": "Trump Wants China to Refine American Oil",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcW96WW4xVnZia01ISW5SdUcxSzE1NDVjTUd3cGhVcDNsenFMajktc1A2bjd4czFBcUZDcUh0WUl1UWthVjFjVlYzbWVZcjZGQld3S3JuRnNWcVRqd25ZVVFROWdJeHRDRjJMMnVEWDN6a1N5VlY0aGlpMUt6RzYwbERZU0lzZ3hGcmxRM1VrQzZaTlRiOHM2RXEweXHSAaIBQVVfeXFMTXM5VExpcHVWOE5Id1R3SmtmN1l4cHVTWXdEMzBfdzdHYnpPN2I1UnluVGk3eGV5a2RQTEFOOWt3RDk5LU12bW9NWE5aZXYzRUVDM2FIMUtKOWRfek5vZDNPUmFFNXZoa3kyNm9FbGJkWWR1N3FXY2ZFbi10dEJBUW9ReElUNjZpc2o2blJjSUNaZThnanFiNnB4NUVRbnA1WGpB?oc=5",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "region": "FX",
+   "published": "2026-12-14T20:54+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Gold Price December 15 2026",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONjJqUTY5Szd2T1VCZHV5X1VoczNvMUxEdTEwbU5DZ1RxaUZLdFdlVm9OZ2xFcXZvUW8zWWVIMVZiU0p0T0dMUURvUUNDRFhIVGdBZFpEOGc3cFA3d0FrNWFKMTBpVnc0QWU3dGJHYng4dzk5elRsdFJDc251MFNmbnhpaDNFOF9LVXdEYVV4Zm1TVFNYWXUyNDEtbTZKSVZxbzhB?oc=5",
    "source": "Robinhood",
    "region": "FX",
    "published": "2026-12-14T20:54+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Trump Wants China to Refine American Oil",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Wants-China-to-Refine-American-Oil.html",
-   "source": "OilPrice.com",
-   "region": "FX",
-   "published": "2026-12-14T20:54+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "It’s rubbish — Joburg residents hit by service delivery failures on multiple fronts",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT1U4ckdOb1VsMEJKZ2VsX1gyVTY2MVlmR0NVRTd0b0FHWnY0QjhFcTEzSFRwQkdXUDFzQ0FJN1VzQlRXVlczX0VoMzZTdURfTmx4eEdWUHl1MXEzUkpDRUtrSkJIWF9OZ1BNZGpJS21sV1drYktRMUJYLUo1RHc0cHRzSzQ0T0FjM09lcUhwMnVxZDNNd1M4dE1TS0FOem9jUWE1cGd0TGJ4aVBoR0d2Q1JLb3lvZnpPSEpQVUJUUURZTzRnak8yZUx5eF8?oc=5",
-   "source": "Daily Maverick",
-   "region": "SA",
-   "published": "2026-12-14T20:51+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -302,6 +338,24 @@
    "tickers": []
   },
   {
+   "title": "Lots of welcome flags, but still no Blue Flags for Durban",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYXB3Um1wMTc4eFZWV0RpTy1VM1Zjc2dNQWVmM1h3WEl1RkdManVTMG1qa0VNT1gxNHJrV0Z5UWV5V25HS1F4ckI4VmdtUS1hSWM4VERjc1gzcUt5N214Z19ESjJrNk8wZlNoMkVDMEIxYXV4U1RZWk9uejZCWExhZFh2emt5dE1KeXBrcUNGSTZuWm10d1paYnRjZlhJUGNJenViaENwTWF1VDN5?oc=5",
+   "source": "Daily Maverick",
+   "region": "SA",
+   "published": "2026-12-14T20:33+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold price slides as rising oil prices reignite inflation fears",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMEZJRTdGMU9PdHZETlFCTUIzOV9hWHN5ZkNiWkh4RWpEM0J0NGR4dUg5WDRYcktKUVhBYWZDc2k5eDhrZ2tJMGhfSEcyRGFDVXp2WW5GdFQ2SnhRUnR6eGhadDZ3Nnl2NHlYcUUzRGRqSzR0SWhfOGFDR3Yta1Jia1ZTRG5HNURyLWhaVURrSQ?oc=5",
+   "source": "Mining.com.au",
+   "region": "FX",
+   "published": "2026-12-14T20:11+02:00",
+   "breaking": true,
+   "tickers": []
+  },
+  {
    "title": "The psychology that can lead investors to make bad financial decisions",
    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQcFQxMmFKMGd0Z0NpWkpkN1M2amVuQUpLRkVCRzVocmlJUDhJdHNfWjZCcDVLdXFhX054dVktN1k5TlJ3RGhZX084Yl9qNDZlalVxdTY4cjBxQno1bEY4cjQxcHVQTFk5MGhscGR4X0VfUUNRVmhmS3dDd2dUSzhMa25UYVRYMmFsaWR0cmZPblB6OXZGd1FOWXhGSGI4VWVEWHdxYnpCVXRxdm1JbWRhMVNBblRlRmFrR090YlVCUFJKM2VMR0k2STdseTl5Z1JyOTRxWnVrRGoyN01GY21oWFE2aUMyN3Z1VmtkeFU4VnZWTnFnY1lRSDhQWFNBLUxsNUdkMktPU295YWZWV2pLWEdpZHU3WEZMR0hvTVUtSVhWa2I3bTNJbw?oc=5",
    "source": "Daily Maverick",
@@ -325,15 +379,6 @@
    "source": "OilPrice.com",
    "region": "FX",
    "published": "2026-12-14T20:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "SA has stabilised. Now comes the hard part: Growing the Economy",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbFpWbjlLeFVIeDg4czE3VEI3NmxNSnFuSDhvNDEwWWZMWnlmdGdtSUZqSzYzNUpuMm5IR0VWOTVMRkJ0YXN0dzBCZ1diSW5zdDZ2bHh6RFBERXpveGdfYkI0WFl1ZTJuMWJmUER4RHFvTlRNWTBtd0R6UlRSWmxfaW1LLU5JenE0MWxCbUUySUpwdTYtQXdaT1p3?oc=5",
-   "source": "EWN",
-   "region": "SA",
-   "published": "2026-12-14T19:56+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -388,15 +433,6 @@
    "source": "Moneyweb",
    "region": "SA",
    "published": "2026-12-14T19:50+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2026-12-14T19:48+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -563,6 +599,15 @@
    "tickers": []
   },
   {
+   "title": "African governments better at talking than listening",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVhJcld6QWYxa19waGdTbkV5MU1jZlREM215TDBKM0xOaTREbnpBZllaNjZQXzVFX2VaNmpZaTVKRGZ3VHpLbFRuejBFdzV2OHJxR3NQXzJ4ZW85Z0JXc3d3MTJGWXU1YWVEXzNjeUZLbVlWb1prb2FwaW5JdkZSZmU2R29VYnpmVVhZcWVGV2pTN1JMZGR2VElTQ3czT1V5eXhqSVFRSmpzUmZvTXg3Z0FBanFNQQ?oc=5",
+   "source": "The EastAfrican",
+   "region": "SA",
+   "published": "2026-12-14T19:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "UK Fuel Retailers Under Fire Over Wartime Pump Prices",
    "url": "https://oilprice.com/Energy/Energy-General/UK-Fuel-Retailers-Under-Fire-Over-Wartime-Pump-Prices.html",
    "source": "OilPrice.com",
@@ -680,11 +725,11 @@
    "tickers": []
   },
   {
-   "title": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
-   "url": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2026-12-14T17:45+02:00",
+   "title": "JSE 2026: A year in review",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MS2hkRTI5a3V0eEFGdlZkSm93TmdQMFIxQVhubVlnbVQwNkFuZ21xMXB1RndlLV90VFEtbDVwMXAtU1lWeHhqNS1CMDQ0SkYxaGtKczEzZ0FXeVp3bzlSREtCRXNFX2UzNDNyTS1FV2E0OE5NaU1nYWc1Qm4?oc=5",
+   "source": "CNBC Africa",
+   "region": "SA",
+   "published": "2026-12-14T17:52+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -968,6 +1013,15 @@
    "tickers": []
   },
   {
+   "title": "Gold price, silver rate today down. Check latest bullion projections for precious metal",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaUdmbDBsSUhCTE1vTkhOLVJxd1RJRl9GZUIyUWkzMDNsTzJjOTZwNzZuZVJlUUU5d2RvZHdhYm8zX3VOQmVMM09aSi1WSEtkTGVXdUtNVmRlYVpSb21pVkI2R19qNHd0TnNjV2Q5NzJCa1hQZVJrRjNFSUszWjQ1Y29pWjNncEFuTnl4Y3U1WTZJMHJUR0prVzJuV2ZLTkVtZWN0aVBNeGZMS2tObUtWZC04YlVMeDJyUlpJbnI3RFhOS3dxWlQzOG9fOEZ1RldwUkllOGFlTEhIby1aZXdOZ0daUlpEelBxcXfSAe8BQVVfeXFMTVNOT3lkNFl0dm9XTDRwM3ltVXFqRDZ4bWpIVGowWTJhTjRWMnFQMi1DRHBaeXc2TjFGZjNNbnB4Y1lrR1VjSjRLaE9WaDhNbkhLTmRWamYxNGlvTFhEbi1DWjlpRmJXelZkbWtnWW1kVGpKWWZPd24yQzQ5ZERVaHBnNG1JTWFPaVQyeDRhVk9nWHFEcFhpQjBrdXFVT2tEeV9fZW5yaHNwUm9tMm0tWnowMmpUV1FCM295U2dodmMxTUYtT3ZQVlVycXlvaW9GVTdkc25lOGQtejJ2aFpCcTFnX281TWRzalJVbW1jYnM?oc=5",
+   "source": "The Economic Times",
+   "region": "FX",
+   "published": "2026-12-14T15:50+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Good news for homeowners in South Africa",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcEdoeDI5eXFLdlNJMUwyYzhRUW9YRXREYlp2Zk94YndmMmVmT3gxdEJLclNnYmZyZzJ6dURnclN4bXJubDZyb3h6Um4yUXJDODRXaW12M2I3VkxJOU5feWxuQkI2YTU4TFVISVY2VkxQci11TWFsc2QzWl9JOUVsZmtKVTRYQlROS2VNM1V0TGxObWxJM2c?oc=5",
    "source": "BusinessTech",
@@ -1027,60 +1081,6 @@
    "source": "CNBC",
    "region": "US",
    "published": "2026-12-14T15:08+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "SA risks giving away too much in pursuit of US trade deal",
-   "url": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/sa-risks-giving-away-too-much-in-pursuit-of-us-trade-deal/",
-   "source": "Moneyweb",
-   "region": "SA",
-   "published": "2026-12-14T15:05+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "R1.50 per litre petrol price blow for South Africa",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUHQ4bzEtVnBFNGs3NDUwV21Hd1VTcGxjUTVtSTVlVGpBb1djR0VjeTRxUVhwZldXbUk4aHhSMGMxQXVrMkdqcnpGTlFkY1lmYmpSMzdmWWNSUlQwWVE0WUNBVmhxZEJlZGoybENnQ0dTY0xwNTNRSnB1c2tiWjlfbEVlbEdGTk8xWm9UWDBn?oc=5",
-   "source": "TopAuto.co.za",
-   "region": "SA",
-   "published": "2026-12-14T15:04+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Kore Potash wins Congo pledge to sign amendment",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzlqYXNvbWtkb2J4TTZOWWhoWUMxbnlMbXRzeEtmalJwMW42ZHZ2Mnd3MFdxdkdCMU5oZjlLYllsX19tOUpsWlBGRWp2Qll0d3AzeVRyUnFFaWFScXg3blNzNEpwSGV5eW9MWkRjZHZka3BqMlNlV2s4cWJvdGRocHZkTTZlSTRObHhIcjZ0VkxTOWxy?oc=5",
-   "source": "thenational.co.za",
-   "region": "SA",
-   "published": "2026-12-14T15:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Economic calendar: Manufacturing, retail-sales, housing data this week",
-   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=027aa6f2-f3f8-405c-9c9a-c761d6fb670c&mod=mw_rss_bulletins",
-   "source": "MarketWatch Bulletins",
-   "region": "US",
-   "published": "2026-12-14T15:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Dangote lists $48bn refinery on Botswana Stock Exchange, its third African market",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjMVdXbWZZSTAyOFRGOURpYThhUmkzYlJoSVZYeFV0SnJ5UXZzZ0pyczNfOUJaZTMyOHBBVWhHb2xxd1MzRTRHQXJPbS1RWEEwekxIejZxckFmZmp4SFlacV85a1RXVHdJclZQLXU1MTVIczVjZ2RQaQ?oc=5",
-   "source": "Technext24.com",
-   "region": "SA",
-   "published": "2026-12-14T14:45+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Rand Slips As Traders Brace For Inflation And Rate Calls",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVmhJMFdSNTd4bUJ1TTUyM01CRjFkNGwzTXBidlo5ZXRiYU5qYWRjNE9sRU1ycHNlbk1Gd3lxRHk4VGl5cEpaREs4TXpGdnMzMjI4T3NpTjVlOUw1SE8xY3RyMV9yTjRPZ1NENzdPNTZ2T3BLN2owY25Rclh5YURaZmw3NlJCc0lqQmxYZnB3?oc=5",
-   "source": "Finimize",
-   "region": "SA",
-   "published": "2026-12-14T14:45+02:00",
    "breaking": false,
    "tickers": []
   }
