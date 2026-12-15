@@ -99,7 +99,7 @@ DROPPED (do not write): long word-for-word scripts, the old "sofar", "news", "fx
 
 OP: set `shows/<YYYY-MM-DD>-daily` (SA date) =
 {"type":"daily","date","title": 6–10 honest words,"status":"ready","format":"points","generated": now ISO,
- "liveAt": today 18:30Z,
+ "liveAt": today 18:00Z (20:00 SA time),
  "thumbnail": CLEAN LRC STYLE (the Workplace draws it: dark green, gold keyword, white second line, a strip of the
    four blocks, no outlines, no emoji) = {"kicker":"TRADING","big": 1 short word in gold (e.g. "CPI","GOLD","FED","RAND"),
    "line2": 1–2 white words (e.g. "DATA DAY","BREAKOUT","SELL-OFF"),"callout": 3–6 words, one plain true line
