@@ -81,7 +81,7 @@ SEC_TAGS = {
     'cash': (['CashAndCashEquivalentsAtCarryingValue'], 'inst', 1),
     'ltd': (['LongTermDebtNoncurrent'], 'inst', 1),
     'cfo': (['NetCashProvidedByUsedInOperatingActivities'], 'flow', 1),
-    'capex': (['PaymentsToAcquirePropertyPlantAndEquipment'], 'flow', -1),
+    'capex': (['PaymentsToAcquirePropertyPlantAndEquipment', 'PaymentsToAcquireProductiveAssets', 'PaymentsToAcquirePropertyPlantAndEquipmentAndIntangibleAssets'], 'flow', -1),
     'div': (['PaymentsOfDividendsCommonStock', 'PaymentsOfDividends'], 'flow', -1),
     'buyback': (['PaymentsForRepurchaseOfCommonStock'], 'flow', -1),
 }
@@ -250,6 +250,8 @@ def build(sym, ys, sec, prev=None, secq=None):
                 table.setdefault('rev', {})[d] = g('gp') + g('cogs'); der.setdefault('rev', []).append(d)
             if g('ebitda') is None and g('op') is not None and g('da') is not None:
                 table.setdefault('ebitda', {})[d] = g('op') + abs(g('da')); der.setdefault('ebitda', []).append(d)
+            if g('fcf') is None and g('cfo') is not None and g('capex') is not None:
+                table.setdefault('fcf', {})[d] = g('cfo') - abs(g('capex'))
             sh = g('shares') or g('so')
             if g('eps') is None and g('ni') is not None and sh:
                 table.setdefault('eps', {})[d] = round(g('ni') / sh, 4); der.setdefault('eps', []).append(d)
