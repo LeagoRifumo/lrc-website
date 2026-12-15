@@ -183,6 +183,10 @@ def build(sym, ys, sec, prev=None):
             sh = g('shares') or g('so')
             if g('eps') is None and g('ni') is not None and sh:
                 table.setdefault('eps', {})[d] = round(g('ni') / sh, 4); der.setdefault('eps', []).append(d)
+        # free cash flow is always cash from operations minus capex (the feed sometimes reports it as CFO alone)
+        for d in sorted(table.get('cfo', {})):
+            cx = table.get('capex', {}).get(d)
+            if cx is not None: table.setdefault('fcf', {})[d] = table['cfo'][d] - abs(cx)
         if der: out.setdefault('derived', {})[per] = der
         dates = sorted({d for r in table.values() for d in r})
         keep = 10 if per == 'annual' else 8
