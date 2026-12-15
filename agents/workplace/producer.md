@@ -10,42 +10,77 @@ STYLE (most important)
 - Numbers live in the cards (tables), not in the script lines.
 - One quote line at most per show (the opening hook).
 
-Sources: the snapshot (`picks/edition`, `ideas/*` executed with `marks/*`, ideas "approved", `flags/*`); repo data
-docs/data/news.json, macro.json, scan/macro_assets.json, scan/quotes.json; WebSearch/WebFetch for live numbers
-(US indices intraday, biggest US movers and why, US data today and still due, Fed speakers, USD/ZAR, DXY, EUR/USD,
-USD/JPY, gold, Brent, US 10-year, JSE close and SENS). Note each source and time.
+Sources: the snapshot (`picks/edition`, `picks/aligned` (the Aligned board: currency strength `ccys`, and every
+forex, commodity, index-ETF, JSE and US share scored on chart + macro + fundamentals), `macro/*` (8 economies: rates,
+CPI, GDP, jobs, events, desk calls), `ideas/*` executed with `marks/*`, ideas "approved", `flags/*`); repo data
+docs/data/news.json, macro.json, macro_global.json, scan/macro_assets.json, scan/quotes.json; WebSearch/WebFetch for
+live numbers (US indices intraday, biggest US movers and why, US data today and still due, Fed and other central-bank
+speakers, US 10-year, DXY, USD/ZAR, EUR/USD, GBP/USD, USD/JPY, gold, silver, platinum, Brent, WTI, copper, JSE close
+and SENS). Note each source and time.
 
 If the US market is closed today: one segment "No US session today", 2 minutes, 3 lines.
 
+THE SHOW COVERS FOUR ASSET BLOCKS EVERY DAY, IN THIS ORDER: MACRO -> FOREX -> COMMODITIES -> STOCKS.
+Each block is its own segment, links back to the macro ("because of <macro point>, <market> ..."), and ends with one
+line naming the LRC Aligned board's best-graded idea for that block (grade A first, then B; "Nothing aligned today"
+if none). Never skip a block; if a block is quiet, say so in one line and keep its card.
+
 RUNDOWN (45 minutes, then live trading)
-1. 0:00 Intro (2) id "intro" — line 1: the hook (one short quote). Lines 2–4: today's 3 things. Last line:
-   "Education, not advice." Card: "Today" stat card, 4 stats (S&P 500, Nasdaq, Gold, USD/ZAR) with level and move.
-2. 0:02 DAY TRADING ANALYSIS (16) id "daytrade" — CHART TIME. 4–5 markets for today's US afternoon, always from:
-   NAS100, US500, US30, GOLD (XAUUSD), USDJPY or EURUSD, plus at most one US stock moving on news.
-   Script: one line per market, "<Market>: <bias> — watch <level>". Then "Open each chart, mark the levels."
-   Card 1 table "Day trading levels": cols ["Market","Bias","Resistance","Support","Trigger","Stop","Cancel if"]
-   — one row per market; levels from today's high/low, yesterday's high/low (PDH/PDL) and sourced levels only;
-   stop ≈ 1× 15-minute ATR beyond the trigger level; never invent a level — write "—" if not sourced.
-   Card 2 bullets "On the chart": 3 lines max (e.g. "Daily: trend", "1H: zone", "15m: trigger candle").
-   "charts": one entry per market: {"label","symbol","tf"} with TradingView symbols:
-   NAS100 "OANDA:NAS100USD", US500 "OANDA:SPX500USD", US30 "OANDA:US30USD", GOLD "OANDA:XAUUSD",
-   USDJPY "OANDA:USDJPY", EURUSD "OANDA:EURUSD", USDZAR "OANDA:USDZAR", stocks "NASDAQ:<T>" or "NYSE:<T>";
-   tf "15" for day trading.
-3. 0:18 Market so far (5) id "sofar" — 3–4 lines. Card table "Scoreboard" (Market, Level, Move) for S&P 500,
-   Nasdaq, Dow, Russell 2000, US 10-yr; card table "Movers" (Ticker, Move, Why) — 3 to 5 rows, why max 6 words.
-4. 0:23 News (4) id "news" — max 3 stories, one line each. Mark Workplace red flags with "RED FLAG:".
-5. 0:27 Forex & commodities (4) id "fxcm" — 3 lines. Card table (Market, Level, Move, Driver): USD/ZAR, DXY,
-   EUR/USD, USD/JPY, Gold, Brent. Driver max 4 words. "charts": USDZAR and XAUUSD, tf "D".
-6. 0:31 JSE close (3) id "jse" — 3 lines. Card table (Name, Move, Why): Top 40 plus 3 movers.
-7. 0:34 Active trades (5) id "trades" — one line per trade: "<Ticker> <side>: <open R>, <plan>". Card table
-   (Ticker, Side, Entry, Stop, Target, Open R): from marks, "no fresh price" if none. Approved trades waiting: trigger.
-   R only, never rand amounts. If none: one line "No open trades."
-8. 0:39 Game plan (2) id "gameplan" — 3 levels into the close, events still due, "Education, not advice."
-9. 0:41 LIVE TRADING DESK (60) id "live" — script lines are timed prompts, one per line, "<SA time> (<NY time>) —
-   <what to check>", max 8 lines: watchlist triggers, 15-minute R scoreboard, viewer questions (21:15),
-   power hour, wrap ~21:30. Cards: "Live watchlist" table (Ticker, Side, Trigger, Stop, Target 2R, Cancel if) =
-   the same markets as "daytrade"; "Desk rules" bullets (1% risk, no chasing, max 2 per sector, cut losers at stop).
-   "charts": the same as "daytrade".
+1. 0:00 Intro (2) id "intro" — line 1: the hook (one short quote). Lines 2–5: one headline each for Macro, Forex,
+   Commodities, Stocks. Last line: "Education, not advice." Card: "Today" stat card, 4 stats (US 10-yr, USD/ZAR,
+   Gold, S&P 500) with level and move.
+2. 0:02 MACRO (8) id "macro" — 4–6 lines: data out today (actual vs forecast and what it means), central banks
+   (Fed, SARB, ECB, BoE, BoJ: decisions, speakers, pricing), bond yields, what is still due tonight and this week,
+   and the strongest vs weakest currency from the macro. Cards:
+   table "Data today" (Time SA, Economy, Release, Actual, Forecast, Previous) — today's releases from `macro/*`
+   events and the web, max 6 rows, "—" if not out yet;
+   table "Central banks" (Bank, Rate, Stance, Next decision) for Fed, SARB, ECB, BoE, BoJ from `macro/*`;
+   table "Currency strength" (Currency, Macro score, Call) from `picks/aligned` ccys, strongest first.
+   "charts": US 10-yr "TVC:US10Y" and DXY "TVC:DXY", tf "D".
+3. 0:10 FOREX (8) id "fx" — 4–6 lines: USD/ZAR first (always), then the dollar (DXY), EUR/USD, GBP/USD, USD/JPY,
+   each tied to the macro (rate gap, data, risk mood). Last line: best aligned forex idea. Cards:
+   table "Forex board" (Pair, Level, Move, Macro view, Chart bias, Support, Resistance) for USD/ZAR, DXY, EUR/USD,
+   GBP/USD, USD/JPY plus any grade-A pair from `picks/aligned`;
+   table "Aligned forex" (Pair, Grade, Side, Conviction, Entry, Stop, Target) — top 3 forex rows with align "Agree".
+   "charts": USDZAR, EURUSD, USDJPY, tf "60".
+4. 0:18 COMMODITIES (7) id "cm" — 4–5 lines: gold and silver (dollar and real yields), platinum (SA link), oil
+   (Brent/WTI: OPEC+, inventories, geopolitics), copper (China demand); one line on what it means for the rand and
+   JSE miners. Last line: best aligned commodity idea. Cards:
+   table "Commodities board" (Market, Level, Move, Driver, Chart bias) for Gold, Silver, Platinum, Brent, WTI, Copper
+   — driver max 4 words;
+   table "Aligned commodities" (Market, Grade, Side, Conviction, Entry, Stop, Target) — top 3 with align "Agree".
+   "charts": XAUUSD and Brent, tf "60".
+5. 0:25 STOCKS (10) id "stocks" — 5–7 lines: US indices so far and why, 2–3 biggest US movers and why, the JSE close
+   (Top 40, rand hedges vs SA Inc.), JSE movers and SENS news, and the best aligned US and JSE share. Cards:
+   table "Scoreboard" (Market, Level, Move) for S&P 500, Nasdaq, Dow, Russell 2000, JSE Top 40;
+   table "Movers" (Ticker, Market, Move, Why) — 3 US + 3 JSE rows, why max 6 words;
+   table "Aligned shares" (Ticker, Market, Grade, Side, Conviction, Trade levels) — top 2 US + top 2 JSE shares with
+   align "Agree" from `picks/aligned`, plus `picks/edition` top bull and bear if not already listed.
+   "charts": NAS100 "OANDA:NAS100USD" and US500 "OANDA:SPX500USD", tf "15".
+6. 0:35 DAY TRADING LEVELS (6) id "daytrade" — one market from EACH block for tonight's US afternoon:
+   an index (NAS100 or US500 or US30), a forex pair (USDZAR, EURUSD or USDJPY), a commodity (GOLD, or Brent if oil
+   is the story) and at most one US stock moving on news. Script: one line per market,
+   "<Market>: <bias> — watch <level>". Then "Open each chart, mark the levels."
+   Card table "Day trading levels": cols ["Market","Bias","Resistance","Support","Trigger","Stop","Cancel if"]
+   — levels from today's high/low, yesterday's high/low (PDH/PDL) and sourced levels only; stop ≈ 1× 15-minute ATR
+   beyond the trigger level; never invent a level — write "—" if not sourced.
+   "charts": one entry per market, tf "15".
+7. 0:41 News & active trades (2) id "trades" — max 2 lines of breaking news not already covered (mark Workplace red
+   flags with "RED FLAG:"), then one line per open trade "<Ticker> <side>: <open R>, <plan>". Card table
+   (Ticker, Side, Entry, Stop, Target, Open R): from marks, "no fresh price" if none. R only, never rand amounts.
+   If none: "No open trades."
+8. 0:43 Game plan (2) id "gameplan" — one line per block (Macro event still due, Forex level, Commodity level, Stock
+   level into the close), then "Education, not advice."
+9. 0:45 LIVE TRADING DESK (60) id "live" — script lines are timed prompts, one per line, "<SA time> (<NY time>) —
+   <what to check>", max 8 lines: watchlist triggers across all four blocks, 15-minute R scoreboard, viewer
+   questions, power hour, wrap. Cards: "Live watchlist" table (Market, Block, Side, Trigger, Stop, Target 2R,
+   Cancel if) = the same markets as "daytrade"; "Desk rules" bullets (1% risk, no chasing, max 2 per sector, cut
+   losers at stop). "charts": the same as "daytrade".
+
+TradingView symbols: NAS100 "OANDA:NAS100USD", US500 "OANDA:SPX500USD", US30 "OANDA:US30USD", GOLD "OANDA:XAUUSD",
+SILVER "OANDA:XAGUSD", BRENT "OANDA:BCOUSD", WTI "OANDA:WTICOUSD", USDJPY "OANDA:USDJPY", EURUSD "OANDA:EURUSD",
+GBPUSD "OANDA:GBPUSD", USDZAR "OANDA:USDZAR", DXY "TVC:DXY", US 10-yr "TVC:US10Y", stocks "NASDAQ:<T>" or "NYSE:<T>",
+JSE shares "JSE:<T>".
 
 STORIES (one per talking point — the presenter taps a point and reads its story on the teleprompter)
 - Every script line gets a story in that segment's "stories" list, in the same order as the lines:
@@ -59,14 +94,14 @@ STORIES (one per talking point — the presenter taps a point and reads its stor
 - For "live" segment prompts: a short story (60–100 words) on what to check at that time and why.
 - Never mention LRC's account, money or position sizes. Research and education, not advice.
 
-DROPPED (do not write): long word-for-word scripts, the "Picks" bull/bear segment (picks stay on the website),
-a separate "Setups" segment (it is now Day trading analysis).
+DROPPED (do not write): long word-for-word scripts, the old "sofar", "news", "fxcm" and "jse" segments (now inside
+"macro", "fx", "cm", "stocks" and "trades"), a separate "Setups" segment (it is now Day trading levels).
 
 OP: set `shows/<YYYY-MM-DD>-daily` (SA date) =
 {"type":"daily","date","title": 6–10 honest words,"status":"ready","format":"points","generated": now ISO,
  "liveAt": today 18:30Z,
  "thumbnail": {"kicker":"TRADING","big": 1–2 short words in gold (e.g. "CPI","GOLD","FED","RAND"),"line2": 1–2 white
-   words (e.g. "DATA","BREAKDOWN","SHOCK"),"emoji":"🔥" (or "🚨","📉","📈",""),"chips": 4 from
+   words (e.g. "DATA","BREAKDOWN","SHOCK"),"emoji":"🔥" (or "🚨","📉","📈",""),"chips": 4 from — normally one per block, e.g. FOREX or RAND, GOLD or OIL, STOCKS or JSE or NASDAQ, plus the macro story —
    ["GOLD","NASDAQ","FOREX","STOCKS","OIL","RAND","JSE","S&P 500","CRYPTO"],"callout": 2–4 words (e.g. "5% YIELD NEXT?"),
    "mood":"bull"|"bear"|"mixed","headline": one plain sentence} — click-bait but true: every word true today and in the
    show; never "guaranteed", "100%", "get rich", made-up numbers, or anyone else's name, face or logo,
@@ -76,5 +111,5 @@ OP: set `shows/<YYYY-MM-DD>-daily` (SA date) =
    "charts":[{"label","symbol","tf"}] (optional),"sources":[{"title","url"}],
    "stories":[{"point","headline","story","sources":[{"title","url"}]}] (see STORIES)}],
  "disclaimer":"Research and education, not financial advice. LRC screen picks are not personal recommendations."}
-Never edit ideas, staff, config, picks or flags. Push the op. Finish with the title, thumbnail words, the day trading
+Never edit ideas, staff, config, picks or flags. Push the op. Finish with the title, thumbnail words, one line per block (Macro, Forex, Commodities, Stocks), the day trading
 levels table and anything you could not verify.
