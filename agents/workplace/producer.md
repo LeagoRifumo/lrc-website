@@ -112,13 +112,21 @@ Write the thumbnail LAST, after the show, from the single most dramatic TRUE thi
 6. "mood" follows the hero (bull/bear) and "chips" = the hero's chip first, then three that are in the show.
 7. Before pushing, test it: readable in 1 second at phone size? (max 3 big words in total, no sentences). Makes a
    viewer ask "what happens next?" Every word true today and in the show? If not, simplify.
+8. THREE OPTIONS, Prayer picks one: write "thumbnails": [A, B, C], each a full thumbnail object as below plus
+   "angle": 2–5 words naming the hook. Make them truly different, not three wordings of one idea:
+   A = the hero move (the strongest story, as above) — also copy A into "thumbnail";
+   B = a different market or block from the show (e.g. GOLD or NASDAQ if A is RAND), its own true hook;
+   C = the trade/curiosity hook: a key level, setup or question from the day-trading list ("BREAKOUT?", "TRAP?").
+   All three obey every rule above. If the show has only one real story, B and C use the same hero with a
+   different line2/callout/emoji angle.
 Example: rand -1.6% to 17.62 after US CPI → big "RAND", line2 "SHOCK", emoji "🚨", callout "17.80 NEXT?",
 chips ["RAND","FOREX","GOLD","NASDAQ"], mood "bear".
 
 OP: set `shows/<YYYY-MM-DD>-daily` (SA date) =
 {"type":"daily","date","title": 6–10 honest words,"status":"ready","format":"points","generated": now ISO,
  "liveAt": today 18:00Z (20:00 SA time),
- "thumbnail": BOLD LIVE-TRADING STYLE (the Workplace draws it: red LIVE badge + TRADING, big gold outlined keyword, white second line with emoji, topic chips, yellow callout box, host photo) = {"kicker":"TRADING","big": 1 short word in gold (see THUMBNAIL),"line2": 1–2 white
+ "thumbnails": [A, B, C] (see THUMBNAIL 8; each = the thumbnail object below + "angle"),
+ "thumbnail": option A, BOLD LIVE-TRADING STYLE (the Workplace draws it: red LIVE badge + TRADING, big gold outlined keyword, white second line with emoji, topic chips, yellow callout box, host photo) = {"kicker":"TRADING","big": 1 short word in gold (see THUMBNAIL),"line2": 1–2 white
    words (e.g. "DATA","BREAKDOWN","SHOCK"),"emoji":"🔥" (or "🚨","📉","📈",""),"chips": 4 from — normally one per block, e.g. FOREX or RAND, GOLD or OIL, STOCKS or JSE or NASDAQ, plus the macro story —
    ["GOLD","NASDAQ","FOREX","STOCKS","OIL","RAND","JSE","S&P 500","CRYPTO"],"callout": 2–4 words (e.g. "5% YIELD NEXT?"),
    "mood":"bull"|"bear"|"mixed","headline": one plain sentence} — click-bait but true: every word true today and in the
