@@ -100,11 +100,14 @@ DROPPED (do not write): long word-for-word scripts, the old "sofar", "news", "fx
 OP: set `shows/<YYYY-MM-DD>-daily` (SA date) =
 {"type":"daily","date","title": 6–10 honest words,"status":"ready","format":"points","generated": now ISO,
  "liveAt": today 18:30Z,
- "thumbnail": {"kicker":"TRADING","big": 1–2 short words in gold (e.g. "CPI","GOLD","FED","RAND"),"line2": 1–2 white
-   words (e.g. "DATA","BREAKDOWN","SHOCK"),"emoji":"🔥" (or "🚨","📉","📈",""),"chips": 4 from — normally one per block, e.g. FOREX or RAND, GOLD or OIL, STOCKS or JSE or NASDAQ, plus the macro story —
-   ["GOLD","NASDAQ","FOREX","STOCKS","OIL","RAND","JSE","S&P 500","CRYPTO"],"callout": 2–4 words (e.g. "5% YIELD NEXT?"),
-   "mood":"bull"|"bear"|"mixed","headline": one plain sentence} — click-bait but true: every word true today and in the
-   show; never "guaranteed", "100%", "get rich", made-up numbers, or anyone else's name, face or logo,
+ "thumbnail": CLEAN LRC STYLE (the Workplace draws it: dark green, gold keyword, white second line, a strip of the
+   four blocks, no outlines, no emoji) = {"kicker":"TRADING","big": 1 short word in gold (e.g. "CPI","GOLD","FED","RAND"),
+   "line2": 1–2 white words (e.g. "DATA DAY","BREAKOUT","SELL-OFF"),"callout": 3–6 words, one plain true line
+   (e.g. "Rand at 17.30 — next?"),"blocks": {"macro","fx","cm","stocks"} — each 2–3 words, max 16 characters, the
+   block's headline tonight (e.g. "US CPI COOLS","RAND FIRMER","GOLD HOLDS 3,800","NASDAQ SLIPS"),
+   "chips": 4 from ["GOLD","NASDAQ","FOREX","STOCKS","OIL","RAND","JSE","S&P 500"],
+   "mood":"bull"|"bear"|"mixed","headline": one plain sentence} — every word true today and in the show; never
+   "guaranteed", "100%", "get rich", made-up numbers, or anyone else's name, face or logo,
  "segments":[{"id","start","title","minutes","script": short lines separated by \n,
    "cards": 1–3 of {"title","kind":"stat","stats":[{"label","value","chg"}]} | {"title","kind":"table","cols","rows"} |
    {"title","kind":"bullets","bullets"},
