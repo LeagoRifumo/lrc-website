@@ -997,7 +997,7 @@ function pickModal(id) {
         ${f.otherSide ? `<div><div class="subtle">What the other side says</div><p class="thesis">${esc(f.otherSide)}</p></div>` : ""}</div>
       <div class="half"><h3>Technical</h3>${kv([["Trend", esc(t.trend)], ["Setup", esc(t.setup)], ["Timeframe", esc(t.timeframe || "Daily")]])}
         <div class="levels"><div><span>Entry</span><b>${fmtP(t.entry)}</b></div><div><span>Stop</span><b>${fmtP(t.stop)}</b></div><div><span>Target</span><b>${fmtP(t.target)}</b></div><div><span>R:R</span><b>${t.rr ? "1 : " + Number(t.rr).toFixed(1) : "—"}</b></div></div>
-        ${t.invalidIf ? `<div><div class="subtle">Setup invalid if</div><p class="thesis">${esc(t.invalidIf)}</p></div>` : ""}${t.thesis ? `<p class="thesis">${esc(t.thesis)}</p>` : ""}</div></div>
+        ${t.volume ? `<div class="note ${/quiet/i.test(t.volume) ? "warn" : ""}" style="font-size:13.5px"><b>Volume:</b> ${esc(t.volume)}</div>` : ""}${t.invalidIf ? `<div><div class="subtle">Setup invalid if</div><p class="thesis">${esc(t.invalidIf)}</p></div>` : ""}${t.thesis ? `<p class="thesis">${esc(t.thesis)}</p>` : ""}</div></div>
     ${src ? `<div><div class="subtle">Sources</div><ul style="margin:4px 0 0;padding-left:18px">${src}</ul></div>` : ""}
     <p class="subtle" style="margin:0">Written by the Screening Analyst ${fmtDT(p.updated)}. A screen pick, not an LRC rating.</p>`;
   openModal({ title: `${esc(p.name)}`, wide: true, body,

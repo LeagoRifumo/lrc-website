@@ -36,7 +36,9 @@ def card(r, kind, side, rank, flag):
             'rating': r.get('v'), 'score': r.get('score'), 'tp': tp, 'setup': r.get('setup'), 'setup_level': r.get('lvl'),
             'plan': r.get('plan'), 'support': r.get('sup'), 'resistance': r.get('res'),
             'tier': 'Rated' if r.get('v') in (('STRONG BUY', 'BUY') if side == 'Bull' else ('STRONG SELL', 'SELL')) else 'Trend pick',
-            'event_risk': flag}
+            'event_risk': flag,
+            'value_traded': r.get('vt'), 'rel_volume': r.get('rv'),
+            'volume_note': (None if r.get('rv') is None else f"Volume today {r['rv']:.1f}x normal: " + ('strong, trades are flowing' if r['rv'] >= 1.5 else 'normal' if r['rv'] >= 0.8 else 'quiet, wait for volume before entering'))}
     if kind == 'stock':
         base.update({'groups': {k: (r.get('grp') or {}).get(k) for k in GROUPS}, 'valuation': r.get('val'),
                      'investment_rating': r.get('iv_v'), 'analyst_target_6m': r.get('tgt'), 'next_results': r.get('ne'),
@@ -62,8 +64,10 @@ def choose(stocks, etfs, market, side, cfg, liq, today):
         if dn is not None and 0 <= dn <= cfg['skip_results_within_days']: continue
         flag = f"Results on {r['ne']} ({dn} days)" if dn is not None and 0 <= dn <= cfg['flag_results_within_days'] else None
         cands.append(('stock', r, flag))
+    emin = (cfg.get('etf_min_value_traded') or {}).get(market, 0)
     for r in etfs:
         if r.get('m') != market or r.get('v') in S['exclude_ratings']: continue
+        if (r.get('vt') or 0) < emin: continue   # too thinly traded to get in and out easily
         tp = r.get('tp') or {}; tr, mo = tp.get('trend') or 0, tp.get('momentum') or 0
         if side == 'Bull' and (tr < S['min_trend'] or mo < S['min_momentum']): continue
         if side == 'Bear' and (tr > S['max_trend'] or mo > S['max_momentum']): continue
@@ -104,7 +108,7 @@ def main():
         for r in rows: r['bias'] = 'Bull' if r['score'] >= sb['bull_from'] else 'Bear' if r['score'] <= sb['bear_to'] else 'Neutral'
         boards[cls] = rows
     res = {'generated': now_sast().strftime('%Y-%m-%dT%H:%M+02:00'), 'data_as_of': {'stocks': st.get('generated'), 'etfs': et.get('generated'), 'macro': mac.get('generated')},
-           'rules': cfg, 'lists': lists, 'scoreboards': boards, 'macro_missing': mac.get('missing', []), 'shortfalls': shortfalls}
+           'rules': cfg, 'entry_rule': f"Enter only on a day volume is at least {cfg.get('entry_min_rel_volume', 1.2)}x its 20-day average.", 'lists': lists, 'scoreboards': boards, 'macro_missing': mac.get('missing', []), 'shortfalls': shortfalls}
     json.dump(res, open(a.out, 'w'), indent=1, ensure_ascii=False)
     print(f"written {a.out}: " + ', '.join(f"{m} {s} {len(lists[m][s])}" for m in lists for s in lists[m]) + f"; fx {len(boards['fx'])}, commodities {len(boards['cm'])}")
     for s in shortfalls: print('  shortfall:', s)

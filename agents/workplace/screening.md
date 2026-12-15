@@ -12,7 +12,7 @@ First follow `agents/workplace/common.md` (pull the snapshot).
 3. For each pick in today's screen (market, side Bull/Bear, rank):
    A. Already listed with the same side: keep its fund block unless a red flag or news since its "updated" time changes
       the case (then rewrite those fields). Refresh price, chg, p1m, rating, score, rank, tier, eventRisk and the tech
-      block from the screen; "today" = one sentence on what changed (or "No change to the case."). Keep listedOn and
+      block (including tech.volume) from the screen; "today" = one sentence on what changed (or "No change to the case."). Keep listedOn and
       listedPx. isNew=false.
    B. New (or side flipped): research and write the full card. Open at least two sources: the latest results / SENS /
       8-K / investor presentation, and one recent quality article. ETFs: holdings and drivers.
@@ -21,7 +21,8 @@ First follow `agents/workplace/common.md` (pull the snapshot).
       (YYYY-MM-DD or ""); "changesIf": what breaks the case; "otherSide": 40–80 words, the strongest counter-argument;
       "sources": [{"title","url"}]}.
       tech = {"trend": plain words, "setup": the screen's setup or "No setup yet – wait", "timeframe": "Daily",
-      "entry","stop","target" (= plan.t2, the 3R level; null if no plan), "rr", "invalidIf", "thesis": 40–80 words —
+      "entry","stop","target" (= plan.t2, the 3R level; null if no plan), "rr", "volume": the screen's volume_note plus the
+      entry rule (enter only on a day volume is at least 1.2x its 20-day average — a trigger on a quiet day is not an entry), "invalidIf", "thesis": 40–80 words —
       for a Bear pick still in an uptrend: short only on a breakdown trigger, never short strength}.
       listedOn = today (SA date), listedPx = price, isNew = true.
    C. Op: set `picks/p-<SLUG>` = {ticker, name, market, kind, side, rank, sector, currency, price, chg, p1m, rating,

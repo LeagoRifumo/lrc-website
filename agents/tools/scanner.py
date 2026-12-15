@@ -454,7 +454,7 @@ def main():
         if not t: continue
         sc = E.tech_scores(t); pl = E.plan(bars, t)
         etf_rows.append({'t': s, 'n': label, 'full': (quotes.get(s) or {}).get('longName') or meta.get('name'), 'm': m, 'g': grp, 'px': t['price'],
-                         'cur': 'ZAR' if m == 'JSE' else 'USD', 'chg': t['chg_1d'], 'p1w': t['perf_1w'], 'p1m': t['perf_1m'], 'p3m': t['perf_3m'],
+                         'cur': 'ZAR' if m == 'JSE' else 'USD', 'vt': round(t.get('value_traded') or 0), 'rv': t.get('rel_vol'), 'chg': t['chg_1d'], 'p1w': t['perf_1w'], 'p1m': t['perf_1m'], 'p3m': t['perf_3m'],
                          'p6m': t['perf_6m'], 'ytd': t['perf_ytd'], 'rs': t['rs_6m'], 'rsi': t['rsi'], 'tp': sc, 'p1y': t['perf_1y'],
                          'setup': t.get('setup'), 'lvl': t.get('setup_level'),
                          'plan': {k: pl[k] for k in ('side', 'entry', 'stop', 't1', 't2', 'risk_pct')} if pl else None,

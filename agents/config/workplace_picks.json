@@ -6,21 +6,39 @@
  "skip_results_within_days": 5,
  "flag_results_within_days": 14,
  "bull": {
-  "exclude_ratings": ["SELL", "STRONG SELL"],
+  "exclude_ratings": [
+   "SELL",
+   "STRONG SELL"
+  ],
   "min_trend": 1,
   "min_momentum": 0,
-  "rsi_range": [40, 78],
+  "rsi_range": [
+   40,
+   78
+  ],
   "rank_by": "Scanner rating first (STRONG BUY, BUY, HOLD), then Trading score, highest first"
  },
  "bear": {
-  "exclude_ratings": ["BUY", "STRONG BUY"],
+  "exclude_ratings": [
+   "BUY",
+   "STRONG BUY"
+  ],
   "max_trend": -1,
   "max_momentum": 0,
-  "rsi_range": [22, 60],
+  "rsi_range": [
+   22,
+   60
+  ],
   "rank_by": "Scanner rating first (STRONG SELL, SELL, HOLD), then Trading score, lowest first"
  },
  "scoreboard": {
   "bull_from": 60,
   "bear_to": 40
- }
+ },
+ "etf_min_value_traded": {
+  "_note": "ETFs trade less than single shares, so they have their own daily minimum (JSE in rand, US in dollars).",
+  "JSE": 1000000,
+  "US": 20000000
+ },
+ "entry_min_rel_volume": 1.2
 }
