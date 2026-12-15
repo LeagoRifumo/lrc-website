@@ -11,4 +11,4 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: cd agents/tools && python statements.py --probe "${{ inputs.syms }}" 2>&1 | grep -E "quarterly(OperatingRevenue|TotalRevenue|GrossProfit|NetIncome )|cur |Error|rror" ; python statements.py --probe "${{ inputs.syms }}" 2>&1 | grep -c quarterly
+      - run: cd agents/tools && python statements.py --probe "${{ inputs.syms }}" 2>&1 | grep -E "SECQ (rev|ni|eps|cfo|capex|fcf|shares|eq|cash) |cur |rror|Trace" ; python statements.py --probe "${{ inputs.syms }}" 2>&1 | tail -5

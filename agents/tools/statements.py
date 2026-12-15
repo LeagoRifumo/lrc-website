@@ -112,8 +112,67 @@ def yahoo_fs(y, sym):
     return out
 
 
-def sec_annual(cik):
-    j = SECQ._get(f'https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json')
+# extra lines taken from 10-Q filings for the newest quarters only (old per-share figures are not split-adjusted)
+SEC_Q_EXTRA = {
+    'eps': (['EarningsPerShareDiluted'], 'flow', 1),
+    'eps_b': (['EarningsPerShareBasic'], 'flow', 1),
+    'shares': (['WeightedAverageNumberOfDilutedSharesOutstanding'], 'flow', 1),
+    'cogs': (['CostOfRevenue', 'CostOfGoodsAndServicesSold'], 'flow', 1),
+    'rnd': (['ResearchAndDevelopmentExpense'], 'flow', 1),
+    'sga': (['SellingGeneralAndAdministrativeExpense'], 'flow', 1),
+    'tax': (['IncomeTaxExpenseBenefit'], 'flow', 1),
+    'da': (['DepreciationDepletionAndAmortization', 'DepreciationAndAmortization'], 'flow', 1),
+    'sbc': (['ShareBasedCompensation'], 'flow', 1),
+    'inv': (['InventoryNet'], 'inst', 1),
+    'recv': (['AccountsReceivableNetCurrent'], 'inst', 1),
+}
+PER_SHARE = {'eps', 'eps_b'}
+
+
+def sec_quarterly(j):
+    """Quarter figures from 10-Q / 10-K XBRL: three-month values where filed; otherwise year-to-date minus the previous
+    year-to-date (cash flow is only reported year-to-date), and Q4 = full year minus nine months. Balance-sheet items
+    at each quarter end."""
+    g = (j.get('facts') or {}).get('us-gaap') or {}
+    res = {}
+    for key, (tags, kind, sign) in {**SEC_TAGS, **SEC_Q_EXTRA}.items():
+        best = {}
+        for tag in tags:
+            units = (g.get(tag) or {}).get('units') or {}
+            rows = units.get('USD') or units.get('USD/shares') or units.get('shares') or []
+            rows = [r for r in rows if r.get('form') in ('10-Q', '10-Q/A', '10-K', '10-K/A')]
+            if kind == 'inst':
+                for r in sorted(rows, key=lambda r: r.get('filed', '')):
+                    if 'start' in r: continue
+                    if r['end'] in best and best[r['end']][0] != tag: continue
+                    best[r['end']] = (tag, r['val'] * sign)
+                continue
+            dur = {}   # (start, end) -> value, latest filing wins
+            for r in sorted(rows, key=lambda r: r.get('filed', '')):
+                if 'start' in r: dur[(r['start'], r['end'])] = r['val']
+            q = {}
+            for (st, en), v in dur.items():
+                if 80 <= SECQ._days(st, en) <= 100: q[en] = v
+            if key not in PER_SHARE and key != 'shares':
+                for (st, en), v in dur.items():   # year-to-date differences
+                    d = SECQ._days(st, en)
+                    if en in q or not 170 <= d <= 380: continue
+                    prev = [(e, pv) for (s2, e), pv in dur.items() if s2 == st and 80 <= SECQ._days(e, en) <= 100 and SECQ._days(st, e) >= 80]
+                    if prev: q[en] = v - prev[0][1]
+            for en, v in q.items():
+                if en in best and best[en][0] != tag: continue
+                best[en] = (tag, v * sign)
+        best = {e: v for e, (t_, v) in best.items()}
+        if best: res[key] = best
+    return res
+
+
+def sec_facts(cik):
+    return SECQ._get(f'https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json')
+
+
+def sec_annual(cik, j=None):
+    j = j or sec_facts(cik)
     g = (j.get('facts') or {}).get('us-gaap') or {}
     res = {}
     for key, (tags, kind, sign) in SEC_TAGS.items():
@@ -134,7 +193,7 @@ def sec_annual(cik):
     return res
 
 
-def build(sym, ys, sec, prev=None):
+def build(sym, ys, sec, prev=None, secq=None):
     """Merge into {cur, annual: {dates, rows}, quarterly: {dates, rows}}. Years in the previous file that the sources
     no longer return are kept, so the history grows over time (Yahoo only returns the latest 4-5 years)."""
     out = {'t': sym, 'updated': dt.date.today().isoformat(), 'cur': None, 'src': ['Yahoo Finance financial statements']}
@@ -160,6 +219,17 @@ def build(sym, ys, sec, prev=None):
                         continue
                     table.setdefault(key, {})[end] = v; added = True
             if added: out['src'].append('SEC EDGAR 10-K filings (older years)')
+        if per == 'quarterly' and secq:
+            # the data feed can lag weeks behind the filings: add quarters newer than its latest from the 10-Q / 10-K
+            yd = sorted({d for r in table.values() for d in r})
+            last = yd[-1] if yd else '1900-01-01'
+            new = sorted({e for v in secq.values() for e in v if SECQ._days(last, e) > 20})
+            new = [e for e in new if e in (secq.get('ni') or {})]   # only real quarter ends (with a profit figure)
+            if new:
+                for key, vals in secq.items():
+                    for e in new:
+                        if e in vals: table.setdefault(key, {})[e] = vals[e]
+                out['src'].append('SEC EDGAR 10-Q filings (latest quarter)')
         if prev and (prev.get(per) or {}).get('dates'):
             # keep what the sources no longer return: older years, and any line the feed has dropped for a period we
             # still have (fresh figures always win; derived lines are worked out again below)
@@ -212,7 +282,10 @@ def main():
             sec = sec_annual(ciks[s]) if s in ciks else None
             if sec:
                 for k, v in sec.items(): print(s, 'SEC', k, len(v), min(v), max(v))
-            o = build(s, ys, sec)
+            secq = sec_quarterly(sec_facts(ciks[s])) if s in ciks else None
+            if secq:
+                for k, v in secq.items(): print(s, 'SECQ', k, len(v), max(v), v[max(v)])
+            o = build(s, ys, sec, None, secq)
             print(s, 'cur', o['cur'], 'annual', o['annual']['dates'], 'quarterly', o['quarterly']['dates'], 'src', o['src'])
         return
     sc = load(P('docs', 'data', 'scan', 'stocks.json'), {}) or {}
@@ -225,6 +298,19 @@ def main():
         holes = bool(R) and ((R.get('rev') or [None])[-1] is None or (R.get('ni') or [None])[-1] is None)
         # files without monthly prices, or missing the latest revenue / profit, are refreshed first
         age[t] = ((o or {}).get('updated') or '') if (o or {}).get('px_m') and not holes else ''
+    # companies that reported in the last 45 days but whose file still lacks that period are refreshed every day, first
+    today = dt.date.today(); rep = {}
+    for f_ in ('earnings_us.json', 'earnings_jse.json'):
+        for it in (load(P('docs', 'data', f_), {}) or {}).get('items') or []:
+            try: d_ = dt.date.fromisoformat(it.get('date') or '')
+            except Exception: continue
+            if it.get('ticker') and 0 <= (today - d_).days <= 45: rep[it['ticker']] = max(rep.get(it['ticker'], d_), d_)
+    for t, m in uni:
+        if t not in rep: continue
+        o = load(os.path.join(OUT, t + '.json')) or {}
+        ds = ((o.get('quarterly') or {}).get('dates') or []) + ((o.get('annual') or {}).get('dates') or [])
+        lag = 120 if m == 'JSE' else 70   # a quarter is reported within ~10 weeks of its end (JSE half-years: ~4 months)
+        if not ds or max(ds) < (rep[t] - dt.timedelta(days=lag)).isoformat(): age[t] = ''
     week = (dt.date.today() - dt.timedelta(days=6)).isoformat()
     need = sorted([x for x in uni if age[x[0]] < week], key=lambda x: age[x[0]])[:a.per_run]
     try: ciks = SECQ.cik_map()
@@ -242,11 +328,14 @@ def main():
         pa = (prev or {}).get('annual') or {}
         gap = any(all(((pa.get('rows') or {}).get(k) or [None] * (i + 1))[i] is None for k in ('rev', 'ni')) for i in range(len(pa.get('dates') or [])))
         sec_due = not prev or (prev.get('sec_date') or '') < (dt.date.today() - dt.timedelta(days=7 if gap else 90)).isoformat()   # a year with no revenue or profit: retry SEC weekly
-        if m == 'US' and t in ciks and sec_due:
-            try: sec = sec_annual(ciks[t])
+        secq = None
+        if m == 'US' and t in ciks:
+            try:
+                fj = sec_facts(ciks[t]); secq = sec_quarterly(fj)
+                if sec_due: sec = sec_annual(ciks[t], fj)
             except Exception as e: sec = None
-        if not ys and not sec: return t, 'no data'
-        o = build(t, ys, sec, prev)
+        if not ys and not sec and not secq: return t, 'no data'
+        o = build(t, ys, sec, prev, secq)
         if sec is not None: o['sec_date'] = dt.date.today().isoformat()
         elif prev and prev.get('sec_date'):
             o['sec_date'] = prev['sec_date']
