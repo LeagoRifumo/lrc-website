@@ -15,7 +15,8 @@ wait 90 seconds and pull again.
    lines, cards, charts). Keep the producer's style: short lines, max 12 words, numbers in the tables.
    A day-trading level that already triggered, hit its stop or was overtaken by news: update the row or set
    "Cancel if" to "CANCELLED: <why, max 5 words>", and keep the live watchlist in step. Breaking story = new first line of "trades" and of the block it hits. Mark changed segments
-   "updated": true. Change the thumbnail words only if no longer true.
+   "updated": true. Thumbnail: re-check it against THUMBNAIL in producer.md with the prices right now. If the hero move grew, shrank
+   or a bigger story broke, rewrite big/line2/callout/emoji/chips so it is the strongest TRUE thumbnail at air time.
    STORIES: every changed or new script line gets its story updated or written (rules in producer.md, STORIES);
    keep each story's "point" equal to its line, in line order; drop stories whose line was removed. If the show has
    no "stories" at all, write them for "intro", "macro", "fx", "cm" and "stocks" first, then the rest as time allows —

@@ -1060,8 +1060,8 @@ function viewShow() {
     <div class="panel stack" style="gap:10px"><div class="flag-h"><span class="pill ${cur.status === "updated" ? "live" : "accent"}">${cur.status === "updated" ? "Updated before air" : "Ready"}</span><span class="pill outline">${esc(SHOW_TYPES[cur.type] || cur.type)}</span>${cur.liveAt ? `<span class="subtle">Live ${fmtDT(cur.liveAt)}</span>` : ""}</div>
       <h2 style="font-size:24px">${esc(cur.title || "")}</h2><p class="subtle" style="margin:0">${segs.length} segments · ${total} minutes · written ${fmtDT(cur.generated)}${cur.updatedAt ? ` · last update ${fmtDT(cur.updatedAt)}` : ""}</p>
       ${cur.liveUpdate && cur.liveUpdate.notes ? `<div class="note warn"><b>Late update ${cur.liveUpdate.at ? fmtT(new Date(cur.liveUpdate.at)) : ""}:</b> ${esc(cur.liveUpdate.notes)}</div>` : ""}
-      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" data-act="prompter" data-id="${esc(cur.id)}">Presenter notes</button><button class="btn" data-act="stream" data-id="${esc(cur.id)}">Stream cards</button><button class="btn" data-act="thumb" data-id="${esc(cur.id)}">Thumbnail</button></div></div>
-    <div class="panel" style="padding:10px"><canvas id="thumbprev" width="1280" height="720" style="width:100%;height:auto;border-radius:8px;display:block" aria-label="Show thumbnail"></canvas></div></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" data-act="prompter" data-id="${esc(cur.id)}">Presenter notes</button><button class="btn" data-act="stream" data-id="${esc(cur.id)}">Stream cards</button><button class="btn primary" data-act="thumbdl" data-id="${esc(cur.id)}">⬇ Download thumbnail</button><button class="btn" data-act="thumb" data-id="${esc(cur.id)}">View big</button></div></div>
+    <div class="panel" style="padding:10px"><canvas id="thumbprev" width="1280" height="720" style="width:100%;height:auto;border-radius:8px;display:block;cursor:pointer" aria-label="Show thumbnail. Click to download." title="Click to download" data-act="thumbdl" data-id="${esc(cur.id)}"></canvas></div></div>
   <div class="panel"><div class="subtle" style="font-weight:600;color:var(--ink);margin-bottom:8px">Run of show</div><div class="runsheet">${segs.map((x, i) => `<a href="#seg-${i}" class="${x.id === "daytrade" ? "hot" : ""}"><b>${esc(x.start || "")}</b>${esc(x.title)}<span class="subtle">${x.minutes || 0}m</span></a>`).join("")}</div></div>
   <div class="stack">${segs.map((x, i) => `<article class="idea" id="seg-${i}"><div class="idea-h"><span class="asset">${esc(x.start || "")}</span><b style="font-family:var(--font-display);font-size:17px">${esc(x.title)}</b><span class="pill outline">${x.minutes || 0} min</span>${x.updated ? `<span class="pill live">Updated</span>` : ""}</div>
     <div class="halves${x.id === "daytrade" ? " full" : ""}"><div class="half"><h3>Talking points <span class="subtle" style="font-weight:500">· tap a point for its story</span></h3>${ptsHtml(x.script, cur.id, i)}${chartBtns(x.charts)}</div><div class="half"><h3>On screen</h3>${(x.cards || []).map(cardHtml).join("") || `<span class="subtle">Presenter on camera.</span>`}
@@ -1172,6 +1172,13 @@ function drawThumb(cv, show) {
   const when = t.when || (() => { const d = show.liveAt ? new Date(show.liveAt) : new Date(show.date + "T12:00:00"); return d.toLocaleDateString("en-ZA", { weekday: "short", day: "numeric", month: "short", timeZone: SA }).toUpperCase().replace(",", "") + (show.liveAt ? " · " + fmtT(d) + " SAST" : ""); })();
   g.font = `800 26px ${HEAD}`; const ww = g.measureText(when).width; g.fillStyle = "#fff"; g.fillText(when, W - 34 - ww, H - 28);
   g.fillStyle = "#e3141b"; g.beginPath(); g.arc(W - 52 - ww, H - 37, 9, 0, 7); g.fill();
+}
+async function thumbDownload(id) {
+  const show = S.shows[id]; if (!show) return;
+  await (document.fonts ? document.fonts.ready : Promise.resolve());
+  const cv = document.createElement("canvas"); cv.width = 1280; cv.height = 720; drawThumb(cv, show);
+  const blob = await new Promise(r => cv.toBlob(r, "image/png"));
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `LRC-${show.type}-${show.date}.png`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000); toast("Thumbnail downloaded.");
 }
 async function thumbModal(id) {
   const show = S.shows[id]; if (!show) return;
@@ -1481,7 +1488,7 @@ document.addEventListener("click", async e => {
   if (act === "logdesk") { S.logDesk = b.dataset.f; render(true); return; }
   if (act === "showfilter") { S.showFilter = b.dataset.f; S.showId = null; render(true); return; }
   if (act === "prompter" || act === "stream") { openStage(act, b.dataset.id); return; }
-  if (act === "thumb") { thumbModal(b.dataset.id); return; }
+  if (act === "thumb") { thumbModal(b.dataset.id); return; } if (act === "thumbdl") { thumbDownload(b.dataset.id); return; }
   if (act === "story") { openStory(b.dataset.id, b.dataset.seg, b.dataset.pt); return; }
   if (act === "st-pnext") { stepStory(1); return; }
   if (act === "st-pprev") { stepStory(-1); return; }

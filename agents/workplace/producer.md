@@ -97,10 +97,28 @@ STORIES (one per talking point — the presenter taps a point and reads its stor
 DROPPED (do not write): long word-for-word scripts, the old "sofar", "news", "fxcm" and "jse" segments (now inside
 "macro", "fx", "cm", "stocks" and "trades"), a separate "Setups" segment (it is now Day trading levels).
 
+THUMBNAIL — THE BEST ONE EVERY DAY (Prayer's standing order: bold, click-bait, easy to read on a phone)
+Write the thumbnail LAST, after the show, from the single most dramatic TRUE thing in tonight's show.
+1. Pick the hero: the biggest move, surprise or level tonight (largest % move among rand, gold, oil, Nasdaq, S&P 500,
+   JSE; a data surprise; a Fed/SARB decision; a breakout or breakdown on the day-trading list). One story only.
+2. "big" = ONE word, max 7 letters, the market people know: RAND, GOLD, OIL, NASDAQ, FED, CPI, JSE, DOLLAR, BITCOIN
+   only if crypto is in the show. Never two topics.
+3. "line2" = 1–2 punchy emotion words that say what happened: CRASH, SURGE, BREAKOUT, BREAKDOWN, SHOCK, ROCKET,
+   TRAP, MELTDOWN, RECORD, WARNING. CRASH or MELTDOWN only for a fall of 2%+ (1.5%+ for rand/FX); RECORD only for a
+   real record. Otherwise pick a word the numbers back.
+4. "callout" = a curiosity question with a real number, 2–4 words, ending in "?": "17.30 NEXT?", "$4,000 NEXT?",
+   "BUY THE DIP?", "FED PIVOT?", "TOP IN?". The level must be a real support, resistance or target in the show.
+5. "emoji": 🚨 shock or breaking news, 📉 falls, 📈 or 🚀 rises, 🔥 breakout/hot day, "" if none fits.
+6. "mood" follows the hero (bull/bear) and "chips" = the hero's chip first, then three that are in the show.
+7. Before pushing, test it: readable in 1 second at phone size? (max 3 big words in total, no sentences). Makes a
+   viewer ask "what happens next?" Every word true today and in the show? If not, simplify.
+Example: rand -1.6% to 17.62 after US CPI → big "RAND", line2 "SHOCK", emoji "🚨", callout "17.80 NEXT?",
+chips ["RAND","FOREX","GOLD","NASDAQ"], mood "bear".
+
 OP: set `shows/<YYYY-MM-DD>-daily` (SA date) =
 {"type":"daily","date","title": 6–10 honest words,"status":"ready","format":"points","generated": now ISO,
  "liveAt": today 18:00Z (20:00 SA time),
- "thumbnail": BOLD LIVE-TRADING STYLE (the Workplace draws it: red LIVE badge + TRADING, big gold outlined keyword, white second line with emoji, topic chips, yellow callout box, host photo) = {"kicker":"TRADING","big": 1–2 short words in gold (e.g. "CPI","GOLD","FED","RAND"),"line2": 1–2 white
+ "thumbnail": BOLD LIVE-TRADING STYLE (the Workplace draws it: red LIVE badge + TRADING, big gold outlined keyword, white second line with emoji, topic chips, yellow callout box, host photo) = {"kicker":"TRADING","big": 1 short word in gold (see THUMBNAIL),"line2": 1–2 white
    words (e.g. "DATA","BREAKDOWN","SHOCK"),"emoji":"🔥" (or "🚨","📉","📈",""),"chips": 4 from — normally one per block, e.g. FOREX or RAND, GOLD or OIL, STOCKS or JSE or NASDAQ, plus the macro story —
    ["GOLD","NASDAQ","FOREX","STOCKS","OIL","RAND","JSE","S&P 500","CRYPTO"],"callout": 2–4 words (e.g. "5% YIELD NEXT?"),
    "mood":"bull"|"bear"|"mixed","headline": one plain sentence} — click-bait but true: every word true today and in the
