@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:55:00+02:00",
+ "generated": "2026-12-15T21:55:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -11,7 +11,7 @@
   "GB",
   "EU"
  ],
- "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) is from a release calendar, not yet confirmed by Statistics Canada.",
+ "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast.",
  "themes": [
   {
    "h": "Energy shock still driving inflation",
@@ -54,7 +54,7 @@
     "time": "21:00",
     "expect": "First 2027 meeting. The December projections show a median of 4.6% for end-2027, i.e. two more 25bp hikes."
    },
-   "markets": "Dollar at its highest since April 2025 after the hawkish Fed hike; EUR/USD back near 1.08 (11 Dec).",
+   "markets": "Dollar index ~105.9, highest since March 2025; markets price ~83% for another Fed hike in January (15 Dec).",
    "ind": {
     "cpi": {
      "v": "3.7%",
@@ -78,12 +78,6 @@
     }
    },
    "events": [
-    {
-     "date": "2026-12-15",
-     "time": "15:30",
-     "what": "Producer prices PPI · Nov 2026",
-     "series": "ppi"
-    },
     {
      "date": "2026-12-16",
      "time": "15:30",
@@ -112,6 +106,12 @@
      "series": "cpi"
     },
     {
+     "date": "2027-01-14",
+     "time": "15:30",
+     "what": "Producer prices PPI · Dec 2026",
+     "series": "ppi"
+    },
+    {
      "date": "2027-01-27",
      "time": "21:00",
      "what": "FOMC rate decision",
@@ -120,6 +120,14 @@
     }
    ],
    "news": [
+    {
+     "date": "2026-12-15",
+     "h": "November PPI falls 0.1%; annual rate eases to 5.7%",
+     "d": "Producer prices dipped 0.1% on the month (forecast -0.2%), taking the 12-month rate down from 6.5% to 5.7% as energy fell. Core prices ex food, energy and trade still rose 0.4% (4.9% y/y), so pipeline pressure has not gone away.",
+     "impact": "med",
+     "src": "BLS",
+     "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+    },
     {
      "date": "2026-12-10",
      "h": "November CPI 3.7%, in line; core rises to 2.9%",
@@ -159,14 +167,6 @@
      "impact": "med",
      "src": "BEA",
      "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
-    },
-    {
-     "date": "2026-11-10",
-     "h": "October CPI +0.4% m/m, core +0.3%, both above forecast",
-     "d": "Shelter rose 0.3%; energy is still a large contributor.",
-     "impact": "med",
-     "src": "BLS",
-     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
     }
    ],
    "view": "Hawkish. The Fed hiked to 4.00–4.25% on 9 Dec and the median dot points to two more hikes in 2027. November CPI came in exactly as forecast (3.7% headline, 2.9% core), so it neither adds to nor removes from that path. That keeps US yields high and is USD-positive, a near-term headwind for the rand and JSE rate-sensitives.",
@@ -1373,7 +1373,7 @@
      "src": "BLS via FRED (PPIFIS), y/y computed",
      "url": "https://fred.stlouisfed.org/series/PPIFIS",
      "signal": "bull",
-     "meaning": "Factory-gate inflation is 6.5%, driven by energy. It feeds into consumer prices with a lag, keeping pressure on the Fed.",
+     "meaning": "Factory-gate inflation eased to 5.7% in November from 6.5% as energy fell (-0.1% m/m), but core PPI still rose 0.4%. It feeds into consumer prices with a lag, keeping pressure on the Fed.",
      "pts": [
       [
        "2024-12",
@@ -1466,6 +1466,10 @@
       [
        "2026-10",
        6.5
+      ],
+      [
+       "2026-11",
+       5.7
       ]
      ],
      "rel": [
@@ -1480,8 +1484,16 @@
       {
        "r": "Nov 2026",
        "d": "2026-12-15",
-       "a": null,
+       "a": 5.7,
        "p": 6.5,
+       "f": null,
+       "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-14",
+       "a": null,
+       "p": 5.7,
        "f": null,
        "ft": "cons"
       }
@@ -2180,16 +2192,16 @@
     {
      "k": "ppi",
      "name": "Producer prices PPI (y/y)",
-     "date": "2026-11-13",
-     "period": "Oct 2026",
-     "a": 6.5,
-     "f": 6.6,
-     "p": 6.3,
+     "date": "2026-12-15",
+     "period": "Nov 2026",
+     "a": 5.7,
+     "f": null,
+     "p": 6.5,
      "unit": "%",
      "thr": 0.1,
      "dir": "infl",
-     "src": null,
-     "url": null
+     "src": "BLS",
+     "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
     },
     {
      "k": "pce",
@@ -2950,19 +2962,23 @@
    "rateNow": 7.25,
    "stance": "On hold (hawkish)",
    "lastMove": "+25bp to 7.25% on 23 Sep 2026; held on 19 Nov in a 4–3 vote, with three members wanting another 25bp.",
-   "next": null,
-   "nextNote": "Jan 2027",
-   "markets": "USD/ZAR ~R17.61 (11 Dec), off the post-upgrade high as the dollar firms; November CPI on 15 Dec.",
+   "next": {
+    "date": "2027-01-28",
+    "time": "15:00",
+    "expect": "First 2027 decision. After the 4–3 hold in November and CPI at 5.4% (core 4.3%), a 25bp hike to 7.50% is live; markets lean towards a hike."
+   },
+   "nextNote": null,
+   "markets": "USD/ZAR ~R17.63 (15 Dec), on the defensive as the dollar index hits its highest since March 2025.",
    "ind": {
     "cpi": {
-     "v": "5.2%",
-     "p": "Oct 2026",
-     "prev": "4.5%"
+     "v": "5.4%",
+     "p": "Nov 2026",
+     "prev": "5.2%"
     },
     "core": {
-     "v": "4.2%",
-     "p": "Oct 2026",
-     "prev": "4.0%"
+     "v": "4.3%",
+     "p": "Nov 2026",
+     "prev": "4.2%"
     },
     "gdp": {
      "v": "0.4%",
@@ -2977,13 +2993,6 @@
    },
    "events": [
     {
-     "date": "2026-12-15",
-     "time": "10:00",
-     "what": "CPI inflation · Nov 2026",
-     "high": true,
-     "series": "cpi"
-    },
-    {
      "date": "2026-12-17",
      "time": "11:30",
      "what": "Producer prices PPI · Nov 2026"
@@ -2993,6 +3002,20 @@
      "time": "",
      "what": "AGOA trade benefits end for SA exporters",
      "high": true
+    },
+    {
+     "date": "2027-01-20",
+     "time": "10:00",
+     "what": "CPI inflation · Dec 2026",
+     "high": true,
+     "series": "cpi"
+    },
+    {
+     "date": "2027-01-28",
+     "time": "15:00",
+     "what": "SARB MPC rate decision",
+     "high": true,
+     "series": "rate"
     },
     {
      "date": "2027-02-16",
@@ -3008,6 +3031,14 @@
     }
    ],
    "news": [
+    {
+     "date": "2026-12-15",
+     "h": "CPI rises to 5.4% in November, highest in almost three years",
+     "d": "Headline inflation rose from 5.2% to 5.4%, in line with forecasts, with transport up 15.6% and fuel up 45.2% y/y. Core rose to 4.3% from 4.2%, above the 4.1% forecast, which keeps a January hike on the table.",
+     "impact": "high",
+     "src": "Stats SA / EWN",
+     "url": "https://www.ewn.co.za/sa-s-annual-inflation-rate-edges-higher-to-54-in-november"
+    },
     {
      "date": "2026-12-10",
      "h": "Factory output falls 4.2% in October; mining down 7.3%",
@@ -3049,7 +3080,7 @@
      "url": "https://statssa.gov.za/?PPN=P0211&SCH=74513&amp=&amp=&page_id=1856"
     }
    ],
-   "view": "On hold, but the 4–3 split and rising core inflation keep a January hike live. The S&P upgrade supports SA bonds, banks and the rand. Weak growth, the mining drag and AGOA's expiry on 1 Jan cap the upside for domestic cyclicals.",
+   "view": "On hold, but the 4–3 split and core inflation rising to 4.3% in November keep a hike at the 28 January meeting live. The S&P upgrade supports SA bonds, banks and the rand. Weak growth, the mining drag and AGOA's expiry on 1 Jan cap the upside for domestic cyclicals.",
    "series": {
     "cpi": {
      "label": "CPI inflation",
@@ -3061,7 +3092,7 @@
      "url": "https://www.statssa.gov.za/publications/P0141/CPIHistory.pdf",
      "note": "Mar 2026 not loaded.",
      "signal": "bull",
-     "meaning": "Inflation nearly doubled, from 2.7% (Mar 2025) to 5.2%, and is now 2.2 points above the new 3% target. That keeps the SARB hawkish: supportive for ZAR carry, negative for bonds and consumer stocks.",
+     "meaning": "Inflation rose to 5.4% in November, the highest in almost three years and 2.4 points above the 3% target, driven by fuel (+45% y/y). That keeps the SARB hawkish: supportive for ZAR carry, negative for bonds and consumer stocks.",
      "rel": [
       {
        "r": "Sep 2026",
@@ -3082,10 +3113,18 @@
       {
        "r": "Nov 2026",
        "d": "2026-12-15",
-       "a": null,
+       "a": 5.4,
        "p": 5.2,
        "f": 5.3,
        "ft": "TE"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-20",
+       "a": null,
+       "p": 5.4,
+       "f": null,
+       "ft": "cons"
       }
      ],
      "pts": [
@@ -3176,6 +3215,10 @@
       [
        "2026-10",
        5.2
+      ],
+      [
+       "2026-11",
+       5.4
       ]
      ]
     },
@@ -3188,7 +3231,7 @@
      "src": "Stats SA / TradingEconomics",
      "url": "https://tradingeconomics.com/south-africa/core-inflation-rate",
      "signal": "bull",
-     "meaning": "Core at 4.2% shows second-round effects spreading beyond fuel. This is the reason three MPC members voted for a hike.",
+     "meaning": "Core rose to 4.3% in November (forecast 4.1%), showing second-round effects spreading beyond fuel. This is the reason three MPC members voted for a hike.",
      "pts": [
       [
        "2026-05",
@@ -3213,6 +3256,10 @@
       [
        "2026-10",
        4.2
+      ],
+      [
+       "2026-11",
+       4.3
       ]
      ]
     },
@@ -3521,30 +3568,30 @@
     {
      "k": "cpi",
      "name": "CPI inflation (y/y)",
-     "date": "2026-11-18",
-     "period": "Oct 2026",
-     "a": 5.2,
-     "f": 5.2,
-     "p": 4.5,
+     "date": "2026-12-15",
+     "period": "Nov 2026",
+     "a": 5.4,
+     "f": 5.4,
+     "p": 5.2,
      "unit": "%",
      "thr": 0.1,
      "dir": "infl",
      "src": "Stats SA",
-     "url": "https://www.statssa.gov.za/?p=20108"
+     "url": "https://www.statssa.gov.za/?p=20213"
     },
     {
      "k": "core",
      "name": "Core CPI inflation (y/y)",
-     "date": "2026-11-18",
-     "period": "Oct 2026",
-     "a": 4.2,
-     "f": null,
-     "p": 4.0,
+     "date": "2026-12-15",
+     "period": "Nov 2026",
+     "a": 4.3,
+     "f": 4.1,
+     "p": 4.2,
      "unit": "%",
      "thr": 0.1,
      "dir": "infl",
      "src": "Stats SA",
-     "url": "https://www.fx.co/en/forex-news/3298493"
+     "url": "https://www.riotimesonline.com/south-africa-inflation-rate-november-2026/"
     },
     {
      "k": null,
@@ -5560,7 +5607,7 @@
     "time": "14:00",
     "expect": "Markets price about 80% for a hike to 4.25% (ABN AMRO, 4 Dec)."
    },
-   "markets": "GBP/USD ~1.29–1.30 after flat October GDP; EUR/GBP ~0.835 (11 Dec).",
+   "markets": "GBP/USD near a 20-month low around 1.28 after softer jobs data; EUR/GBP ~0.8365 (15 Dec).",
    "ind": {
     "cpi": {
      "v": "3.6%",
@@ -5578,18 +5625,12 @@
      "prev": "0.5%"
     },
     "unemp": {
-     "v": "4.6%",
-     "p": "Jul–Sep 2026",
-     "prev": "4.7%"
+     "v": "4.7%",
+     "p": "Aug–Oct 2026",
+     "prev": "4.6%"
     }
    },
    "events": [
-    {
-     "date": "2026-12-15",
-     "time": "09:00",
-     "what": "Jobs report · Oct 2026",
-     "series": "unemp"
-    },
     {
      "date": "2026-12-16",
      "time": "09:00",
@@ -5609,9 +5650,23 @@
      "time": "09:00",
      "what": "GDP · Q3 final",
      "series": "gdp"
+    },
+    {
+     "date": "2027-01-19",
+     "time": "09:00",
+     "what": "Jobs report · Nov 2026",
+     "series": "unemp"
     }
    ],
    "news": [
+    {
+     "date": "2026-12-15",
+     "h": "Unemployment rises to 4.7%; regular pay growth slows to 3.4%",
+     "d": "The jobless rate for Aug–Oct rose to 4.7% from 4.6%, against expectations of no change. Regular pay growth slowed to 3.4% from 3.6% and total pay to 3.3%; vacancies fell to about 704,000. The pound weakened as markets reassessed 2027 hikes, though a 17 Dec hike is still expected.",
+     "impact": "high",
+     "src": "ONS",
+     "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/Latest"
+    },
     {
      "date": "2026-12-11",
      "h": "GDP flat in October, below the 0.1% consensus",
@@ -5653,7 +5708,7 @@
      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026"
     }
    ],
-   "view": "The BoE has just started hiking, and strong Q3 growth gives it room. On 17 Dec the vote split matters more than the decision.",
+   "view": "The BoE has just started hiking and is expected to go again on 17 Dec. Flat October GDP and unemployment back up at 4.7% with slower pay growth make the vote split and guidance for 2027 the key for sterling.",
    "series": {
     "cpi": {
      "label": "CPI inflation",
@@ -5826,9 +5881,9 @@
      "agg": "avg",
      "src": "OECD via FRED (LRHUTTTTGBM156S) to Jul 2026",
      "url": "https://fred.stlouisfed.org/series/LRHUTTTTGBM156S",
-     "note": "Chart is the OECD monthly series; ONS headline (3-month avg) is 4.6% for Jul–Sep.",
-     "signal": "bull",
-     "meaning": "Unemployment peaked at 5.2% in late 2025 and fell back to 4.6–4.7%. A healing labour market supports the BoE's hikes.",
+     "note": "Chart is the OECD monthly series to Jul 2026; ONS headline (3-month avg) is 4.7% for Aug–Oct.",
+     "signal": "neutral",
+     "meaning": "Unemployment peaked at 5.2% in late 2025, fell to 4.6% and ticked back up to 4.7% in Aug–Oct, with regular pay growth slowing to 3.4%. A cooling labour market weakens the case for many more BoE hikes.",
      "rel": [
       {
        "r": "Aug 2026",
@@ -5849,10 +5904,18 @@
       {
        "r": "Oct 2026",
        "d": "2026-12-15",
-       "a": null,
+       "a": 4.7,
        "p": 4.6,
        "f": 4.6,
        "ft": "TE"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2027-01-19",
+       "a": null,
+       "p": 4.7,
+       "f": null,
+       "ft": "cons"
       }
      ],
      "pts": [
@@ -6138,7 +6201,7 @@
    "bias": {
     "call": "Mildly bullish",
     "score": 1,
-    "why": "The BoE has started hiking, Q3 growth was strong at 0.7%, and unemployment is falling.",
+    "why": "The BoE has started hiking and Q3 growth was strong at 0.7%, but October GDP was flat and unemployment rose to 4.7%, so the hiking path after December is less certain.",
     "assets": "FTSE 100: a stronger GBP weighs on dollar earners; gilts under pressure."
    },
    "heat": [
@@ -6187,16 +6250,16 @@
     {
      "k": "unemp",
      "name": "Unemployment rate",
-     "date": "2026-11-17",
-     "period": "Sep 2026",
-     "a": 4.6,
-     "f": 4.7,
-     "p": 4.7,
+     "date": "2026-12-15",
+     "period": "Oct 2026",
+     "a": 4.7,
+     "f": 4.6,
+     "p": 4.6,
      "unit": "%",
      "thr": 0.1,
      "dir": "slack",
-     "src": null,
-     "url": null
+     "src": "ONS",
+     "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/Latest"
     }
    ]
   },
