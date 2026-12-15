@@ -1,31 +1,48 @@
 {
- "edition": "Evening update · Monday 14 December 2026 18:20",
- "generated": "2026-12-14T18:20+02:00",
- "covers": "Monday's JSE close and the early Wall Street session, 14 December 2026",
+ "edition": "Morning brief · Tuesday 15 December 2026 07:18",
+ "generated": "2026-12-15T07:18+02:00",
+ "covers": "Monday's US session (14 December) and overnight news to early Tuesday 15 December 2026",
  "agent": "LRC News Desk",
- "headline": "Wall Street opens higher as tech rebounds; JSE closes lower and rand weakens before inflation data",
- "summary": "The JSE All Share closed about 0.5% lower and the rand was about R17.64 to the dollar, with November inflation due on Tuesday. US shares rose in early trade, with the Nasdaq up about 0.6% ahead of Oracle's results. Oil held a rebound while gold and platinum slipped.",
+ "headline": "Oracle beats forecasts after a 1% Wall Street sell-off; MTN reported to be weighing a Telkom bid; SA inflation due today",
+ "summary": "South African consumer inflation for November is due today, with analysts expecting 5.4%, and the rand was about R17.62 to the dollar. The S&P 500 fell 1.15% to below 7,000 on Monday as technology shares slid, before Oracle reported results ahead of forecasts. Oil slipped towards four-month lows and gold recovered some of Monday's fall.",
  "sections": [
+  {
+   "name": "Breaking",
+   "items": [
+    {
+     "title": "Oracle beats forecasts, with heavy data-centre spending",
+     "summary": "For the quarter to 30 November, Oracle's revenue rose 38% to $22.1 billion and cloud infrastructure revenue rose 146% to $10.0 billion. Adjusted earnings were $2.04 a share. Free cash flow was negative $24.4 billion after $30.8 billion of capital spending. It expects full-year revenue above $90 billion.",
+     "source": "Oracle results statement, 14 Dec 2026",
+     "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+    },
+    {
+     "title": "Oracle shares rise after hours",
+     "summary": "Revenue beat the $21.32 billion analysts expected and adjusted earnings beat the $1.89 expected, though free cash flow was weaker than the roughly negative $14.4 billion forecast. The shares rose 3.2% in early after-hours trade; that move can change before today's open.",
+     "source": "StockAnalysis, 14 Dec 2026",
+     "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat"
+    },
+    {
+     "title": "MTN reported to be weighing a $2.4-2.5 billion bid for Telkom",
+     "summary": "Bloomberg reports, citing people familiar with the matter, that MTN is starting due diligence. No binding offer has been made and terms could change. MTN declined to comment on the talks; the two companies said in November that they were in early discussions.",
+     "source": "Bloomberg via Engineering News, 15 Dec 2026",
+     "url": "https://www.engineeringnews.co.za/article/mtn-said-to-weigh-25bn-bid-for-south-africas-telkom-2026-12-15"
+    }
+   ]
+  },
   {
    "name": "US markets",
    "items": [
     {
-     "title": "Wall Street opens higher, led by technology",
-     "summary": "At 18:03 South African time on Monday the S&P 500 was about 7,087 (+0.3%) and the Nasdaq about 23,738 (+0.6%) against Friday's closes. These are intraday levels and will change before the close. The US 10-year yield was about 4.90%.",
-     "source": "LRC Market Dashboard (Yahoo Finance), 14 Dec 2026",
-     "url": "https://www.leagorifumocapital.co.za/dashboard.html"
-    },
-    {
-     "title": "Oracle up ahead of tonight's results",
-     "summary": "Oracle was up 5.4% at $102.46 at 10:14 New York time (17:14 in South Africa). It reports after the US close, a closely watched test of spending on AI infrastructure.",
+     "title": "Wall Street falls about 1% as technology slides",
+     "summary": "On Monday the S&P 500 closed at 6,984.58 (-1.15%), the Dow at 48,499.55 (-1.01%) and the Nasdaq at 23,308.75 (-1.18%). The 10-year Treasury yield was 4.86%. Investors were uneasy about spending on artificial intelligence and expect further rate rises in 2027.",
      "source": "Yahoo Finance, 14 Dec 2026",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
     },
     {
-     "title": "Bristol Myers drops after stroke drug trial fails",
-     "summary": "Bristol Myers Squibb was down about 8% at $55.12 at 10:35 New York time after milvexian, the blood thinner it is developing with Johnson & Johnson, did not beat placebo at preventing repeat strokes in a late-stage trial. Another late-stage study, in atrial fibrillation, continues.",
-     "source": "Yahoo Finance, 14 Dec 2026",
-     "url": "https://finance.yahoo.com/markets/stocks/article/bristol-myers-squibb-stock-falls-on-a-stroke-trial-miss-153158898.html"
+     "title": "Producer prices due this afternoon",
+     "summary": "US producer price data for November is due today. The Federal Reserve raised its rate by 0.25 percentage points last week, and markets put about an 85% chance on another rise in January.",
+     "source": "Investing.com, 14 Dec 2026 (US time)",
+     "url": "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373"
     }
    ]
   },
@@ -33,22 +50,16 @@
    "name": "South Africa",
    "items": [
     {
-     "title": "JSE closes lower and rand weakens",
-     "summary": "The JSE All Share ended at about 108,141, down 0.5% from Friday, and the Top 40 at about 100,130, down 0.7%. The rand was about R17.64 to the dollar at 18:03, after R17.53 around 13:00.",
-     "source": "LRC Market Dashboard (Yahoo Finance), 14 Dec 2026",
+     "title": "Inflation data due today",
+     "summary": "Analysts polled by Reuters expect November consumer inflation to rise to 5.4% from 5.2% in October, which Nedbank economists put mainly down to fuel costs. Producer inflation on Thursday is expected to hold at 8.1%. Wednesday is a public holiday.",
+     "source": "Reuters via Engineering News, 14 Dec 2026",
+     "url": "https://www.engineeringnews.co.za/article/rand-softens-as-focus-turns-to-inflation-data-2026-12-14"
+    },
+    {
+     "title": "JSE closed lower on Monday; rand steady overnight",
+     "summary": "The JSE All Share closed at 108,141 (-0.5% from Friday) and the Top 40 at 100,130 (-0.7%) on 14 December. The rand was about R17.62 to the dollar early on 15 December.",
+     "source": "LRC Market Dashboard (Yahoo Finance), 14-15 Dec 2026",
      "url": "https://www.leagorifumocapital.co.za/dashboard.html"
-    },
-    {
-     "title": "Inflation expected to rise to 5.4%",
-     "summary": "Analysts polled by Reuters expect Tuesday's November consumer inflation to rise to 5.4% from 5.2% in October, and producer inflation on Thursday to hold at 8.1%. The Reserve Bank's target is 3% and the repo rate is 7.25%. Wednesday is a public holiday.",
-     "source": "Reuters via Business Recorder, 14 Dec 2026; SARB, Nov 2026",
-     "url": "https://www.brecorder.com/news/40453534/south-african-rand-softens-as-focus-turns-to-inflation-data"
-    },
-    {
-     "title": "Finance minister pushes for faster reforms",
-     "summary": "Enoch Godongwana wrote in Business Day that faster reforms and fiscal discipline could almost triple the growth rate. He said growth has averaged below 1% over the past decade and that National Treasury research shows 3% is within reach.",
-     "source": "Wisevoter, citing Business Day, 14 Dec 2026",
-     "url": "https://wisevoter.com/world/za/2026/12/14/godongwana-reforms-triple-south-africa-growth"
     }
    ]
   },
@@ -56,28 +67,28 @@
    "name": "Forex & commodities",
    "items": [
     {
-     "title": "Oil holds a rebound from four-month lows",
-     "summary": "Brent was $85.48 a barrel (+0.8%) and WTI $78.03 (+1.1%) at 16:17 South African time, after both lost more than 7% last week. Traders are weighing attacks on shipping and energy sites in the Middle East, including Houthi claims of strikes on Saudi targets. This matters for South African fuel costs.",
-     "source": "Reuters via Investing.com, 14 Dec 2026",
-     "url": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180"
+     "title": "Oil slips on surplus worries",
+     "summary": "At 03:05 South African time Brent was $84.09 a barrel (-0.8%) and WTI $76.97 (-0.7%). Traders expect a mild surplus in 2027, which is outweighing Saudi output cuts and continuing tanker attacks around the Strait of Hormuz.",
+     "source": "Reuters via Business Recorder, 15 Dec 2026",
+     "url": "https://www.brecorder.com/news/40453688/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output"
     },
     {
-     "title": "OPEC trims its 2026 oil demand forecast",
-     "summary": "OPEC now expects demand to grow by 0.12 million barrels a day in 2026, down from 0.18 million in November, and kept 2027 growth at 2.55 million. Saudi Arabia reported November output of 9.30 million barrels a day, about 12% below October.",
-     "source": "Invezz, 14 Dec 2026",
-     "url": "https://invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/"
+     "title": "Gold and platinum recover",
+     "summary": "At about 06:27 South African time spot gold was $3,696.44 an ounce (+0.9%) after falling about 2% on Monday, and platinum was $1,301.90 (+1.3%). Lower oil prices eased inflation worries, while a strong dollar limited the gains.",
+     "source": "Investing.com, 15 Dec 2026",
+     "url": "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373"
     },
     {
-     "title": "Gold and platinum lower",
-     "summary": "At 18:03 South African time gold futures were about $3,690 an ounce and platinum about $1,271, against $3,744 and $1,288 on Friday. A firm dollar and expected rate rises are weighing on gold.",
-     "source": "LRC Market Dashboard (Yahoo Finance), 14 Dec 2026; FinScans, 14 Dec 2026",
-     "url": "https://finscans.com/news/2026/12/14/gold-slips-to-3685-as-us-dollar-nears-21-month-high-of-10576"
+     "title": "Euro slips before the ECB decision",
+     "summary": "The euro was about $1.074 in Asian trade on Tuesday, with the dollar index near a 21-month high. Analysts broadly expect the European Central Bank to raise rates on Thursday.",
+     "source": "TMGM, 15 Dec 2026",
+     "url": "https://www.tmgm.com/en-in/analysis/market-news/article/euro-edges-lower-against-strengthening-us-dollar-ahead-of-looming-ecb-rate-decision-202612150112"
     },
     {
-     "title": "Dollar near a 21-month high before three rate decisions",
-     "summary": "The dollar index was at 105.49, with the euro near $1.0783 and sterling at $1.2916. The yen was at 161.39 per dollar, weak enough that Japan may step in. The European Central Bank, Bank of England and Bank of Japan are all expected to raise rates this week, though the UK decision is seen as a closer call.",
-     "source": "Reuters via Yahoo Finance, 14 Dec 2026",
-     "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-firms-traders-await-slew-012651797.html"
+     "title": "China's factory output slows",
+     "summary": "Industrial output rose 4.6% in November from a year earlier (5% expected) and retail sales 0.5% (0.7% expected). Fixed-asset investment fell 8.9% in January to November. China is a major buyer of South African commodities.",
+     "source": "Reuters via Yahoo Finance, 15 Dec 2026",
+     "url": "https://finance.yahoo.com/economy/articles/chinas-factory-output-slows-november-020351500.html"
     }
    ]
   },
@@ -85,31 +96,32 @@
    "name": "Our coverage",
    "items": [
     {
-     "title": "Meta apps recover after a global outage",
-     "summary": "Instagram, Facebook, WhatsApp and Messenger were disrupted for about two hours from 23:09 New York time on Sunday (06:09 Monday in South Africa). Services returned and Meta apologised; the report gave no cause. Meta closed Friday at $687.34 (+5.85%), above the LRC Watchlist fair value of about $677 (set on 23 October prices); the listed rating is SELL and is unchanged.",
-     "source": "Dimsum Daily, 14 Dec 2026; Yahoo Finance, 12 Dec 2026",
-     "url": "https://www.dimsumdaily.hk/meta-apologises-as-whatsapp-instagram-facebook-messenger-and-muse-recover-after-two-hour-outage/",
+     "title": "Meta falls 4% to below our fair value",
+     "summary": "Meta closed at $659.14 on Monday (-4.0%), below the LRC Watchlist fair value of about $677 (set on 23 October prices). The listed rating is SELL and is unchanged. Separately, Oracle named Meta among customers for new cloud infrastructure contracts.",
+     "source": "LRC Stock Scanner (Yahoo Finance), 14 Dec 2026; Oracle, 14 Dec 2026",
+     "url": "https://www.leagorifumocapital.co.za/dashboard.html",
      "tickers": [
       "META"
      ]
     },
     {
-     "title": "Analyst says Nvidia should lower its growth forecast",
-     "summary": "Klay Group's Aadil Ebrahim told CNBC that cutting the 2027 revenue growth forecast from 75% to 55-60% could help chip shares find a floor, though he expects a negative first reaction. The report also says StoneX cut its fiscal 2028 growth estimate to 70.2% from 76% because of Nvidia's plan to rent some AI systems instead of selling them. These are outside views, not company guidance. Nvidia closed Friday at $127.53, far below the LRC Watchlist fair value of about $263 (set on 23 October prices); the listed rating is BUY and is unchanged.",
-     "source": "CNBC via WOL, 14 Dec 2026",
-     "url": "https://www.wol.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group/",
+     "title": "Nvidia and AMD fall with chip shares",
+     "summary": "Nvidia closed at $123.62 (-3.1%), far below the LRC Watchlist fair value of about $263; the listed rating is BUY. Reasons cited include doubts about AI spending and uncertainty over export rules. AMD closed at $408.50 (-2.8%), close to its fair value of about $403; the listed rating is SELL. Fair values were set on 23 October prices and both ratings are unchanged.",
+     "source": "TradingKey, 14 Dec 2026; LRC Stock Scanner (Yahoo Finance), 14 Dec 2026",
+     "url": "https://www.tradingkey.com/news/market-movers/262348422-market-movers-nvda-20261214",
      "tickers": [
-      "NVDA"
+      "NVDA",
+      "AMD"
      ]
     }
    ]
   }
  ],
  "watch_today": [
-  "Oracle results after the US close tonight",
-  "SA consumer inflation on Tuesday (analysts expect 5.4%)",
-  "US producer prices on Tuesday and retail sales on Wednesday",
-  "Oil: any further attacks on Gulf shipping or Saudi energy sites",
-  "Wednesday's SA public holiday; ECB and Bank of England decisions on Thursday, Bank of Japan on Friday"
+  "SA consumer inflation for November (analysts expect 5.4%)",
+  "US producer price data this afternoon",
+  "Oracle's share price reaction when Wall Street opens",
+  "Telkom and MTN shares after the bid report",
+  "Wednesday's SA public holiday and US retail sales; ECB and Bank of England decisions Thursday, Bank of Japan Friday"
  ]
 }
