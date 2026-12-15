@@ -67,7 +67,7 @@ LINES = [
 ]
 # SEC 10-K headline lines (older years for New York companies). flow = duration item, inst = balance-sheet item
 SEC_TAGS = {
-    'rev': (['RevenueFromContractWithCustomerExcludingAssessedTax', 'Revenues', 'SalesRevenueNet', 'RevenuesNetOfInterestExpense'], 'flow', 1),
+    'rev': (['RevenueFromContractWithCustomerExcludingAssessedTax', 'RevenueFromContractWithCustomerIncludingAssessedTax', 'Revenues', 'SalesRevenueNet', 'RevenuesNetOfInterestExpense'], 'flow', 1),
     'gp': (['GrossProfit'], 'flow', 1),
     'op': (['OperatingIncomeLoss'], 'flow', 1),
     'pti': (['IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest', 'IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments'], 'flow', 1),
@@ -95,7 +95,7 @@ def load(p, d=None):
 # Yahoo type names per line: the first is preferred, later ones fill gaps. In Dec 2026 Yahoo stopped publishing
 # TotalRevenue, EBITDA, DilutedEPS, BasicEPS and the average share counts; OperatingRevenue and NormalizedEBITDA still come through.
 YT = lambda l: l[3] if isinstance(l[3], list) else [l[3]]
-DERIVED_NOTE = {'ebitda': 'operating income + depreciation & amortisation', 'eps': 'net income ÷ shares in issue (the feed no longer publishes EPS)'}
+DERIVED_NOTE = {'rev': 'gross profit + cost of revenue (the feed no longer publishes total revenue for this company)', 'ebitda': 'operating income + depreciation & amortisation', 'eps': 'net income ÷ shares in issue (the feed no longer publishes EPS)'}
 
 
 def yahoo_fs(y, sym):
@@ -176,6 +176,8 @@ def build(sym, ys, sec, prev=None):
         der = {}
         for d in sorted({d for r in table.values() for d in r}):
             g = lambda k: table.get(k, {}).get(d)
+            if g('rev') is None and g('gp') is not None and g('cogs') is not None:
+                table.setdefault('rev', {})[d] = g('gp') + g('cogs'); der.setdefault('rev', []).append(d)
             if g('ebitda') is None and g('op') is not None and g('da') is not None:
                 table.setdefault('ebitda', {})[d] = g('op') + abs(g('da')); der.setdefault('ebitda', []).append(d)
             sh = g('shares') or g('so')
