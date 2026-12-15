@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T17:46:00+02:00",
+  "generated": "2026-12-15T17:55:00+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -45,14 +45,14 @@
           "better": "lower",
           "threshold": 0.1,
           "frequency": "monthly",
-          "period": "Oct 2026",
-          "release_date": "2026-11-18",
-          "actual": 5.2,
-          "forecast": 5.2,
-          "previous": 4.5,
-          "next_release": "2026-12-15",
+          "period": "Nov 2026",
+          "release_date": "2026-12-15",
+          "actual": 5.4,
+          "forecast": null,
+          "previous": 5.2,
+          "next_release": null,
           "source": "Stats SA",
-          "url": "https://www.statssa.gov.za/?p=20108"
+          "url": "https://iol.co.za/business/economy/2026-12-15-south-africas-inflation-hits-highest-level-since-february-2024-as-fuel-costs-bite/"
         },
         {
           "key": "core_cpi",
@@ -338,14 +338,14 @@
           "better": "lower",
           "threshold": 0.1,
           "frequency": "monthly",
-          "period": "Oct 2026",
-          "release_date": "2026-11-13",
-          "actual": 6.5,
-          "forecast": null,
+          "period": "Nov 2026",
+          "release_date": "2026-12-15",
+          "actual": 5.7,
+          "forecast": 5.9,
           "previous": 6.3,
-          "next_release": "2026-12-15",
+          "next_release": "2027-01-14",
           "source": "BLS",
-          "url": "https://www.stocktitan.net/articles/october-2026-ppi-report"
+          "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
         },
         {
           "key": "core_pce",
