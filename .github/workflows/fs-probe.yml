@@ -1,0 +1,14 @@
+# Temporary diagnostic (no writes)
+name: FS probe
+on:
+  workflow_dispatch:
+    inputs:
+      syms: { default: 'NVDA,ORCL' }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: cd agents/tools && python statements.py --probe "${{ inputs.syms }}" 2>&1 | grep -E "quarterly(OperatingRevenue|TotalRevenue|GrossProfit|NetIncome )|cur |Error|rror" ; python statements.py --probe "${{ inputs.syms }}" 2>&1 | grep -c quarterly
