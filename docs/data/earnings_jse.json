@@ -297,7 +297,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "SELL",
+   "iv": "STRONG SELL",
    "lrc_rating": null,
    "covered": false
   },
@@ -536,7 +536,7 @@
    "t": "PPE.JO",
    "lists": [],
    "idea": null,
-   "v": "SELL",
+   "v": "HOLD",
    "iv": "SELL",
    "lrc_rating": null,
    "covered": false
@@ -1143,9 +1143,9 @@
    "lists": [
     "Investment BUY"
    ],
-   "idea": null,
+   "idea": "Value & quality",
    "v": "HOLD",
-   "iv": "BUY",
+   "iv": "STRONG BUY",
    "lrc_rating": null,
    "covered": true
   },
@@ -1220,7 +1220,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "HOLD",
+   "iv": "SELL",
    "lrc_rating": null,
    "covered": false
   },
@@ -1798,7 +1798,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "HOLD",
+   "iv": "SELL",
    "lrc_rating": null,
    "covered": false
   },
@@ -1838,7 +1838,7 @@
    "t": "KAL.JO",
    "lists": [],
    "idea": null,
-   "v": "HOLD",
+   "v": "BUY",
    "iv": "HOLD",
    "lrc_rating": null,
    "covered": false
@@ -1919,7 +1919,7 @@
    "lists": [
     "Trading BUY"
    ],
-   "idea": null,
+   "idea": "Technical setups",
    "v": "STRONG BUY",
    "iv": "BUY",
    "lrc_rating": null,
@@ -2187,10 +2187,11 @@
    },
    "t": "CPR.JO",
    "lists": [
+    "Trading SELL",
     "Investment SELL"
    ],
    "idea": null,
-   "v": "HOLD",
+   "v": "SELL",
    "iv": "STRONG SELL",
    "lrc_rating": null,
    "covered": true
@@ -2453,12 +2454,14 @@
     "to": "2026-12-03"
    },
    "t": "NPK.JO",
-   "lists": [],
+   "lists": [
+    "Trading BUY"
+   ],
    "idea": null,
-   "v": "HOLD",
+   "v": "BUY",
    "iv": "HOLD",
    "lrc_rating": null,
-   "covered": false
+   "covered": true
   },
   {
    "date": "2026-12-02",
@@ -2572,7 +2575,7 @@
    "lists": [],
    "idea": null,
    "v": "BUY",
-   "iv": "HOLD",
+   "iv": "BUY",
    "lrc_rating": null,
    "covered": false
   },
@@ -2611,7 +2614,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "HOLD",
+   "iv": "SELL",
    "lrc_rating": null,
    "covered": false
   },
@@ -2716,7 +2719,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "HOLD",
+   "iv": "BUY",
    "lrc_rating": null,
    "covered": false
   },
@@ -2775,11 +2778,16 @@
    "measure": null,
    "dps": null,
    "source": null,
+   "px_move": {
+    "move": -0.016,
+    "from": "2026-12-11",
+    "to": "2026-12-15"
+   },
    "t": "SBK.JO",
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "HOLD",
+   "iv": "BUY",
    "lrc_rating": null,
    "covered": false
   },
@@ -2827,7 +2835,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 33.1,
+   "market_cap_bn": 31.2,
    "auto": true,
    "t": "KRO.JO",
    "lists": [],
@@ -2883,7 +2891,7 @@
    "lists": [],
    "idea": null,
    "v": "HOLD",
-   "iv": "SELL",
+   "iv": "STRONG SELL",
    "rev_est": 0,
    "rev_est_low": 0,
    "rev_est_high": 0,
@@ -2908,7 +2916,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 2203.9,
+   "market_cap_bn": 2172.1,
    "auto": true,
    "t": "BTI.JO",
    "lists": [],
@@ -2926,7 +2934,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 221.6,
+   "market_cap_bn": 221.5,
    "auto": true,
    "t": "S32.JO",
    "lists": [],
@@ -2944,7 +2952,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed) — confirm on SENS",
    "eps_forecast": "",
-   "market_cap_bn": 3209.6,
+   "market_cap_bn": 3184.5,
    "auto": true,
    "t": "BHG.JO",
    "lists": [],
@@ -2957,6 +2965,6 @@
   }
  ],
  "note": "Partial list; mid-December to mid-January is a quiet reporting period for JSE Top 100 companies. In the 12 Dec 2026 - 16 Jan 2027 window the only company-published date found is Richemont's Q3 FY27 sales on 14 Jan (07:00 CET). Recently released: Thungela's CFO pre-close update (11 Dec) and Standard Bank's FY26 pre-close call (10 Dec). Just after the window: BHP's operational review for the December quarter (21 Jan 2027, Melbourne time) and South32's half-year results (11 Feb 2027). None of the JSE companies on the LRC watchlist has a company-published results date in the window (Cashbuild's Q2 operational update came on 26 Jan last year; no 2027 date published yet).",
- "synced": "2026-12-15T13:00+02:00",
+ "synced": "2026-12-15T14:25+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
