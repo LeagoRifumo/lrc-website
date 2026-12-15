@@ -214,7 +214,7 @@ def build_page(d, fs, intel, peers, head_html, foot_html, today):
     <p class="th-foot">Performance: {pc(t.get("perf_1m"), 0)} in a month, {pc(t.get("perf_6m"), 0)} in 6 months, {pc(t.get("perf_ytd"), 0)} this year.</p></div>
   <div class="th-card th-wide"><h2>{E(nm)} ratios vs peers</h2>
     <div class="tbl-wrap"><table class="wl fs-tbl"><thead><tr><th>Ratio</th><th class="n">{E(tk(T))}</th><th class="n">Sector median</th><th class="n">{mkt} median</th><th>Verdict</th></tr></thead><tbody>{ratio_rows}</tbody></table></div></div>
-  {f'<div class="th-card th-wide"><h2>{E(nm)} financial statements (annual)</h2>{fs_html}<p class="th-foot">Highlights of the income statement, balance sheet and cash flow. <a href="../stock.html?t={E(T)}#fsSec">See every line, quarterly figures, ratios and the CSV download →</a> Sources: {E("; ".join((fs or {}).get("src") or []))}.</p></div>' if fs_html else ''}
+  {f'<div class="th-card th-wide"><h2>{E(nm)} financial statements (annual)</h2><div id="coFs" data-t="{E(T)}" data-n="{E(nm)}" data-c="{E(c)}" data-s="{E(r.get('sec') or '')}">{fs_html}</div><p class="th-foot co-fs-foot">Highlights of the income statement, balance sheet and cash flow. <a href="../stock.html?t={E(T)}#fsSec">See every line, quarterly figures, ratios and the CSV download →</a> Sources: {E("; ".join((fs or {}).get("src") or []))}.</p></div>' if fs_html else ''}
   <div class="th-card"><h2>Dividends &amp; results</h2><p><b>Dividend yield:</b> {fmt_r("div_yield", "p", f.get("div_yield"))}{" · payout " + fmt_r("payout", "p", f.get("payout")) if ok(f.get("payout")) else ""}<br><b>Recent dividends:</b> {E(div_txt) or "none on record"}<br><b>Next results:</b> {E(f.get("next_earnings") or "not announced yet")}</p>
     <p><a href="../dividends.html">Dividend calendar →</a> · <a href="../earnings.html">Earnings calendar →</a></p></div>
   <div class="th-card"><h2>Peers on the {mkt}</h2><div class="chips-l">{peer_links or "—"}</div><p class="th-foot"><a href="index.html">All companies A–Z →</a></p></div>
@@ -225,6 +225,8 @@ def build_page(d, fs, intel, peers, head_html, foot_html, today):
 </main>
 {foot_html}<script>window.LRC_DATA = "../data/";</script>
 <script src="../assets/js/main.js?v={MAIN_V}"></script>
+<script src="../assets/js/fsview.js?v=1.0"></script>
+<script>(()=>{{const el=document.getElementById('coFs');if(!el||!window.LRCFS)return;const d=el.dataset;LRCFS.load(el,d.t,{{t:d.t,n:d.n,cur:d.c,sec:d.s}},{{head:false}}).then(()=>{{const f=document.querySelector('.co-fs-foot');if(f)f.style.display='none';}}).catch(()=>{{}});}})();</script>
 <script>(()=>{{const el=document.getElementById('coLive');if(!el)return;fetch('../data/scan/t/'+el.dataset.t+'.json?v='+Math.floor(Date.now()/6e5)).then(r=>r.json()).then(d=>{{const t=d.tech||{{}},c=d.row.cur==='ZAR'?'R':'$';const ch=t.chg_1d||0;el.innerHTML='<b>'+c+Number(t.price).toLocaleString('en-ZA',{{minimumFractionDigits:2,maximumFractionDigits:2}})+'</b> <span class="'+(ch>=0?'up':'dn')+'">'+(ch>=0?'+':'')+(ch*100).toFixed(1)+'%</span> <small>close '+(t.date||'')+' · live from the LRC Stock Scanner</small>';}}).catch(()=>{{}});}})();</script>
 </body>
 </html>

@@ -120,7 +120,7 @@
       <div class="sn-grid2">
         <div class="sn-card"><div class="lbl">SHARE PRICE · ABOUT 2 YEARS</div>${priceChart(d.history, cur)}
           <div class="sn-perf">${[['1 week', tech.perf_1w], ['1 month', tech.perf_1m], ['3 months', tech.perf_3m], ['6 months', tech.perf_6m], ['1 year', tech.perf_1y], ['This year', tech.perf_ytd]].map(([k, v]) => `<span>${k}<b class="${(v ?? 0) >= 0 ? 'up' : 'dn'}">${pc(v)}</b></span>`).join('')}</div></div>
-        <div class="sn-card"><div class="lbl-row"><div class="lbl">REVENUE, NET PROFIT &amp; MARGIN</div><div class="seg sn-per"><button data-per="annual" class="on">Yearly</button><button data-per="quarterly">Quarterly</button></div></div><div id="snFin">${finChart(fs, 'annual', (fs && fs.cur) || cur)}</div></div>
+        ${fs && fs.annual && window.LRCFS ? `<div class="sn-card sn-fsx"><div class="lbl-row"><div class="lbl">FINANCIAL STATEMENTS</div></div><div id="snFsx"></div></div>` : `<div class="sn-card"><div class="lbl-row"><div class="lbl">REVENUE, NET PROFIT &amp; MARGIN</div><div class="seg sn-per"><button data-per="annual" class="on">Yearly</button><button data-per="quarterly">Quarterly</button></div></div><div id="snFin">${finChart(fs, 'annual', (fs && fs.cur) || cur)}</div></div>`}
       </div>
       <div class="sn-grid2">
         <div class="sn-card"><div class="lbl">VALUATION — COMPANY VS SECTOR AND MARKET</div><div class="tbl-wrap"><table class="sn-tbl"><thead><tr><th>Measure</th><th class="n">Company</th><th class="n">Sector</th><th class="n">Market</th><th>vs sector</th></tr></thead><tbody>${vrows || '<tr><td colspan="5">No valuation readings yet.</td></tr>'}</tbody></table></div><p class="sn-note">Lower is cheaper for every multiple. Sector and market = median of the companies in the same sector / the whole market.</p></div>
@@ -137,6 +137,7 @@
       <div class="sn-cta"><a class="btn btn-gold" href="${BASE}stock.html?t=${encodeURIComponent(r.t)}">Open the one-page summary →</a><a class="btn btn-ghost" href="${BASE}analyzer.html?t=${encodeURIComponent(r.t)}">Analyse every number</a><button class="btn btn-ghost sn-star">${mineSet.has(r.t) ? '★ On my list' : '☆ Add to my list'}</button></div>
       <p class="sn-note" style="margin-top:14px">Educational information from the LRC Stock Scanner, not financial advice. Sources: ${esc(d.source || 'Yahoo Finance; LRC scoring rules')}${fs && fs.src ? '; ' + esc((fs.src || []).join('; ')) : ''}.</p>`;
     IN.querySelector('.sn-x').onclick = close;
+    if ($('snFsx')) { try { window.LRCFS.draw($('snFsx'), fs, r, { head: false }); } catch (e) { console.error(e); } }
     IN.querySelectorAll('.sn-per button').forEach(b => b.onclick = () => { IN.querySelectorAll('.sn-per button').forEach(x => x.classList.toggle('on', x === b)); $('snFin').innerHTML = finChart(fs, b.dataset.per, (fs && fs.cur) || cur); });
     IN.querySelectorAll('[data-snap]').forEach(b => b.onclick = () => open(b.dataset.snap));
     const st = IN.querySelector('.sn-star'); st.onclick = () => { const s = new Set(store.get('lrc_mine', [])); s.has(r.t) ? s.delete(r.t) : s.add(r.t); store.set('lrc_mine', [...s]); window.dispatchEvent(new Event('lrcmine')); st.textContent = s.has(r.t) ? '★ On my list' : '☆ Add to my list'; };

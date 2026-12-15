@@ -478,28 +478,10 @@
   function secStatements() {
     const fs = CUR.fs, r = CUR.d.row;
     if (!fs || !fs.annual) return `<section class="az-card" id="az-fs"><div class="az-st"><h3>Financial statements</h3></div><p>Statements for ${esc(r.n)} are not loaded yet — they refresh weekly. Try again later.</p></section>`;
-    const per = fs[FSV.per] && fs[FSV.per].dates && fs[FSV.per].dates.length ? FSV.per : 'annual';
-    const blk = fs[per], dates = blk.dates, rows = blk.rows, c = fs.cur || r.cur, lines = (fs.lines || []).filter(l => l[2] === FSV.st);
-    const has = k => (rows[k] || []).some(ok);
-    const show = lines.filter(l => has(l[0]) && (l[0] !== 'nii' || FIN(r)) && (!P() || KEY_LINES[FSV.st].includes(l[0])));
-    const yr = s => per === 'annual' ? s.slice(0, 4) : s.slice(0, 7);
-    const n = dates.length, used = dates.map((_, i) => i).filter(i => show.some(([k]) => ok((rows[k] || [])[i])));   // skip periods with no figures for these lines
-    const cols = P() ? used.slice(-5) : used, dd = cols.map(i => dates[i]);
-    const yAgo = (() => { const t = new Date(dates[n - 1]) - 365 * 864e5; let j = -1, best = 50 * 864e5; dates.forEach((x, i) => { const g = Math.abs(new Date(x) - t); if (g < best) { best = g; j = i; } }); return j; })();
-    const tbl = `<div class="az-tw"><table class="az-tbl az-fst"><thead><tr><th>${per === 'annual' ? 'Year ending' : 'Period ending'}</th>${dd.map(x => `<th>${yr(x)}</th>`).join('')}${!P() && n > 1 ? '<th title="Latest period vs the same period a year earlier">Y/Y</th>' : ''}</tr></thead><tbody>` +
-      show.map(([k, l]) => { const v = cols.map(i => rows[k][i]), last = rows[k][n - 1], prev = yAgo >= 0 ? rows[k][yAgo] : null;
-        const dk = ((fs.derived || {})[per] || {})[k], ex = (LX[k] ? LX[k][P() ? 0 : 1] : '') + (dk && dk.length && (fs.derived_note || {})[k] ? ` <i>Some periods worked out by LRC: ${esc(fs.derived_note[k])}.</i>` : '');
-        const fmt = x => !ok(x) ? '—' : /^eps/.test(k) ? px(x, c) : k === 'shares' || k === 'so' ? NF(x / 1e6, 0) + ' m' : big(x, c);
-        return `<tr data-k="${k}"><td><details><summary>${esc(l)}</summary><p>${ex}</p></details></td>${v.map(x => `<td class="n${ok(x) && x < 0 ? ' neg' : ''}">${fmt(x)}</td>`).join('')}${!P() && n > 1 ? `<td class="n">${ok(last) && ok(prev) && prev !== 0 ? pc((last - prev) / Math.abs(prev), 0) : '—'}</td>` : ''}</tr>`; }).join('') + '</tbody></table></div>';
-    const chartK = FSV.st === 'is' ? (has('rev') ? 'rev' : 'ni') : FSV.st === 'bs' ? 'eq' : 'fcf';
-    const chart2 = FSV.st === 'is' ? 'ni' : FSV.st === 'bs' ? 'debt' : 'cfo';
-    return `<section class="az-card" id="az-fs"><div class="az-st"><h3>Financial statements</h3><p>${P() ? 'The three reports every listed company must publish. We show the most important lines; switch to Analyst for every line and the ratio history.' : `Source: ${esc((fs.src || []).join(', '))}. Updated ${esc(fs.updated || '')}. Currency ${esc(c)}.`}</p></div>
-      <div class="az-seg" id="azFsSt">${Object.entries(ST_NAME).map(([k, [l, s]]) => `<button data-st="${k}" class="${FSV.st === k ? 'on' : ''}">${l}<small>${s}</small></button>`).join('')}</div>
-      <div class="az-seg az-seg-s" id="azFsPer"><button data-per="annual" class="${per === 'annual' ? 'on' : ''}">Yearly</button>${fs.quarterly && fs.quarterly.dates && fs.quarterly.dates.length ? `<button data-per="quarterly" class="${per === 'quarterly' ? 'on' : ''}">${r.m === 'JSE' ? 'Half-yearly' : 'Quarterly'}</button>` : ''}</div>
-      <div class="az-story">${story(fs, FSV.st, c)}</div>
-      ${bars(blk, chartK, chart2, (fs.lines || []).reduce((o, l) => (o[l[0]] = l[1], o), {}), c, per)}
-      ${tbl}
-      ${!P() && per === 'annual' ? ratioHistory(fs, c) : ''}
+    // the shared TradingView-style view (assets/js/fsview.js) is drawn into #azFsx by bindRender()
+    return `<section class="az-card" id="az-fs"><div class="az-st"><h3>Financial statements</h3><p>${P() ? 'The three reports every listed company must publish. Start with the Overview, then open the Income statement, Balance sheet or Cash flow. Tap any row to chart it; hover a line name for what it means.' : `Source: ${esc((fs.src || []).join(', '))}. Updated ${esc(fs.updated || '')}. Currency ${esc(fs.cur || r.cur)}.`}</p></div>
+      <div id="azFsx" class="az-fsx"></div>
+      ${!P() ? ratioHistory(fs, fs.cur || r.cur) : ''}
     </section>`;
   }
   function cagr(a, b, yrs) { return ok(a) && ok(b) && a > 0 && b > 0 && yrs > 0 ? Math.pow(b / a, 1 / yrs) - 1 : null; }
@@ -767,8 +749,7 @@
     const out = $('azOut');
     out.querySelectorAll('.az-view [data-view]').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
     out.querySelectorAll('.az-gocmp').forEach(a => a.addEventListener('click', e => { e.preventDefault(); setView('compare'); }));
-    out.querySelectorAll('#azFsSt button').forEach(b => b.addEventListener('click', () => { FSV.st = b.dataset.st; reFs(); }));
-    out.querySelectorAll('#azFsPer button').forEach(b => b.addEventListener('click', () => { FSV.per = b.dataset.per; reFs(); }));
+    const fx = $('azFsx'); if (fx && CUR && CUR.fs && window.LRCFS) { try { window.LRCFS.draw(fx, CUR.fs, CUR.d.row, { head: false }); } catch (e) { console.error(e); } }
     bindIv();
     out.querySelectorAll('.az-riv').forEach(a => a.addEventListener('click', e => { e.preventDefault(); open(a.dataset.t, true); }));
   }
