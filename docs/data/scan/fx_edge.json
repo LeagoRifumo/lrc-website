@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-16T19:41:20+00:00",
+ "generated": "2026-12-16T19:45:44+00:00",
  "date": "2026-12-16",
  "agent": "LRC Forex Scorecard",
  "asOf": {
-  "macro": "2026-12-15T21:55:00+02:00",
+  "macro": "2026-12-16T21:55:00+02:00",
   "scan": "2026-12-16T21:41+02:00",
   "cot": "2026-12-08"
  },
@@ -126,7 +126,7 @@
     "gdp": 1,
     "mpmi": 0,
     "spmi": 1,
-    "retail": 1,
+    "retail": 0,
     "conf": 1,
     "cpi": -1,
     "ppi": null,
@@ -138,14 +138,14 @@
     "jolts": 1,
     "rates": 2
    },
-   "score": 11,
+   "score": 10,
    "bias": "Very Bullish",
    "season": {
     "years": 10,
     "up": 0.3,
     "avg": -0.00757
    },
-   "d1": 0
+   "d1": -1
   },
   {
    "code": "DXY",
@@ -163,7 +163,7 @@
     "gdp": 1,
     "mpmi": 0,
     "spmi": 1,
-    "retail": 1,
+    "retail": 0,
     "conf": 1,
     "cpi": 0,
     "ppi": 0,
@@ -175,14 +175,14 @@
     "jolts": 1,
     "rates": 1
    },
-   "score": 9,
+   "score": 8,
    "bias": "Very Bullish",
    "season": {
     "years": 10,
     "up": 0.5,
     "avg": -0.00469
    },
-   "d1": 0
+   "d1": -1
   },
   {
    "code": "USD/CAD",
@@ -200,7 +200,7 @@
     "gdp": 0,
     "mpmi": 0,
     "spmi": 1,
-    "retail": 1,
+    "retail": 0,
     "conf": 1,
     "cpi": 1,
     "ppi": null,
@@ -212,14 +212,14 @@
     "jolts": 1,
     "rates": 1
    },
-   "score": 9,
+   "score": 8,
    "bias": "Very Bullish",
    "season": {
     "years": 10,
     "up": 0.3,
     "avg": -0.00919
    },
-   "d1": 0
+   "d1": -1
   },
   {
    "code": "USD/JPY",
@@ -237,7 +237,7 @@
     "gdp": 2,
     "mpmi": 0,
     "spmi": 1,
-    "retail": 1,
+    "retail": 0,
     "conf": 1,
     "cpi": -1,
     "ppi": null,
@@ -249,14 +249,14 @@
     "jolts": 1,
     "rates": 1
    },
-   "score": 8,
+   "score": 7,
    "bias": "Very Bullish",
    "season": {
     "years": 10,
     "up": 0.5,
     "avg": -0.00841
    },
-   "d1": 0
+   "d1": -1
   },
   {
    "code": "CAD/CHF",
@@ -444,43 +444,6 @@
    "d1": 0
   },
   {
-   "code": "USD/ZAR",
-   "label": "USD/ZAR",
-   "n": "US dollar / rand",
-   "sym": "ZAR=X",
-   "g": "Rand",
-   "kind": "fx",
-   "px": 17.7417,
-   "chg": 0.007179,
-   "cells": {
-    "trend": 2,
-    "season": -1,
-    "cot": -2,
-    "gdp": 0,
-    "mpmi": 0,
-    "spmi": 1,
-    "retail": 1,
-    "conf": 1,
-    "cpi": 0,
-    "ppi": -1,
-    "pce": 0,
-    "nfp": -1,
-    "unemp": 1,
-    "claims": 0,
-    "adp": 0,
-    "jolts": 1,
-    "rates": 0
-   },
-   "score": 2,
-   "bias": "Neutral",
-   "season": {
-    "years": 10,
-    "up": 0.2,
-    "avg": -0.02781
-   },
-   "d1": 0
-  },
-  {
    "code": "AUD/CHF",
    "label": "AUD/CHF",
    "n": "Australian dollar / Swiss franc",
@@ -553,6 +516,43 @@
     "avg": -0.00332
    },
    "d1": 0
+  },
+  {
+   "code": "USD/ZAR",
+   "label": "USD/ZAR",
+   "n": "US dollar / rand",
+   "sym": "ZAR=X",
+   "g": "Rand",
+   "kind": "fx",
+   "px": 17.7417,
+   "chg": 0.007179,
+   "cells": {
+    "trend": 2,
+    "season": -1,
+    "cot": -2,
+    "gdp": 0,
+    "mpmi": 0,
+    "spmi": 1,
+    "retail": 0,
+    "conf": 1,
+    "cpi": 0,
+    "ppi": -1,
+    "pce": 0,
+    "nfp": -1,
+    "unemp": 1,
+    "claims": 0,
+    "adp": 0,
+    "jolts": 1,
+    "rates": 0
+   },
+   "score": 1,
+   "bias": "Neutral",
+   "season": {
+    "years": 10,
+    "up": 0.2,
+    "avg": -0.02781
+   },
+   "d1": -1
   },
   {
    "code": "CAD/JPY",
@@ -977,7 +977,7 @@
     "gdp": -1,
     "mpmi": 0,
     "spmi": -1,
-    "retail": -1,
+    "retail": 0,
     "conf": -1,
     "cpi": 0,
     "ppi": 0,
@@ -989,14 +989,14 @@
     "jolts": -1,
     "rates": -1
    },
-   "score": -8,
+   "score": -7,
    "bias": "Very Bearish",
    "season": {
     "years": 10,
     "up": 0.9,
     "avg": 0.06731
    },
-   "d1": 0
+   "d1": 1
   },
   {
    "code": "XAU/USD",
@@ -1014,7 +1014,7 @@
     "gdp": -1,
     "mpmi": 0,
     "spmi": -1,
-    "retail": -1,
+    "retail": 0,
     "conf": -1,
     "cpi": 0,
     "ppi": 0,
@@ -1026,14 +1026,14 @@
     "jolts": -1,
     "rates": -1
    },
-   "score": -8,
+   "score": -7,
    "bias": "Very Bearish",
    "season": {
     "years": 10,
     "up": 0.8,
     "avg": 0.03501
    },
-   "d1": 0
+   "d1": 1
   },
   {
    "code": "GBP/USD",
@@ -1051,7 +1051,7 @@
     "gdp": -1,
     "mpmi": 0,
     "spmi": -1,
-    "retail": -1,
+    "retail": 0,
     "conf": -1,
     "cpi": -1,
     "ppi": null,
@@ -1063,14 +1063,14 @@
     "jolts": -1,
     "rates": 0
    },
-   "score": -9,
+   "score": -8,
    "bias": "Very Bearish",
    "season": {
     "years": 10,
     "up": 0.7,
     "avg": 0.00238
    },
-   "d1": 1
+   "d1": 2
   },
   {
    "code": "AUD/USD",
@@ -1088,7 +1088,7 @@
     "gdp": -2,
     "mpmi": 0,
     "spmi": -1,
-    "retail": -1,
+    "retail": 0,
     "conf": -1,
     "cpi": 1,
     "ppi": null,
@@ -1100,14 +1100,51 @@
     "jolts": -1,
     "rates": -1
    },
-   "score": -10,
+   "score": -9,
    "bias": "Very Bearish",
    "season": {
     "years": 10,
     "up": 0.8,
     "avg": 0.01212
    },
-   "d1": 0
+   "d1": 1
+  },
+  {
+   "code": "EUR/USD",
+   "label": "EUR/USD",
+   "n": "Euro / US dollar",
+   "sym": "EURUSD=X",
+   "g": "Majors",
+   "kind": "fx",
+   "px": 1.067,
+   "chg": -0.006815,
+   "cells": {
+    "trend": -2,
+    "season": 1,
+    "cot": 0,
+    "gdp": -1,
+    "mpmi": 0,
+    "spmi": -1,
+    "retail": 0,
+    "conf": -1,
+    "cpi": -1,
+    "ppi": null,
+    "pce": -1,
+    "nfp": 1,
+    "unemp": -2,
+    "claims": 0,
+    "adp": 0,
+    "jolts": -1,
+    "rates": -1
+   },
+   "score": -9,
+   "bias": "Very Bearish",
+   "season": {
+    "years": 10,
+    "up": 0.8,
+    "avg": 0.00862
+   },
+   "d1": 1
   },
   {
    "code": "AUD/ZAR",
@@ -1143,43 +1180,6 @@
     "years": 10,
     "up": 0.3,
     "avg": -0.00549
-   },
-   "d1": 0
-  },
-  {
-   "code": "EUR/USD",
-   "label": "EUR/USD",
-   "n": "Euro / US dollar",
-   "sym": "EURUSD=X",
-   "g": "Majors",
-   "kind": "fx",
-   "px": 1.067,
-   "chg": -0.006815,
-   "cells": {
-    "trend": -2,
-    "season": 1,
-    "cot": 0,
-    "gdp": -1,
-    "mpmi": 0,
-    "spmi": -1,
-    "retail": -1,
-    "conf": -1,
-    "cpi": -1,
-    "ppi": null,
-    "pce": -1,
-    "nfp": 1,
-    "unemp": -2,
-    "claims": 0,
-    "adp": 0,
-    "jolts": -1,
-    "rates": -1
-   },
-   "score": -10,
-   "bias": "Very Bearish",
-   "season": {
-    "years": 10,
-    "up": 0.8,
-    "avg": 0.00862
    },
    "d1": 0
   }
