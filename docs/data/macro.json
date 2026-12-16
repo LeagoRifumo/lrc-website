@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T17:55:00+02:00",
+  "generated": "2026-12-16T17:46:00+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -48,7 +48,7 @@
           "period": "Nov 2026",
           "release_date": "2026-12-15",
           "actual": 5.4,
-          "forecast": null,
+          "forecast": 5.4,
           "previous": 5.2,
           "next_release": null,
           "source": "Stats SA",
@@ -61,14 +61,14 @@
           "better": "lower",
           "threshold": 0.1,
           "frequency": "monthly",
-          "period": "Oct 2026",
-          "release_date": "2026-11-18",
-          "actual": 4.2,
+          "period": "Nov 2026",
+          "release_date": "2026-12-15",
+          "actual": 4.3,
           "forecast": null,
-          "previous": 4.0,
-          "next_release": "2026-12-15",
+          "previous": 4.2,
+          "next_release": null,
           "source": "Stats SA",
-          "url": "https://www.fx.co/en/forex-news/3298493"
+          "url": "https://www.riotimesonline.com/south-africa-inflation-rate-november-2026/"
         },
         {
           "key": "ppi",
@@ -418,14 +418,14 @@
           "better": "higher",
           "threshold": 0.2,
           "frequency": "monthly",
-          "period": "Oct 2026",
-          "release_date": "2026-11-17",
-          "actual": 0.2,
-          "forecast": 0.2,
-          "previous": 0.8,
-          "next_release": "2026-12-16",
+          "period": "Nov 2026",
+          "release_date": "2026-12-16",
+          "actual": 0.0,
+          "forecast": 0.0,
+          "previous": 0.3,
+          "next_release": "2027-01-15",
           "source": "US Census Bureau",
-          "url": "https://www.investing.com/news/economy-news/us-retail-sales-increase-moderately-in-october-5033051"
+          "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
         },
         {
           "key": "jolts",
