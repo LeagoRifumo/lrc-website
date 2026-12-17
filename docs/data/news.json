@@ -1,19 +1,22 @@
 {
- "edition": "Evening update · Wednesday 16 December 2026 18:18",
- "generated": "2026-12-16T18:18+02:00",
- "covers": "Wednesday 16 December 2026 to early evening (South African time), including the Wall Street open",
+ "edition": "Morning brief · Thursday 17 December 2026 07:25",
+ "generated": "2026-12-17T07:25+02:00",
+ "covers": "Wednesday's US session and South African trade to early Thursday (South African time)",
  "agent": "LRC News Desk",
- "headline": "US business activity slows sharply; Wall Street's early rebound fades; Apple signs $8.5 billion memory deal with Micron",
- "summary": "The JSE was closed for the public holiday and the rand was at R17.74 to the dollar in the early evening. In the US, retail sales were flat and a business survey slowed to a nine-month low, while the S&P 500 gave up its opening gain. Gold fell to about $3,640 an ounce, and oil gave back part of an earlier jump caused by attacks on tankers.",
+ "headline": "Chip shares lead a Wall Street rebound, with AMD up 9%; oil rises on tanker attacks; Micron results due tonight",
+ "summary": "Wall Street recovered strongly on Wednesday, with the S&P 500 up 1.2% and the Nasdaq up 1.5% as chip shares rallied. The rand was at R17.70 to the dollar early on Thursday, and new data show the formal sector lost 56,000 jobs in the third quarter. Oil is higher after attacks on tankers, while gold fell to a two-week low on a stronger dollar and expectations of more US rate increases.",
  "sections": [
   {
    "name": "Breaking",
    "items": [
     {
-     "title": "US business activity at a nine-month low",
-     "summary": "The December flash survey of US business activity fell to 51.3 from 53.7 (above 50 means growth). Services dropped to 51.7, against a forecast of 54.4, and factory output shrank for the first time since May 2025.",
-     "source": "The Company Chronicle (S&P Global survey), 16 Dec 2026",
-     "url": "https://thecompanychronicle.com/story/us-flash-pmi-nine-month-low-51-3-december-2026"
+     "title": "AMD jumps 9.3% on China hopes",
+     "summary": "AMD closed at $454.45 on Wednesday after China's state news agency reported that President Trump told President Xi the US is willing to export more chips to China. No specific chips or rule changes were announced. The LRC Stock Scanner rates AMD HOLD, capped by the price target range; the rating is unchanged.",
+     "source": "Crypto Briefing; LRC Stock Scanner, 16 Dec 2026",
+     "url": "https://cryptobriefing.com/amd-jumps-chipmakers-rally-us-china-trade/",
+     "tickers": [
+      "AMD"
+     ]
     }
    ]
   },
@@ -21,26 +24,16 @@
    "name": "US markets",
    "items": [
     {
-     "title": "Early rebound fades",
-     "summary": "Wall Street opened higher, with the S&P 500 up 0.52% and the Nasdaq up 1.05%. By 18:12 South African time the S&P 500 was at 6,889 and the Nasdaq at 23,052, both slightly below Tuesday's closes of 6,893 and 23,106.",
-     "source": "Reuters via Yahoo Finance, 16 Dec 2026; LRC Market Dashboard (Yahoo Finance), 16 Dec 2026",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-opens-higher-open-144228859.html"
+     "title": "Wall Street rebounds",
+     "summary": "The S&P 500 closed up 1.2% at 6,974.08, the Nasdaq up 1.5% at 23,448.50 and the Dow up 0.4% at 47,916.42. This reversed the early-evening dip.",
+     "source": "AP via Yahoo Finance, 16 Dec 2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html"
     },
     {
-     "title": "Retail sales flat in November",
-     "summary": "US retail sales were unchanged in November, as expected. Sales excluding cars were also unchanged, slightly better than the expected 0.1% fall.",
-     "source": "Kitco News, 16 Dec 2026",
-     "url": "https://www.kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
-    },
-    {
-     "title": "Apple and Micron agree an $8.5 billion memory deal",
-     "summary": "Apple has committed about $8.5 billion to buy memory made at Micron's plant in Virginia, with production expected to start in 2028. Micron was up 4.8% at 18:12 South African time and reports results on Thursday.",
-     "source": "Apple Newsroom, 16 Dec 2026; LRC Market Dashboard",
-     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-     "tickers": [
-      "MU",
-      "AAPL"
-     ]
+     "title": "Bond yields higher",
+     "summary": "The US 10-year government bond yield rose about 0.06 of a point to 4.90%.",
+     "source": "Eurasia Business News, 16 Dec 2026",
+     "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
     }
    ]
   },
@@ -48,25 +41,16 @@
    "name": "South Africa",
    "items": [
     {
-     "title": "Rand weaker in holiday trade",
-     "summary": "The rand was at R17.74 to the dollar, R18.96 to the euro and R22.60 to the pound at 18:12. The JSE was closed; the All Share last ended at 107,534 on Tuesday.",
-     "source": "LRC Market Dashboard (Yahoo Finance), 16 Dec 2026",
+     "title": "Formal sector loses 56,000 jobs",
+     "summary": "Formal non-farm employment fell by 56,000 (0.5%) between June and September to 10.37 million, and was 159,000 lower than a year earlier. Community services lost 44,000 jobs and manufacturing 10,000, while mining added 8,000.",
+     "source": "The National (Stats SA data), 17 Dec 2026",
+     "url": "https://thenational.co.za/news/2026-12-17-weak-growth-blamed-as-formal-sector-sheds-56-000-jobs/"
+    },
+    {
+     "title": "Rand near R17.70",
+     "summary": "Early on Thursday the rand was at R17.70 to the dollar, R18.90 to the euro and R22.60 to the pound. The JSE reopens after the holiday; the All Share last closed at 107,534 on Tuesday.",
+     "source": "LRC Market Dashboard, 17 Dec 2026",
      "url": "https://www.leagorifumocapital.co.za/dashboard.html"
-    },
-    {
-     "title": "PSG takes websites offline after unusual activity",
-     "summary": "PSG Financial Services temporarily shut its websites as a precaution while it investigates, and expected to restore them within about 48 hours. The company says no client assets have been affected.",
-     "source": "Business Day, 15 Dec 2026",
-     "url": "https://www.businessday.co.za/companies/company-strategy/2026-12-15-psg-financial-services-suspends-access-to-websites-after-detecting-unusual-activity/",
-     "tickers": [
-      "KST"
-     ]
-    },
-    {
-     "title": "Inflation rises to 5.4%, further above target",
-     "summary": "Consumer inflation rose from 5.2% in October to 5.4% in November, matching forecasts, with transport inflation at 15.6% on high fuel prices. The Reserve Bank's target is 3%.",
-     "source": "Reuters via CNBC Africa, 15 Dec 2026",
-     "url": "https://www.cnbcafrica.com/2026/south-africas-consumer-inflation-accelerates-to-5-4-in-november"
     }
    ]
   },
@@ -74,16 +58,22 @@
    "name": "Forex & commodities",
    "items": [
     {
-     "title": "Gold falls after US data",
-     "summary": "Gold was at $3,631 an ounce shortly after the retail sales report, down nearly 2% on the day. At 18:12 South African time gold futures were $3,638 and platinum $1,259.",
-     "source": "Kitco News, 16 Dec 2026; LRC Market Dashboard (Yahoo Finance)",
-     "url": "https://www.kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
+     "title": "Oil extends gains",
+     "summary": "Brent was $86.68 a barrel and US crude $78.91 at 03:03 South African time, after gaining about 3% on Wednesday. Drivers were reported attacks on tankers in the Gulf and near Iraq, and an unexpected fall in US crude stocks. Reuters could not verify the report of four tankers on fire in the Strait of Hormuz.",
+     "source": "Reuters via Yahoo Finance, 17 Dec 2026",
+     "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-middle-east-012801310.html"
     },
     {
-     "title": "Oil jumps on tanker attacks, then eases",
-     "summary": "Brent was up 2.8% at $85.52 a barrel at 15:30 South African time after attacks on tankers near Iraq and Saudi Arabia. By 18:12 it had eased to $83.87.",
-     "source": "Reuters via Business Recorder, 16 Dec 2026; LRC Market Dashboard",
-     "url": "https://www.brecorder.com/news/40453873/oil-prices-rise-almost-3-on-middle-east-tanker-attacks"
+     "title": "Gold at a two-week low",
+     "summary": "On Wednesday evening spot gold was down 2.3% at about $3,621 an ounce and platinum down 2.5% at about $1,275. A stronger dollar, higher bond yields and expectations of further US rate increases weighed on prices.",
+     "source": "Reuters via Business Recorder, 16 Dec 2026",
+     "url": "https://www.brecorder.com/news/40454032/gold-dips-to-two-week-low-as-dollar-yields-rise"
+    },
+    {
+     "title": "Dollar firm; copper up",
+     "summary": "The euro was at $1.068 and the pound at $1.277 early on Thursday. Copper was last at $5.42 a pound, up 3.4% on Wednesday.",
+     "source": "LRC Forex & Commodities scan (Yahoo Finance), 17 Dec 2026",
+     "url": "https://www.leagorifumocapital.co.za/dashboard.html"
     }
    ]
   },
@@ -91,29 +81,21 @@
    "name": "Our coverage",
    "items": [
     {
-     "title": "AMD up about 4%",
-     "summary": "AMD was at $433.18, up 4.2%, at 18:12 South African time. The LRC Stock Scanner rates it HOLD; this move does not change the rating.",
-     "source": "LRC Market Dashboard (Yahoo Finance), 16 Dec 2026",
-     "url": "https://www.leagorifumocapital.co.za/dashboard.html",
+     "title": "Micron up 7.9% ahead of results",
+     "summary": "Micron closed at $801.79 after its $8.5 billion memory supply deal with Apple. It reports after the US close on Thursday (about 23:30 South African time). The LRC Stock Scanner rates it HOLD while results are pending; the rating is unchanged.",
+     "source": "LRC Stock Scanner, 16 Dec 2026; AI Stock Wire",
+     "url": "https://aistockwire.com/blog/micron-mu-earnings-preview-december-17-2026-gross-margin-guidance",
      "tickers": [
-      "AMD"
+      "MU"
      ]
     },
     {
-     "title": "Nvidia gives up its early gain",
-     "summary": "Nvidia was at $118.41, down 0.7%, at 18:12, after closing 3.6% lower on Tuesday. The LRC Stock Scanner rates it HOLD, with no BUY while the price is below its 200-day average. The rating is unchanged.",
+     "title": "Nvidia and Meta up more than 3%",
+     "summary": "Nvidia closed at $123.28, up 3.4%, and Meta at $677.91, up 3.1%. The LRC Stock Scanner rates both HOLD: Nvidia because it is below its 200-day average, and Meta because of the price target range. Both ratings are unchanged.",
      "source": "LRC Stock Scanner (Yahoo Finance), 16 Dec 2026",
      "url": "https://www.leagorifumocapital.co.za/dashboard.html",
      "tickers": [
-      "NVDA"
-     ]
-    },
-    {
-     "title": "Meta about 1% higher",
-     "summary": "Meta was at $664.97, up 1.1%, at 18:12. The LRC Stock Scanner rates it HOLD, held back by the price target range. The rating is unchanged.",
-     "source": "LRC Stock Scanner (Yahoo Finance), 16 Dec 2026",
-     "url": "https://www.leagorifumocapital.co.za/dashboard.html",
-     "tickers": [
+      "NVDA",
       "META"
      ]
     }
@@ -121,9 +103,10 @@
   }
  ],
  "watch_today": [
-  "Wall Street close (23:00 South African time) and whether the S&P 500 holds its 2026 gain",
-  "Thursday: ECB and Bank of England rate decisions",
-  "Thursday: SA producer inflation and Micron results",
+  "JSE reopens after the holiday",
+  "European Central Bank and Bank of England interest rate decisions",
+  "Micron results after the US close (about 23:30 South African time)",
+  "US Senate hearing on chip export controls with Commerce Secretary Howard Lutnick",
   "Friday: Bank of Japan rate decision"
  ]
 }
