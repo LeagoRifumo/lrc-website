@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T17:46:00+02:00",
+  "generated": "2026-12-17T17:55:00+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -77,14 +77,14 @@
           "better": "lower",
           "threshold": 0.2,
           "frequency": "monthly",
-          "period": "Oct 2026",
-          "release_date": "2026-11-26",
-          "actual": 8.1,
-          "forecast": 7.6,
-          "previous": 6.2,
-          "next_release": "2026-12-17",
+          "period": "Nov 2026",
+          "release_date": "2026-12-17",
+          "actual": 7.9,
+          "forecast": 8.2,
+          "previous": 8.1,
+          "next_release": null,
           "source": "Stats SA",
-          "url": "https://www.bizcommunity.com/article/producer-inflation-surges-to-81-as-fuel-costs-drive-factory-prices-higher-073105a"
+          "url": "https://www.businessday.co.za/economy/2026-12-17-producer-inflation-slows-to-79-in-november/"
         },
         {
           "key": "repo",
@@ -290,14 +290,14 @@
           "better": "lower",
           "threshold": 5,
           "frequency": "weekly",
-          "period": "w/e 5 Dec",
-          "release_date": "2026-12-10",
-          "actual": 193,
-          "forecast": 191,
-          "previous": 181,
-          "next_release": "2026-12-17",
+          "period": "w/e 12 Dec",
+          "release_date": "2026-12-17",
+          "actual": 181,
+          "forecast": 195,
+          "previous": 195,
+          "next_release": "2026-12-24",
           "source": "US Department of Labor",
-          "url": "https://kfgo.com/2026/12/10/us-weekly-jobless-claims-increase-moderately-3/"
+          "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-lowest-134558012.html"
         },
         {
           "key": "cpi",
