@@ -2997,7 +2997,7 @@
 "n": "Anglo American",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 4.066
+"amount": 4.073
 },
 "AGM|2024-12-16": {
 "t": "AGM",
@@ -5991,7 +5991,7 @@
 "n": "AngloGold Ashanti",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 12.2
+"amount": 12.22
 },
 "ANG.JO|2025-05-28": {
 "t": "ANG.JO",
@@ -5999,7 +5999,7 @@
 "n": "AngloGold Ashanti",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 2.21
+"amount": 2.214
 },
 "ANG.JO|2025-08-20": {
 "t": "ANG.JO",
@@ -6007,7 +6007,7 @@
 "n": "AngloGold Ashanti",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 14.14
+"amount": 14.17
 },
 "ANG.JO|2025-11-26": {
 "t": "ANG.JO",
@@ -6015,7 +6015,7 @@
 "n": "AngloGold Ashanti",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 16.09
+"amount": 16.12
 },
 "ANG.JO|2026-03-11": {
 "t": "ANG.JO",
@@ -6023,7 +6023,7 @@
 "n": "AngloGold Ashanti",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 30.58
+"amount": 30.64
 },
 "ANG.JO|2026-05-27": {
 "t": "ANG.JO",
@@ -6031,7 +6031,7 @@
 "n": "AngloGold Ashanti",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 20.51
+"amount": 20.54
 },
 "ANG.JO|2026-08-19": {
 "t": "ANG.JO",
@@ -6039,7 +6039,7 @@
 "n": "AngloGold Ashanti",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 12.73
+"amount": 12.75
 },
 "ANG.JO|2026-11-25": {
 "t": "ANG.JO",
@@ -6057,7 +6057,7 @@
 "n": "Anheuser-Busch InBev SA/NV",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 18.97
+"amount": 18.98
 },
 "ANH.JO|2025-11-17": {
 "t": "ANH.JO",
@@ -6065,7 +6065,7 @@
 "n": "Anheuser-Busch InBev SA/NV",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 2.845
+"amount": 2.847
 },
 "ANH.JO|2026-05-06": {
 "t": "ANH.JO",
@@ -6073,7 +6073,7 @@
 "n": "Anheuser-Busch InBev SA/NV",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 18.97
+"amount": 18.98
 },
 "ANH.JO|2026-11-18": {
 "t": "ANH.JO",
@@ -6081,7 +6081,7 @@
 "n": "Anheuser-Busch InBev SA/NV",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 7.588,
+"amount": 7.592,
 "pay": "2026-11-23",
 "source": "Anheuser-Busch InBev — Third quarter 2026 results (29 Oct 2026) https://www.sec.gov/Archives/edgar/data/0001668717/000119312526437051/d159047dex991.htm (interim dividend for FY2026 of 0.40 EUR per share; JSE ex-dividend 18 Nov 2026, record 20 Nov 2026, payment 23 Nov 2026; ZAR amount for the South African register not stated in the release)"
 },
@@ -6479,7 +6479,7 @@
 "n": "Alphamin Resources Corp.",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.8584
+"amount": 0.8588
 },
 "APH.JO|2025-11-19": {
 "t": "APH.JO",
@@ -6487,7 +6487,7 @@
 "n": "Alphamin Resources Corp.",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.4905
+"amount": 0.4907
 },
 "APH.JO|2026-05-20": {
 "t": "APH.JO",
@@ -6495,7 +6495,7 @@
 "n": "Alphamin Resources Corp.",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 1.594
+"amount": 1.595
 },
 "APH.JO|2026-10-21": {
 "t": "APH.JO",
@@ -6503,7 +6503,7 @@
 "n": "Alphamin Resources Corp.",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 1.594
+"amount": 1.595
 },
 "APH|2024-12-17": {
 "t": "APH",
@@ -7193,7 +7193,8 @@
 "n": "Ares Management Corporation",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-31"
+"pay": "2026-12-31",
+"amount": 1.35
 },
 "ARE|2024-12-31": {
 "t": "ARE",
@@ -8090,7 +8091,8 @@
 "n": "Academy Sports and Outdoors, Inc.",
 "m": "US",
 "cur": "USD",
-"pay": "2027-01-14"
+"pay": "2027-01-14",
+"amount": 0.15
 },
 "ASR|2025-05-28": {
 "t": "ASR",
@@ -17278,6 +17280,13 @@
 "amount": 0.42,
 "pay": "2026-10-30"
 },
+"CAC|2027-01-15": {
+"t": "CAC",
+"ex": "2027-01-15",
+"n": "Camden National Corporation",
+"m": "US",
+"cur": "USD"
+},
 "CAE|2020-03-12": {
 "t": "CAE",
 "ex": "2020-03-12",
@@ -19936,7 +19945,7 @@
 "n": "Richemont",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 61.24
+"amount": 61.27
 },
 "CFR.JO|2026-09-16": {
 "t": "CFR.JO",
@@ -19944,7 +19953,7 @@
 "n": "Richemont",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 87.78
+"amount": 87.82
 },
 "CFR|2024-11-29": {
 "t": "CFR",
@@ -24550,7 +24559,8 @@
 "n": "Corebridge Financial, Inc.",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-31"
+"pay": "2026-12-31",
+"amount": 0.25
 },
 "CRCT|2025-01-07": {
 "t": "CRCT",
@@ -37687,7 +37697,8 @@
 "n": "F&G Annuities & Life, Inc.",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-31"
+"pay": "2026-12-31",
+"amount": 0.26
 },
 "FHB|2024-11-18": {
 "t": "FHB",
@@ -42844,7 +42855,7 @@
 "n": "Glencore",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.8839
+"amount": 0.8855
 },
 "GLN.JO|2025-08-27": {
 "t": "GLN.JO",
@@ -42852,7 +42863,7 @@
 "n": "Glencore",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.8839
+"amount": 0.8855
 },
 "GLN.JO|2026-05-06": {
 "t": "GLN.JO",
@@ -42860,7 +42871,7 @@
 "n": "Glencore",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 1.503
+"amount": 1.505
 },
 "GLN.JO|2026-08-26": {
 "t": "GLN.JO",
@@ -42868,7 +42879,7 @@
 "n": "Glencore",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 3.005
+"amount": 3.011
 },
 "GLNG|2024-11-25": {
 "t": "GLNG",
@@ -47479,7 +47490,7 @@
 "n": "Hammerson Plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 2.186
+"amount": 2.192
 },
 "HMN|2024-12-16": {
 "t": "HMN",
@@ -51827,7 +51838,7 @@
 "n": "Investec plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 4.747
+"amount": 4.759
 },
 "INP.JO|2026-12-09": {
 "t": "INP.JO",
@@ -56679,7 +56690,7 @@
 "n": "Karooooo Ltd.",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 22.1
+"amount": 22.14
 },
 "KRO.JO|2026-07-15": {
 "t": "KRO.JO",
@@ -56687,7 +56698,7 @@
 "n": "Karooooo Ltd.",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 26.52
+"amount": 26.56
 },
 "KRO|2024-11-29": {
 "t": "KRO",
@@ -60108,7 +60119,7 @@
 "n": "Lighthouse Properties p.l.c.",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.2562
+"amount": 0.2563
 },
 "LTE.JO|2025-09-03": {
 "t": "LTE.JO",
@@ -60116,7 +60127,7 @@
 "n": "Lighthouse Properties p.l.c.",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.2489
+"amount": 0.2491
 },
 "LTE.JO|2026-03-25": {
 "t": "LTE.JO",
@@ -60124,7 +60135,7 @@
 "n": "Lighthouse Properties p.l.c.",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.2746
+"amount": 0.2748
 },
 "LTE.JO|2026-08-26": {
 "t": "LTE.JO",
@@ -60132,7 +60143,7 @@
 "n": "Lighthouse Properties p.l.c.",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.2732
+"amount": 0.2733
 },
 "LTM|2025-04-14": {
 "t": "LTM",
@@ -66980,7 +66991,7 @@
 "n": "Ninety One Group",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 1.673
+"amount": 1.677
 },
 "N91.JO|2026-12-02": {
 "t": "N91.JO",
@@ -66988,7 +66999,7 @@
 "n": "Ninety One Group",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 1.424
+"amount": 1.428
 },
 "NAT|2024-12-17": {
 "t": "NAT",
@@ -69605,7 +69616,7 @@
 "n": "NEPI Rockcastle",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 5.217
+"amount": 5.22
 },
 "NRP.JO|2025-09-10": {
 "t": "NRP.JO",
@@ -69613,7 +69624,7 @@
 "n": "NEPI Rockcastle",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 5.302
+"amount": 5.305
 },
 "NRP.JO|2026-03-18": {
 "t": "NRP.JO",
@@ -69621,7 +69632,7 @@
 "n": "NEPI Rockcastle",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 5.289
+"amount": 5.292
 },
 "NRP.JO|2026-09-09": {
 "t": "NRP.JO",
@@ -69629,7 +69640,7 @@
 "n": "NEPI Rockcastle",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 5.488
+"amount": 5.491
 },
 "NRP|2025-03-11": {
 "t": "NRP",
@@ -77465,7 +77476,7 @@
 "n": "Primary Health Properties Plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.4012
+"amount": 0.4023
 },
 "PHP.JO|2025-03-26": {
 "t": "PHP.JO",
@@ -77473,7 +77484,7 @@
 "n": "Primary Health Properties Plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.4012
+"amount": 0.4023
 },
 "PHP.JO|2025-07-02": {
 "t": "PHP.JO",
@@ -77481,7 +77492,7 @@
 "n": "Primary Health Properties Plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.4012
+"amount": 0.4023
 },
 "PHP.JO|2025-10-08": {
 "t": "PHP.JO",
@@ -77489,7 +77500,7 @@
 "n": "Primary Health Properties Plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.4012
+"amount": 0.4023
 },
 "PHP.JO|2026-01-28": {
 "t": "PHP.JO",
@@ -77497,7 +77508,7 @@
 "n": "Primary Health Properties Plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.4125
+"amount": 0.4136
 },
 "PHP.JO|2026-03-25": {
 "t": "PHP.JO",
@@ -77505,7 +77516,7 @@
 "n": "Primary Health Properties Plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.4125
+"amount": 0.4136
 },
 "PHP.JO|2026-07-01": {
 "t": "PHP.JO",
@@ -77513,7 +77524,7 @@
 "n": "Primary Health Properties Plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.4125
+"amount": 0.4136
 },
 "PHP.JO|2026-10-14": {
 "t": "PHP.JO",
@@ -77521,7 +77532,7 @@
 "n": "Primary Health Properties Plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.4125
+"amount": 0.4136
 },
 "PH|2024-11-08": {
 "t": "PH",
@@ -80031,7 +80042,7 @@
 "n": "Prosus",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 3.794
+"amount": 3.796
 },
 "PRX.JO|2026-11-05": {
 "t": "PRX.JO",
@@ -80056,7 +80067,7 @@
 "n": "Prosus",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 5.312
+"amount": 5.315
 },
 "PR|2024-11-14": {
 "t": "PR",
@@ -80129,7 +80140,8 @@
 "n": "Permian Resources Corporation",
 "m": "US",
 "cur": "USD",
-"pay": "2026-12-31"
+"pay": "2026-12-31",
+"amount": 0.16
 },
 "PSA|2024-12-13": {
 "t": "PSA",
@@ -83468,7 +83480,7 @@
 "n": "Reinet",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 7.019
+"amount": 7.023
 },
 "RNI.JO|2026-08-26": {
 "t": "RNI.JO",
@@ -83476,7 +83488,7 @@
 "n": "Reinet",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 8.252
+"amount": 8.257
 },
 "RNR|2024-12-13": {
 "t": "RNR",
@@ -88743,6 +88755,13 @@
 "amount": 0.05,
 "pay": "2026-10-01"
 },
+"SKYD|2026-12-28": {
+"t": "SKYD",
+"ex": "2026-12-28",
+"n": "Skydance Corporation",
+"m": "US",
+"cur": "USD"
+},
 "SKYW|2020-03-30": {
 "t": "SKYW",
 "ex": "2020-03-30",
@@ -90759,7 +90778,7 @@
 "n": "Sirius Real Estate Limited",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.5862
+"amount": 0.5865
 },
 "SRE.JO|2025-12-10": {
 "t": "SRE.JO",
@@ -90867,7 +90886,7 @@
 "n": "Supermarket Income REIT plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.3492
+"amount": 0.3502
 },
 "SRI.JO|2026-05-06": {
 "t": "SRI.JO",
@@ -90875,7 +90894,7 @@
 "n": "Supermarket Income REIT plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.3492
+"amount": 0.3502
 },
 "SRI.JO|2026-07-22": {
 "t": "SRI.JO",
@@ -90883,7 +90902,7 @@
 "n": "Supermarket Income REIT plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.3492
+"amount": 0.3502
 },
 "SRI.JO|2026-10-28": {
 "t": "SRI.JO",
@@ -90891,7 +90910,7 @@
 "n": "Supermarket Income REIT plc",
 "m": "JSE",
 "cur": "ZAR",
-"amount": 0.356
+"amount": 0.357
 },
 "SR|2024-12-11": {
 "t": "SR",
@@ -103031,7 +103050,7 @@
 "VMRK|2025-01-02": {
 "t": "VMRK",
 "ex": "2025-01-02",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.675
@@ -103039,7 +103058,7 @@
 "VMRK|2025-03-31": {
 "t": "VMRK",
 "ex": "2025-03-31",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.693
@@ -103047,7 +103066,7 @@
 "VMRK|2025-06-24": {
 "t": "VMRK",
 "ex": "2025-06-24",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.693
@@ -103055,7 +103074,7 @@
 "VMRK|2025-09-25": {
 "t": "VMRK",
 "ex": "2025-09-25",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.693
@@ -103063,7 +103082,7 @@
 "VMRK|2026-01-02": {
 "t": "VMRK",
 "ex": "2026-01-02",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.693
@@ -103071,7 +103090,7 @@
 "VMRK|2026-03-30": {
 "t": "VMRK",
 "ex": "2026-03-30",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.703
@@ -103079,7 +103098,7 @@
 "VMRK|2026-06-29": {
 "t": "VMRK",
 "ex": "2026-06-29",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.703
@@ -103087,7 +103106,7 @@
 "VMRK|2026-10-05": {
 "t": "VMRK",
 "ex": "2026-10-05",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "amount": 0.703,
@@ -103096,7 +103115,7 @@
 "VMRK|2027-01-04": {
 "t": "VMRK",
 "ex": "2027-01-04",
-"n": "Vivmark Residential",
+"n": "AvalonBay Communities, Inc.",
 "m": "US",
 "cur": "USD",
 "pay": "2027-01-15"
@@ -104199,6 +104218,13 @@
 "cur": "USD",
 "amount": 0.52,
 "pay": "2026-10-15"
+},
+"VTR|2026-12-31": {
+"t": "VTR",
+"ex": "2026-12-31",
+"n": "Ventas, Inc.",
+"m": "US",
+"cur": "USD"
 },
 "VVV|2022-12-01": {
 "t": "VVV",
