@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:55:00+02:00",
+ "generated": "2026-12-18T21:57:18+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -11,31 +11,31 @@
   "GB",
   "EU"
  ],
- "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast. South Africa's November PPI consensus was not verified, so that heat row has no forecast. December flash PMIs (16 Dec) are reported in news only; PMI heat rows with history are still to be added. Australia's November employment change (+17.9k) is from a secondary source rounding the ABS figure (+18,000); October's employment change is shown as first published.",
+ "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast. South Africa's November PPI consensus was not verified, so that heat row has no forecast. December flash PMIs (16 Dec) are reported in news only; PMI heat rows with history are still to be added. Australia's November employment change (+17.9k) is from a secondary source rounding the ABS figure (+18,000); October's employment change is shown as first published. The 18 Dec figures for Japan's CPI, UK and Canadian retail sales and US consumer sentiment are from news reports of the official releases. UK retail sales consensus ranged from -0.1% to -0.3%; the Reuters poll (-0.2%) is used. Canada's retail sales history shows first-published figures. The consensus for US Q3 final GDP was not verified.",
  "themes": [
   {
    "h": "Energy shock still driving inflation",
-   "d": "Brent rose to about $92.6 on 7 Dec after three down sessions, on reports of tanker attacks near Hormuz. It is still roughly 46% above a year ago. Goldman lifted its December Brent forecast to $105.",
-   "src": "Wisevoter / Fortune, 7 Dec 2026",
-   "url": "https://wisevoter.com/world/2026/12/07/brent-crude-rises-above-92-barrel"
+   "d": "Brent traded near $90 on 18 Dec, up about 5% on the week and roughly 48% on a year ago, after five tanker attacks in the Middle East were reported on 17 Dec. Gulf shipments are still near pre-war levels and the IEA sees a supply surplus in 2027.",
+   "src": "Trading Economics, 18 Dec 2026",
+   "url": "https://tradingeconomics.com/commodity/crude-oil"
   },
   {
-   "h": "Central bank super-fortnight",
-   "d": "The RBA held at 4.85% on 8 Dec; on 9 Dec the BoC hiked to 2.75% and the Fed to 4.00–4.25%, with dots pointing to two more US hikes in 2027; the SNB held at 0% on 10 Dec. On 17 Dec the ECB hiked to 2.75% while the BoE surprised with a 5–4 hold at 4%. Still to come: the BoJ (18 Dec), expected to hike to 1.5%.",
-   "src": "ECB / Bank of England, 17 Dec 2026",
-   "url": "https://invezz.com/news/2026/12/17/bank-of-england-interest-rate-decision-december-2026-what-next/"
+   "h": "Central banks end 2026 still tightening",
+   "d": "December brought hikes from the BoC (2.75%), the Fed (4.00–4.25%), the ECB (2.75%) and, on 18 Dec, the BoJ (1.50%). The RBA (4.85%) and SNB (0%) held, and the BoE surprised with a 5–4 hold at 4%. Next up: the BoJ on 22 Jan, the Fed and BoC on 27 Jan, and the SARB on 28 Jan.",
+   "src": "Bank of Japan via MLQ, 18 Dec 2026",
+   "url": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/"
   },
   {
-   "h": "Yen back at the 160 line",
-   "d": "USD/JPY broke 160 on 1 Dec and touched about 161.5. Japan warned of possible US-Japan coordinated intervention.",
-   "src": "Babypips, 4 Dec 2026",
-   "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04"
+   "h": "Yen stuck near 161 despite a BoJ hike",
+   "d": "The BoJ raised rates to 1.50%, but the move was priced in and USD/JPY stayed between 160.8 and 161.7. Markets see about a 65% chance of another hike by March. Tokyo intervention remains a risk around 160–162.",
+   "src": "FXStreet, 18 Dec 2026",
+   "url": "https://www.fxstreet.com/analysis/boj-hikes-and-yen-yawns-202612181159"
   },
   {
    "h": "South Africa: upgrade vs. weak growth",
-   "d": "S&P moved SA rand debt back to investment grade and the rand firmed ~2% to R17.37, but growth is thin at 0.4% q/q and AGOA benefits end on 1 Jan 2027.",
-   "src": "IOL, 30 Nov 2026",
-   "url": "https://iol.co.za/business/economy/2026-11-30-rand-gets-a-boost-from-south-africas-credit-rating-upgrade-but-us-rate-fears-linger/"
+   "d": "S&P moved SA rand debt back to investment grade on 27 Nov, but the rand has since slipped to about R17.72 as the dollar climbed. Growth is thin at 0.4% q/q and AGOA benefits end on 1 Jan 2027.",
+   "src": "The National, 18 Dec 2026",
+   "url": "https://thenational.co.za/news/2026-12-18-rand-tested-as-us-rate-bets-mount/"
   }
  ],
  "economies": {
@@ -54,7 +54,7 @@
     "time": "21:00",
     "expect": "First 2027 meeting. The December projections show a median of 4.6% for end-2027, i.e. two more 25bp hikes."
    },
-   "markets": "Claims fell to 181k (forecast 194k) after flat November retail sales; markets still lean towards another Fed hike in January (17 Dec).",
+   "markets": "Futures put about 84% on another 25bp Fed hike in late January; the dollar index is near 106 after a 21-month high above 106.50 (18 Dec).",
    "ind": {
     "cpi": {
      "v": "3.7%",
@@ -92,6 +92,19 @@
      "series": "gdp"
     },
     {
+     "date": "2026-12-23",
+     "time": "15:30",
+     "what": "Core PCE prices · Nov 2026",
+     "high": true,
+     "series": "pce"
+    },
+    {
+     "date": "2026-12-24",
+     "time": "15:30",
+     "what": "Initial jobless claims · w/e 19 Dec",
+     "series": "claims"
+    },
+    {
      "date": "2027-01-08",
      "time": "15:30",
      "what": "Jobs report · Dec 2026",
@@ -126,6 +139,14 @@
     }
    ],
    "news": [
+    {
+     "date": "2026-12-18",
+     "h": "Consumer sentiment rises to 56.4, a 10-month high",
+     "d": "The final December University of Michigan index rose from 51.5 in November and beat the 55.7 first estimate. One-year inflation expectations eased to 3.5% from 3.7%, and five-year to 3.2% from 3.3%, helped by cheaper petrol.",
+     "impact": "med",
+     "src": "University of Michigan via StockAnalysis",
+     "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+    },
     {
      "date": "2026-12-17",
      "h": "Jobless claims drop to 181,000, back at 1969 lows",
@@ -165,14 +186,6 @@
      "impact": "high",
      "src": "BLS / CBS News",
      "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
-    },
-    {
-     "date": "2026-12-09",
-     "h": "Fed hikes to 4.00–4.25%, dots signal two more in 2027",
-     "d": "A unanimous 12–0 vote; the statement says inflation \"remains elevated\". The median projection for end-2027 rose to 4.6% from 4.1% in September.",
-     "impact": "high",
-     "src": "Federal Reserve / StockAnalysis",
-     "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"
     }
    ],
    "view": "Hawkish. The Fed hiked to 4.00–4.25% on 9 Dec and the median dot points to two more hikes in 2027. November CPI came in exactly as forecast (3.7% headline, 2.9% core), so it neither adds to nor removes from that path. That keeps US yields high and is USD-positive, a near-term headwind for the rand and JSE rate-sensitives.",
@@ -1637,6 +1650,14 @@
        "p": 3.1,
        "f": 3.2,
        "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-23",
+       "a": null,
+       "p": 3.3,
+       "f": 3.3,
+       "ft": "cons"
       }
      ]
     },
@@ -2335,26 +2356,26 @@
    "ccy": "JPY",
    "bank": "Bank of Japan",
    "rateLabel": "Overnight call rate",
-   "rate": "1.25%",
-   "rateNow": 1.25,
+   "rate": "1.50%",
+   "rateNow": 1.5,
    "stance": "Hiking",
-   "lastMove": "+25bp to 1.25% on 18 Sep 2026 (7–2 vote), the highest since 1995; held on 30 Oct (8–1).",
+   "lastMove": "+25bp to 1.50% on 18 Dec 2026 (7–2 vote, effective 21 Dec), the highest since 1995 and the third hike of 2026; Asada and Sato voted to hold.",
    "next": {
-    "date": "2026-12-18",
+    "date": "2027-01-22",
     "time": "Morning",
-    "expect": "Reports say the BoJ told the government it plans to raise to 1.50%."
+    "expect": "Ends the 21–22 January meeting. Governor Ueda says there is no preset pace; markets put the odds of a March hike near 65% and see the rate peaking around 2%."
    },
-   "markets": "USD/JPY just under 162, a five-month high, with Tokyo warning against speculative moves (14 Dec).",
+   "markets": "USD/JPY ~161 after the hike, trading 160.78–161.69: the move was already priced in (18 Dec).",
    "ind": {
     "cpi": {
-     "v": "2.3%",
-     "p": "Oct 2026",
-     "prev": "2.1%"
+     "v": "2.5%",
+     "p": "Nov 2026",
+     "prev": "2.3%"
     },
     "core": {
-     "v": "2.2%",
-     "p": "Oct 2026 (ex fresh food)",
-     "prev": "2.1%"
+     "v": "2.6%",
+     "p": "Nov 2026 (ex fresh food)",
+     "prev": "2.2%"
     },
     "gdp": {
      "v": "-0.8%",
@@ -2382,6 +2403,30 @@
      "series": "rate"
     },
     {
+     "date": "2026-12-25",
+     "time": "01:30",
+     "what": "Tokyo CPI · Dec 2026"
+    },
+    {
+     "date": "2026-12-25",
+     "time": "01:30",
+     "what": "Unemployment · Nov 2026",
+     "series": "unemp"
+    },
+    {
+     "date": "2027-01-22",
+     "time": "01:30",
+     "what": "CPI inflation · Dec 2026",
+     "series": "cpi"
+    },
+    {
+     "date": "2027-01-22",
+     "time": "Morning",
+     "what": "BoJ policy decision",
+     "high": true,
+     "series": "rate"
+    },
+    {
      "date": "2027-02-15",
      "time": "01:50",
      "what": "GDP · Q4 prelim.",
@@ -2389,6 +2434,22 @@
     }
    ],
    "news": [
+    {
+     "date": "2026-12-18",
+     "h": "BoJ hikes to 1.50% in a 7–2 vote, highest since 1995",
+     "d": "The third hike of 2026, effective 21 Dec, was widely expected. Asada and Sato preferred to wait. The Bank said it will keep raising rates; Governor Ueda said there is no preset pace. USD/JPY was little changed at about 161.3.",
+     "impact": "high",
+     "src": "Bank of Japan via MLQ",
+     "url": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/"
+    },
+    {
+     "date": "2026-12-18",
+     "h": "Core inflation jumps to 2.6% in November as energy subsidies end",
+     "d": "Core CPI (ex fresh food) rose from 2.2%, matching forecasts; headline rose to 2.5% from 2.3%. Energy was up 7.7%. Excluding fresh food and energy, inflation held at 2.2%, so the pickup is mostly energy.",
+     "impact": "med",
+     "src": "Investing.com, 18 Dec 2026",
+     "url": "https://www.investing.com/news/economic-indicators/japans-core-inflation-accelerates-in-nov-reinforcing-boj-rate-hike-5093939"
+    },
     {
      "date": "2026-12-14",
      "h": "Yen at five-month low near 162 as Tokyo warns",
@@ -2420,25 +2481,9 @@
      "impact": "med",
      "src": "Xinhua, 8 Dec 2026",
      "url": "https://english.news.cn/asiapacific/20261208/983bdc6a10554e328498ca58d4c6c777/c.html"
-    },
-    {
-     "date": "2026-12-06",
-     "h": "BoJ tells government it plans to hike to 1.5% next week",
-     "d": "Reported by Kyodo via Reuters. It would be the third hike of 2026.",
-     "impact": "high",
-     "src": "FXStreet",
-     "url": "https://www.fxstreet.com/news/boj-tells-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-news-202612062357"
-    },
-    {
-     "date": "2026-12-04",
-     "h": "Tokyo warns of intervention as USD/JPY tests 160 again",
-     "d": "The finance minister spoke with the US Treasury and flagged possible joint action.",
-     "impact": "high",
-     "src": "Babypips",
-     "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04"
     }
    ],
-   "view": "The 1.50% hike looks pre-announced, so the yen's reaction depends on guidance toward 1.75–2.0%. With the Fed also hiking, the rate gap barely narrows. Intervention risk above 160–162 caps USD/JPY upside.",
+   "view": "The BoJ delivered the expected hike to 1.50% in a 7–2 vote and says it will keep raising rates, but gave no timetable, so the yen barely moved. Core inflation at 2.6% supports a further hike, with March the main focus. The gap to the Fed is still about 2.75 points, while intervention risk above 160–162 caps USD/JPY upside.",
    "series": {
     "cpi": {
      "label": "CPI inflation",
@@ -2450,7 +2495,7 @@
      "url": "https://tradingeconomics.com/japan/inflation-cpi",
      "note": "2026 on the new 2025-base index.",
      "signal": "bull",
-     "meaning": "Inflation fell from 4.0% (Jan 2025) to 1.3% (Feb 2026), then rebounded to 2.3% as energy subsidies ended. Being back above the 2% target gives the BoJ cover to hike, which is mildly bullish for JPY.",
+     "meaning": "Inflation rose to 2.5% in November from 2.3%, in line with consensus, as energy costs jumped 7.7% when subsidies ended. Core was 2.6%, but excluding energy too it held at 2.2%. Staying above the 2% target gives the BoJ cover to keep hiking: mildly bullish for JPY.",
      "rel": [
       {
        "r": "Sep 2026",
@@ -2471,10 +2516,18 @@
       {
        "r": "Nov 2026",
        "d": "2026-12-18",
-       "a": null,
+       "a": 2.5,
        "p": 2.3,
        "f": 2.4,
        "ft": "TE"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-22",
+       "a": null,
+       "p": 2.5,
+       "f": null,
+       "ft": "cons"
       }
      ],
      "pts": [
@@ -2569,6 +2622,10 @@
       [
        "2026-10",
        2.3
+      ],
+      [
+       "2026-11",
+       2.5
       ]
      ]
     },
@@ -2596,6 +2653,14 @@
        "a": 2.4,
        "p": 2.4,
        "f": 2.4,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-25",
+       "a": null,
+       "p": 2.4,
+       "f": null,
        "ft": "cons"
       }
      ],
@@ -2780,7 +2845,7 @@
      "src": "Bank of Japan decisions (2025 history pending verification)",
      "url": "https://tradingeconomics.com/japan/interest-rate",
      "signal": "neutral",
-     "meaning": "The rate rose from 0.25% to 1.25% in two years, with 1.50% signalled for 18 Dec. Normalising rates is yen-positive, but the ~2.75-point gap to the Fed still favours USD/JPY carry.",
+     "meaning": "The rate rose from 0.25% to 1.50% in two years, with the latest hike on 18 Dec (7–2). Normalising rates is yen-positive and more hikes are signalled, but the ~2.75-point gap to the Fed still favours USD/JPY carry.",
      "rel": [
       {
        "r": "18 Sep",
@@ -2801,9 +2866,17 @@
       {
        "r": "18 Dec",
        "d": "2026-12-18",
-       "a": null,
+       "a": 1.5,
        "p": 1.25,
        "f": 1.5,
+       "ft": "mkt"
+      },
+      {
+       "r": "22 Jan",
+       "d": "2027-01-22",
+       "a": null,
+       "p": 1.5,
+       "f": null,
        "ft": "mkt"
       }
      ],
@@ -2903,6 +2976,10 @@
       [
        "2026-11",
        1.25
+      ],
+      [
+       "2026-12",
+       1.5
       ]
      ]
     }
@@ -2910,7 +2987,7 @@
    "bias": {
     "call": "Neutral",
     "score": 0,
-    "why": "BoJ hikes and intervention threats near 160 support the yen, but the gap to the Fed and weak GDP keep carry in USD/JPY. Two-way risk.",
+    "why": "A third 2026 hike, core inflation at 2.6% and intervention threats near 160 support the yen, but the hike was fully priced and the wide gap to the Fed and weak GDP keep carry in USD/JPY. Two-way risk.",
     "assets": "Equities: exporters gain while the yen stays weak. JGB yields: rising."
    },
    "heat": [
@@ -2931,16 +3008,30 @@
     {
      "k": "cpi",
      "name": "CPI inflation (y/y)",
-     "date": "2026-11-19",
-     "period": "Oct 2026",
-     "a": 2.3,
-     "f": 2.0,
-     "p": 2.1,
+     "date": "2026-12-18",
+     "period": "Nov 2026",
+     "a": 2.5,
+     "f": 2.5,
+     "p": 2.3,
      "unit": "%",
      "thr": 0.1,
      "dir": "infl",
-     "src": null,
-     "url": null
+     "src": "Statistics Bureau via Investing.com",
+     "url": "https://www.investing.com/news/economic-indicators/japans-core-inflation-accelerates-in-nov-reinforcing-boj-rate-hike-5093939"
+    },
+    {
+     "k": null,
+     "name": "Core CPI inflation (y/y, ex fresh food)",
+     "date": "2026-12-18",
+     "period": "Nov 2026",
+     "a": 2.6,
+     "f": 2.6,
+     "p": 2.2,
+     "unit": "%",
+     "thr": 0.1,
+     "dir": "infl",
+     "src": "Statistics Bureau via Investing.com",
+     "url": "https://www.investing.com/news/economic-indicators/japans-core-inflation-accelerates-in-nov-reinforcing-boj-rate-hike-5093939"
     },
     {
      "k": "unemp",
@@ -2988,7 +3079,7 @@
     "expect": "First 2027 decision. After the 4–3 hold in November and CPI at 5.4% (core 4.3%), a 25bp hike to 7.50% is live; markets lean towards a hike."
    },
    "nextNote": null,
-   "markets": "USD/ZAR ~R17.63 (15 Dec), on the defensive as the dollar index hits its highest since March 2025.",
+   "markets": "USD/ZAR ~R17.72 (17 Dec), under pressure in thin holiday trade as the dollar index hit a 21-month high.",
    "ind": {
     "cpi": {
      "v": "5.4%",
@@ -3052,6 +3143,14 @@
    ],
    "news": [
     {
+     "date": "2026-12-18",
+     "h": "Rand slips to about R17.72 as the dollar hits a 21-month high",
+     "d": "Expectations of more US rate hikes in early 2027 and thin trade around the public holiday weighed on the rand, which was near R16.40 in early November. Rising core inflation also keeps a January SARB hike in view.",
+     "impact": "med",
+     "src": "The National, 18 Dec 2026",
+     "url": "https://thenational.co.za/news/2026-12-18-rand-tested-as-us-rate-bets-mount/"
+    },
+    {
      "date": "2026-12-17",
      "h": "Producer inflation eases to 7.9% in November",
      "d": "Factory-gate inflation slowed from 8.1%, ending two months of acceleration, with prices down 0.2% on the month. Coke and petroleum products (+26.5% y/y) still added 5.6 points; intermediate goods eased to 4.2%. Pipeline pressure is peaking but still high.",
@@ -3090,14 +3189,6 @@
      "impact": "high",
      "src": "The National",
      "url": "https://thenational.co.za/news/2026-11-29-south-africa-moves-closer-to-investment-grade-after-s-p-upgrade/"
-    },
-    {
-     "date": "2026-11-19",
-     "h": "SARB holds repo at 7.25% in a 4–3 split",
-     "d": "Three members wanted a hike. The SARB flagged rising core inflation; prime stays 10.75%.",
-     "impact": "high",
-     "src": "Channel Africa",
-     "url": "https://www.channelafrica.co.za/channelafrica/news/sarb-holds-repo-rate-at-7-25/"
     }
    ],
    "view": "On hold, but the 4–3 split and core inflation rising to 4.3% in November keep a hike at the 28 January meeting live. The S&P upgrade supports SA bonds, banks and the rand. Weak growth, the mining drag and AGOA's expiry on 1 Jan cap the upside for domestic cyclicals.",
@@ -3658,16 +3749,16 @@
     {
      "k": null,
      "name": "Retail sales (y/y)",
-     "date": "2026-11-18",
-     "period": "Sep 2026",
-     "a": 2.4,
-     "f": null,
-     "p": 3.2,
+     "date": "2026-12-09",
+     "period": "Oct 2026",
+     "a": 2.1,
+     "f": 2.3,
+     "p": 2.5,
      "unit": "%",
      "thr": 0.5,
      "dir": "growth",
-     "src": "Stats SA",
-     "url": "https://www.ewn.co.za/sa-retail-sales-up-24-year-on-year-in-september"
+     "src": "Stats SA via Rio Times",
+     "url": "https://www.riotimesonline.com/south-africa-retail-sales-october-2026"
     },
     {
      "k": null,
@@ -3756,7 +3847,7 @@
     "time": "16:45",
     "expect": "First 2027 decision, with a new Monetary Policy Report. After November CPI fell to 2.4% (core near 2%), markets price a hold and push the next hike to around September."
    },
-   "markets": "USD/CAD ~1.443 after the CPI miss; 2-year yield 3.11% (14 Dec).",
+   "markets": "USD/CAD ~1.441 ahead of the retail sales report (18 Dec).",
    "ind": {
     "cpi": {
      "v": "2.4%",
@@ -3781,6 +3872,16 @@
    },
    "events": [
     {
+     "date": "2026-12-23",
+     "time": "15:30",
+     "what": "GDP · Oct 2026 (monthly)"
+    },
+    {
+     "date": "2026-12-23",
+     "time": "20:30",
+     "what": "Bank of Canada summary of deliberations"
+    },
+    {
      "date": "2027-01-08",
      "time": "15:30",
      "what": "Jobs report · Dec 2026",
@@ -3793,6 +3894,12 @@
      "series": "cpi"
     },
     {
+     "date": "2027-01-22",
+     "time": "15:30",
+     "what": "Retail sales · Nov 2026",
+     "series": "retail"
+    },
+    {
      "date": "2027-01-27",
      "time": "16:45",
      "what": "Bank of Canada rate decision + MPR",
@@ -3801,6 +3908,14 @@
     }
    ],
    "news": [
+    {
+     "date": "2026-12-18",
+     "h": "Retail sales fall 1.0% in October, less than feared",
+     "d": "Sales dropped to C$74.4bn against a forecast 1.5% fall, led by car dealers, with seven of nine subsectors lower and volumes down 1.3%. Core sales fell 0.7%, and the early estimate for November is a further 0.2% decline.",
+     "impact": "med",
+     "src": "Statistics Canada via Retail Insider",
+     "url": "https://retail-insider.com/retail-insider/2026/12/canadian-retail-sales-fall-1-in-october-as-weakness-broadens/"
+    },
     {
      "date": "2026-12-14",
      "h": "CPI slows sharply to 2.4% in November, below forecasts",
@@ -3840,14 +3955,6 @@
      "impact": "med",
      "src": "Beinsure",
      "url": "https://beinsure.com/news/canadas-economic-growth-beating-forecasts/"
-    },
-    {
-     "date": "2026-11-16",
-     "h": "CPI holds at 3.1% in October; core cools",
-     "d": "Natural gas, gasoline and groceries pushed prices up.",
-     "impact": "med",
-     "src": "Statistics Canada",
-     "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm"
     }
    ],
    "view": "The BoC hiked to 2.75% on 9 Dec, but November CPI fell to 2.4% with CPI-trim and CPI-median at or below 2%, so the energy-led inflation scare is fading. A January hold looks likely and the hiking cycle may be over; the CAD leans on oil and the US rate gap is widening against it.",
@@ -4336,6 +4443,72 @@
        2.75
       ]
      ]
+    },
+    "retail": {
+     "label": "Retail sales",
+     "basis": "% m/m",
+     "freq": "M",
+     "agg": "avg",
+     "src": "Statistics Canada via ForexFundamentals (as first published)",
+     "url": "https://forexfundamentals.com/economic-calendar/ca-retail-sales/2026-12-18",
+     "signal": "bear",
+     "meaning": "Sales fell 1.0% in October, less than the 1.5% drop forecast, but seven of nine subsectors declined and the early November estimate is another 0.2% fall. Softer spending supports a BoC pause: mildly CAD-negative.",
+     "rel": [
+      {
+       "r": "Oct 2026",
+       "d": "2026-12-18",
+       "a": -1.0,
+       "p": 0.8,
+       "f": -1.5,
+       "ft": "cons"
+      },
+      {
+       "r": "Nov 2026",
+       "d": "2027-01-22",
+       "a": null,
+       "p": -1.0,
+       "f": null,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2026-02",
+       0.7
+      ],
+      [
+       "2026-03",
+       0.9
+      ],
+      [
+       "2026-04",
+       0.5
+      ],
+      [
+       "2026-05",
+       1.0
+      ],
+      [
+       "2026-06",
+       0.6
+      ],
+      [
+       "2026-07",
+       -0.7
+      ],
+      [
+       "2026-08",
+       1.2
+      ],
+      [
+       "2026-09",
+       0.8
+      ],
+      [
+       "2026-10",
+       -1.0
+      ]
+     ]
     }
    },
    "bias": {
@@ -4358,6 +4531,20 @@
      "dir": "growth",
      "src": null,
      "url": null
+    },
+    {
+     "k": "retail",
+     "name": "Retail sales (m/m)",
+     "date": "2026-12-18",
+     "period": "Oct 2026",
+     "a": -1.0,
+     "f": -1.5,
+     "p": 0.8,
+     "unit": "%",
+     "thr": 0.2,
+     "dir": "growth",
+     "src": "Statistics Canada via Retail Insider",
+     "url": "https://retail-insider.com/retail-insider/2026/12/canadian-retail-sales-fall-1-in-october-as-weakness-broadens/"
     },
     {
      "k": "cpi",
@@ -5648,7 +5835,7 @@
     "time": "14:00",
     "expect": "Decision with a new Monetary Policy Report. The BoE says a hike as soon as February is possible; markets price about a two-in-three chance of 4.25%."
    },
-   "markets": "GBP/USD fell about 0.2% to ~1.273 after the surprise 5–4 hold (17 Dec).",
+   "markets": "GBP/USD ~1.28, recovering from the dip after the surprise 5–4 hold, after retail sales beat forecasts (18 Dec).",
    "ind": {
     "cpi": {
      "v": "3.6%",
@@ -5706,6 +5893,12 @@
      "series": "cpi"
     },
     {
+     "date": "2027-01-22",
+     "time": "09:00",
+     "what": "Retail sales · Dec 2026",
+     "series": "retail"
+    },
+    {
      "date": "2027-02-04",
      "time": "14:00",
      "what": "Bank of England rate decision + MPR",
@@ -5714,6 +5907,14 @@
     }
    ],
    "news": [
+    {
+     "date": "2026-12-18",
+     "h": "Retail sales rise 0.3% in November against forecasts of a fall",
+     "d": "A Reuters poll had pointed to a 0.2% drop. October was trimmed to 0.6% and annual growth was 2.7%. Fuel and games consoles led; excluding fuel the gain was 0.1%. GfK consumer confidence held at −22 in December (forecast −21).",
+     "impact": "med",
+     "src": "ONS via StockAnalysis",
+     "url": "https://stockanalysis.com/news/uk-retail-sales-november-2026/"
+    },
     {
      "date": "2026-12-17",
      "h": "BoE holds at 4% in a surprise 5–4 vote",
@@ -5753,14 +5954,6 @@
      "impact": "med",
      "src": "ONS",
      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
-    },
-    {
-     "date": "2026-12-04",
-     "h": "ABN AMRO now sees a December hike to 4.25%",
-     "d": "ABN AMRO brought forward its next Bank Rate hike to 17 December (markets price about 80%), sees inflation peaking near 4.3% in early 2027, and cuts only from Q4 2027.",
-     "impact": "high",
-     "src": "ABN AMRO, 4 Dec 2026",
-     "url": "https://www.abnamro.com/research/en/our-research/uk-can-the-ai-burnham-bounce-endure"
     }
    ],
    "view": "The BoE held at 4.00% on 17 Dec in a 5–4 vote after November CPI held at 3.6% (below forecast), the flash PMI slumped to 50.5, October GDP was flat and unemployment rose to 4.7%. Four members wanted a hike and the Bank says February is possible, so sterling's rate support depends on January's data.",
@@ -6279,6 +6472,84 @@
        4.0
       ]
      ]
+    },
+    "retail": {
+     "label": "Retail sales",
+     "basis": "% m/m, volumes",
+     "freq": "M",
+     "agg": "avg",
+     "src": "ONS via StockAnalysis",
+     "url": "https://stockanalysis.com/news/uk-retail-sales-november-2026/",
+     "signal": "neutral",
+     "meaning": "Sales volumes rose 0.3% in November, against forecasts of a fall, helped by fuel, games consoles and Black Friday. Excluding fuel the gain was only 0.1% and food sales fell, so shoppers are steady rather than strong.",
+     "rel": [
+      {
+       "r": "Nov 2026",
+       "d": "2026-12-18",
+       "a": 0.3,
+       "p": 0.6,
+       "f": -0.2,
+       "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-22",
+       "a": null,
+       "p": 0.3,
+       "f": null,
+       "ft": "cons"
+      }
+     ],
+     "pts": [
+      [
+       "2025-12",
+       0.1
+      ],
+      [
+       "2026-01",
+       1.7
+      ],
+      [
+       "2026-02",
+       -0.8
+      ],
+      [
+       "2026-03",
+       0.4
+      ],
+      [
+       "2026-04",
+       -1.0
+      ],
+      [
+       "2026-05",
+       1.3
+      ],
+      [
+       "2026-06",
+       0.5
+      ],
+      [
+       "2026-07",
+       -0.3
+      ],
+      [
+       "2026-08",
+       0.7
+      ],
+      [
+       "2026-09",
+       -0.7
+      ],
+      [
+       "2026-10",
+       0.6
+      ],
+      [
+       "2026-11",
+       0.3
+      ]
+     ]
     }
    },
    "bias": {
@@ -6301,6 +6572,34 @@
      "dir": "growth",
      "src": null,
      "url": null
+    },
+    {
+     "k": "retail",
+     "name": "Retail sales (m/m)",
+     "date": "2026-12-18",
+     "period": "Nov 2026",
+     "a": 0.3,
+     "f": -0.2,
+     "p": 0.6,
+     "unit": "%",
+     "thr": 0.2,
+     "dir": "growth",
+     "src": "ONS via StockAnalysis / Reuters poll",
+     "url": "https://stockanalysis.com/news/uk-retail-sales-november-2026/"
+    },
+    {
+     "k": null,
+     "name": "Consumer confidence (GfK)",
+     "date": "2026-12-18",
+     "period": "Dec 2026",
+     "a": -22,
+     "f": -21,
+     "p": -22,
+     "unit": "",
+     "thr": 2,
+     "dir": "growth",
+     "src": "GfK / NIQ",
+     "url": "https://nielseniq.com/global/en/news-center/2026/consumer-confidence-unchanged-at-22-in-december/"
     },
     {
      "k": "cpi",
@@ -6361,7 +6660,7 @@
     "time": "15:15",
     "expect": "First 2027 decision. The ECB is not pre-committing; economists are split on whether December was the last hike, with March seen as the next live meeting."
    },
-   "markets": "EUR/USD ~1.071 after the December flash PMIs missed forecasts (16 Dec).",
+   "markets": "EUR/USD ~1.07 (range 1.068–1.075 on 18 Dec), a day after the ECB hike, having touched a 21-month low earlier in the week.",
    "ind": {
     "cpi": {
      "v": "3.7%",
@@ -6399,6 +6698,11 @@
      "series": "rate"
     },
     {
+     "date": "2026-12-21",
+     "time": "17:00",
+     "what": "Consumer confidence · Dec flash"
+    },
+    {
      "date": "2027-01-06",
      "time": "12:00",
      "what": "CPI inflation · Dec flash",
@@ -6420,6 +6724,14 @@
     }
    ],
    "news": [
+    {
+     "date": "2026-12-18",
+     "h": "German consumer confidence falls to −31.2, missing forecasts",
+     "d": "The GfK index for January dropped from −30.2, against expectations of a rise to −29.3. Weak household confidence in the largest euro economy adds to doubts about further ECB hikes.",
+     "impact": "med",
+     "src": "Newsquawk, 18 Dec 2026",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---18th-december-2026"
+    },
     {
      "date": "2026-12-17",
      "h": "November inflation confirmed at 3.7%",
@@ -6459,14 +6771,6 @@
      "impact": "med",
      "src": "EconoTimes",
      "url": "https://econotimes.com/Europe-Roundup-Euro-sterling-rise-versus-greenback-European-stocks-tumble-Gold-rises-Dec-11th-2026-1785718"
-    },
-    {
-     "date": "2026-12-07",
-     "h": "Q3 GDP +0.4% q/q, +1.3% y/y",
-     "d": "Employment was stable.",
-     "impact": "med",
-     "src": "Eurostat",
-     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07122026-ap"
     }
    ],
    "view": "The ECB delivered the expected hike to 2.75% and staff still see inflation above target until 2029, but it refused to pre-commit and economists are split on one more move. With headline inflation off its peak and growth slowing, the rate support for EUR looks close to its high.",
