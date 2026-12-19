@@ -5,42 +5,6 @@
  "source": "Compiled 12 Dec 2026 by LRC Research from company investor-relations calendars (Richemont corporate calendar; Thungela investor page; BHP and South32 key dates checked) and SENS notices via ShareData and Listcorp; earlier rows from the 5 Dec and 23 Nov 2026 compilations. Only company-confirmed or company-published expected dates are listed; expected dates are marked in 'period'. Market caps in Rand bn from the LRC Stock Scanner (Yahoo Finance closes 11 Dec 2026) where shown, otherwise null. Dates marked \"expected (market data feed)\" are added automatically for every JSE company the LRC Stock Scanner tracks.",
  "items": [
   {
-   "date": "2026-11-03",
-   "ticker": "APH",
-   "name": "Alphamin Resources Corp.",
-   "when": "Not stated",
-   "period": "Expected date (market data feed) — confirm on SENS",
-   "quarter": "",
-   "eps_forecast": "",
-   "market_cap_bn": 20.0,
-   "reported": true,
-   "result": null,
-   "eps_actual": null,
-   "eps_est": null,
-   "surprise": null,
-   "heps": null,
-   "heps_prior": null,
-   "unit": null,
-   "change": null,
-   "measure": null,
-   "dps": null,
-   "source": null,
-   "px_move": {
-    "move": -0.0006,
-    "from": "2026-11-02",
-    "to": "2026-11-05"
-   },
-   "t": "APH.JO",
-   "lists": [
-    "Investment BUY"
-   ],
-   "idea": "Value & quality",
-   "v": "HOLD",
-   "iv": "STRONG BUY",
-   "lrc_rating": null,
-   "covered": true
-  },
-  {
    "date": "2026-11-04",
    "ticker": "MKR",
    "name": "Montauk Renewables, Inc.",
@@ -3046,9 +3010,27 @@
    "track": null,
    "lrc_rating": null,
    "covered": false
+  },
+  {
+   "date": "2027-02-19",
+   "ticker": "GFI",
+   "name": "Gold Fields",
+   "when": "Not stated",
+   "period": "Expected date (market data feed) — confirm on SENS",
+   "eps_forecast": "",
+   "market_cap_bn": 556.5,
+   "auto": true,
+   "t": "GFI.JO",
+   "lists": [],
+   "idea": "Score leaders",
+   "v": "HOLD",
+   "iv": "HOLD",
+   "track": null,
+   "lrc_rating": null,
+   "covered": false
   }
  ],
  "note": "Partial list; mid-December to mid-January is a quiet reporting period for JSE Top 100 companies. In the 12 Dec 2026 - 16 Jan 2027 window the only company-published date found is Richemont's Q3 FY27 sales on 14 Jan (07:00 CET). Recently released: Thungela's CFO pre-close update (11 Dec) and Standard Bank's FY26 pre-close call (10 Dec). Just after the window: BHP's operational review for the December quarter (21 Jan 2027, Melbourne time) and South32's half-year results (11 Feb 2027). None of the JSE companies on the LRC watchlist has a company-published results date in the window (Cashbuild's Q2 operational update came on 26 Jan last year; no 2027 date published yet).",
- "synced": "2026-12-18T20:33+02:00",
+ "synced": "2026-12-19T06:14+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
