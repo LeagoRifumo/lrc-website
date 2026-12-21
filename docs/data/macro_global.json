@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T21:57:18+02:00",
+ "generated": "2026-12-21T21:55:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -11,7 +11,7 @@
   "GB",
   "EU"
  ],
- "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast. South Africa's November PPI consensus was not verified, so that heat row has no forecast. December flash PMIs (16 Dec) are reported in news only; PMI heat rows with history are still to be added. Australia's November employment change (+17.9k) is from a secondary source rounding the ABS figure (+18,000); October's employment change is shown as first published. The 18 Dec figures for Japan's CPI, UK and Canadian retail sales and US consumer sentiment are from news reports of the official releases. UK retail sales consensus ranged from -0.1% to -0.3%; the Reuters poll (-0.2%) is used. Canada's retail sales history shows first-published figures. The consensus for US Q3 final GDP was not verified.",
+ "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast. South Africa's November PPI consensus was not verified, so that heat row has no forecast. Euro-area December consumer confidence (flash, 21 Dec) is from a news report of the Commission release; it has no chart history yet. December flash PMIs (16 Dec) are reported in news only; PMI heat rows with history are still to be added. Australia's November employment change (+17.9k) is from a secondary source rounding the ABS figure (+18,000); October's employment change is shown as first published. The 18 Dec figures for Japan's CPI, UK and Canadian retail sales and US consumer sentiment are from news reports of the official releases. UK retail sales consensus ranged from -0.1% to -0.3%; the Reuters poll (-0.2%) is used. Canada's retail sales history shows first-published figures. The consensus for US Q3 final GDP was not verified.",
  "themes": [
   {
    "h": "Energy shock still driving inflation",
@@ -54,7 +54,7 @@
     "time": "21:00",
     "expect": "First 2027 meeting. The December projections show a median of 4.6% for end-2027, i.e. two more 25bp hikes."
    },
-   "markets": "Futures put about 84% on another 25bp Fed hike in late January; the dollar index is near 106 after a 21-month high above 106.50 (18 Dec).",
+   "markets": "Futures price two 25bp Fed hikes in 2027 with some chance of a third; the dollar index eased to ~106.1 on 21 Dec after eight straight weekly gains.",
    "ind": {
     "cpi": {
      "v": "3.7%",
@@ -78,13 +78,6 @@
     }
    },
    "events": [
-    {
-     "date": "2026-12-16",
-     "time": "15:30",
-     "what": "Retail sales · Nov 2026",
-     "high": true,
-     "series": "retail"
-    },
     {
      "date": "2026-12-23",
      "time": "15:30",
@@ -140,6 +133,14 @@
    ],
    "news": [
     {
+     "date": "2026-12-21",
+     "h": "Dollar eases from highs after eighth weekly gain",
+     "d": "The dollar index slipped about 0.3% to 106.1 as stocks firmed, after its longest run of weekly gains since July 2023. Fed funds futures still price two 25bp hikes in 2027, with some chance of a third; November core PCE is due on 23 Dec.",
+     "impact": "med",
+     "src": "Reuters via Investing.com, 21 Dec 2026",
+     "url": "https://za.investing.com/news/economy-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-4638001"
+    },
+    {
      "date": "2026-12-18",
      "h": "Consumer sentiment rises to 56.4, a 10-month high",
      "d": "The final December University of Michigan index rose from 51.5 in November and beat the 55.7 first estimate. One-year inflation expectations eased to 3.5% from 3.7%, and five-year to 3.2% from 3.3%, helped by cheaper petrol.",
@@ -178,14 +179,6 @@
      "impact": "med",
      "src": "BLS",
      "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
-    },
-    {
-     "date": "2026-12-10",
-     "h": "November CPI 3.7%, in line; core rises to 2.9%",
-     "d": "Prices fell 0.1% on the month as gasoline dropped almost 9%; core rose 0.2%. All four readings matched forecasts. Separately, jobless claims rose to 193k from 181k.",
-     "impact": "high",
-     "src": "BLS / CBS News",
-     "url": "https://www.cbsnews.com/news/cpi-report-inflation-november-2026/"
     }
    ],
    "view": "Hawkish. The Fed hiked to 4.00–4.25% on 9 Dec and the median dot points to two more hikes in 2027. November CPI came in exactly as forecast (3.7% headline, 2.9% core), so it neither adds to nor removes from that path. That keeps US yields high and is USD-positive, a near-term headwind for the rand and JSE rate-sensitives.",
@@ -2390,19 +2383,6 @@
    },
    "events": [
     {
-     "date": "2026-12-18",
-     "time": "01:30",
-     "what": "CPI inflation · Nov 2026",
-     "series": "cpi"
-    },
-    {
-     "date": "2026-12-18",
-     "time": "Morning",
-     "what": "BoJ policy decision",
-     "high": true,
-     "series": "rate"
-    },
-    {
      "date": "2026-12-25",
      "time": "01:30",
      "what": "Tokyo CPI · Dec 2026"
@@ -3103,11 +3083,6 @@
     }
    },
    "events": [
-    {
-     "date": "2026-12-17",
-     "time": "11:30",
-     "what": "Producer prices PPI · Nov 2026"
-    },
     {
      "date": "2027-01-01",
      "time": "",
@@ -4630,10 +4605,9 @@
    },
    "events": [
     {
-     "date": "2026-12-17",
+     "date": "2026-12-22",
      "time": "02:30",
-     "what": "Jobs report · Nov 2026",
-     "series": "unemp"
+     "what": "RBA minutes · December meeting"
     },
     {
      "date": "2027-01-06",
@@ -5860,20 +5834,6 @@
    },
    "events": [
     {
-     "date": "2026-12-16",
-     "time": "09:00",
-     "what": "CPI inflation · Nov 2026",
-     "high": true,
-     "series": "cpi"
-    },
-    {
-     "date": "2026-12-17",
-     "time": "14:00",
-     "what": "Bank of England rate decision",
-     "high": true,
-     "series": "rate"
-    },
-    {
      "date": "2026-12-22",
      "time": "09:00",
      "what": "GDP · Q3 final",
@@ -6660,7 +6620,7 @@
     "time": "15:15",
     "expect": "First 2027 decision. The ECB is not pre-committing; economists are split on whether December was the last hike, with March seen as the next live meeting."
    },
-   "markets": "EUR/USD ~1.07 (range 1.068–1.075 on 18 Dec), a day after the ECB hike, having touched a 21-month low earlier in the week.",
+   "markets": "EUR/USD ~1.071 (+0.4% on 21 Dec), bouncing from a 21-month low as the dollar eased into the holidays.",
    "ind": {
     "cpi": {
      "v": "3.7%",
@@ -6685,19 +6645,6 @@
    },
    "events": [
     {
-     "date": "2026-12-17",
-     "time": "12:00",
-     "what": "CPI inflation · Nov final",
-     "series": "cpi"
-    },
-    {
-     "date": "2026-12-17",
-     "time": "15:15",
-     "what": "ECB rate decision + projections",
-     "high": true,
-     "series": "rate"
-    },
-    {
      "date": "2026-12-21",
      "time": "17:00",
      "what": "Consumer confidence · Dec flash"
@@ -6716,6 +6663,16 @@
      "series": "unemp"
     },
     {
+     "date": "2027-01-07",
+     "time": "12:00",
+     "what": "Economic sentiment & final consumer confidence · Dec 2026"
+    },
+    {
+     "date": "2027-01-21",
+     "time": "17:00",
+     "what": "Consumer confidence · Jan flash"
+    },
+    {
      "date": "2027-02-04",
      "time": "15:15",
      "what": "ECB rate decision",
@@ -6724,6 +6681,14 @@
     }
    ],
    "news": [
+    {
+     "date": "2026-12-21",
+     "h": "Euro-area consumer confidence improves to −16.1",
+     "d": "The Commission's December flash rose 0.8 points from −16.9, beating the −17.0 consensus (EU −15.6). Mood is still well below its long-term average, so the lift only slightly eases worries about household spending after the ECB hikes.",
+     "impact": "med",
+     "src": "European Commission flash via Newsquawk, 21 Dec 2026",
+     "url": "https://www.newsquawk.com/headlines/european-consumer-confidence-flash-dec--161-vs-exp--17-prev--169"
+    },
     {
      "date": "2026-12-18",
      "h": "German consumer confidence falls to −31.2, missing forecasts",
@@ -6763,14 +6728,6 @@
      "impact": "med",
      "src": "Morningstar / Reuters",
      "url": "https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17"
-    },
-    {
-     "date": "2026-12-11",
-     "h": "French November HICP confirmed at 3.1%",
-     "d": "Final French HICP came in at 3.1% y/y (forecast 3.2%), down from 3.2%, with prices falling 0.8% on the month, ahead of the 17 Dec ECB decision.",
-     "impact": "med",
-     "src": "EconoTimes",
-     "url": "https://econotimes.com/Europe-Roundup-Euro-sterling-rise-versus-greenback-European-stocks-tumble-Gold-rises-Dec-11th-2026-1785718"
     }
    ],
    "view": "The ECB delivered the expected hike to 2.75% and staff still see inflation above target until 2029, but it refused to pre-commit and economists are split on one more move. With headline inflation off its peak and growth slowing, the rate support for EUR looks close to its high.",
@@ -7313,6 +7270,20 @@
      "dir": "slack",
      "src": null,
      "url": null
+    },
+    {
+     "k": null,
+     "name": "Consumer confidence",
+     "date": "2026-12-21",
+     "period": "Dec 2026 flash",
+     "a": -16.1,
+     "f": -17.0,
+     "p": -16.9,
+     "unit": "",
+     "thr": 1,
+     "dir": "growth",
+     "src": "European Commission (flash)",
+     "url": "https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys_en"
     }
    ]
   }
