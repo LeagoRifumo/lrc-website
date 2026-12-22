@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T17:55:00+02:00",
+  "generated": "2026-12-22T17:55:00+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -450,14 +450,14 @@
           "better": "higher",
           "threshold": 2.0,
           "frequency": "monthly",
-          "period": "Nov 2026",
-          "release_date": "2026-11-24",
-          "actual": 103.3,
-          "forecast": 92.1,
-          "previous": 91.9,
-          "next_release": "2026-12-22",
+          "period": "Dec 2026",
+          "release_date": "2026-12-22",
+          "actual": 92.2,
+          "forecast": 102.0,
+          "previous": 102.4,
+          "next_release": null,
           "source": "The Conference Board",
-          "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-surged-in-november-302949447.html"
+          "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
         }
       ]
     }
