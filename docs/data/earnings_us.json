@@ -38590,10 +38590,11 @@
    "n_est": 17,
    "rcur": "USD",
    "has_res": true,
-   "desk": false,
-   "rev_actual": 1626000000.0,
-   "rev_prior": 1557600000.0,
-   "g": "given",
+   "desk": true,
+   "rev_actual": 1626000000,
+   "rev_prior": 1557600000,
+   "g": "narrowed",
+   "headline": "Revenue up 4% to $1.63bn, EPS $1.30 adjusted beat; full-year EPS growth range narrowed to 8–9%, Management Solutions cut, PEO raised",
    "rev_surprise": 0.0028,
    "rev_result": "inline",
    "rev_yoy": 0.0439,
@@ -88129,6 +88130,6 @@
    "covered": false
   }
  ],
- "synced": "2026-12-22T16:06+02:00",
+ "synced": "2026-12-22T16:14+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
