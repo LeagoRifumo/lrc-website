@@ -38589,6 +38589,14 @@
    "rev_yago": 1557600000,
    "n_est": 17,
    "rcur": "USD",
+   "has_res": true,
+   "desk": false,
+   "rev_actual": 1626000000.0,
+   "rev_prior": 1557600000.0,
+   "g": "given",
+   "rev_surprise": 0.0028,
+   "rev_result": "inline",
+   "rev_yoy": 0.0439,
    "px_move": {
     "move": -0.0028,
     "from": "2026-12-17",
@@ -38967,7 +38975,8 @@
     "beat",
     "inline",
     "beat"
-   ]
+   ],
+   "has_res": true
   },
   {
    "date": "2026-12-22",
@@ -88120,6 +88129,6 @@
    "covered": false
   }
  ],
- "synced": "2026-12-22T12:59+02:00",
+ "synced": "2026-12-22T16:06+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
