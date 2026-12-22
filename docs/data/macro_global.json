@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:55:00+02:00",
+ "generated": "2026-12-22T21:55:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -4632,6 +4632,14 @@
    ],
    "news": [
     {
+     "date": "2026-12-22",
+     "h": "RBA minutes: policy must stay restrictive; 2027 hike and cut both plausible",
+     "d": "Minutes of the 8 December hold at 4.85% say inflation risks may stay above target for longer and policy must remain restrictive, while members see plausible 2027 scenarios needing either tighter or looser policy. They flagged house prices falling faster than expected and very strong business credit.",
+     "impact": "med",
+     "src": "RBA minutes via FXStreet",
+     "url": "https://www.tmgm.com/en/analysis/market-news/article/rba-minutes-members-to-adopt-forward-looking-stance-prepared-to-modify-policy-if-required-202612220038"
+    },
+    {
      "date": "2026-12-17",
      "h": "Unemployment dips to 4.8% as part-time jobs replace full-time",
      "d": "Employment rose about 18,000 in November (forecast +25,000) after two monthly falls, and the jobless rate eased to 4.8% from 4.9% (forecast 4.9%). Full-time jobs fell 42,000 and part-time rose 60,000; participation was steady at 66.5%.",
@@ -4670,14 +4678,6 @@
      "impact": "high",
      "src": "Babypips",
      "url": "https://www.babypips.com/news/headline-australia-unemployment-46-aud-slides-rba-doubts-2026-11-19"
-    },
-    {
-     "date": "2026-11-03",
-     "h": "RBA hikes to 4.85%, fifth rise of 2026",
-     "d": "The vote was 6–3.",
-     "impact": "med",
-     "src": "RBA Watch",
-     "url": "https://rbawatch.com.au/"
     }
    ],
    "view": "With inflation at 4.9% and unemployment at 4.8%, the mix looks like stagflation. The RBA held at 4.85% and expects inflation above 3% for most of 2027, so cuts look far off. November's dip in unemployment came from part-time work while full-time jobs fell, so the labour market is still softening.",
@@ -5822,7 +5822,7 @@
      "prev": "2.8%"
     },
     "gdp": {
-     "v": "0.7%",
+     "v": "0.6%",
      "p": "Q3 2026, q/q",
      "prev": "0.5%"
     },
@@ -5864,9 +5864,23 @@
      "what": "Bank of England rate decision + MPR",
      "high": true,
      "series": "rate"
+    },
+    {
+     "date": "2027-02-12",
+     "time": "09:00",
+     "what": "GDP · Q4 2026 first estimate",
+     "series": "gdp"
     }
    ],
    "news": [
+    {
+     "date": "2026-12-22",
+     "h": "Q3 GDP revised down to 0.6% from 0.7%",
+     "d": "The ONS trimmed third-quarter growth to 0.6% q/q (forecast: unrevised at 0.7%); annual growth is 1.8%. Q2 stayed at 0.5%. Real household disposable income per head was flat and the saving ratio fell to 7.9%.",
+     "impact": "med",
+     "src": "ONS",
+     "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/latest"
+    },
     {
      "date": "2026-12-18",
      "h": "Retail sales rise 0.3% in November against forecasts of a fall",
@@ -5906,14 +5920,6 @@
      "impact": "high",
      "src": "ONS",
      "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/Latest"
-    },
-    {
-     "date": "2026-12-11",
-     "h": "GDP flat in October, below the 0.1% consensus",
-     "d": "Services slipped 0.1% while production (+0.3%) and construction (+0.7%) grew; three-month growth held at 0.6%. Sterling dipped toward 1.29 before recovering.",
-     "impact": "med",
-     "src": "ONS",
-     "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
     }
    ],
    "view": "The BoE held at 4.00% on 17 Dec in a 5–4 vote after November CPI held at 3.6% (below forecast), the flash PMI slumped to 50.5, October GDP was flat and unemployment rose to 4.7%. Four members wanted a hike and the Bank says February is possible, so sterling's rate support depends on January's data.",
@@ -6233,7 +6239,7 @@
      "src": "IMF IFS via FRED (NGDPRSAXDCGBQ), computed; 2026 ONS",
      "url": "https://fred.stlouisfed.org/series/NGDPRSAXDCGBQ",
      "signal": "bull",
-     "meaning": "Growth of 0.6%, 0.5% and 0.7% q/q in 2026 is the strongest run since 2024.",
+     "meaning": "Growth of 0.6%, 0.5% and 0.6% q/q in 2026 (Q3 revised down from 0.7%) is still the strongest run since 2024.",
      "rel": [
       {
        "r": "Q2 final",
@@ -6254,9 +6260,17 @@
       {
        "r": "Q3 final",
        "d": "2026-12-22",
-       "a": null,
+       "a": 0.6,
        "p": 0.5,
        "f": 0.7,
+       "ft": "cons"
+      },
+      {
+       "r": "Q4 prelim.",
+       "d": "2027-02-12",
+       "a": null,
+       "p": 0.6,
+       "f": null,
        "ft": "cons"
       }
      ],
@@ -6291,7 +6305,7 @@
       ],
       [
        "2026-07",
-       0.7
+       0.6
       ]
      ]
     },
@@ -6522,9 +6536,9 @@
     {
      "k": "gdp",
      "name": "GDP growth (q/q)",
-     "date": "2026-11-12",
-     "period": "Q3 prelim.",
-     "a": 0.7,
+     "date": "2026-12-22",
+     "period": "Q3 final",
+     "a": 0.6,
      "f": 0.7,
      "p": 0.5,
      "unit": "%",
