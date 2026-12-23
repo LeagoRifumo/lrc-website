@@ -2,7 +2,7 @@
  "week_ending": "2026-12-25",
  "title": "Live — as of Wed 23 Dec 2026",
  "live": true,
- "generated": "2026-12-23T06:43+02:00",
+ "generated": "2026-12-23T08:01+02:00",
  "agent": "LRC Market Dashboard",
  "groups": [
   {
@@ -33,7 +33,7 @@
     {
      "name": "USD / ZAR",
      "unit": "rand per $",
-     "latest": 17.85,
+     "latest": 17.8601,
      "week_ago": 17.6622,
      "year_ago": 16.6965,
      "as_of": "2026-12-23",
@@ -44,7 +44,7 @@
     {
      "name": "EUR / ZAR",
      "unit": "rand per €",
-     "latest": 19.0614,
+     "latest": 19.0656,
      "week_ago": 18.9412,
      "year_ago": 19.6453,
      "as_of": "2026-12-23",
@@ -55,7 +55,7 @@
     {
      "name": "GBP / ZAR",
      "unit": "rand per £",
-     "latest": 22.763,
+     "latest": 22.7631,
      "week_ago": 22.5969,
      "year_ago": 22.4897,
      "as_of": "2026-12-23",
@@ -104,11 +104,11 @@
     {
      "name": "S&P 500",
      "unit": "index",
-     "latest": 7349.16,
+     "latest": 7318.07,
      "week_ago": 7301.3301,
-     "year_ago": 6834.5,
-     "as_of": "2026-12-21",
-     "source": "Yahoo Finance ^GSPC daily close (2026-12-21; week-ago 2026-12-18; year-ago 2025-12-19)",
+     "year_ago": 6878.4902,
+     "as_of": "2026-12-22",
+     "source": "Yahoo Finance ^GSPC daily close (2026-12-22; week-ago 2026-12-18; year-ago 2025-12-22)",
      "note": "",
      "carried": false
     },
@@ -175,44 +175,44 @@
     {
      "name": "Gold",
      "unit": "$/oz",
-     "latest": 3604.8,
+     "latest": 3606.8,
      "week_ago": 3677.8999,
-     "year_ago": 4469.3999,
-     "as_of": "2026-12-22",
-     "source": "Yahoo Finance GC=F daily close (2026-12-22; week-ago 2026-12-18; year-ago 2025-12-22)",
+     "year_ago": 4505.7002,
+     "as_of": "2026-12-23",
+     "source": "Yahoo Finance GC=F daily close (2026-12-23; week-ago 2026-12-18; year-ago 2025-12-23)",
      "note": "",
      "carried": false
     },
     {
      "name": "Platinum",
      "unit": "$/oz",
-     "latest": 1301.2,
+     "latest": 1297.0,
      "week_ago": 1321.1,
-     "year_ago": 2084.0,
-     "as_of": "2026-12-22",
-     "source": "Yahoo Finance PL=F daily close (2026-12-22; week-ago 2026-12-18; year-ago 2025-12-22)",
+     "year_ago": 2282.0,
+     "as_of": "2026-12-23",
+     "source": "Yahoo Finance PL=F daily close (2026-12-23; week-ago 2026-12-18; year-ago 2025-12-23)",
      "note": "",
      "carried": false
     },
     {
      "name": "Brent crude",
      "unit": "$/bbl",
-     "latest": 90.78,
+     "latest": 90.59,
      "week_ago": 90.02,
-     "year_ago": 62.07,
-     "as_of": "2026-12-22",
-     "source": "Yahoo Finance BZ=F daily close (2026-12-22; week-ago 2026-12-18; year-ago 2025-12-22)",
+     "year_ago": 62.38,
+     "as_of": "2026-12-23",
+     "source": "Yahoo Finance BZ=F daily close (2026-12-23; week-ago 2026-12-18; year-ago 2025-12-23)",
      "note": "",
      "carried": false
     },
     {
      "name": "Copper",
      "unit": "$/t",
-     "latest": 11997.542,
+     "latest": 11986.5189,
      "week_ago": 11867.4692,
-     "year_ago": 11987.6213,
-     "as_of": "2026-12-22",
-     "source": "Yahoo Finance HG=F daily close (2026-12-22; week-ago 2026-12-18; year-ago 2025-12-22) — converted $/lb × 2,204.62 to $/t",
+     "year_ago": 12072.4987,
+     "as_of": "2026-12-23",
+     "source": "Yahoo Finance HG=F daily close (2026-12-23; week-ago 2026-12-18; year-ago 2025-12-23) — converted $/lb × 2,204.62 to $/t",
      "note": "",
      "carried": false
     },
@@ -232,6 +232,6 @@
  ],
  "movers": [],
  "market_view": "",
- "auto_view": "The JSE All Share moved +1.5% on the week to 109,811 and the rand weakened 1.1% to R17.85/$. In New York the S&P 500 moved +0.7% and the Nasdaq -0.6%, with the US 10-year at 5.01%. Commodities: gold -2.0%, platinum -1.5%, Brent +0.8%, copper +1.1%.",
+ "auto_view": "The JSE All Share moved +1.5% on the week to 109,811 and the rand weakened 1.1% to R17.86/$. In New York the S&P 500 moved +0.2% and the Nasdaq -0.6%, with the US 10-year at 5.01%. Commodities: gold -1.9%, platinum -1.8%, Brent +0.6%, copper +1.0%.",
  "missing": []
 }
