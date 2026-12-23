@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:55:00+02:00",
+ "generated": "2026-12-23T21:44:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -11,7 +11,7 @@
   "GB",
   "EU"
  ],
- "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast. South Africa's November PPI consensus was not verified, so that heat row has no forecast. Euro-area December consumer confidence (flash, 21 Dec) is from a news report of the Commission release; it has no chart history yet. December flash PMIs (16 Dec) are reported in news only; PMI heat rows with history are still to be added. Australia's November employment change (+17.9k) is from a secondary source rounding the ABS figure (+18,000); October's employment change is shown as first published. The 18 Dec figures for Japan's CPI, UK and Canadian retail sales and US consumer sentiment are from news reports of the official releases. UK retail sales consensus ranged from -0.1% to -0.3%; the Reuters poll (-0.2%) is used. Canada's retail sales history shows first-published figures. The consensus for US Q3 final GDP was not verified.",
+ "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast. South Africa's November PPI consensus was not verified, so that heat row has no forecast. Euro-area December consumer confidence (flash, 21 Dec) is from a news report of the Commission release; it has no chart history yet. December flash PMIs (16 Dec) are reported in news only; PMI heat rows with history are still to be added. Australia's November employment change (+17.9k) is from a secondary source rounding the ABS figure (+18,000); October's employment change is shown as first published. The 18 Dec figures for Japan's CPI, UK and Canadian retail sales and US consumer sentiment are from news reports of the official releases. UK retail sales consensus ranged from -0.1% to -0.3%; the Reuters poll (-0.2%) is used. Canada's retail sales history shows first-published figures. US November core PCE consensus is 3.4% per most previews (one preview showed 3.3%). US December consumer confidence consensus is the Reuters poll (102.0). The US jobless claims release for w/e 26 Dec is assumed for 31 Dec (holiday week), not yet confirmed.",
  "themes": [
   {
    "h": "Energy shock still driving inflation",
@@ -54,7 +54,7 @@
     "time": "21:00",
     "expect": "First 2027 meeting. The December projections show a median of 4.6% for end-2027, i.e. two more 25bp hikes."
    },
-   "markets": "Futures price two 25bp Fed hikes in 2027 with some chance of a third; the dollar index eased to ~106.1 on 21 Dec after eight straight weekly gains.",
+   "markets": "Futures price two 25bp Fed hikes in 2027; the dollar edged higher after the November PCE report on 23 Dec, with the 10-year yield near 5.0%.",
    "ind": {
     "cpi": {
      "v": "3.7%",
@@ -79,22 +79,9 @@
    },
    "events": [
     {
-     "date": "2026-12-23",
+     "date": "2026-12-31",
      "time": "15:30",
-     "what": "GDP · Q3 final",
-     "series": "gdp"
-    },
-    {
-     "date": "2026-12-23",
-     "time": "15:30",
-     "what": "Core PCE prices · Nov 2026",
-     "high": true,
-     "series": "pce"
-    },
-    {
-     "date": "2026-12-24",
-     "time": "15:30",
-     "what": "Initial jobless claims · w/e 19 Dec",
+     "what": "Initial jobless claims · w/e 26 Dec",
      "series": "claims"
     },
     {
@@ -129,9 +116,47 @@
      "what": "FOMC rate decision",
      "high": true,
      "series": "rate"
+    },
+    {
+     "date": "2027-01-28",
+     "time": "15:30",
+     "what": "GDP · Q4 2026 advance",
+     "high": true,
+     "series": "gdp"
+    },
+    {
+     "date": "2027-01-28",
+     "time": "15:30",
+     "what": "Core PCE prices · Dec 2026",
+     "high": true,
+     "series": "pce"
     }
    ],
    "news": [
+    {
+     "date": "2026-12-23",
+     "h": "Core PCE rises to 3.4%, highest since 2023; Q3 GDP confirmed at 4.3%",
+     "d": "The Fed's preferred gauge rose 0.2% m/m in November and 3.4% y/y, in line with forecast; headline PCE eased to 3.8%. Spending rose 0.4% and income 0.3%. Q3 growth was unrevised at 4.3% annualised. The dollar edged higher on the firmer inflation signal.",
+     "impact": "high",
+     "src": "BEA via Babypips, 23 Dec 2026",
+     "url": "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp"
+    },
+    {
+     "date": "2026-12-23",
+     "h": "Jobless claims hold at 181,000, below forecast",
+     "d": "Initial claims were unchanged at 181k in the week to 19 Dec against a 190k forecast; the 4-week average fell to 184.5k and continuing claims to 1.652m.",
+     "impact": "med",
+     "src": "US Dept. of Labor via investingLive, 23 Dec 2026",
+     "url": "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/"
+    },
+    {
+     "date": "2026-12-22",
+     "h": "Consumer confidence slumps to 92.2, far below forecast",
+     "d": "The Conference Board index fell 10.2 points against a 102.0 forecast, erasing the post-election gain; November was revised to 102.4. The labour-market differential narrowed to 5.9% from 12.2%.",
+     "impact": "med",
+     "src": "The Conference Board via Reuters, 22 Dec 2026",
+     "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579"
+    },
     {
      "date": "2026-12-21",
      "h": "Dollar eases from highs after eighth weekly gain",
@@ -155,33 +180,9 @@
      "impact": "med",
      "src": "US Dept. of Labor / Reuters via Korea Times",
      "url": "https://www.koreatimes.co.kr/world/20261218/us-weekly-jobless-claims-back-at-more-than-57-year-lows"
-    },
-    {
-     "date": "2026-12-16",
-     "h": "Retail sales flat in November; ex-autos and gas up 0.7%",
-     "d": "Sales were unchanged at about $748.7bn, in line with forecasts, as gas-station receipts fell 5.3%. October was revised up to 0.3%, and sales excluding autos and gasoline rose 0.7% against 0.6% expected, keeping a January hike in play.",
-     "impact": "high",
-     "src": "Census Bureau via Quartz / Longbridge",
-     "url": "https://longbridge.com/en/news/308938518"
-    },
-    {
-     "date": "2026-12-16",
-     "h": "Flash PMIs miss: composite 51.3, a nine-month low",
-     "d": "The December flash composite PMI fell to 51.3. Manufacturing (52.2) and services (51.7) both came in well below forecasts of 54.0 and 54.4, and factory output contracted for the first time since May 2025.",
-     "impact": "med",
-     "src": "FinScans",
-     "url": "https://finscans.com/news/2026/12/16/us-composite-pmi-hits-513-as-manufacturing-output-contracts"
-    },
-    {
-     "date": "2026-12-15",
-     "h": "November PPI falls 0.1%; annual rate eases to 5.7%",
-     "d": "Producer prices dipped 0.1% on the month (forecast -0.2%), taking the 12-month rate down from 6.5% to 5.7% as energy fell. Core prices ex food, energy and trade still rose 0.4% (4.9% y/y), so pipeline pressure has not gone away.",
-     "impact": "med",
-     "src": "BLS",
-     "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
     }
    ],
-   "view": "Hawkish. The Fed hiked to 4.00–4.25% on 9 Dec and the median dot points to two more hikes in 2027. November CPI came in exactly as forecast (3.7% headline, 2.9% core), so it neither adds to nor removes from that path. That keeps US yields high and is USD-positive, a near-term headwind for the rand and JSE rate-sensitives.",
+   "view": "Hawkish. The Fed hiked to 4.00–4.25% on 9 Dec and the median dot points to two more hikes in 2027. Core PCE rose to 3.4% in November, the highest since 2023, and Q3 growth was confirmed at 4.3%, though consumer confidence slumped in December. That keeps US yields high and is USD-positive, a near-term headwind for the rand and JSE rate-sensitives.",
    "series": {
     "cpi": {
      "label": "CPI inflation",
@@ -568,7 +569,7 @@
      "src": "BEA via FRED (A191RL1Q225SBEA)",
      "url": "https://fred.stlouisfed.org/series/A191RL1Q225SBEA",
      "signal": "bull",
-     "meaning": "Growth swung from 0.2% (Q4 2025) to 4.3% annualised in Q3 2026, so the economy is running hot. Strong growth plus high inflation points to a hawkish Fed: bullish USD, good for earnings, but higher rates cap valuations.",
+     "meaning": "Q3 growth was confirmed at 4.3% annualised on 23 Dec, the fastest since 2023, up from 0.2% in Q4 2025. Strong growth plus high inflation points to a hawkish Fed: bullish USD, good for earnings, but higher rates cap valuations.",
      "rel": [
       {
        "r": "Q3 adv.",
@@ -589,6 +590,14 @@
       {
        "r": "Q3 final",
        "d": "2026-12-23",
+       "a": 4.3,
+       "p": 4.3,
+       "f": 4.3,
+       "ft": "cons"
+      },
+      {
+       "r": "Q4 adv.",
+       "d": "2027-01-28",
        "a": null,
        "p": 4.3,
        "f": null,
@@ -1055,9 +1064,9 @@
      "agg": "avg",
      "src": "US Dept. of Labor via FRED (ICSA)",
      "url": "https://fred.stlouisfed.org/series/ICSA",
-     "note": "Chart shows each month's average (Dec 2026 so far: two weeks, w/e 5 Dec revised to 195k); the heatmap shows the latest week.",
+     "note": "Chart shows each month's average (Dec 2026 so far: three weeks, w/e 5 Dec revised to 195k); the heatmap shows the latest week.",
      "signal": "bull",
-     "meaning": "Claims fell to 181k in the week to 12 Dec (forecast 194k) from a revised 195k; the 4-week average eased to 187k, the lowest since 1969. Cyberattacks on state systems may have held filings down, but layoffs remain very low: supportive for USD.",
+     "meaning": "Claims held at 181k in the week to 19 Dec (forecast 190k); the 4-week average fell to 184.5k, the lowest since 1969, and continuing claims eased to 1.652m. Cyberattacks on state systems may be holding filings down, but layoffs remain very low: supportive for USD.",
      "pts": [
       [
        "2026-01",
@@ -1105,18 +1114,10 @@
       ],
       [
        "2026-12",
-       188.0
+       185.7
       ]
      ],
      "rel": [
-      {
-       "r": "w/e 21 Nov",
-       "d": "2026-11-26",
-       "a": 191,
-       "p": 202,
-       "f": null,
-       "ft": "cons"
-      },
       {
        "r": "w/e 28 Nov",
        "d": "2026-12-03",
@@ -1143,7 +1144,15 @@
       },
       {
        "r": "w/e 19 Dec",
-       "d": "2026-12-24",
+       "d": "2026-12-23",
+       "a": 181,
+       "p": 181,
+       "f": 190,
+       "ft": "cons"
+      },
+      {
+       "r": "w/e 26 Dec",
+       "d": "2026-12-31",
        "a": null,
        "p": 181,
        "f": null,
@@ -1540,7 +1549,7 @@
      "src": "BEA via FRED (PCEPILFE), y/y computed; Oct from BEA",
      "url": "https://fred.stlouisfed.org/series/PCEPILFE",
      "signal": "bull",
-     "meaning": "The Fed's preferred inflation gauge rose to 3.3%, above forecast and well over the 2% target. It supports the case for more hikes.",
+     "meaning": "The Fed's preferred inflation gauge rose to 3.4% in November, in line with forecast and the highest since 2023 (monthly pace 0.2%). Well over the 2% target, it supports the case for more hikes.",
      "pts": [
       [
        "2024-12",
@@ -1633,6 +1642,10 @@
       [
        "2026-10",
        3.3
+      ],
+      [
+       "2026-11",
+       3.4
       ]
      ],
      "rel": [
@@ -1647,9 +1660,17 @@
       {
        "r": "Nov 2026",
        "d": "2026-12-23",
-       "a": null,
+       "a": 3.4,
        "p": 3.3,
-       "f": 3.3,
+       "f": 3.4,
+       "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-28",
+       "a": null,
+       "p": 3.4,
+       "f": null,
        "ft": "cons"
       }
      ]
@@ -2099,9 +2120,9 @@
      "agg": "avg",
      "src": "The Conference Board",
      "url": "https://www.conference-board.org/topics/consumer-confidence",
-     "note": "History builds up from Oct 2026.",
-     "signal": "bull",
-     "meaning": "Confidence jumped to 103.3, far above forecast. Confident consumers keep spending.",
+     "note": "History builds up from Oct 2026. November revised to 102.4 from 103.3.",
+     "signal": "bear",
+     "meaning": "Confidence fell 10.2 points to 92.2 in December, far below the 102.0 forecast, wiping out November's jump (revised to 102.4). Views of jobs and business conditions weakened, a risk to spending in early 2027.",
      "pts": [
       [
        "2026-10",
@@ -2109,7 +2130,11 @@
       ],
       [
        "2026-11",
-       103.3
+       102.4
+      ],
+      [
+       "2026-12",
+       92.2
       ]
      ],
      "rel": [
@@ -2120,6 +2145,14 @@
        "p": 91.9,
        "f": 92.1,
        "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2026-12-22",
+       "a": 92.2,
+       "p": 102.4,
+       "f": 102.0,
+       "ft": "cons"
       }
      ]
     }
@@ -2127,23 +2160,23 @@
    "bias": {
     "call": "Mildly bullish",
     "score": 1,
-    "why": "Hot growth (4.3%), ~4% inflation and a Fed still signalling hikes in 2027 outweigh soft payrolls.",
+    "why": "Hot growth (4.3%), core PCE at 3.4% and a Fed still signalling hikes in 2027 outweigh soft payrolls and weaker confidence.",
     "assets": "Equities: rate-sensitive sectors under pressure, banks benefit. Bonds: bearish."
    },
    "heat": [
     {
      "k": "gdp",
      "name": "GDP growth (q/q annualised)",
-     "date": "2026-11-25",
-     "period": "Q3 2026 2nd est.",
+     "date": "2026-12-23",
+     "period": "Q3 2026 final",
      "a": 4.3,
-     "f": 3.5,
-     "p": 2.2,
+     "f": 4.3,
+     "p": 4.3,
      "unit": "%",
      "thr": 0.2,
      "dir": "growth",
-     "src": null,
-     "url": null
+     "src": "BEA",
+     "url": "https://www.bea.gov/node/43027"
     },
     {
      "k": "ism_m",
@@ -2190,16 +2223,16 @@
     {
      "k": "conf",
      "name": "Consumer confidence",
-     "date": "2026-11-24",
-     "period": "Nov 2026",
-     "a": 103.3,
-     "f": 92.1,
-     "p": 91.9,
+     "date": "2026-12-22",
+     "period": "Dec 2026",
+     "a": 92.2,
+     "f": 102.0,
+     "p": 102.4,
      "unit": "",
      "thr": 2,
      "dir": "growth",
-     "src": null,
-     "url": null
+     "src": "The Conference Board via Reuters",
+     "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579"
     },
     {
      "k": "cpimm",
@@ -2246,16 +2279,16 @@
     {
      "k": "pce",
      "name": "Core PCE prices (y/y)",
-     "date": "2026-11-25",
-     "period": "Oct 2026",
-     "a": 3.3,
-     "f": 3.2,
-     "p": 3.1,
+     "date": "2026-12-23",
+     "period": "Nov 2026",
+     "a": 3.4,
+     "f": 3.4,
+     "p": 3.3,
      "unit": "%",
      "thr": 0.1,
      "dir": "infl",
-     "src": null,
-     "url": null
+     "src": "BEA via Babypips",
+     "url": "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp"
     },
     {
      "k": "wages",
@@ -2288,16 +2321,16 @@
     {
      "k": "claims",
      "name": "Initial jobless claims",
-     "date": "2026-12-17",
-     "period": "w/e 12 Dec",
+     "date": "2026-12-23",
+     "period": "w/e 19 Dec",
      "a": 181,
-     "f": 194,
-     "p": 195,
+     "f": 190,
+     "p": 181,
      "unit": "k",
      "thr": 5,
      "dir": "slack",
-     "src": "US Dept. of Labor / FXStreet",
-     "url": "https://www.fxstreet.com/news/united-states-weekly-initial-jobless-claims-decline-to-181k-vs-194k-expected-202612171333"
+     "src": "US Dept. of Labor",
+     "url": "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/"
     },
     {
      "k": "jolts",
@@ -3822,7 +3855,7 @@
     "time": "16:45",
     "expect": "First 2027 decision, with a new Monetary Policy Report. After November CPI fell to 2.4% (core near 2%), markets price a hold and push the next hike to around September."
    },
-   "markets": "USD/CAD ~1.441 ahead of the retail sales report (18 Dec).",
+   "markets": "USD/CAD just above 1.435 after the BoC deliberations (23 Dec); markets price a hold on 27 Jan.",
    "ind": {
     "cpi": {
      "v": "2.4%",
@@ -3846,16 +3879,6 @@
     }
    },
    "events": [
-    {
-     "date": "2026-12-23",
-     "time": "15:30",
-     "what": "GDP · Oct 2026 (monthly)"
-    },
-    {
-     "date": "2026-12-23",
-     "time": "20:30",
-     "what": "Bank of Canada summary of deliberations"
-    },
     {
      "date": "2027-01-08",
      "time": "15:30",
@@ -3883,6 +3906,22 @@
     }
    ],
    "news": [
+    {
+     "date": "2026-12-23",
+     "h": "BoC minutes: \"clear consensus\" for the December hike",
+     "d": "Officials agreed to raise the rate to 2.75% even though falling energy prices lowered their near-term inflation outlook, citing less slack after 2.4% average growth and firms passing on costs. They will assess incoming data before any further move. USD/CAD held just above 1.435.",
+     "impact": "med",
+     "src": "Bank of Canada via FXStreet, 23 Dec 2026",
+     "url": "https://www.fxstreet.com/news/bank-of-canada-minutes-show-clear-consensus-on-hike-loonie-unmoved-202612231840"
+    },
+    {
+     "date": "2026-12-23",
+     "h": "GDP grows 0.2% in October; November seen down 0.1%",
+     "d": "Output rebounded from a 0.3% fall in September as oil and gas extraction jumped 3.2% after oilsands maintenance, with manufacturing also higher. The advance estimate points to a 0.1% decline in November.",
+     "impact": "med",
+     "src": "Statistics Canada via BNN Bloomberg, 23 Dec 2026",
+     "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/23/real-gdp-up-02-in-october-as-resource-extraction-surges-statcan/"
+    },
     {
      "date": "2026-12-18",
      "h": "Retail sales fall 1.0% in October, less than feared",
@@ -3914,22 +3953,6 @@
      "impact": "high",
      "src": "Statistics Canada",
      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
-    },
-    {
-     "date": "2026-12-04",
-     "h": "Reuters poll: 24 of 30 see a hike to 2.75% on 9 Dec",
-     "d": "Most economists expect a second straight 25bp hike, and 15 of 28 see at least one more in H1 2027 to 3.00%. Markets price more than three hikes by end-2027.",
-     "impact": "high",
-     "src": "Reuters via Kitco, 4 Dec 2026",
-     "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year"
-    },
-    {
-     "date": "2026-11-30",
-     "h": "Q3 GDP +2.2% annualised, beating forecasts",
-     "d": "Above the 1.5% consensus and the BoC's 2% forecast.",
-     "impact": "med",
-     "src": "Beinsure",
-     "url": "https://beinsure.com/news/canadas-economic-growth-beating-forecasts/"
     }
    ],
    "view": "The BoC hiked to 2.75% on 9 Dec, but November CPI fell to 2.4% with CPI-trim and CPI-median at or below 2%, so the energy-led inflation scare is fading. A January hold looks likely and the hiking cycle may be over; the CAD leans on oil and the US rate gap is widening against it.",
