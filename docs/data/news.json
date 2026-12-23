@@ -1,31 +1,48 @@
 {
- "edition": "Morning brief · Tuesday 22 December 2026 07:20",
- "generated": "2026-12-22T13:20+02:00",
- "covers": "Monday's US close. South African market figures and fresh commodity prices are not included because we could not verify them this morning.",
+ "edition": "Midday update · Wednesday 23 December 2026 13:30",
+ "generated": "2026-12-23T13:30+02:00",
+ "covers": "Tuesday's US session and Wednesday morning trade in oil and futures. South African market levels and the rand are not included because we could not verify them this session.",
  "agent": "LRC News Desk",
- "headline": "Wall Street closes higher for a fourth day as Alphabet and Meta lead; January US rate rise widely priced",
- "summary": "US shares ended Monday higher for a fourth straight session, with the S&P 500 up 0.66% at 7,349.16, led by Alphabet and Meta. Chip stocks were mixed after the Senate passed export-control legislation on Sunday, and markets are widely pricing a quarter-point US rate increase in January 2027. We could not verify rand, JSE or overnight commodity prices this morning, so they are left out.",
+ "headline": "Nvidia's credit rating cut by S&P Global and oil gives back its Mideast jump ahead of US inflation data",
+ "summary": "US shares closed lower on Tuesday, with Nvidia down 4.6% after S&P Global Ratings cut its credit rating one notch. Oil jumped 3% to 4% on Tuesday on Mideast attacks, then fell about 3.5% on Wednesday morning, and US futures are slightly higher before the PCE inflation report at 15:30 SAST. We could not verify rand or JSE levels this session, so they are left out.",
  "sections": [
+  {
+   "name": "Breaking",
+   "items": [
+    {
+     "title": "S&P Global cuts Nvidia's credit rating to AA- from AA; shares close down 4.6%",
+     "summary": "S&P Global Ratings lowered Nvidia's long-term credit rating one notch to AA- from AA, with a negative outlook, citing possible export-control violations, ongoing investigations and weaknesses in executive oversight. Nvidia shares closed down 4.6% on Tuesday 22 December. This is a debt rating, separate from our equity rating, which is unchanged.",
+     "source": "BiGGo Finance, 22 Dec 2026",
+     "url": "https://finance.biggo.com/news/db39b08b-7c8c-4648-84af-e11418adea6e",
+     "tickers": ["NVDA"]
+    }
+   ]
+  },
   {
    "name": "US markets",
    "items": [
     {
-     "title": "Wall Street ends a fourth day higher",
-     "summary": "At the close on Monday 21 December the Dow rose 225.20 points (0.45%) to 49,799.83, the S&P 500 rose 47.83 points (0.66%) to 7,349.16 and the Nasdaq rose 129.10 points (0.52%) to 25,017.28. Alphabet rose 2.7% and Meta 1.4%, lifting the S&P 500 communication services index 1.95%. Microsoft gained nearly 1.5%, and Vistra rose 6.5%.",
-     "source": "Reuters via MarketScreener, 21 Dec 2026",
-     "url": "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223"
+     "title": "US stocks close lower on Tuesday; futures slightly higher before PCE data",
+     "summary": "US shares closed lower on Tuesday 22 December. By 05:42 New York time on Wednesday, Nasdaq-100 futures were up 0.04%, S&P 500 futures up 0.12% and Dow futures up 0.31%. Chip stocks were under pressure after the House passed a bill to tighten China's access to advanced US chips, which now awaits President Trump's decision. We could not verify Tuesday's index closing levels.",
+     "source": "TipRanks, 23 Dec 2026",
+     "url": "https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report"
     },
     {
-     "title": "Chip stocks mixed; Nvidia flat after Senate export-control vote",
-     "summary": "The Philadelphia semiconductor index fell 0.7%, although Broadcom rose 2.4%. Micron slipped after Argus Research cut its price target to $1,200 from $1,500. Nvidia ended 0.2% higher after the US Senate passed export-control legislation on Sunday.",
-     "source": "Reuters via MarketScreener, 21 Dec 2026",
-     "url": "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223"
-    },
+     "title": "PCE inflation due today",
+     "summary": "October PCE inflation was 3.8% over a year earlier, and 3.3% excluding food and energy. TipRanks data points to about 3.7% for November.",
+     "source": "TipRanks, 23 Dec 2026",
+     "url": "https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report"
+    }
+   ]
+  },
+  {
+   "name": "Forex & commodities",
+   "items": [
     {
-     "title": "A January US rate rise is widely priced",
-     "summary": "Markets are widely pricing in a quarter-point US interest-rate increase in January 2027. US inflation data is due on Wednesday.",
-     "source": "Reuters via MarketScreener, 21 Dec 2026",
-     "url": "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223"
+     "title": "Oil jumps on Mideast attacks, then falls back",
+     "summary": "On Tuesday 22 December WTI settled up 3.3% at $84.34 a barrel and Brent rose 3.6% to $93.90, their highest closes in nearly three weeks, after the Houthis claimed strikes on Saudi energy sites and Iran's Revolutionary Guard reported four tankers on fire near the Strait of Hormuz. On Wednesday morning Brent was down 3.5% at $90.61 and WTI down 3.4% at $81.47.",
+     "source": "BiGGo Finance, 22 Dec 2026; TipRanks, 23 Dec 2026",
+     "url": "https://finance.biggo.com/news/db39b08b-7c8c-4648-84af-e11418adea6e"
     }
    ]
   },
@@ -33,30 +50,19 @@
    "name": "Our coverage",
    "items": [
     {
-     "title": "Meta rises 1.4%",
-     "summary": "Meta was one of the leaders of Monday's rally in communication services. This is a one-day move and does not change our rating or trigger levels.",
-     "source": "Reuters via MarketScreener, 21 Dec 2026",
-     "url": "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223",
-     "tickers": [
-      "META"
-     ]
-    },
-    {
-     "title": "Nvidia little changed on export-control news",
-     "summary": "Nvidia ended Monday up 0.2% as the Senate passed chip export-control legislation. The effect on its China sales is not yet clear; our rating is unchanged and the watchlist trigger levels are as published.",
-     "source": "Reuters via MarketScreener, 21 Dec 2026",
-     "url": "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223",
-     "tickers": [
-      "NVDA"
-     ]
+     "title": "Nvidia: credit downgrade, equity rating unchanged",
+     "summary": "The S&P Global debt-rating cut and the 4.6% share-price fall are new risk points. Our LRC rating remains as published and the watchlist trigger levels are unchanged. The export-control bill passed by Congress adds to the uncertainty around its China sales.",
+     "source": "BiGGo Finance, 22 Dec 2026; TipRanks, 23 Dec 2026",
+     "url": "https://finance.biggo.com/news/db39b08b-7c8c-4648-84af-e11418adea6e",
+     "tickers": ["NVDA"]
     }
    ]
   }
  ],
  "watch_today": [
-  "US consumer confidence (Tuesday 22 Dec, 17:00 SAST)",
   "US November PCE inflation, final Q3 GDP and durable goods (Wednesday 23 Dec, 15:30 SAST)",
-  "Oil: further tanker or Red Sea port attacks",
+  "Whether President Trump signs or vetoes the chip export-control bill",
+  "Oil: further tanker or Gulf energy-site attacks",
   "US markets close early on Christmas Eve and are shut on Christmas Day"
  ]
 }
