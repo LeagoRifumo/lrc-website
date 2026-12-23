@@ -38960,10 +38960,11 @@
    "n_est": 12,
    "rcur": "USD",
    "has_res": true,
-   "desk": false,
-   "rev_actual": 1542512000.0,
-   "rev_prior": 1694378000.0,
+   "desk": true,
+   "rev_actual": 1542512000,
+   "rev_prior": 1694378000,
    "g": "given",
+   "headline": "Revenue down 9% to $1.54bn and EPS $1.07, below estimates; Q1 FY27 guided to be the low point of the year",
    "rev_surprise": -0.0118,
    "rev_result": "miss",
    "rev_yoy": -0.0896,
@@ -91155,6 +91156,6 @@
    "covered": false
   }
  ],
- "synced": "2026-12-23T16:01+02:00",
+ "synced": "2026-12-23T16:14+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
