@@ -1,20 +1,20 @@
 {
- "edition": "Midday update · Wednesday 23 December 2026 13:30",
- "generated": "2026-12-23T13:30+02:00",
- "covers": "Tuesday's US session and Wednesday morning trade in oil and futures. South African market levels and the rand are not included because we could not verify them this session.",
+ "edition": "Evening update · Wednesday 23 December 2026 18:30",
+ "generated": "2026-12-23T18:30+02:00",
+ "covers": "Wednesday's US PCE data and the start of Wall Street trading. South African market levels and the rand are not included because we could not verify them this session.",
  "agent": "LRC News Desk",
- "headline": "Nvidia's credit rating cut by S&P Global and oil gives back its Mideast jump ahead of US inflation data",
- "summary": "US shares closed lower on Tuesday, with Nvidia down 4.6% after S&P Global Ratings cut its credit rating one notch. Oil jumped 3% to 4% on Tuesday on Mideast attacks, then fell about 3.5% on Wednesday morning, and US futures are slightly higher before the PCE inflation report at 15:30 SAST. We could not verify rand or JSE levels this session, so they are left out.",
+ "headline": "US core inflation hits 3.4%, a three-year high, as Wall Street opens slightly lower",
+ "summary": "Core PCE inflation, the Fed's preferred gauge, rose to 3.4% in November from 3.3%, the highest since late 2023, while headline PCE eased to 3.8%. US stocks were little changed early on Wednesday, with the S&P 500 down 0.1% and the Nasdaq down 0.2% at 09:43 New York time, and chip stocks fell again. Oil was lower and gold was near 3,615 dollars an ounce on Wednesday; we could not verify rand or JSE levels this session.",
  "sections": [
   {
    "name": "Breaking",
    "items": [
     {
-     "title": "S&P Global cuts Nvidia's credit rating to AA- from AA; shares close down 4.6%",
-     "summary": "S&P Global Ratings lowered Nvidia's long-term credit rating one notch to AA- from AA, with a negative outlook, citing possible export-control violations, ongoing investigations and weaknesses in executive oversight. Nvidia shares closed down 4.6% on Tuesday 22 December. This is a debt rating, separate from our equity rating, which is unchanged.",
-     "source": "BiGGo Finance, 22 Dec 2026",
-     "url": "https://finance.biggo.com/news/db39b08b-7c8c-4648-84af-e11418adea6e",
-     "tickers": ["NVDA"]
+     "title": "US core inflation rises to 3.4% in November, the highest since late 2023",
+     "summary": "The US Bureau of Economic Analysis reported on Wednesday 23 December that core PCE (excluding food and energy), the Federal Reserve's preferred gauge, rose 0.2% in November and 3.4% from a year earlier, up from 3.3% in October. Headline PCE rose 0.1% on the month and 3.8% on the year, down from 3.9%. The source does not give analyst forecasts, so we do not say whether it beat expectations.",
+     "source": "StockAnalysis, 23 Dec 2026",
+     "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/",
+     "tickers": []
     }
    ]
   },
@@ -22,16 +22,16 @@
    "name": "US markets",
    "items": [
     {
-     "title": "US stocks close lower on Tuesday; futures slightly higher before PCE data",
-     "summary": "US shares closed lower on Tuesday 22 December. By 05:42 New York time on Wednesday, Nasdaq-100 futures were up 0.04%, S&P 500 futures up 0.12% and Dow futures up 0.31%. Chip stocks were under pressure after the House passed a bill to tighten China's access to advanced US chips, which now awaits President Trump's decision. We could not verify Tuesday's index closing levels.",
-     "source": "TipRanks, 23 Dec 2026",
-     "url": "https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report"
+     "title": "Wall Street starts mixed, chip stocks fall again",
+     "summary": "At 09:43 New York time on Wednesday the S&P 500 was down 0.1%, its first loss in five days, the Nasdaq down 0.2% and the Dow up 75 points. Nvidia and other big chip stocks fell again, though less steeply than on Tuesday.",
+     "source": "CP24 (Associated Press), 23 Dec 2026",
+     "url": "https://www.cp24.com/news/money/2026/12/23/wall-street-drifts-in-quiet-mixed-trading-in-its-last-full-day-of-the-week/"
     },
     {
-     "title": "PCE inflation due today",
-     "summary": "October PCE inflation was 3.8% over a year earlier, and 3.3% excluding food and energy. TipRanks data points to about 3.7% for November.",
-     "source": "TipRanks, 23 Dec 2026",
-     "url": "https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report"
+     "title": "10-year Treasury yield about 5.02%",
+     "summary": "Yahoo Finance's market page showed the US 10-year yield at 5.02% on Wednesday morning, with semiconductor stocks still drifting lower after Tuesday's losses. The page's time stamp is 05:02 Pacific time, before the inflation data.",
+     "source": "Yahoo Finance, 23 Dec 2026",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
     }
    ]
   },
@@ -39,10 +39,10 @@
    "name": "Forex & commodities",
    "items": [
     {
-     "title": "Oil jumps on Mideast attacks, then falls back",
-     "summary": "On Tuesday 22 December WTI settled up 3.3% at $84.34 a barrel and Brent rose 3.6% to $93.90, their highest closes in nearly three weeks, after the Houthis claimed strikes on Saudi energy sites and Iran's Revolutionary Guard reported four tankers on fire near the Strait of Hormuz. On Wednesday morning Brent was down 3.5% at $90.61 and WTI down 3.4% at $81.47.",
-     "source": "BiGGo Finance, 22 Dec 2026; TipRanks, 23 Dec 2026",
-     "url": "https://finance.biggo.com/news/db39b08b-7c8c-4648-84af-e11418adea6e"
+     "title": "Oil lower and gold near 3,615 dollars",
+     "summary": "Yahoo Finance showed crude oil at 81.99 dollars a barrel, down 2.79%, and gold at 3,614.80 dollars an ounce, up 0.21%, early on Wednesday. This reading was taken before the inflation report.",
+     "source": "Yahoo Finance, 23 Dec 2026",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
     }
    ]
   },
@@ -54,15 +54,16 @@
      "summary": "The S&P Global debt-rating cut and the 4.6% share-price fall are new risk points. Our LRC rating remains as published and the watchlist trigger levels are unchanged. The export-control bill passed by Congress adds to the uncertainty around its China sales.",
      "source": "BiGGo Finance, 22 Dec 2026; TipRanks, 23 Dec 2026",
      "url": "https://finance.biggo.com/news/db39b08b-7c8c-4648-84af-e11418adea6e",
-     "tickers": ["NVDA"]
+     "tickers": [
+      "NVDA"
+     ]
     }
    ]
   }
  ],
  "watch_today": [
-  "US November PCE inflation, final Q3 GDP and durable goods (Wednesday 23 Dec, 15:30 SAST)",
+  "US markets close early on Christmas Eve (Thursday) and are shut on Christmas Day",
   "Whether President Trump signs or vetoes the chip export-control bill",
-  "Oil: further tanker or Gulf energy-site attacks",
-  "US markets close early on Christmas Eve and are shut on Christmas Day"
+  "Oil: further tanker or Gulf energy-site attacks and any Iran-related news"
  ]
 }
