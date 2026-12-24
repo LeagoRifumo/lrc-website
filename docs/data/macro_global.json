@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:44:00+02:00",
+ "generated": "2026-12-24T21:45:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -2391,7 +2391,7 @@
     "time": "Morning",
     "expect": "Ends the 21–22 January meeting. Governor Ueda says there is no preset pace; markets put the odds of a March hike near 65% and see the rate peaking around 2%."
    },
-   "markets": "USD/JPY ~161 after the hike, trading 160.78–161.69: the move was already priced in (18 Dec).",
+   "markets": "USD/JPY near 162 (24 Dec), close to the levels where Tokyo has warned it could intervene; the 18 Dec hike to 1.50% was already priced in.",
    "ind": {
     "cpi": {
      "v": "2.5%",
@@ -3092,7 +3092,7 @@
     "expect": "First 2027 decision. After the 4–3 hold in November and CPI at 5.4% (core 4.3%), a 25bp hike to 7.50% is live; markets lean towards a hike."
    },
    "nextNote": null,
-   "markets": "USD/ZAR ~R17.72 (17 Dec), under pressure in thin holiday trade as the dollar index hit a 21-month high.",
+   "markets": "USD/ZAR ~R17.76 (24 Dec), slightly firmer in thin holiday trade on stronger gold and platinum; the 2035 bond yield is steady at 8.5%.",
    "ind": {
     "cpi": {
      "v": "5.4%",
@@ -3151,6 +3151,14 @@
    ],
    "news": [
     {
+     "date": "2026-12-24",
+     "h": "Rand firms to about R17.76 in thin holiday trade",
+     "d": "The rand gained about 0.2% to 17.755 per dollar on Christmas Eve as gold and platinum rose and oil fell after the US ruled out immediate military action against Iran. The Top-40 was up 0.3% and the 2035 bond yield steady at 8.5%; analysts see a holding pattern with a bias to weakness.",
+     "impact": "med",
+     "src": "Reuters via Business Recorder, 24 Dec 2026",
+     "url": "https://www.brecorder.com/news/40455161/south-african-rand-inches-up-in-thin-holiday-trade"
+    },
+    {
      "date": "2026-12-18",
      "h": "Rand slips to about R17.72 as the dollar hits a 21-month high",
      "d": "Expectations of more US rate hikes in early 2027 and thin trade around the public holiday weighed on the rand, which was near R16.40 in early November. Rising core inflation also keeps a January SARB hike in view.",
@@ -3189,14 +3197,6 @@
      "impact": "med",
      "src": "Rio Times",
      "url": "https://www.riotimesonline.com/south-africa-economy-q3-2026-growth-mining/"
-    },
-    {
-     "date": "2026-11-27",
-     "h": "S&P upgrades SA: rand debt back to investment grade",
-     "d": "Local-currency rating raised to BBB- (the first investment grade since 2017) and foreign-currency to BB+. The rand gained ~2% to R17.37.",
-     "impact": "high",
-     "src": "The National",
-     "url": "https://thenational.co.za/news/2026-11-29-south-africa-moves-closer-to-investment-grade-after-s-p-upgrade/"
     }
    ],
    "view": "On hold, but the 4–3 split and core inflation rising to 4.3% in November keep a hike at the 28 January meeting live. The S&P upgrade supports SA bonds, banks and the rand. Weak growth, the mining drag and AGOA's expiry on 1 Jan cap the upside for domestic cyclicals.",
@@ -6681,11 +6681,6 @@
     }
    },
    "events": [
-    {
-     "date": "2026-12-21",
-     "time": "17:00",
-     "what": "Consumer confidence · Dec flash"
-    },
     {
      "date": "2027-01-06",
      "time": "12:00",
