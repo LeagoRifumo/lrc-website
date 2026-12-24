@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T17:55:00+02:00",
+  "generated": "2026-12-24T17:55:00+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -242,14 +242,14 @@
           "better": "higher",
           "threshold": 0.2,
           "frequency": "quarterly",
-          "period": "Q3 2026 (second estimate)",
-          "release_date": "2026-11-25",
+          "period": "Q3 2026 (third estimate)",
+          "release_date": "2026-12-23",
           "actual": 4.3,
-          "forecast": 3.5,
+          "forecast": 4.3,
           "previous": 2.2,
-          "next_release": "2026-12-23",
+          "next_release": null,
           "source": "BEA",
-          "url": "https://www.stocktitan.net/articles/q3-2026-gdp-second-estimate"
+          "url": "https://www.stocktitan.net/articles/q3-2026-gdp-third-estimate-preview"
         },
         {
           "key": "unemployment",
@@ -290,14 +290,14 @@
           "better": "lower",
           "threshold": 5,
           "frequency": "weekly",
-          "period": "w/e 12 Dec",
-          "release_date": "2026-12-17",
+          "period": "w/e 19 Dec",
+          "release_date": "2026-12-23",
           "actual": 181,
-          "forecast": 195,
-          "previous": 195,
-          "next_release": "2026-12-24",
+          "forecast": 190,
+          "previous": 181,
+          "next_release": null,
           "source": "US Department of Labor",
-          "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-lowest-134558012.html"
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/23/initial-jobless-claims-unchanged-from-last-week-lower-than-expected"
         },
         {
           "key": "cpi",
@@ -354,14 +354,14 @@
           "better": "lower",
           "threshold": 0.1,
           "frequency": "monthly",
-          "period": "Oct 2026",
-          "release_date": "2026-11-25",
-          "actual": 3.3,
-          "forecast": 3.2,
-          "previous": 3.1,
-          "next_release": "2026-12-23",
+          "period": "Nov 2026",
+          "release_date": "2026-12-23",
+          "actual": 3.4,
+          "forecast": 3.3,
+          "previous": 3.3,
+          "next_release": null,
           "source": "BEA",
-          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026"
+          "url": "https://www.stocktitan.net/articles/november-2026-pce-inflation-preview"
         },
         {
           "key": "fed",
