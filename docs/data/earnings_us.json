@@ -55694,7 +55694,7 @@
    "when": "Not stated",
    "period": "Expected date (market data feed)",
    "eps_forecast": "",
-   "market_cap_bn": 68.1,
+   "market_cap_bn": 68.0,
    "auto": true,
    "t": "LYG",
    "lists": [],
@@ -74560,38 +74560,6 @@
   },
   {
    "date": "2027-02-17",
-   "ticker": "CNH",
-   "name": "CNH Industrial N.V.",
-   "when": "Not stated",
-   "period": "Expected date (market data feed)",
-   "eps_forecast": "",
-   "market_cap_bn": 19.5,
-   "auto": true,
-   "t": "CNH",
-   "lists": [],
-   "idea": null,
-   "v": "HOLD",
-   "iv": "SELL",
-   "rev_est": 5219664570,
-   "rev_est_low": 5017900000,
-   "rev_est_high": 5419000000,
-   "rev_yago": 5157000000,
-   "eps_est_q": 0.1678,
-   "eps_yago": 0.19,
-   "n_est": 7,
-   "rcur": "USD",
-   "qend": "2026-12-31",
-   "track": [
-    "beat",
-    "beat",
-    "beat",
-    "beat"
-   ],
-   "lrc_rating": null,
-   "covered": false
-  },
-  {
-   "date": "2027-02-17",
    "ticker": "TPL",
    "name": "Texas Pacific Land Corporation",
    "when": "Not stated",
@@ -74871,6 +74839,38 @@
    "has_res": true,
    "track": [
     "miss",
+    "beat"
+   ],
+   "lrc_rating": null,
+   "covered": false
+  },
+  {
+   "date": "2027-02-17",
+   "ticker": "CNH",
+   "name": "CNH Industrial N.V.",
+   "when": "Not stated",
+   "period": "Expected date (market data feed)",
+   "eps_forecast": "",
+   "market_cap_bn": 15.0,
+   "auto": true,
+   "t": "CNH",
+   "lists": [],
+   "idea": null,
+   "v": "HOLD",
+   "iv": "SELL",
+   "rev_est": 5219664570,
+   "rev_est_low": 5017900000,
+   "rev_est_high": 5419000000,
+   "rev_yago": 5157000000,
+   "eps_est_q": 0.1678,
+   "eps_yago": 0.19,
+   "n_est": 7,
+   "rcur": "USD",
+   "qend": "2026-12-31",
+   "track": [
+    "beat",
+    "beat",
+    "beat",
     "beat"
    ],
    "lrc_rating": null,
@@ -89461,7 +89461,7 @@
    "t": "PRG",
    "lists": [],
    "idea": null,
-   "v": "HOLD",
+   "v": "BUY",
    "iv": "BUY",
    "rev_est": 844250500,
    "rev_est_low": 827400000,
@@ -97481,6 +97481,6 @@
    "covered": false
   }
  ],
- "synced": "2026-12-25T13:22+02:00",
+ "synced": "2026-12-25T14:11+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
