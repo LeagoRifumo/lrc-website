@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T09:00+02:00",
+ "generated": "2026-12-26T10:30+02:00",
  "market": "JSE",
- "window": "2026-12-19 to 2027-01-23",
- "source": "Compiled 19 Dec 2026 by LRC Research from company investor-relations calendars: Richemont corporate calendar, BHP financial calendar, Glencore 2027 corporate calendar and Anglo American investor page; SENS notices to 18 Dec 2026 read on AnalystBro. Only company-confirmed or company-published expected dates are listed by hand; expected dates are marked in 'period'. Market caps in Rand bn from the LRC Stock Scanner (Yahoo Finance closes 18 Dec 2026). Dates marked \"expected (market data feed)\" are added automatically for every JSE company the LRC Stock Scanner tracks.",
+ "window": "2026-12-26 to 2027-01-30",
+ "source": "Compiled 26 Dec 2026 by LRC Research from company investor-relations calendars: Richemont corporate calendar (Q3 FY27 sales 14 Jan 2027, exact date to be confirmed), BHP financial calendar (operational review 21 Jan 2027, half-year results 16 Feb 2027) and Glencore 2027 corporate calendar (full-year production report 28 Jan 2027, preliminary results 24 Feb 2027). Only company-confirmed or company-published expected dates are listed by hand; expected dates are marked in 'period'. Market caps in Rand bn from the LRC Stock Scanner (Yahoo Finance closes 24 Dec 2026). Dates marked \"expected (market data feed)\" are added automatically for every JSE company the LRC Stock Scanner tracks.",
  "items": [
   {
    "date": "2026-11-11",
@@ -2356,8 +2356,8 @@
    "ticker": "CFR",
    "name": "Richemont",
    "when": "Before open",
-   "period": "Q3 FY27 sales, quarter to 31 Dec 2026 (07:00 CET / 08:00 SAST)",
-   "market_cap_bn": 2000.2,
+   "period": "Q3 FY27 sales, quarter to 31 Dec 2026 (expected: 07:00 CET / 08:00 SAST, exact date to be confirmed by the company)",
+   "market_cap_bn": 2029.3,
    "t": "CFR.JO",
    "lists": [],
    "idea": null,
@@ -2405,7 +2405,7 @@
    "when": "Before open",
    "period": "Operational review, quarter to 31 Dec 2026 (expected, about 08:30 Melbourne time)",
    "eps_forecast": "",
-   "market_cap_bn": 3319.2,
+   "market_cap_bn": 3436.2,
    "covered": false,
    "lrc_rating": null,
    "t": "BHG.JO",
@@ -2413,6 +2413,23 @@
    "idea": null,
    "v": "HOLD",
    "iv": "HOLD",
+   "track": null
+  },
+  {
+   "date": "2027-01-28",
+   "ticker": "GLN",
+   "name": "Glencore",
+   "when": "Not stated",
+   "period": "Production report for the 12 months to 31 Dec 2026, and Resources & Reserves report",
+   "eps_forecast": "",
+   "market_cap_bn": 1297.8,
+   "covered": false,
+   "lrc_rating": null,
+   "t": "GLN.JO",
+   "lists": [],
+   "idea": null,
+   "v": "HOLD",
+   "iv": "SELL",
    "track": null
   },
   {
@@ -2514,7 +2531,7 @@
    "when": "Before open",
    "period": "Half-year results to 31 Dec 2026 (expected, about 08:00 Melbourne time)",
    "eps_forecast": "",
-   "market_cap_bn": 3319.2,
+   "market_cap_bn": 3436.2,
    "covered": false,
    "lrc_rating": null,
    "t": "BHG.JO",
@@ -2736,24 +2753,6 @@
   },
   {
    "date": "2027-02-24",
-   "ticker": "GLN",
-   "name": "Glencore",
-   "when": "Not stated",
-   "period": "Expected date (market data feed) — confirm on SENS",
-   "eps_forecast": "",
-   "market_cap_bn": 1297.8,
-   "auto": true,
-   "t": "GLN.JO",
-   "lists": [],
-   "idea": null,
-   "v": "HOLD",
-   "iv": "SELL",
-   "track": null,
-   "lrc_rating": null,
-   "covered": false
-  },
-  {
-   "date": "2027-02-24",
    "ticker": "VAL",
    "name": "Valterra Platinum Limited",
    "when": "Not stated",
@@ -2969,7 +2968,7 @@
    "covered": false
   }
  ],
- "note": "Partial list; mid-December to late January is a quiet reporting period on the JSE. In the 19 Dec 2026 - 23 Jan 2027 window the company-published dates found are Richemont's Q3 FY27 sales (14 Jan) and BHP's operational review (21 Jan, Melbourne time); Karooooo's 19 Jan date comes from the market data feed and is not confirmed by the company. Just after the window: Glencore production report (28 Jan), Anglo American Q4 production report (4 Feb), BHP half-year results (16 Feb) and Glencore preliminary results (24 Feb). South32, Clicks, Mr Price and Shoprite had no confirmed January date on the pages opened. No company-published date in the window was found for a JSE company on the LRC watchlist.",
- "synced": "2026-12-26T07:24+02:00",
+ "note": "Partial list; late December to January is a quiet reporting period on the JSE. In the 26 Dec 2026 - 30 Jan 2027 window the company-published dates found are Richemont's Q3 FY27 sales (14 Jan, expected), BHP's operational review (21 Jan, Melbourne time) and Glencore's full-year production report (28 Jan); Karooooo's 19 Jan date comes from the market data feed and is not confirmed by the company. South32's investor page lists its December 2026 quarterly report without a clearly paired date, and Clicks, Mr Price, Shoprite and Woolworths had no published January date on the pages opened, so they are not listed. No company-published date in the window was found for a JSE company on the LRC watchlist.",
+ "synced": "2026-12-26T08:49+02:00",
  "coverage_note": "Ticked = on the LRC watchlist. Every company the LRC Stock Scanner tracks shows its trading and investment ratings. Updated after every scanner run."
 }
