@@ -2,7 +2,7 @@
  "week_ending": "2026-12-25",
  "title": "Live — as of Sat 26 Dec 2026",
  "live": true,
- "generated": "2026-12-26T07:50+02:00",
+ "generated": "2026-12-26T09:36+02:00",
  "agent": "LRC Market Dashboard",
  "groups": [
   {
@@ -70,30 +70,30 @@
      "week_ago": 7.25,
      "year_ago": 6.75,
      "as_of": "2026-11-19",
-     "source": "SARB, November 2026 MPC statement (19 Nov 2026), https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november; no MPC meeting since, next statement 28 Jan 2027. Year-ago: SAnews, 'Repo rate reduced to 6.75%', 20 Nov 2025, https://www.sanews.gov.za/south-africa/repo-rate-reduced-675-0 (opened 12 Dec 2026; no MPC meeting since)",
-     "note": "Unchanged at 7.25% since the 19 Nov hold; no meeting this week. Next decision 28 Jan 2027, with November inflation now at 5.4%.",
+     "source": "SARB, November 2026 MPC statement (19 Nov 2026), https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november; no MPC meeting since, next statement 28 Jan 2027. Year-ago: SAnews, 'Repo rate reduced to 6.75%', 20 Nov 2025, https://www.sanews.gov.za/south-africa/repo-rate-reduced-675-0 (opened 12 Dec 2026). Checked 26 Dec 2026: no MPC meeting since 19 Nov; next statement 28 Jan 2027 per the SARB schedule cited in the 19 Nov statement",
+     "note": "Unchanged at 7.25% since the 19 Nov hold; no meeting this week. Nedbank expects a hike at the 28 Jan 2027 decision (Business Day, 24 Dec).",
      "carried": true
     },
     {
      "name": "SA 10-year government bond",
      "unit": "%",
      "latest": 8.63,
-     "week_ago": 8.67,
-     "year_ago": 8.42,
-     "as_of": "2026-12-18",
-     "source": "Trading Economics, South Africa 10-Year Government Bond Yield, 8.625% on 18 Dec 2026 (+0.02pp on the day, +0.21pp y/y), https://tradingeconomics.com/south-africa/government-bond-yield. Week-ago: same page, 8.67% on 11 Dec 2026 (previous edition). Year-ago derived as 8.63 - 0.21 (accessed 19 Dec 2026)",
-     "note": "Near its lowest since November at about 8.63%, after dipping below 8.60% on 15 Dec; easing rate-hike expectations and the S&P upgrade support bonds.",
+     "week_ago": 8.63,
+     "year_ago": 8.31,
+     "as_of": "2026-12-24",
+     "source": "Trading Economics, South Africa 10-Year Government Bond Yield: eased to 8.63% (8.625%) on 24 Dec 2026, -0.02pp on the day, -0.25pp over the month, +0.32pp y/y, https://tradingeconomics.com/south-africa/government-bond-yield (accessed 26 Dec 2026). Week-ago: 8.63% on 18 Dec 2026 (previous edition, same page). Year-ago derived as 8.63 - 0.32",
+     "note": "Flat on the week at 8.63% and 0.25pp lower over the month, but 0.32pp higher than a year ago.",
      "carried": true
     },
     {
      "name": "SA CPI inflation (y/y)",
      "unit": "%",
      "latest": 5.4,
-     "week_ago": 5.2,
+     "week_ago": 5.4,
      "year_ago": 3.5,
      "as_of": "2026-11",
-     "source": "Stats SA November 2026 CPI (released 15 Dec 2026), as reported by Daba Finance via allAfrica, https://allafrica.com/stories/202612160070.html, and Trading Economics, https://tradingeconomics.com/south-africa/inflation-cpi. Week-ago column is October's 5.2%. Year-ago: November 2025 3.5%, EWN, 17 Dec 2025, https://ewn.co.za/2025/12/17/stats-sa-consumer-price-inflation-drops-to-35-in-nov (accessed 19 Dec 2026)",
-     "note": "Rose to 5.4% in November from 5.2%, the highest since February 2024, with fuel up 45% y/y; prices rose only 0.1% m/m. Next print 20 Jan 2027.",
+     "source": "Stats SA November 2026 CPI (released 15 Dec 2026), as reported by Daba Finance via allAfrica, https://allafrica.com/stories/202612160070.html, and Trading Economics, https://tradingeconomics.com/south-africa/inflation-cpi. No release this week, so week-ago is the same November print; October was 5.2%. Year-ago: November 2025 3.5%, EWN, 17 Dec 2025, https://ewn.co.za/2025/12/17/stats-sa-consumer-price-inflation-drops-to-35-in-nov (accessed 19 Dec 2026; next print, December CPI, due 20 Jan 2027)",
+     "note": "No new release this week: November stays at 5.4%, the highest since February 2024, driven by fuel. December CPI is due 20 Jan 2027.",
      "carried": true
     }
    ]
@@ -126,12 +126,12 @@
     {
      "name": "MSCI Emerging Markets",
      "unit": "index",
-     "latest": 1450.29,
-     "week_ago": 1441.21,
+     "latest": 1464.87,
+     "week_ago": 1457.47,
      "year_ago": null,
-     "as_of": "2026-12-17",
-     "source": "MarketScreener, MSCI Emerging Markets, close 1,450.29 on 17 Dec 2026 (latest close on the page), https://www.marketscreener.com/index.php/quote/index/MSCI-EMERGING-MARKETS-107361476/. Week-ago column is the 11 Dec 2026 close, 1,441.21 (same page). 18 Dec close and year-ago level not published on the page opened (accessed 19 Dec 2026)",
-     "note": "Up 0.6% from 11 Dec to 17 Dec (latest close available), helped by a 1.6% gain on Thursday; still 2.5% lower on the month.",
+     "as_of": "2026-12-24",
+     "source": "MarketScreener, MSCI Emerging Markets, end-of-day close 1,464.87 on 24 Dec 2026 (+0.86% on the day; +4.31% year to date), https://www.marketscreener.com/quote/index/MSCI-EMERGING-MARKETS-107361476/. Week-ago: 1,457.47 close on 18 Dec 2026 (same page). Year-ago level not published on the page opened (accessed 26 Dec 2026)",
+     "note": "Up 0.5% on the week to 1,464.87 and 4.3% higher in 2026, lagging US shares as the dollar strengthened.",
      "carried": true
     },
     {
@@ -141,8 +141,8 @@
      "week_ago": 4.25,
      "year_ago": 3.75,
      "as_of": "2026-12-09",
-     "source": "Federal Reserve press release, 9 Dec 2026: target range raised 25bp to 4.00-4.25%, vote 12-0, https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm. Year-ago: range cut to 3.50-3.75% on 10 Dec 2025, https://federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm (opened 12 Dec 2026; no FOMC meeting since)",
-     "note": "Unchanged since the 9 Dec hike to 4.00-4.25%; no meeting this week.",
+     "source": "Federal Reserve press release, 9 Dec 2026: target range raised 25bp to 4.00-4.25%, vote 12-0, https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm. Year-ago: range cut to 3.50-3.75% on 10 Dec 2025, https://federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm (opened 12 Dec 2026). Checked 26 Dec 2026: no FOMC meeting since 9 Dec; Kitco, 24 Dec 2026, reports markets pricing about an 85% chance of a quarter-point hike in January, https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
+     "note": "Unchanged at 4.00-4.25% since the 9 Dec hike; markets price about an 85% chance of another hike in January after core PCE rose 3.4% y/y.",
      "carried": true
     },
     {
@@ -163,8 +163,8 @@
      "week_ago": 3.7,
      "year_ago": 2.7,
      "as_of": "2026-11",
-     "source": "BLS CPI release for November 2026 (10 Dec 2026): all items +3.7% y/y, -0.1% m/m seasonally adjusted, core +2.9% y/y, https://www.bls.gov/news.release/archives/cpi_12102026.htm. Week-ago column is the same November print (no release this week). Year-ago: November 2025 2.7%, Yahoo Finance, 18 Dec 2025, https://finance.yahoo.com/news/inflation-expected-to-remain-above-fed-target-in-november-as-economic-data-schedule-gets-back-on-track-200305545.html (opened 12 Dec 2026)",
-     "note": "No new release this week: November stays at 3.7% y/y, with core inflation at 2.9%.",
+     "source": "BLS CPI release for November 2026 (10 Dec 2026): all items +3.7% y/y, -0.1% m/m seasonally adjusted, core +2.9% y/y, https://www.bls.gov/news.release/archives/cpi_12102026.htm. Week-ago column is the same November print (no CPI release this week; December CPI is due in January 2027). Year-ago: November 2025 2.7%, Yahoo Finance, 18 Dec 2025, https://finance.yahoo.com/news/inflation-expected-to-remain-above-fed-target-in-november-as-economic-data-schedule-gets-back-on-track-200305545.html (opened 12 Dec 2026; checked 26 Dec 2026). Related: November core PCE +3.4% y/y, Kitco, 24 Dec 2026",
+     "note": "No new CPI this week: November stays at 3.7%; the Fed's preferred core PCE gauge rose to 3.4%, its highest in three years.",
      "carried": true
     }
    ]
@@ -219,12 +219,12 @@
     {
      "name": "Iron ore",
      "unit": "$/t",
-     "latest": 86.6,
-     "week_ago": 87.83,
+     "latest": 85.5,
+     "week_ago": 86.6,
      "year_ago": null,
-     "as_of": "2026-12-18",
-     "source": "Kitco, 18 Dec 2026: Singapore Exchange January benchmark $86.6/t at 07:05 GMT, down 1.4% on the week, https://www.kitco.com/news/off-the-wire/2026-12-18/iron-ore-price-set-second-weekly-loss-hot-metal-output-hits-nine-month. Week-ago derived as 86.6 / (1 - 1.4%). Year-ago level not found on the pages opened (accessed 19 Dec 2026)",
-     "note": "Heading for a second weekly loss near $87/t as Chinese hot-metal output hit a nine-month low and port stocks rose; a drag on Kumba and the diversified miners.",
+     "as_of": "2026-12-24",
+     "source": "Business Recorder (Reuters), 24 Dec 2026: Singapore Exchange January benchmark $85.5/t, +0.11%, at 03:01 GMT, https://www.brecorder.com/news/40455147/iron-ore-consolidates-as-fortescue-concludes-sales-contract-talks-with-china; weekly loss of 0.6% (SGX closed 25 Dec), Business Recorder, 25 Dec 2026, https://www.brecorder.com/news/40455292/iron-ore-set-for-third-weekly-loss-as-china-demand-sags-supply-looms; 21 Dec low of $85.25, lowest since 7 Nov 2022, https://www.brecorder.com/news/40454605/iron-ore-hits-over-4-year-low-on-concerns-over-swelling-stocks. Week-ago: $86.6/t on 18 Dec 2026 (Kitco, previous edition). Year-ago level not found on the pages opened (accessed 26 Dec 2026)",
+     "note": "Third weekly loss, near $85.5/t after touching a four-year low on 21 Dec, as Chinese hot-metal output hit a nine-month low and port stocks swelled; a drag on Kumba and the diversified miners.",
      "carried": true
     }
    ]
