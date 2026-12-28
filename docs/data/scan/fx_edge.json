@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-27T18:43:57+00:00",
- "date": "2026-12-27",
+ "generated": "2026-12-28T05:44:23+00:00",
+ "date": "2026-12-28",
  "agent": "LRC Forex Scorecard",
  "asOf": {
   "macro": "2026-12-25T21:50:00+02:00",
-  "scan": "2026-12-27T20:43+02:00",
+  "scan": "2026-12-28T07:43+02:00",
   "cot": "2026-12-21"
  },
  "cols": [
@@ -84,23 +84,23 @@
   "CAD/CHF": 6,
   "USD/JPY": 6,
   "USD/CAD": 4,
-  "USD/ZAR": 4,
-  "AUD/CHF": 3,
-  "GBP/CHF": 3,
+  "USD/ZAR": 3,
+  "AUD/CHF": 2,
   "CAD/JPY": 2,
-  "ZAR/JPY": 1,
-  "AUD/JPY": 0,
-  "EUR/CHF": 0,
+  "GBP/CHF": 2,
+  "ZAR/JPY": 0,
+  "AUD/JPY": -1,
   "EUR/AUD": -1,
+  "EUR/CHF": -1,
   "EUR/GBP": -1,
   "GBP/AUD": -1,
-  "EUR/JPY": -2,
-  "EUR/ZAR": -2,
   "AUD/CAD": -3,
   "AUD/ZAR": -3,
-  "GBP/JPY": -3,
+  "EUR/JPY": -3,
+  "EUR/ZAR": -3,
   "GBP/ZAR": -3,
   "CHF/JPY": -4,
+  "GBP/JPY": -4,
   "AUD/USD": -5,
   "EUR/CAD": -5,
   "GBP/CAD": -5,
@@ -111,14 +111,51 @@
  },
  "rows": [
   {
+   "code": "USD/CHF",
+   "label": "USD/CHF",
+   "n": "US dollar / Swiss franc",
+   "sym": "CHF=X",
+   "g": "Majors",
+   "kind": "fx",
+   "px": 0.8649,
+   "chg": -0.000601,
+   "cells": {
+    "trend": 2,
+    "season": 0,
+    "cot": 2,
+    "gdp": 0,
+    "mpmi": 0,
+    "spmi": 1,
+    "retail": 0,
+    "conf": -1,
+    "cpi": -1,
+    "ppi": null,
+    "pce": 0,
+    "nfp": -1,
+    "unemp": 2,
+    "claims": 1,
+    "adp": 0,
+    "jolts": 1,
+    "rates": 2
+   },
+   "score": 8,
+   "bias": "Very Bullish",
+   "season": {
+    "years": 10,
+    "up": 0.4,
+    "avg": -0.00861
+   },
+   "d1": 1
+  },
+  {
    "code": "DXY",
    "label": "US-DOLLAR",
    "n": "US dollar index",
    "sym": "DX-Y.NYB",
    "g": "Dollar",
    "kind": "fx",
-   "px": 106.124,
-   "chg": -0.002313,
+   "px": 106.313,
+   "chg": 0.002385,
    "cells": {
     "trend": 2,
     "season": 0,
@@ -143,44 +180,7 @@
    "season": {
     "years": 10,
     "up": 0.4,
-    "avg": -0.00681
-   },
-   "d1": 0
-  },
-  {
-   "code": "USD/CHF",
-   "label": "USD/CHF",
-   "n": "US dollar / Swiss franc",
-   "sym": "CHF=X",
-   "g": "Majors",
-   "kind": "fx",
-   "px": 0.8625,
-   "chg": -0.003374,
-   "cells": {
-    "trend": 2,
-    "season": -1,
-    "cot": 2,
-    "gdp": 0,
-    "mpmi": 0,
-    "spmi": 1,
-    "retail": 0,
-    "conf": -1,
-    "cpi": -1,
-    "ppi": null,
-    "pce": 0,
-    "nfp": -1,
-    "unemp": 2,
-    "claims": 1,
-    "adp": 0,
-    "jolts": 1,
-    "rates": 2
-   },
-   "score": 7,
-   "bias": "Very Bullish",
-   "season": {
-    "years": 10,
-    "up": 0.3,
-    "avg": -0.01127
+    "avg": -0.00715
    },
    "d1": 0
   },
@@ -191,8 +191,8 @@
    "sym": "CADCHF=X",
    "g": "Commodity crosses",
    "kind": "fx",
-   "px": 0.6018,
-   "chg": -0.0,
+   "px": 0.6026,
+   "chg": 0.001329,
    "cells": {
     "trend": 2,
     "season": 0,
@@ -217,7 +217,7 @@
    "season": {
     "years": 10,
     "up": 0.6,
-    "avg": -0.00281
+    "avg": 0.001
    },
    "d1": 0
   },
@@ -228,8 +228,8 @@
    "sym": "JPY=X",
    "g": "Majors",
    "kind": "fx",
-   "px": 161.8,
-   "chg": -5.6e-05,
+   "px": 162.369,
+   "chg": 0.003461,
    "cells": {
     "trend": 2,
     "season": -1,
@@ -254,7 +254,7 @@
    "season": {
     "years": 10,
     "up": 0.2,
-    "avg": -0.01113
+    "avg": -0.01176
    },
    "d1": 0
   },
@@ -265,8 +265,8 @@
    "sym": "CAD=X",
    "g": "Majors",
    "kind": "fx",
-   "px": 1.434,
-   "chg": -0.001858,
+   "px": 1.4352,
+   "chg": -0.001023,
    "cells": {
     "trend": 2,
     "season": -1,
@@ -291,7 +291,7 @@
    "season": {
     "years": 10,
     "up": 0.2,
-    "avg": -0.00835
+    "avg": -0.00964
    },
    "d1": 0
   },
@@ -302,11 +302,11 @@
    "sym": "ZAR=X",
    "g": "Rand",
    "kind": "fx",
-   "px": 17.7335,
-   "chg": -0.002615,
+   "px": 17.787,
+   "chg": 0.000394,
    "cells": {
     "trend": 2,
-    "season": -1,
+    "season": 0,
     "cot": 2,
     "gdp": -1,
     "mpmi": 0,
@@ -323,14 +323,14 @@
     "jolts": 1,
     "rates": 0
    },
-   "score": 3,
-   "bias": "Neutral",
+   "score": 4,
+   "bias": "Bullish",
    "season": {
     "years": 10,
-    "up": 0.3,
-    "avg": -0.01454
+    "up": 0.4,
+    "avg": -0.01018
    },
-   "d1": -1
+   "d1": 1
   },
   {
    "code": "AUD/CHF",
@@ -339,8 +339,8 @@
    "sym": "AUDCHF=X",
    "g": "Commodity crosses",
    "kind": "fx",
-   "px": 0.561,
-   "chg": -0.002312,
+   "px": 0.5616,
+   "chg": -0.001245,
    "cells": {
     "trend": -1,
     "season": 0,
@@ -365,9 +365,9 @@
    "season": {
     "years": 10,
     "up": 0.6,
-    "avg": 0.00234
+    "avg": 0.00486
    },
-   "d1": -1
+   "d1": 0
   },
   {
    "code": "CAD/JPY",
@@ -376,8 +376,8 @@
    "sym": "CADJPY=X",
    "g": "Yen crosses",
    "kind": "fx",
-   "px": 112.858,
-   "chg": 0.002184,
+   "px": 113.132,
+   "chg": 0.004618,
    "cells": {
     "trend": -1,
     "season": 0,
@@ -401,8 +401,8 @@
    "bias": "Neutral",
    "season": {
     "years": 10,
-    "up": 0.4,
-    "avg": -0.00287
+    "up": 0.5,
+    "avg": -0.00224
    },
    "d1": 0
   },
@@ -413,8 +413,8 @@
    "sym": "GBPCHF=X",
    "g": "Crosses",
    "kind": "fx",
-   "px": 1.1036,
-   "chg": 0.000344,
+   "px": 1.104,
+   "chg": 0.000707,
    "cells": {
     "trend": 1,
     "season": 1,
@@ -439,9 +439,83 @@
    "season": {
     "years": 10,
     "up": 0.7,
-    "avg": 0.00624
+    "avg": 0.0087
    },
-   "d1": -1
+   "d1": 0
+  },
+  {
+   "code": "AUD/JPY",
+   "label": "AUD/JPY",
+   "n": "Australian dollar / yen",
+   "sym": "AUDJPY=X",
+   "g": "Yen crosses",
+   "kind": "fx",
+   "px": 105.451,
+   "chg": 0.002357,
+   "cells": {
+    "trend": -2,
+    "season": 1,
+    "cot": -2,
+    "gdp": 0,
+    "mpmi": null,
+    "spmi": null,
+    "retail": null,
+    "conf": null,
+    "cpi": 1,
+    "ppi": null,
+    "pce": 0,
+    "nfp": 0,
+    "unemp": 2,
+    "claims": null,
+    "adp": null,
+    "jolts": null,
+    "rates": 0
+   },
+   "score": 0,
+   "bias": "Neutral",
+   "season": {
+    "years": 10,
+    "up": 0.7,
+    "avg": 0.00161
+   },
+   "d1": 1
+  },
+  {
+   "code": "EUR/CHF",
+   "label": "EUR/CHF",
+   "n": "Euro / Swiss franc",
+   "sym": "EURCHF=X",
+   "g": "Crosses",
+   "kind": "fx",
+   "px": 0.9239,
+   "chg": 0.000292,
+   "cells": {
+    "trend": -1,
+    "season": 0,
+    "cot": 0,
+    "gdp": 0,
+    "mpmi": null,
+    "spmi": null,
+    "retail": null,
+    "conf": 0,
+    "cpi": -1,
+    "ppi": null,
+    "pce": null,
+    "nfp": null,
+    "unemp": 0,
+    "claims": null,
+    "adp": null,
+    "jolts": null,
+    "rates": 2
+   },
+   "score": 0,
+   "bias": "Neutral",
+   "season": {
+    "years": 10,
+    "up": 0.4,
+    "avg": -0.00207
+   },
+   "d1": 1
   },
   {
    "code": "ZAR/JPY",
@@ -450,8 +524,8 @@
    "sym": "ZARJPY=X",
    "g": "Rand",
    "kind": "fx",
-   "px": 9.122,
-   "chg": 0.003565,
+   "px": 9.106,
+   "chg": 0.001804,
    "cells": {
     "trend": -2,
     "season": 0,
@@ -475,47 +549,10 @@
    "bias": "Neutral",
    "season": {
     "years": 10,
-    "up": 0.6,
-    "avg": 0.00627
-   },
-   "d1": -1
-  },
-  {
-   "code": "AUD/JPY",
-   "label": "AUD/JPY",
-   "n": "Australian dollar / yen",
-   "sym": "AUDJPY=X",
-   "g": "Yen crosses",
-   "kind": "fx",
-   "px": 105.332,
-   "chg": 0.001226,
-   "cells": {
-    "trend": -2,
-    "season": 0,
-    "cot": -2,
-    "gdp": 0,
-    "mpmi": null,
-    "spmi": null,
-    "retail": null,
-    "conf": null,
-    "cpi": 1,
-    "ppi": null,
-    "pce": 0,
-    "nfp": 0,
-    "unemp": 2,
-    "claims": null,
-    "adp": null,
-    "jolts": null,
-    "rates": 0
-   },
-   "score": -1,
-   "bias": "Neutral",
-   "season": {
-    "years": 10,
     "up": 0.5,
-    "avg": 0.00225
+    "avg": 0.00017
    },
-   "d1": -1
+   "d1": 0
   },
   {
    "code": "EUR/AUD",
@@ -524,8 +561,8 @@
    "sym": "EURAUD=X",
    "g": "Crosses",
    "kind": "fx",
-   "px": 1.6395,
-   "chg": -0.001054,
+   "px": 1.6449,
+   "chg": 0.002236,
    "cells": {
     "trend": 1,
     "season": 0,
@@ -550,46 +587,9 @@
    "season": {
     "years": 10,
     "up": 0.4,
-    "avg": -0.00485
+    "avg": -0.00663
    },
    "d1": 0
-  },
-  {
-   "code": "EUR/CHF",
-   "label": "EUR/CHF",
-   "n": "Euro / Swiss franc",
-   "sym": "EURCHF=X",
-   "g": "Crosses",
-   "kind": "fx",
-   "px": 0.9235,
-   "chg": -0.000141,
-   "cells": {
-    "trend": -1,
-    "season": -1,
-    "cot": 0,
-    "gdp": 0,
-    "mpmi": null,
-    "spmi": null,
-    "retail": null,
-    "conf": 0,
-    "cpi": -1,
-    "ppi": null,
-    "pce": null,
-    "nfp": null,
-    "unemp": 0,
-    "claims": null,
-    "adp": null,
-    "jolts": null,
-    "rates": 2
-   },
-   "score": -1,
-   "bias": "Neutral",
-   "season": {
-    "years": 10,
-    "up": 0.3,
-    "avg": -0.00295
-   },
-   "d1": -1
   },
   {
    "code": "EUR/GBP",
@@ -598,8 +598,8 @@
    "sym": "EURGBP=X",
    "g": "Crosses",
    "kind": "fx",
-   "px": 0.8361,
-   "chg": -0.001147,
+   "px": 0.8368,
+   "chg": -0.000311,
    "cells": {
     "trend": -1,
     "season": -1,
@@ -623,8 +623,8 @@
    "bias": "Neutral",
    "season": {
     "years": 10,
-    "up": 0.3,
-    "avg": -0.00889
+    "up": 0.1,
+    "avg": -0.01049
    },
    "d1": 0
   },
@@ -635,8 +635,8 @@
    "sym": "GBPAUD=X",
    "g": "Crosses",
    "kind": "fx",
-   "px": 1.9605,
-   "chg": -5e-06,
+   "px": 1.9656,
+   "chg": 0.002596,
    "cells": {
     "trend": 2,
     "season": 0,
@@ -661,9 +661,46 @@
    "season": {
     "years": 10,
     "up": 0.5,
-    "avg": 0.00438
+    "avg": 0.00417
    },
    "d1": 0
+  },
+  {
+   "code": "EUR/ZAR",
+   "label": "EUR/ZAR",
+   "n": "Euro / rand",
+   "sym": "EURZAR=X",
+   "g": "Rand",
+   "kind": "fx",
+   "px": 19.0015,
+   "chg": 0.000895,
+   "cells": {
+    "trend": 1,
+    "season": 0,
+    "cot": 0,
+    "gdp": -1,
+    "mpmi": null,
+    "spmi": null,
+    "retail": 0,
+    "conf": 0,
+    "cpi": 0,
+    "ppi": null,
+    "pce": -1,
+    "nfp": null,
+    "unemp": -1,
+    "claims": null,
+    "adp": null,
+    "jolts": null,
+    "rates": 0
+   },
+   "score": -2,
+   "bias": "Neutral",
+   "season": {
+    "years": 10,
+    "up": 0.6,
+    "avg": -0.0036
+   },
+   "d1": 1
   },
   {
    "code": "AUD/CAD",
@@ -672,8 +709,8 @@
    "sym": "AUDCAD=X",
    "g": "Commodity crosses",
    "kind": "fx",
-   "px": 0.9346,
-   "chg": 0.000389,
+   "px": 0.932,
+   "chg": -0.002394,
    "cells": {
     "trend": -2,
     "season": 0,
@@ -698,7 +735,7 @@
    "season": {
     "years": 10,
     "up": 0.6,
-    "avg": 0.00521
+    "avg": 0.00406
    },
    "d1": 0
   },
@@ -709,8 +746,8 @@
    "sym": "AUDZAR=X",
    "g": "Rand",
    "kind": "fx",
-   "px": 11.5712,
-   "chg": 0.000397,
+   "px": 11.556,
+   "chg": -0.000917,
    "cells": {
     "trend": -1,
     "season": 0,
@@ -734,8 +771,8 @@
    "bias": "Neutral",
    "season": {
     "years": 10,
-    "up": 0.4,
-    "avg": 0.00011
+    "up": 0.6,
+    "avg": 0.00312
    },
    "d1": 0
   },
@@ -746,8 +783,8 @@
    "sym": "EURJPY=X",
    "g": "Crosses",
    "kind": "fx",
-   "px": 172.8,
-   "chg": 0.000666,
+   "px": 173.46,
+   "chg": 0.004488,
    "cells": {
     "trend": -2,
     "season": -1,
@@ -771,47 +808,10 @@
    "bias": "Neutral",
    "season": {
     "years": 10,
-    "up": 0.3,
-    "avg": -0.003
+    "up": 0.2,
+    "avg": -0.00539
    },
-   "d1": -1
-  },
-  {
-   "code": "EUR/ZAR",
-   "label": "EUR/ZAR",
-   "n": "Euro / rand",
-   "sym": "EURZAR=X",
-   "g": "Rand",
-   "kind": "fx",
-   "px": 18.968,
-   "chg": -0.00087,
-   "cells": {
-    "trend": 1,
-    "season": -1,
-    "cot": 0,
-    "gdp": -1,
-    "mpmi": null,
-    "spmi": null,
-    "retail": 0,
-    "conf": 0,
-    "cpi": 0,
-    "ppi": null,
-    "pce": -1,
-    "nfp": null,
-    "unemp": -1,
-    "claims": null,
-    "adp": null,
-    "jolts": null,
-    "rates": 0
-   },
-   "score": -3,
-   "bias": "Neutral",
-   "season": {
-    "years": 10,
-    "up": 0.3,
-    "avg": -0.00506
-   },
-   "d1": -1
+   "d1": 0
   },
   {
    "code": "GBP/ZAR",
@@ -820,8 +820,8 @@
    "sym": "GBPZAR=X",
    "g": "Rand",
    "kind": "fx",
-   "px": 22.65,
-   "chg": -0.001276,
+   "px": 22.6868,
+   "chg": 0.000347,
    "cells": {
     "trend": 2,
     "season": 0,
@@ -846,7 +846,7 @@
    "season": {
     "years": 10,
     "up": 0.5,
-    "avg": 0.00377
+    "avg": 0.00696
    },
    "d1": 0
   },
@@ -857,8 +857,8 @@
    "sym": "CHFJPY=X",
    "g": "Yen crosses",
    "kind": "fx",
-   "px": 187.031,
-   "chg": 0.000556,
+   "px": 187.728,
+   "chg": 0.004285,
    "cells": {
     "trend": -2,
     "season": 0,
@@ -882,8 +882,8 @@
    "bias": "Bearish",
    "season": {
     "years": 10,
-    "up": 0.6,
-    "avg": 3e-05
+    "up": 0.4,
+    "avg": -0.00315
    },
    "d1": 0
   },
@@ -894,8 +894,8 @@
    "sym": "GBPJPY=X",
    "g": "Crosses",
    "kind": "fx",
-   "px": 206.768,
-   "chg": 0.002419,
+   "px": 207.276,
+   "chg": 0.004882,
    "cells": {
     "trend": -2,
     "season": 0,
@@ -919,10 +919,10 @@
    "bias": "Bearish",
    "season": {
     "years": 10,
-    "up": 0.6,
-    "avg": 0.00625
+    "up": 0.4,
+    "avg": 0.00555
    },
-   "d1": -1
+   "d1": 0
   },
   {
    "code": "AUD/USD",
@@ -931,8 +931,8 @@
    "sym": "AUDUSD=X",
    "g": "Majors",
    "kind": "fx",
-   "px": 0.6526,
-   "chg": 0.003516,
+   "px": 0.6496,
+   "chg": -0.001097,
    "cells": {
     "trend": -2,
     "season": 1,
@@ -957,44 +957,7 @@
    "season": {
     "years": 10,
     "up": 0.7,
-    "avg": 0.01406
-   },
-   "d1": 0
-  },
-  {
-   "code": "EUR/CAD",
-   "label": "EUR/CAD",
-   "n": "Euro / Canadian dollar",
-   "sym": "EURCAD=X",
-   "g": "Crosses",
-   "kind": "fx",
-   "px": 1.5335,
-   "chg": 0.00017,
-   "cells": {
-    "trend": -2,
-    "season": 0,
-    "cot": 0,
-    "gdp": -1,
-    "mpmi": null,
-    "spmi": null,
-    "retail": -1,
-    "conf": 0,
-    "cpi": 1,
-    "ppi": null,
-    "pce": null,
-    "nfp": 0,
-    "unemp": -2,
-    "claims": null,
-    "adp": null,
-    "jolts": null,
-    "rates": 0
-   },
-   "score": -5,
-   "bias": "Bearish",
-   "season": {
-    "years": 10,
-    "up": 0.5,
-    "avg": 6e-05
+    "avg": 0.01417
    },
    "d1": 0
   },
@@ -1005,8 +968,8 @@
    "sym": "GBPCAD=X",
    "g": "Crosses",
    "kind": "fx",
-   "px": 1.8342,
-   "chg": 0.001414,
+   "px": 1.8319,
+   "chg": 0.000158,
    "cells": {
     "trend": -1,
     "season": 0,
@@ -1031,9 +994,46 @@
    "season": {
     "years": 10,
     "up": 0.6,
-    "avg": 0.00916
+    "avg": 0.00778
    },
    "d1": 0
+  },
+  {
+   "code": "EUR/CAD",
+   "label": "EUR/CAD",
+   "n": "Euro / Canadian dollar",
+   "sym": "EURCAD=X",
+   "g": "Crosses",
+   "kind": "fx",
+   "px": 1.5331,
+   "chg": -9.1e-05,
+   "cells": {
+    "trend": -2,
+    "season": -1,
+    "cot": 0,
+    "gdp": -1,
+    "mpmi": null,
+    "spmi": null,
+    "retail": -1,
+    "conf": 0,
+    "cpi": 1,
+    "ppi": null,
+    "pce": null,
+    "nfp": 0,
+    "unemp": -2,
+    "claims": null,
+    "adp": null,
+    "jolts": null,
+    "rates": 0
+   },
+   "score": -6,
+   "bias": "Bearish",
+   "season": {
+    "years": 10,
+    "up": 0.3,
+    "avg": -0.00284
+   },
+   "d1": -1
   },
   {
    "code": "XAU/USD",
@@ -1042,8 +1042,8 @@
    "sym": "GC=F",
    "g": "Precious metals",
    "kind": "metal",
-   "px": 3651.5,
-   "chg": 0.009092,
+   "px": 3613.3,
+   "chg": -0.009159,
    "cells": {
     "trend": -2,
     "season": 1,
@@ -1067,8 +1067,8 @@
    "bias": "Bearish",
    "season": {
     "years": 10,
-    "up": 0.8,
-    "avg": 0.04352
+    "up": 0.7,
+    "avg": 0.04552
    },
    "d1": 0
   },
@@ -1079,8 +1079,8 @@
    "sym": "SI=F",
    "g": "Precious metals",
    "kind": "metal",
-   "px": 42.81,
-   "chg": 0.032537,
+   "px": 42.0,
+   "chg": -0.009994,
    "cells": {
     "trend": -2,
     "season": 0,
@@ -1105,7 +1105,7 @@
    "season": {
     "years": 10,
     "up": 0.6,
-    "avg": 0.07419
+    "avg": 0.07929
    },
    "d1": 0
   },
@@ -1116,8 +1116,8 @@
    "sym": "EURUSD=X",
    "g": "Majors",
    "kind": "fx",
-   "px": 1.0704,
-   "chg": 0.002751,
+   "px": 1.0686,
+   "chg": 0.001064,
    "cells": {
     "trend": -2,
     "season": 0,
@@ -1141,8 +1141,8 @@
    "bias": "Very Bearish",
    "season": {
     "years": 10,
-    "up": 0.5,
-    "avg": 0.00867
+    "up": 0.4,
+    "avg": 0.00698
    },
    "d1": 0
   },
@@ -1153,8 +1153,8 @@
    "sym": "GBPUSD=X",
    "g": "Majors",
    "kind": "fx",
-   "px": 1.2796,
-   "chg": 0.00359,
+   "px": 1.2767,
+   "chg": 0.001316,
    "cells": {
     "trend": -2,
     "season": 1,
@@ -1178,8 +1178,8 @@
    "bias": "Very Bearish",
    "season": {
     "years": 10,
-    "up": 0.8,
-    "avg": 0.01787
+    "up": 0.7,
+    "avg": 0.01779
    },
    "d1": 0
   }
