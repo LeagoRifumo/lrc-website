@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T21:50:00+02:00",
+ "generated": "2026-12-28T21:50:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -2416,17 +2416,6 @@
    },
    "events": [
     {
-     "date": "2026-12-25",
-     "time": "01:30",
-     "what": "Tokyo CPI · Dec 2026"
-    },
-    {
-     "date": "2026-12-25",
-     "time": "01:30",
-     "what": "Unemployment · Nov 2026",
-     "series": "unemp"
-    },
-    {
      "date": "2027-01-22",
      "time": "01:30",
      "what": "CPI inflation · Dec 2026",
@@ -2453,6 +2442,14 @@
     }
    ],
    "news": [
+    {
+     "date": "2026-12-28",
+     "h": "BoJ December summary: most members back further hikes, weak yen flagged",
+     "d": "The Summary of Opinions from the 17–18 December meeting showed most members favour continuing to raise rates, decided meeting by meeting with no preset pace. Several warned that further yen weakness adds upside risk to prices, while some urged waiting for firmer wages and consumption. Members said conditions remain far from restrictive.",
+     "impact": "med",
+     "src": "Bank of Japan, 28 Dec 2026",
+     "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+    },
     {
      "date": "2026-12-25",
      "h": "Tokyo core inflation tops 3% in December, just under forecast",
@@ -2492,14 +2489,6 @@
      "impact": "high",
      "src": "FXStreet",
      "url": "https://www.fxstreet.com/news/the-japanese-yen-is-at-a-five-month-low-and-tokyo-has-noticed-202612142245"
-    },
-    {
-     "date": "2026-12-14",
-     "h": "BoJ Tankan: big manufacturers' mood +27, highest since 1991",
-     "d": "Up from +24 and above the +26 forecast, a seventh straight rise; large non-manufacturers +36 (forecast +35). Firms expect conditions to soften in early 2027 (outlook +23) and plan 11.4% higher capex. It backs the expected 25bp hike on 18 Dec.",
-     "impact": "high",
-     "src": "Investing.com, 14 Dec 2026",
-     "url": "https://www.investing.com/news/economic-indicators/japan-business-sentiment-hits-35year-high-in-december-quarter-tankan-survey-5084292"
     }
    ],
    "view": "The BoJ delivered the expected hike to 1.50% in a 7–2 vote and says it will keep raising rates, but gave no timetable, so the yen barely moved. Core inflation at 2.6% supports a further hike, with March the main focus. The gap to the Fed is still about 2.75 points, while intervention risk above 160–162 caps USD/JPY upside.",
