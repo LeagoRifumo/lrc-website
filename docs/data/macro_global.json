@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:50:00+02:00",
+ "generated": "2026-12-29T21:50:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -26,16 +26,16 @@
    "url": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/"
   },
   {
-   "h": "Yen stuck near 161 despite a BoJ hike",
-   "d": "The BoJ raised rates to 1.50%, but the move was priced in and USD/JPY stayed between 160.8 and 161.7. Markets see about a 65% chance of another hike by March. Tokyo intervention remains a risk around 160–162.",
-   "src": "FXStreet, 18 Dec 2026",
-   "url": "https://www.fxstreet.com/analysis/boj-hikes-and-yen-yawns-202612181159"
+   "h": "Yen near 163 despite a BoJ hike",
+   "d": "The BoJ raised rates to 1.50% on 18 Dec but the yen kept weakening, to about 162.7 per dollar on 29 Dec, the weakest since July. Japan has spent a record ¥27.1 trillion on intervention in 2026. Markets see about a 65% chance of another hike by March.",
+   "src": "Seoul Economic Daily, 29 Dec 2026",
+   "url": "https://en.sedaily.com/world/2026/12/29/japan-spent-27-trillion-yen-this-year-yet-weak-yen-persists"
   },
   {
    "h": "South Africa: upgrade vs. weak growth",
-   "d": "S&P moved SA rand debt back to investment grade on 27 Nov, but the rand has since slipped to about R17.72 as the dollar climbed. Growth is thin at 0.4% q/q and AGOA benefits end on 1 Jan 2027.",
-   "src": "The National, 18 Dec 2026",
-   "url": "https://thenational.co.za/news/2026-12-18-rand-tested-as-us-rate-bets-mount/"
+   "d": "S&P moved SA rand debt back to investment grade on 27 Nov, but the rand slipped past R17.80 on 29 Dec, its weakest since August 2025, as gold fell and the dollar firmed. Growth is thin at 0.4% q/q and AGOA benefits end on 1 Jan 2027.",
+   "src": "IOL, 29 Dec 2026",
+   "url": "https://iol.co.za/capeargus/news/2026-12-29-rand-slides-past-r1780-to-the-dollar-as-falling-gold-and-us-rate-fears-bite/"
   }
  ],
  "economies": {
@@ -54,7 +54,7 @@
     "time": "21:00",
     "expect": "First 2027 meeting. The December projections show a median of 4.6% for end-2027, i.e. two more 25bp hikes."
    },
-   "markets": "Futures price two 25bp Fed hikes in 2027; the dollar edged higher after the November PCE report on 23 Dec, with the 10-year yield near 5.0%.",
+   "markets": "Dollar index near a 21-month high at 106.40 after the US strike on Cuba (28 Dec); futures price two 25bp Fed hikes in 2027 and the FOMC minutes are due on 30 Dec.",
    "ind": {
     "cpi": {
      "v": "3.7%",
@@ -78,6 +78,13 @@
     }
    },
    "events": [
+    {
+     "date": "2026-12-30",
+     "time": "21:00",
+     "what": "FOMC minutes · 8–9 Dec meeting",
+     "high": true,
+     "series": "rate"
+    },
     {
      "date": "2026-12-31",
      "time": "15:30",
@@ -134,6 +141,14 @@
    ],
    "news": [
     {
+     "date": "2026-12-28",
+     "h": "Dollar index rises to 106.40 after US strike on Cuba",
+     "d": "US warplanes struck military facilities in Havana. The dollar index rose 0.25% to 106.40, near a 21-month high; Brent gave up an initial spike to end 0.85% lower at $90.01 and gold fell 1.4%. US stocks slipped about 0.3%.",
+     "impact": "med",
+     "src": "Reuters via The Korea Times, 28 Dec 2026",
+     "url": "https://www.koreatimes.co.kr/world/20261229/world-stocks-under-pressure-dollar-gains-after-us-strike-on-cuba"
+    },
+    {
      "date": "2026-12-23",
      "h": "Core PCE rises to 3.4%, highest since 2023; Q3 GDP confirmed at 4.3%",
      "d": "The Fed's preferred gauge rose 0.2% m/m in November and 3.4% y/y, in line with forecast; headline PCE eased to 3.8%. Spending rose 0.4% and income 0.3%. Q3 growth was unrevised at 4.3% annualised. The dollar edged higher on the firmer inflation signal.",
@@ -172,14 +187,6 @@
      "impact": "med",
      "src": "University of Michigan via StockAnalysis",
      "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
-    },
-    {
-     "date": "2026-12-17",
-     "h": "Jobless claims drop to 181,000, back at 1969 lows",
-     "d": "Initial claims fell 14,000 to 181,000 in the week to 12 Dec, below the 194,000 forecast; the four-week average fell to 187,000. Continuing claims rose 30,000 to 1.683 million. Cyberattacks on benefit systems in at least 17 states may have kept some filings out.",
-     "impact": "med",
-     "src": "US Dept. of Labor / Reuters via Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261218/us-weekly-jobless-claims-back-at-more-than-57-year-lows"
     }
    ],
    "view": "Hawkish. The Fed hiked to 4.00–4.25% on 9 Dec and the median dot points to two more hikes in 2027. Core PCE rose to 3.4% in November, the highest since 2023, and Q3 growth was confirmed at 4.3%, though consumer confidence slumped in December. That keeps US yields high and is USD-positive, a near-term headwind for the rand and JSE rate-sensitives.",
@@ -2391,7 +2398,7 @@
     "time": "Morning",
     "expect": "Ends the 21–22 January meeting. Governor Ueda says there is no preset pace; markets put the odds of a March hike near 65% and see the rate peaking around 2%."
    },
-   "markets": "USD/JPY near 162 (24 Dec), close to the levels where Tokyo has warned it could intervene; the 18 Dec hike to 1.50% was already priced in.",
+   "markets": "USD/JPY about 162.7 (29 Dec), the weakest yen since July and close to levels where Tokyo has intervened; the 18 Dec hike to 1.50% was already priced in.",
    "ind": {
     "cpi": {
      "v": "2.5%",
@@ -2443,6 +2450,14 @@
    ],
    "news": [
     {
+     "date": "2026-12-29",
+     "h": "Yen near 162.7, weakest since July, despite record intervention",
+     "d": "USD/JPY was about 162.74 on 29 Dec after touching 162.91. Japan's confirmed intervention in 2026 totals a record ¥27.13 trillion (April–May and July–August), yet the yen remains weak.",
+     "impact": "med",
+     "src": "Mainichi and Reuters via Seoul Economic Daily, 29 Dec 2026",
+     "url": "https://en.sedaily.com/world/2026/12/29/japan-spent-27-trillion-yen-this-year-yet-weak-yen-persists"
+    },
+    {
      "date": "2026-12-28",
      "h": "BoJ December summary: most members back further hikes, weak yen flagged",
      "d": "The Summary of Opinions from the 17–18 December meeting showed most members favour continuing to raise rates, decided meeting by meeting with no preset pace. Several warned that further yen weakness adds upside risk to prices, while some urged waiting for firmer wages and consumption. Members said conditions remain far from restrictive.",
@@ -2481,14 +2496,6 @@
      "impact": "med",
      "src": "Investing.com, 18 Dec 2026",
      "url": "https://www.investing.com/news/economic-indicators/japans-core-inflation-accelerates-in-nov-reinforcing-boj-rate-hike-5093939"
-    },
-    {
-     "date": "2026-12-14",
-     "h": "Yen at five-month low near 162 as Tokyo warns",
-     "d": "USD/JPY rose to just under 162 ahead of the 18 Dec BoJ meeting, where a hike to 1.5% is expected. The finance minister promised decisive action, but intervention has so far been verbal.",
-     "impact": "high",
-     "src": "FXStreet",
-     "url": "https://www.fxstreet.com/news/the-japanese-yen-is-at-a-five-month-low-and-tokyo-has-noticed-202612142245"
     }
    ],
    "view": "The BoJ delivered the expected hike to 1.50% in a 7–2 vote and says it will keep raising rates, but gave no timetable, so the yen barely moved. Core inflation at 2.6% supports a further hike, with March the main focus. The gap to the Fed is still about 2.75 points, while intervention risk above 160–162 caps USD/JPY upside.",
@@ -3099,7 +3106,7 @@
     "expect": "First 2027 decision. After the 4–3 hold in November and CPI at 5.4% (core 4.3%), a 25bp hike to 7.50% is live; markets lean towards a hike."
    },
    "nextNote": null,
-   "markets": "USD/ZAR ~R17.76 (24 Dec), slightly firmer in thin holiday trade on stronger gold and platinum; the 2035 bond yield is steady at 8.5%.",
+   "markets": "USD/ZAR ~R17.82 (29 Dec), weakest since August 2025 as gold fell and the dollar firmed; the 2035 bond yield is 8.54%.",
    "ind": {
     "cpi": {
      "v": "5.4%",
@@ -3158,6 +3165,14 @@
    ],
    "news": [
     {
+     "date": "2026-12-29",
+     "h": "Rand slips past R17.80, weakest since August 2025",
+     "d": "The rand traded around R17.82 as gold fell more than 1% and the dollar held near a 21-month high on expectations of more Fed hikes in 2027. The 2035 bond yield rose 1.5bp to 8.54%; Treasury budget data are due on 30 Dec and SARB credit and trade figures on 31 Dec.",
+     "impact": "med",
+     "src": "Reuters via Business Recorder and IOL, 29 Dec 2026",
+     "url": "https://iol.co.za/capeargus/news/2026-12-29-rand-slides-past-r1780-to-the-dollar-as-falling-gold-and-us-rate-fears-bite/"
+    },
+    {
      "date": "2026-12-24",
      "h": "Rand firms to about R17.76 in thin holiday trade",
      "d": "The rand gained about 0.2% to 17.755 per dollar on Christmas Eve as gold and platinum rose and oil fell after the US ruled out immediate military action against Iran. The Top-40 was up 0.3% and the 2035 bond yield steady at 8.5%; analysts see a holding pattern with a bias to weakness.",
@@ -3196,14 +3211,6 @@
      "impact": "med",
      "src": "Rio Times / Stats SA",
      "url": "https://www.riotimesonline.com/south-africa-manufacturing-production-october-2026/"
-    },
-    {
-     "date": "2026-12-01",
-     "h": "GDP grows 0.4% in Q3; mining falls 5.9%",
-     "d": "A recovery from the Q2 contraction, but far short of what is needed to cut unemployment.",
-     "impact": "med",
-     "src": "Rio Times",
-     "url": "https://www.riotimesonline.com/south-africa-economy-q3-2026-growth-mining/"
     }
    ],
    "view": "On hold, but the 4–3 split and core inflation rising to 4.3% in November keep a hike at the 28 January meeting live. The S&P upgrade supports SA bonds, banks and the rand. Weak growth, the mining drag and AGOA's expiry on 1 Jan cap the upside for domestic cyclicals.",
@@ -6653,7 +6660,7 @@
     "time": "15:15",
     "expect": "First 2027 decision. The ECB is not pre-committing; economists are split on whether December was the last hike, with March seen as the next live meeting."
    },
-   "markets": "EUR/USD ~1.071 (+0.4% on 21 Dec), bouncing from a 21-month low as the dollar eased into the holidays.",
+   "markets": "EUR/USD ~1.067 (28 Dec), down 0.24% as the dollar firmed after the US strike on Cuba.",
    "ind": {
     "cpi": {
      "v": "3.7%",
