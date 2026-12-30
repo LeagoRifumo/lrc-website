@@ -1,22 +1,52 @@
 {
- "generated": "2026-12-30T22:56+02:00",
+ "generated": "2026-12-30T23:30+02:00",
  "agent": "LRC Live Wire",
- "sources_ok": 10,
- "sources_failed": [
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable",
-  "Google News: HTTP Error 503: Service Unavailable"
- ],
+ "sources_ok": 15,
+ "sources_failed": [],
  "items": [
+  {
+   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-30T23:17+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins",
+   "source": "MarketWatch Bulletins",
+   "region": "US",
+   "published": "2026-12-30T23:04+02:00",
+   "breaking": false,
+   "tickers": []
+  },
   {
    "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
    "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
    "source": "CNBC",
    "region": "US",
-   "published": "2026-12-30T22:33+02:00",
+   "published": "2026-12-30T23:02+02:00",
    "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "DAILY OIL PRICE: December 30, 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hOHBPSklTeHVCU3dCcURFY012Q3YwNnVhS25yenBYQTkwV0h3ZmwyeDhqdWsyZnkwejlNc1NObURDTXN4VU1rdTlfVFZDTi1mWHFQLWhvRV9vUFd3aGlzakFRZXRERy11amlzYnNJQThaN1E?oc=5",
+   "source": "Odessa American",
+   "region": "FX",
+   "published": "2026-12-30T22:53+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUW5yNTFqaUVoMFkwTjVvT1NSRm1obVFEUXlGZFplUmEwQVpvWW0zdHRzNGU2ZGsxcU8yeGxlV0t0d2psX1VObEFiRHhTbFBib091T1NndUpzYmJpY3ZaVFdGY0NZc2wzeEF5MDZFYXRIM0hYSWw2MDRKX2VPd0F1bW1OY3ljQ0IwcVR5VnlkN2ozenlRTV9pcHk2bmxvblF0ekcwOWtOT3E?oc=5",
+   "source": "FXStreet",
+   "region": "FX",
+   "published": "2026-12-30T22:28+02:00",
+   "breaking": true,
    "tickers": []
   },
   {
@@ -25,6 +55,15 @@
    "source": "MarketWatch",
    "region": "US",
    "published": "2026-12-30T22:21+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold News: Gold Price Struggles with Firm Yields and Dollar as Traders Await Fed Minutes",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcFlrS0FXaDJFUkw0ay1MQ3VvMWN3cVQtVzRzRmZvWVppc3hIdHhPSDNYaXZhMTRJWmNMOE5VQVFVRVI1RWZVdGQ5cFE5RkViZXFCNTV4dHFaa0wybFItd3BrYXJ3NktzSDZ0a3FEWHJpQmxJeXFaNWUtN2U2aV9TZ0VkM0lrR183TnNLU1RZcE1SWmE4Y2UxVERzcjhuMDRGYTlvMnZLeHFWNUd3ODZHdnZ0RTgyYjJEenNVYkhCSVYzUHBrTHdpY1BycjA0eDVsR3VEaQ?oc=5",
+   "source": "FXEmpire",
+   "region": "FX",
+   "published": "2026-12-30T22:17+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -47,20 +86,29 @@
    "tickers": []
   },
   {
-   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2026-12-30T22:12+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
    "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "region": "US",
    "published": "2026-12-30T22:11+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Snap to pay up to $500m, overhaul platform in US teen safety harm settlement",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUXIzTTNrMVloNFBXcXhjb1JBSjRMUmxFc0RpWWtham9XcW9EUnBUeWtidWdlREdfc1Z2empPcFFjYXhCMUF6THZmZWNMWFhFOGxtVzBmcHMxYzFoSlNsREgyZDkzNmttTl9FU3I4VDhnQVA1RlFaNEVEU05ha3pGQld5dUNJbW9NUDVPbF9qZWhOaVZCMDhlaHNkTmRfWnpndDdfRmNDbUJEVXVNRVgyQkU5MEJzYW5yS3NNZ2oxM0VaQUJo?oc=5",
+   "source": "Daily Maverick",
+   "region": "SA",
+   "published": "2026-12-30T22:09+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "USD/ZAR trades flat as buyers dominate intraday but overbought CCI flags pullback risk",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQkRBemFKc3NiQ3pMZWhMOHdKVnhUQXJUUVRPVndoRVhjR0pHc2FHeGQtZmtjbTZBYnhSUDJtTGtLWGszM1NMdDFlNUhQUkxsQ1hyVkNIQVRfQjdacUdRUS1XSXdqUHlYV2dNeGdEYmowbGpuWFdpMXBmLVg0dnNSSm1WcUU?oc=5",
+   "source": "Traders Union",
+   "region": "SA",
+   "published": "2026-12-30T22:07+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -92,6 +140,15 @@
    "tickers": []
   },
   {
+   "title": "2026 to 2036: 10 pivotal shifts",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWdHS2RZcG1hQkxuV2t0R18xOXRXYmhpOUdVb2ZiUUxpeUV4U1JQOFFyU1gxYVgyemJKWHVtOFJweFprN3ZlUTNZemNSeFRmX2xHbGhCSHk0cnB2c3lRWXJTYWplT0ZlOVFxcm1iSWVyMld6QzZRUFJqY05TV1RSQmRtb0JBaHh5WHhMY2E4d3BhOExHdnk1dDUzR2tGNUVPMnByaS1NRGwxam9sdGJaS0pqd2FuUnhKNzhJSFQyRWJkdw?oc=5",
+   "source": "Daily Maverick",
+   "region": "SA",
+   "published": "2026-12-30T21:59+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
    "url": "https://www.cnbc.com/video/2026/12/30/coinbase-chief-security-officer-on-christmas-day-hacks-there-was-no-access-to-customer-accounts.html",
    "source": "CNBC",
@@ -110,6 +167,15 @@
    "tickers": []
   },
   {
+   "title": "Articles by Sechaba Molete and Lunga Simelane",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOam5OWXdESW1jNDV5LXpuTnl3U3ZqZWdqOUgyOWZTdk5sRVhSYjI2Q0tGOU0zdlA2d2dYNjJ3eGpYZGJva0tCWEtqT2phVWVZSEpkSmdoN21MdExCMVFXZ3BoclJVMnV2NGxsT3BwT3Q5cDV4OEZQamFQX05XOEJJOUVjN0pEOXc3OEtWUGdVdmZyUmdWTmhvbFQxOExEQ3hFcFBZU3poaW9iRS04N2FqWHc2QVhaaC1JTUVSdzc3QnlLMjVGZjNmTksxQWctN1VGbzZ5TVZYWGlsT0dL?oc=5",
+   "source": "Daily Maverick",
+   "region": "SA",
+   "published": "2026-12-30T21:54+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Prediction market traders are split on rate outlook for 2027",
    "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
    "source": "CNBC",
@@ -119,12 +185,30 @@
    "tickers": []
   },
   {
+   "title": "SA’s Agoa status: Watch the tariff, plan around the rand",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMnZNbnRQblRhMTdaTUxRVl8ydC1WTllGTnBhYi1TU2EyZzlGQUpVdmFSTVNLQ1plUzR4QWJvZ1F2bmdRaFM3YjgyZEl0M291VUV5SGQ1YVM1Q0pPSkVabHR1c0xKbkV2NG92MXJFUWdpWUM4NWtlYTg1RHVIajQ1cU5EOHh5dEZNanB1ZE90bw?oc=5",
+   "source": "Food For Mzansi",
+   "region": "SA",
+   "published": "2026-12-30T21:46+02:00",
+   "breaking": true,
+   "tickers": []
+  },
+  {
    "title": "Fed officials backed future rate hikes after inflation fight ‘stalled’: minutes",
    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e3dd5504-9086-425a-a035-6758547c2489&mod=mw_rss_bulletins",
    "source": "MarketWatch Bulletins",
    "region": "US",
    "published": "2026-12-30T21:46+02:00",
    "breaking": true,
+   "tickers": []
+  },
+  {
+   "title": "‘Lift US blockade now’: South Africans take Cuba solidarity protest to US consulate",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeUozN0RMc1BwTHgxZ2gwdHlxcXhSc0kwWkFmOUZqMjRpaWN0c1VNSS1NNHpxQ1VGeGJ4clB0UmdxUFNsdDZtNnVZMUZOVXpmRnlsMXB5U1Y2UGVNcVk3ckR6NHNKazl5NUxqNEN1M09uR191ekhkZWtKb0VxcU1nQWkzT080LUwyM3lKek9rc1ZCV2FmSTVEUHNnZzZEX0xYS21oN3dib3FOY1VwMEhUag?oc=5",
+   "source": "Daily Maverick",
+   "region": "SA",
+   "published": "2026-12-30T21:44+02:00",
+   "breaking": false,
    "tickers": []
   },
   {
@@ -191,6 +275,15 @@
    "tickers": []
   },
   {
+   "title": "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEtyeVZiMUFPdmE2Y0tveHhZNzdETDkxXzRya3pJejhTWDJibUtTX3ExVXI5S1lydUUwZnFIdDVtLTdGMk1ydU1TWEpWUTdKWFBGYjlVUG5MSmV0N0dtSkxUaXVtY0JyaWZ2ZFFwaWpPNDRHVlN3TjZwNXNHdDBDcVZvQWVvNWNydFNQSnM1Sjh6Y095Wmx6Nlo5aFoyOHZMM1JjQ1FCYlprYmFpUkJqdWJHc2s4dw?oc=5",
+   "source": "Kitco",
+   "region": "FX",
+   "published": "2026-12-30T21:22+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&mod=mw_rss_bulletins",
    "source": "MarketWatch Bulletins",
@@ -209,11 +302,47 @@
    "tickers": []
   },
   {
+   "title": "Graffiti with a message — Bay artist turns activist to spotlight GBV",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRTFSV1VLZzMyMVE2aTdMRkJwQnNlcWdhRTROdnpBRkhHaDJHX2lXeXYwa1YtTUJRQVprT3BkcXg4eTY3eXBrU3ZqRFFuTHZ5WmRkdHFmdTlnREotbWFMVi1PYmptdzR0aHB0V2V5b1p3UkhFVmVWNFJrSnlSWmMtUFF5amh5TjBMU1p1SVNCQUs3VjdzMXFtaWhtNVlpQS14RldwVlFpX0xaUS1pM004dUY4U21iYm9WdFE?oc=5",
+   "source": "Daily Maverick",
+   "region": "SA",
+   "published": "2026-12-30T21:18+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Missed Sasol (JSE:SOL)'s 90% Gain? Here's The Bet Holders Made",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRERsQkFxUERMZ2R2bmY1UEE2VXhHbmJpc2RINlBtdW5iTDk5MGs2TGMybXlfNzVrR09TVUp1bmhZeVRyekNFSGRLc2cxNDYtMjlCX3JYTjYxWVRrZUdtZGRJYWRubUpwREJHSmVYY25KTnlvWmQxZ0tiOVBPaklZaVA0Y0JONTFTMk1vZkQzVzNtYkVKSDVmdWlZTlpfTlg0dlhYaHRyYjJ0cEZQLXB2Rm5mdm1WemVVeG91TEZHVmvSAcYBQVVfeXFMTk12bU04R2g3SnplSF84Wmd4aXpEb2htVVo2czZSZ2FreDhyWHgwYWJBM29DS2F0b3BnRXVid1FwblhFRW5XNGtPejJZTHJ2YmVWMk52SmRwRHhlczVHY1NVakJGdXc5aXRaVzRuZ1hPS2pQVlJWTnpuSDZoWVJkWmVyRlRuT0NNS2VRNGs5QWh1aU1HZVRRRzM2TEM5ZEZwRWFJNDIweVBQQVloTXFqc3Z4eXFjc2JVWXhXZGExS1RRNkRYQzhR?oc=5",
+   "source": "Simply Wall St",
+   "region": "SA",
+   "published": "2026-12-30T21:09+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold Price Today on December 30, 2026",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdzRlZzl0dXhaRDJqaDRnazEta3piVk1uWDVmSU02TjdCbUJ4N0hTZUtrN0RPN011aXF2R3dtcGZpTV9ZZmFzd0tPMi1SMTJrMDVSRmNTbVAwRjNIbG0xeVU1QVhIcWZ6SXdCemdVTUhwUEFTcng0SFh0Y1NoY21HNE1kRndqalRHampScVNwQzFVNG5MWWYwVXlWcUxfVW1CTmU4?oc=5",
+   "source": "USA Today",
+   "region": "FX",
+   "published": "2026-12-30T21:09+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
    "url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "region": "US",
    "published": "2026-12-30T21:01+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "South Africa Seeks R12.8bn to Cover 2027 Student Aid",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWmNnMlpCLU52c0pqMFFhd29vaGxvQUkzX3Q4NXhJRHh6RUtfREJWX2hXZGs2X2JLeEVtMzhFOGpGSVYzLVRVQTRMTE9yZWwwc3JZTFE0U0cxUGhYeWFCLTllYWlKWXFtZ0pRTURMTFo0WTVvaTBWOC1obWJLSTkwRjNGWldIN2tNSFkwNVMxTTVhZw?oc=5",
+   "source": "Briefs Finance",
+   "region": "SA",
+   "published": "2026-12-30T21:00+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -224,6 +353,24 @@
    "region": "FX",
    "published": "2026-12-30T21:00+02:00",
    "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "The JSE’s Best and Worst Performing Shares of 2026",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORHkyVFNlZDUteFZ6MkJRTU9vek5oNkktNEhGYlE1bTMyUzFTT29lN1dSVzkxem9HU3cyOXJiV0lOOWFVV2xZVWs1YXNuVUZjNHljWFN3QmdwWm9oWEpwNkhCYUZZY2lQRmFlYm5zUkMzNnhkU3I3b29CM0tQV0Z2V2ZPalM1ZmZqcWNRMzNoRzR5azhMSVZjcEdubUh4Sk1uSFhJ?oc=5",
+   "source": "Business explainer",
+   "region": "SA",
+   "published": "2026-12-30T20:51+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Rand Slides Past R18 Despite November Budget Surplus",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSEJVZmtnMVFaeGJVSzdsdWppMENRMDNnVTFDMDNHWU5GZlpXTlV4dmNtS3BVWmU0c2tELWdOUUQ1THVaNEFNLWY4T0hHQ3pvMzlCLWFxV25YUmp6cWJac1FxWXFLTnVoV3d1YlF3Ulh3ZGxNT1ZHOVNPSDR2cEpjdDgtekFEVEhsbDVjQ1NvQTBhT2c1WFl5WnBvV2VJa1gxcHFyZUU5UQ?oc=5",
+   "source": "Business explainer",
+   "region": "SA",
+   "published": "2026-12-30T20:49+02:00",
+   "breaking": true,
    "tickers": []
   },
   {
@@ -245,6 +392,15 @@
    "tickers": []
   },
   {
+   "title": "Nigeria’s central bank expects economy to grow by 5.13% in 2027",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOE03VG1WYlB1MXNkYVNvb09rWFh0TUpQZ1JSQUdrUTNxdmEtd2FiTHlfTkpqMGFlY0hNY19Vd0RFMXFQWExzZ2VsMTF0ekI1a24yci1jMU9IdVlLUmxQSW1jdGpZLV9OcmVEM2hnZHhnSHlHVEZLUlYyR0VnTE9SeGZRMWpVWWpCOVFYc3h4WUctVS1KbFBlSlUyMjFFYlZ1LXJUMTMxQV9RbkRwMEdJUnNBZHpTZw?oc=5",
+   "source": "Business Day",
+   "region": "SA",
+   "published": "2026-12-30T20:02+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
    "url": "https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html",
    "source": "CNBC",
@@ -255,8 +411,8 @@
   },
   {
    "title": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
-   "url": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
-   "source": "OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHRGaldHbHl1Ymd0QlAtX0VSbTVOMTVBOURpcFpEVmFKV3d3ekNtVUo2RFg1SFRtQ1ZTNXRLYkpDVGRrNnN1b3pFZHRFQ0xxclpheHZnS0JsSEVJZjdVRVUwY2NHTjFCdVA2WTdoWXBzZ0RLbkNrOVNueHVqWWt6SlZVQkxydnVwc0w4aXpwRnI0UGh4aXVyV2QzMU1od9IBowFBVV95cUxPaVRTTXNsVlphOHVEdGpHTHhBOXNmRVNYY0NnSVBDQmVCNlBIemUxYjIyeWdYUmM2S1pQakRaTWhGWHV5SzNnRVg4eGFlRHpYNkhKTjlCX1hjU2ZvRXZhYWRxckRqUEN2b0F6aTcybjR1UmRiem1YR0lWOXRkNkRpbUJCemFNRFpucGhKMU5HMHhfRk5wdXlDVF9ZQVBmT19NSXdZ?oc=5",
+   "source": "Crude Oil Prices Today | OilPrice.com",
    "region": "FX",
    "published": "2026-12-30T20:00+02:00",
    "breaking": false,
@@ -272,11 +428,38 @@
    "tickers": []
   },
   {
+   "title": "Gold Price faces 17% annual loss as Fed minutes come into focus",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYXdHM082UlBVeFY0V1NabGR0dTF1RVAzLWVqb3BsV1BhYnNOUGtSSVJHY0xUNDBja1dKN0ZpUEVVeXltOVRQZ296aVlNd0szR0JiQnRfTWpaWW1qa19fSG5WX3NMdXlRSERWNXZMdkJvNU9xMENBLXJaRmZaRi1hOGsxUXg5OG1scUlTWTgwVkVuU0ZoWk9pYl9mMmdvYTREU2FpNnRCeERxUDJPenVSTlcxSVpYRFdydXBBQS1RaV9LMW1ObV9J?oc=5",
+   "source": "www.tmgm.com",
+   "region": "FX",
+   "published": "2026-12-30T19:41+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Restaurant bankruptcies hit record high in 2026",
    "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
    "source": "CNBC",
    "region": "US",
    "published": "2026-12-30T19:39+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Oil Price Slides After API Reports an 8.5 Million-Barrel US Crude Build as EIA Confirms Inventory Rise",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV3FfNy1Ub0wzVGYtMk1LNUlVYnkzV05SNFFzeC0xY21fS0FpR004dVV0c0tYbEN0Qmh2YjdkSWJQNnhfVzdxd1ZMMXJEOFVkMVRhb0xONDdEQ1JTeDhmZmRzc19tRzN6LWRoMVNJdGF5R1NkRnZEUzNkNDVoVFdEVmVUVE5RRll1bjBJeUhjX1FSWTZONTFJUzh1dVdoc3VNVHk3RzV2X080a3FjSVFMQmFHZGJsd0JOUGVkNkVwXzRKLTJTQ0hj?oc=5",
+   "source": "FinanceFeeds",
+   "region": "FX",
+   "published": "2026-12-30T19:31+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQmViUjA2dEoyWWhJYzhBWDlMZ0VOSVZrNHdnV1VWOG5nVnlCdEJuR3E4LTJEaUozZWVPazMyR2tBc2t1a2YwMHNnOGpORDJLTWxBZTdEMUdWM1ZIQ0h3S0lhTlVYemFUY0VrUmlNVjA3SnItUVE1djBzSkMwRF9peTk5VDRhNGVtZVVYVnBsMXdMVXFrMnFCYll6UGdBSXNmUkFwbDBYb0hOWEx3eFRIcV9n0gG3AUFVX3lxTE8zVFJURkU2VVlydWw1bG5OcVlReEpxcU1DRVViYnpNMEZyLW5vWEN0Z25ORkI2QjB6a3pXZzAzT3gyVWFVcDZJRGhNVVZpY1lSOEdaZGR3VHNnR09fVTBvOTRNY2VOOFJCNzJ0bzF3S0dFSzROZl9mMzBSN1N0ZkhhT3Q3ZExOWHUySlEzZVM1MmhCYTVTQzFvOXV1NW5qTDRZMDEzVllQN3NiUjFGUktUM3JsaG9iOA?oc=5",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "region": "FX",
+   "published": "2026-12-30T19:30+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -290,11 +473,11 @@
    "tickers": []
   },
   {
-   "title": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
-   "source": "OilPrice.com",
-   "region": "FX",
-   "published": "2026-12-30T19:30+02:00",
+   "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdThoNmVhcE43Mk5BV3Q5elhoTnFfQzFvQXNpVGpxX1VwQkFsekdpNFJidDd2YmFXWG5OSC1rVFhHdDM3Z3JXNTBtUHZTT2dHaTV3d21sTU5ZcjQ1bjRtX3VTRm5MMzRST2NIZTduMVZRa0dzX0l1VkZ3U1lZaGwwTldYUjlzeHVyelBOaUFGajhFQ0E0cGRTbmJFZGdkd3lTTV9sZTN3MHBKdHFnR1FMVA?oc=5",
+   "source": "Bloomberg",
+   "region": "SA",
+   "published": "2026-12-30T19:18+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -304,6 +487,15 @@
    "source": "OilPrice.com",
    "region": "FX",
    "published": "2026-12-30T19:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "SAB Zenzele Kabili Holdings (RF) Limited Market Cap – JSE:SZK",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yUWJOQW5ZaDllaHdSQnpyd1RMbVIwVkJCQzZfVHh2X3FiSzhPdGRaTXZudGF3aVdnZXNocE5PYkNGSFM0VTFTVEpvbzVfWGlKUmlYd2hXRU9CVzFDaXFDMlFyVUdkUTgxRHpDSVFKa3o0WWRX?oc=5",
+   "source": "TradingView",
+   "region": "SA",
+   "published": "2026-12-30T18:55+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -322,6 +514,15 @@
    "source": "CNBC",
    "region": "US",
    "published": "2026-12-30T18:39+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold price steadies ahead of Fed minutes as annual losses mount",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tUV9DeVFoaU5wVkZyd2FZR04zMWVHdDg3eTJySm5jaWxNRVF2aExZbDFGOVdzUFUzWHp1Z000Uzk3YUtMdWZtNmRDY25WZlg4S2x1eGJPMzc3WTJFTTUyV3Ewdkw3RFVWZWUzaA?oc=5",
+   "source": "Mining.com.au",
+   "region": "FX",
+   "published": "2026-12-30T18:36+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -353,6 +554,33 @@
    "tickers": []
   },
   {
+   "title": "Petrol price increase looms for January 2027 as fuel levy returns",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb3dHUE9WZHpWSXZiQkFIMHBYLUowWVByYXM2blhzWWtLZmhZejlENWNxY3MweHdsajd4NmZxS1R1Qm94cEw2eWUtNzFfc3lXcUVxOW1SS0V2LXdEZ05neS1Wcjg0TDhZUGtnaVVSYUlfaWtlQnVkUUY2eFRUZnFkNzU2bTZLYWlqSHZRQ0xLbk9IQzlRMFBqdExaa1czZGRrSzh1V3Jjbw?oc=5",
+   "source": "Bona Magazine",
+   "region": "SA",
+   "published": "2026-12-30T18:07+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Oil Price Predicted To Stay At $80 A Barrel In 2027- Report",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVG1BT3VMdjdNR3lXSXljY1RTMGxGdTJIMnRiMm5lLVpTTk8yTkw5VlFBLWpCRG1SWnRaQWtMeS1NQ1RLRmFqb3NnUGVqajlQQktOMWo2UlM5ckE0eE53WEc2ZWdZQ1BYNnhHV3JyMnlSWFd3M3NvSVEwN3NjcDZpc0hQcC1BTlE?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "region": "FX",
+   "published": "2026-12-30T18:04+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold price nears one-month low as dollar firms ahead of Fed minutes",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZDZocEFUNTdrSU42NW42cEdsYzFwYkhTMDVudWlpZ3FBUmtpM1hhQk1uNkdnbnNGZEtMc1NtZVJXanJlTkkza2JNa3JIYTBOeXM3WThzX08za3c5YzZ3Tk5yUXZLSEM0T1RHOWg3M3RkQjRoSkI0U21UQVJTNFVUTW1lMi1nNjRLSE50VlJUdjdXQWdDSkJrejdSVQ?oc=5",
+   "source": "Mining.com",
+   "region": "FX",
+   "published": "2026-12-30T17:59+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "US Petroleum Inventories See Major Growth As Year Ends",
    "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
    "source": "OilPrice.com",
@@ -371,6 +599,24 @@
    "tickers": []
   },
   {
+   "title": "Iran’s Behran Oil posts record $48mn month as engine oil price controls lift",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNamdQcGxBMXNjYnJLWG56Y0FfQ3R1M0lUcnFwOXlSQzZlV1hHS0ZFRExaNXFFc2V1ZkVWZFEwYVNkLTNpbU85T2NfSHFPZUFPRlgxcHd0WlJBNHN6OWZIaDc3NDRKU0FYZlMyYy1vdUgxRGpDc1pPS0toYTk5MkxPYnoxanFpOTE2VnZsZDVCTjNEdXRja0ZQYkFJWERjOTFYVjNBZmRn?oc=5",
+   "source": "IntelliNews",
+   "region": "FX",
+   "published": "2026-12-30T17:42+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Rand closes in on R18 per dollar in year-end rout linked to Cuba, Fed",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLVZOWjR3TUpWb2FqNUZaT1B6clZ1NlFUamFKYVk2V2N4MWJPaXJnbWNZZ2Fhd0ttM2d0Mmk2VXBUT3p1MmVnZEFHUUZfUkFWcFNkRTR5X1ZRUEs1OEJ1MVREQVBwQVZQV05VZHl0Zl9OaURpRVRJbDFUUFJOeHl5MmRxVG1TcGFRMjBpbV84QmJpOVo1c3IwODJIZ0wtTEdtRXlDRHBCRnFYT1hfbl9PZVdfSDRKcVJOOS0tdjdwdXU2NURzd3lwdVl0dmxhRGJscEw2ck91N0VNc2JuR2ZxTWx3cw?oc=5",
+   "source": "News24",
+   "region": "SA",
+   "published": "2026-12-30T17:38+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
    "url": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
    "source": "CNBC",
@@ -380,11 +626,38 @@
    "tickers": []
   },
   {
+   "title": "Sasol shares slip over one percent on the JSE",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42NWZwbkRWS0hZNlA5M29QZVZxTlFQQTVzaW44ak9HQTA3X2VXODVPckhzOGFqQ05idVppa2NZSEZVcTJoZnpWXzNWZVgwVUJ2RXRKTzVOUEFQYVAwYlFaaDlR?oc=5",
+   "source": "재경일보",
+   "region": "SA",
+   "published": "2026-12-30T17:30+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "The World Cup-winning Springbok captain who turned a security company into a facilities giant with 9,000 employees",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ25XZ2pxUVR4MVREa3E1NXhVdG5WQXBXRzRQSGZ4UkxKblQ1VUxDaU11cUtoaUwwa2JudzlvWjFVcWR1NjdxRm1YenB6Z0dsVmFXZVRYdGNrM0VVSHFqWEw2T3ZLblNHb1ZJTVAxTVJ3MUw4dE45UTNWay1GVW9hWUFuMDR2VU8tbklLZ1NDOUpEaVhwNmkzbWcwM3IycmhtZFJQX3d3bEwxS2tYVFJtcVgyRVFBQkxOMmZNR3ZIbzMtanltWElhZW4tMXotYXJscUQ5OUFZbU1ZYVNyeV9hN2N1bm5KMFBVa0M0dA?oc=5",
+   "source": "Daily Investor",
+   "region": "SA",
+   "published": "2026-12-30T17:30+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
    "source": "OilPrice.com",
    "region": "FX",
    "published": "2026-12-30T17:30+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold price forecast: Rebound faces resistance at $3,570",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMlJIOUFJWHZHSTB5cE40UUMtUC13T3kyelF5R0U5bm1GcWFBc3dyUnJlcDhaYnNGQm5TaGdTbXpQRnJzQVE2Y0FVZkU0R3VtemZHVThOcjhnLWVNZW1PMzUyOWVsRjZXclhyMThUd01INmljYTI4NnZiRWs2am83MmNMd2RYNVVYdVdBZlpxNy0yOGdqWE9GZWVIeFFrbjBkUFE?oc=5",
+   "source": "Traders Union",
+   "region": "FX",
+   "published": "2026-12-30T17:21+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -403,6 +676,24 @@
    "source": "MarketWatch Bulletins",
    "region": "US",
    "published": "2026-12-30T16:52+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "MTN, Telkom extend takeover talks as uncertainty hangs over proposed deal",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbnNmUDNCLXBZbUhkeF93RGcxNTV6Y3p3SmhkbHBoY1JlUDJOeExoUWtPVUxaaFp0dVgxTmRmSm1IZ044WWlkZXpQZXg0Y3daRllTYkh2S1ZQRi1wbnFoeVNyMEJNLVR1RFp6MkxidjM1UWwzVllrQnd4NnZuRTNURG1QNHNqelB1SjJJaXZib0RWWjVUSUNwc1YxTEk5Y2lNcHhrOUEzRWtzdE1nZmJrXzFXLTV3WnFKUU5SZzVKTEw4RWxaSFE?oc=5",
+   "source": "Johannesburg Sunday World",
+   "region": "SA",
+   "published": "2026-12-30T16:49+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold price today, Wednesday, December 30, 2026: Gold prices dip below $3,600 on strong dollar, Fed expectations",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSlhDcnVXS2tsZE52ekxqZ2xXMWRobGxqNzZBVXFxZHJyZG1JTlUzX0JoTEpoUV91dGFacUtHSmxEcGNBcW11SXZwVVAySmIwLUhvb2VQZGx6eThuVmVldzBGNjM3ckVjS2tLaXNKamlUdXN4dlJsaDBKZ25YNXhJYkRIMGJYSVotSmgweE5IN3lIclBhUHV1VWhMWS14Y250eDBuSGJ1ZHJ0aHhXWUpiOUF3VVFMODVyUVZ6cGxSZEpYT0gxcC0tOVhNRl9hTmdEZ3AtV3A1TzlqLUpfcU5meEpBV0Jiekk5b2VyS1U0cmpvVWVUb3lCVUoxY2M2LTVRZ3pPQkFNY0ItcmR3?oc=5",
+   "source": "Yahoo Finance",
+   "region": "FX",
+   "published": "2026-12-30T16:40+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -452,6 +743,24 @@
    "tickers": []
   },
   {
+   "title": "One staple food made R70.16 billion for South Africa’s economy",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYm9mSkJDZTZSazdJalZJME1vdXV6bkNUVGNZTDMxcHR1UTJQVldwMVFVUE1TN0tfWGJ2dnZSY0IyU2FlTjdKQy1Yc1J6ZS1YazR6MXNXZmxiSE9QUHlvRWhuNDljNzUzS0V6bVo0TVEtcFJaMUdCcWJvMU5kUF9BeDVEaUg1eUpVcWpDeVN6RTJfM19SUmtGSnB0bFMxbUp6SHMwZVhKWWdkOTJh?oc=5",
+   "source": "Daily Investor",
+   "region": "SA",
+   "published": "2026-12-30T16:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold price prediction: Bullion rate falls ahead of key US Fed interest rate document, what to expect on Ne",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUTV0b3NSNUJYdUNQZjRGaDNMMWtaYU5ESlhWaENmSUh2bnV6MFV0ZFlmaXM0czlhUTh2QjBMd0pEMWR5VzhRX0tIcWdLWmJWYkNyaTBhbFpvSXV3Rjc5VnhCemF5dnRfTGYxc0gxeXFpaG9qS2gwQkx1MDNvZTRTSDh5bFNmVWdMRlRFVVJoQlJZajdmRTl3VkdtSDVoRmQ2YXhfLUo0TXh0RnJVTVAxbFRIMU9hUHVienhubjFJMVVydzBSQmxzQkUteVBNaF9yb244UHhFVzlPRERnOVl6a21NVjZVMkg3YVBVdjV6R2hLLTRFV2pJMERHZGtENTFlT2pybXN1QzhLbkp6bFlkRnZB0gGXAkFVX3lxTE53SGhCdE1XeFJUZktTWFp1NWMxWER0VnJrZEtYRkoyTnZvVnhXenFTTkx5QWRKenVwSWV2WXNydXpfQlB2QWdvb3VMMGJFazM4bV9LdktfR1hsZmdac0FMbWxKUkZwNlA0NV9YYm9ZbFJoR1ZWT1FWaW00TGtNczlpamtPMGJLR01ZdTRkVS03bGkyQURZVVo5am1fQ3Y5bTBTR1d6eVRrYzZVZng4OERYZEZoU29EUW15bVIyWHJKMWZheUFiUTZWTjFyUWVsVHpMNHI3aWhMUzQ4dTFpaFF1eGtZRHJqTFE5RGR0MGk5amlSdzI3WVlsNDVFOFFKemx2N2JzYjRpWGxkYnpOQ1prMF9jQkhSSQ?oc=5",
+   "source": "The Economic Times",
+   "region": "FX",
+   "published": "2026-12-30T15:57+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Economic calendar: We’ll learn at 2 p.m. what’s been on Fed minds",
    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
    "source": "MarketWatch Bulletins",
@@ -470,10 +779,10 @@
    "tickers": []
   },
   {
-   "title": "Gold falls to six-week low — follow MarketWatch’s minute-by-minute live coverage",
-   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=41db513c-2b1e-449c-94a8-2b79bccc9331&mod=mw_rss_bulletins",
-   "source": "MarketWatch Bulletins",
-   "region": "US",
+   "title": "Gold Price Resumes Selloff as Strong Dollar Caps Demand",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNalcxaHVXLVZsdjJhd0dPNFNWcjlQZTRVbnBsa0lJLW9HdElhMVBOTThvRGhYZW1pOW1FM0V5TnUxdTdEWW1iZlRtNmVLclJZWXY2NVVSRFhpYVFCVHN0c09aT0FMWFlkRVcxS0M3SXpWc1E1NlFIblMwNjYyMmRsQUZGR0RFNzIxU0YxdlA2ZERfT3ZkQlg3SGtNWjRqMTBpUEk3cnoyQmN2dw?oc=5",
+   "source": "FXEmpire",
+   "region": "FX",
    "published": "2026-12-30T15:43+02:00",
    "breaking": false,
    "tickers": []
@@ -515,11 +824,164 @@
    "tickers": []
   },
   {
+   "title": "Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVctRUFVM1l4Z3VNRnhLZVN0dV9KMENjZW1wWWo4eXJycklOLTdJSkJNSm9qbTB4WDB5OUFsaktnUDc0V2JheDl0eUZoZk43bVpCMjhSTEFJeXNpeWhlc1FhZnhvOXN3Q3B4R0ppbkM3ZmJreFpEbUd3Y3A3WmxTY2Jla1RzSXUwekdNV1l4bnlZOEw3bG85TUt2S08wRm9FNkNlajRR?oc=5",
+   "source": "EnergyNow.com",
+   "region": "FX",
+   "published": "2026-12-30T15:20+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Traders Place $430 Million Bet on Lower Oil Price Before Trump Ceasefire Extension",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR3RlbXpTT2QzcHE5ak0yX3E3Y1hTQ2JPVlhTeXNaNGZIWERyQk94V3E5V3NPOWtxVDdWX3NEaDB6dmVkR1YtRjlGWG5Wby1wb3BVX2hZbFBVUV9Ob3VVZ1NkalBFaUN0RXQ4TF9mMlc3LVlDSFRxSmpOSUFlRFJpaHlKTWVvVE1kYU9uY0NEdFEzWjY4MndIbEY5Q05vb3A1cGpTemZTVmd4S3dkUmFrUHNn?oc=5",
+   "source": "EnergyNow.com",
+   "region": "FX",
+   "published": "2026-12-30T15:16+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Naspers (JSE:NPN) Stock Looks Below Fair Value On Earnings",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYnBpb1hmM2w4UGJvRF9DVDVpY0pBN056VzR2eWFYOHhuTUJTT1dNeGJsM25CVlNBcURXeE5XT1oyS0lVamhVTHp6dDVXMDVIMWpjZDBITUF2YU5xU1A2UTIyRkJPLThSRVRfQWxmazNsaXI1RS1yWnI4YjRQd2VjR2U5NXBHZEZXMWtUQkVjSV9saHJiQXVKRjhYMW5EQl9fSW9yTENUQVJ1MlFtdnJMWGFDdTJ6RGhiamdoVmtDNNIBxAFBVV95cUxOZFk3bFROZkwxenltQnVKbUt5dmZSTUZaUktaVDBaaUV6M3FYOHVTd3ZYQTVkSld1YVp4MVc2ZTNPQjFZR2tIZnJNS29TS0VZNlJZdnVrR3libDc4blVmOFdPVkQ2Q3BsZEJuWkdMYnRKd1BLVzB5ZF9Hb0Z1eVZvYVlrQzRBclZiTjJEbEw0V1JfUWNxdUIycnZiUi1vVVA1ZlRiWXZWd2xYc3UwNGtNeDJYODFVMGZJUTl6ZFVzS0VjNzBl?oc=5",
+   "source": "Simply Wall St",
+   "region": "SA",
+   "published": "2026-12-30T15:13+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "South African rand steady in thin year-end trading",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSldJVFNpRHdjR0FTVVprV2o3aWhQYlNfR09JUW12Q3dqZUg0WXVHUm1RS3dDWTZWOVk4RkRXTXVhZkFiVzZhZG9lbUxsdG9MSEFoNWdfdzBEenVubzBnWXlsYzNBTnJvOEt0dXZQRWJtOXkzWUYyMWRwbHZETTZ6VzJKUzFuam1VNG9oMXltTmlOMHRuM2R4VURBakhQak0?oc=5",
+   "source": "Reuters",
+   "region": "SA",
+   "published": "2026-12-30T15:10+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "US EIA Hikes Oil Price Forecasts Again as Iran War Drains Global Stockpile",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd3F6aVU4bkozOGdsLWpJd0FfdHdGbERtOUI1dW5EcTdGYy1kWUNYeHNMRGZsUnVOa1UtdjB6eHAyenZLZE5CM1c4d01YcEptTl9GSW5CNkZTbkJTZW5RanZQVXpkVkEzNHlEVkhIeGdOQ280dHBQZG5Yd1JqaWwxNVc0MEttc3ZzMW81YmRLUFFlRzVORjVCdE9sdm5abDNIaU1EODZHQQ?oc=5",
+   "source": "EnergyNow",
+   "region": "FX",
+   "published": "2026-12-30T15:10+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcHZRN084Yi1HQ3FZaFhSdW13aHBlY24ydGRUU2dBZ2RZaHR2eUdqTnoxdWFFaU0yRXU3RGlTM3RoWWVMYWp6endwcW9ZZ0p4NHl3Wm1HUlVQOFI3cXhTTWxDLThIXzNLUDlzWUtrRmRXUjM1OXNJQU5lRERnWEt2QmVmQ3ZEVXZadWwwVXhVblhEaUlaNmJLRGdkY2ZlWXFPV0tGZE5YYktWQmVhQ0l6a3pCRy1fcVh4NUY5a3g2SVNMSG1sRzlsRTR5NWdDbUlqM0tV?oc=5",
+   "source": "pv magazine Global",
+   "region": "SA",
+   "published": "2026-12-30T15:02+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "AGOA ends 1 January: the customs date that sets your duty",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYVFTSi1MbkIyZ24xdXFFTjcyN3E2VUIyR05UNnJLbzRqRmxucDlIU0RRMmFUMjRsTXJ1bkFoYTMwZ05NQjJxRGZORjV1aDl6SGhWbXRfejNHT1BHRURvNDdHelhjc2N4YW5VSXdLLVBPMWpUbVpvTjgtcExuaTUtMHM5NHA3MWNLVmRUWV9TcmN1ZGNLVGIwd1NvU05OMzFwMzM0UjZBazBMalBPTGQ1aHY5S1pkd2lXa2l4dkNCcHN4TlZoeU5KdnM4ZndLSUFGRVpuYThRTFl6V21NRWc?oc=5",
+   "source": "businessnewssouthafrica.co.za",
+   "region": "SA",
+   "published": "2026-12-30T15:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
+   "source": "EnergyNow.com",
+   "region": "FX",
+   "published": "2026-12-30T14:50+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "European gas edges lower near 4-month lows yet caps best year since 2021",
    "url": "https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274",
    "source": "Investing.com Commodities",
    "region": "FX",
    "published": "2026-12-30T14:31+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "South Africa risks being used by terrorists to raise, store, and move money",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdnlrUVU3Tm1KeUpfalB5UTQ2b3ZNOU1uZkJscFEtUl9OMXI3X1R0SFZCaUw4SlM0bTA4dkhhQU55elFZbzZia3ItLVNINzJ6SU9pbS1aMGZPT0UwNTlWYUo1Q0ViQTNrX09SbGE3YVVFUVRCakhXSE5velZRc0tOX0RSUHpLSktnZ1daOGp1ZmhlN3RPSl9nRFJyUzgxMlVjenMta01raE43R3djMmVYSlFsU2NDRjFTV29Wcw?oc=5",
+   "source": "Daily Investor",
+   "region": "SA",
+   "published": "2026-12-30T14:30+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Wiese adds $240m as Motsepe loses $328m in South Africa’s billionaire shake-up",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSzZzUUw5MExxdUNzNjB0YVpaVjNZeWt1eUhHbVVLSXhjeWxVbGdFbEhHc0VFQjUwalV4RTBPYUE3MGZoaGlhZFVja05uNzlIZEstM1JTRU0zdk1GNjU5T1I3Q24wSDdHOF9zNDBkYWdJM21CLVpwS0RpMWVidkNhMWJQUFZiSG9JZHY2QjlnT2MxWFUwU1U3a3ZNejlqQ2JMdFhMUnJxOHhXWV9tVjV1cWVfSEdOQUE?oc=5",
+   "source": "African Insider",
+   "region": "SA",
+   "published": "2026-12-30T14:29+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "SA exit from AGOA may be less painful than feared – but the rand is a big concern",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYmtGYUNxaGxLMktVX3VDS0V6OVlZZWp1ODVxTW1YOVhuWjFPMDROV3ZCU2x2aDVXNUVvemhPSlpKNWRKYjdseGZ2SFdJQzI2SXBGRzJhc085WHNSUmlPRnhlMGNaNFFtdXBfT3BXV3ItVkMxRXhxR2JnQW9SM0ZKR3l0b25nNjF3T2lwTzB1aU44VGVjR2FNS05QZDA1QzE1a3Y1TVVtTU5kS25OYjJPSDl3ZWJzZ2I2SnN5ZmNReFMtajBhVW40dg?oc=5",
+   "source": "News24",
+   "region": "SA",
+   "published": "2026-12-30T14:24+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "The safest place to live in South Africa in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdExmVnY4d0FhbjhsMXNqSmpIVEE4UUc5dy13Nk5kcnBDSGZVSXBYYTNvdzI5WWhHVGFfZnJELVFadWVNYW51Rm01SXI1VnRHcm5tY0RFOVgxcy1nRV9YdVVFRUxMOXM4T280ZlpwSzNkandQTjN5Nk0yU1JNdklkWkN6QW5Ua054Q3E1Z3dMaFdfRlp3dEV4RW5sWTBFSGM5RmIwUS1FLUE?oc=5",
+   "source": "BusinessTech",
+   "region": "SA",
+   "published": "2026-12-30T14:04+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5",
+   "source": "EnergyNow.com",
+   "region": "FX",
+   "published": "2026-12-30T14:02+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold Price Forecast: XAU/USD Risks $3,535 Retest as MA200 Rejects Another Rebound",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHdWVkxhT0dES2swQ0MyZHBWWWVKbWVkNXVVY0xKYm9Rc0xXdktXZEtPaHJ0QTM5OWE1NzRfcHNBWldSTlA0ZzJzZjdfNkJDazFKcktQeW11WFdCMFEtclliMmJPUVRHZ1JwR0d4Rm5jTk10WVlfdjIyLXhWTDdTZVc1cGpSQVZYZHRzNmtwLThFZjVGX2xDekZSUl9CSHRBMzY4N0dtLXRTajF4NEpPVUZn?oc=5",
+   "source": "Brave New Coin",
+   "region": "FX",
+   "published": "2026-12-30T14:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Brent crude oil price on Dec 31, 2026 at 5:00 PM EST",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcldOaXFJSDBCR0E2T3RZTF9DcE5neVNqZ2pTSm1QTjFJc0hxY0t0ZzdyZ0VUMm1MR0N3a05Pc0kweVhzNS1UY3NmRkNZb2s3S0lhYl9QZERhMVdJRFVVRy1ybmRpZnllMWhMZnVBM2w5UjRHTHV4ZkRHcXNsZGI4eWFwVkNQaEgxSTVkLXdFWXRoQV9YQ1p5TWFmdmt6T2NGN3laOGdRUWVUeUx3SFdSbjVRWEV6Mko0d3lqWF92eWRWOGM1aklHM0RfX2ppb29KaHlCdE5B?oc=5",
+   "source": "Robinhood",
+   "region": "FX",
+   "published": "2026-12-30T13:52+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Municipal managers face criminal charges over unpaid pension contributions",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWJWWDBjSGJudHRkazZ6MHFuYV9UaTZfNFhJaW8zY2RpbWVubmZJQlAyMXhVMFhndlpxWUxvVjk2MmlOVDJTNDFnSzFvRTBfenhTUjlHV2dIbUpiNS1ubVRMNE1DallRWHUxRmVlaURtMFJpeGdTQklfN0c1Y2JiR1JwaVl4UzJEUHNmeldVSkhCM3VlSnFqZXdwb2RGWUdpaFE5NGR2aFo3NFJSWTlv?oc=5",
+   "source": "The Citizen",
+   "region": "SA",
+   "published": "2026-12-30T13:49+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "JSE All Share falls 7.33% as Sasol and Aspen rally",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV0FzWldXbXBpZks0a3A4V1VJaW1ZV043eTdNdHpkM3ZLZC1tdTQxZmJxTjBjcnVhTU5YcmlIUnM4bk1LZDJPMjlVYzJrYVVxYVB1UXlSWmQtY09UeURfODlOSFVPcHJWZ1hBYU9WUEY0OTdiVFl3cVBpTHMtMnlyeWs1bHVkblYtMUE?oc=5",
+   "source": "Traders Union",
+   "region": "SA",
+   "published": "2026-12-30T13:41+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -533,11 +995,65 @@
    "tickers": []
   },
   {
+   "title": "South Africa progresses gas-to-power procurement",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYjR1RmdWb2NQblUzd0U2LTB3bnIwN3FYbkNJQ3czYzcxS2hmUXdueHNEbE1LeUl5WG1vbnlxOWpvVUhXZ2Iya09CTF9OUlVUYlZhbWdIcmJlcW9rNkxucThJUGdEMHh6bjFPNTYxRmttZ01YbF9meGhtTkxHVnVlVFMtRUM4NE9XN1pHR3BmYXh0Z08xWGMtTjI2TQ?oc=5",
+   "source": "African Energy",
+   "region": "SA",
+   "published": "2026-12-30T13:18+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Cuba is small change in SA's trade books",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMlhPT1djWlFxOGI0MUZjRVJlTEszdmdiejBiX0FkbHh0bjVwSHBzVmMzbXpma1p2akx1UnNXa1V5VWhzZUMyQ0VFVGU0WU9rSWN5NFN5YkxDUGFEbTIzMEpsREh6dk9jSWQ0TFdlTl8wM0xnNWk1ZGhvRzFjdHhaRmJSbWFWX1FlVTU4cDh0bw?oc=5",
+   "source": "IOL",
+   "region": "SA",
+   "published": "2026-12-30T13:11+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "South African Rand Holds Steady As Investors Await Key Economic Data",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVC1XU2NLUC1sZUFLeFU0RFZHMm1UX1JDYURPQ29FNHJkSFZ2SjlZY00xakR4aEVELTRwZlphRVpJa2hSY3NSazBUSWJFUWJzaGUtV2Y5Zkhub1lUMGdrRUFKM1c3QmtSR01ZcGhiZzgwSVVPczNTZ0MxYmRwUnAtTThQYURzWDItX2R5RUpuMnBPdVYy?oc=5",
+   "source": "Arise News",
+   "region": "SA",
+   "published": "2026-12-30T13:05+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "The 62-year-old South African company that makes the only product of its kind in Africa",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMmhnRE5GQ3ItM0ZiOHlFaV9qQjdKZFNJOXJ6aWlJQ29mQ2NpRTJVOHBaZ2dkM0RhdUJxbUdESjlVREtjT096MFJDNzAtX0RaNE9uQUl3UlhCS2hCVlVsR3FERC1tS0sweDJrUEVubGRCTjZhYkZUUUxuRjN6aFF4T1BBV3ZDVGpkVkRhYmI5Wk81ZnZqa3JrWExWY1FmTDFxYkNXNmxJN1F0Rk9paGxjd0NNNDVqUDFDNVl2c1FvMGRvRkc2N3BmUjh3?oc=5",
+   "source": "Daily Investor",
+   "region": "SA",
+   "published": "2026-12-30T13:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Rand faces fresh pressure as dollar hits 21-month high and gold slides",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbjR3N0F2SjBpdVdwWHd3V2NZVXA4cTJjTnhqSTg1ZU5qdjhNdVRjbk5tWjBydHNLWUctOTJaR1padFBXaHpuOXlsWDBEUlUtSGM1UE9YU21XQ2w3blJYWjV2WDJLMlphWHJoSHFPcDRLUFNlLUhQSTBpZFVJYTREZHpoNVVsb2RMMjBEeDBxcmFGel84dzFkbFJILTNlaUNhOWxYTVJqZmgtU1VaZHNzZw?oc=5",
+   "source": "Cape Times",
+   "region": "SA",
+   "published": "2026-12-30T12:58+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
    "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
-   "source": "OilPrice.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0t5Vm93S3ktcEt3ek52dkxRSU9taENZSTN3S05RWHVHVXBwSTJtTHA0UE95YUQzOHVuX2RDanVOWFVma1puX0pTOW91bDg5VG5pbVlaYlhRbnNVLTZqSnVTUzhMOXBhVWxvR2tnYWxFcFh5SE9wVzNJZUx4Z0NLQ0NHYVZZYWM5MlYta1I2R0xwLXg2b2Y0UXh1RlVXTzlRdjkzRVFfczRtaHlSUXZod2MtX3FwV3RIQ0F4Q0hR0gHDAUFVX3lxTE1MNUFlWlZtMXJHTDhOQ1c3cXJWbEY2NXVvVnIxVUJ4OU9ka1FJWFo3bHRpN2hYVFY4c1J0NXF2MjZJbHdrVVZ6ejM2UzJyaG9yRkphNk9kY0lROEh0aXlHQ2Z5SHRONWRCY08zcjBmamh5ME9sM2JmdjdzOUZ1dmJNckpmUzdUeFNCUGlIY0lxd01pdmVlNjlxVTVFeDF1ODVoWmZuRHRDRG9ITXN2WGxkZHFmYk5uakUxODF1MjhBV1VTbw?oc=5",
+   "source": "Crude Oil Prices Today | OilPrice.com",
    "region": "FX",
    "published": "2026-12-30T12:45+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "No money left at month-end? Nearly half of South Africans face the same problem",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdmttRUpuUC16cW5yS19tbjZSVlMxUkFPcWt6MkhfQXkyNzRfZmcyVnltaDRuVzk1b011OTFUdG05UEFaUzJucDN5OW5xUkRFeHRSc2Y3VDd5ZDVOUU5Rb0JfQVBqOFp0dkh3TkdqY1FvbHdaRGx1QmZTckpNNHpsN0xHRHU4T2VHOGZnLUFJVmFmZEllU2d6MFVhaGVWWlRsbDlZMlRhTEJxdGNENE5wN2I2MGU0MHc0?oc=5",
+   "source": "IOL",
+   "region": "SA",
+   "published": "2026-12-30T12:40+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -565,312 +1081,6 @@
    "source": "CNBC",
    "region": "US",
    "published": "2026-12-30T12:31+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Iraq says progress made at prime minister’s crisis talks with Iran-backed militia",
-   "url": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-reaffirms-commitment-to-weapons-agreement-with-government-amid-tensions-5106960",
-   "source": "Investing.com Commodities",
-   "region": "FX",
-   "published": "2026-12-30T12:24+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Moderna avoids $1.3 billion payout in Covid vaccine patent case",
-   "url": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2026-12-30T12:17+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2026-12-30T12:13+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Tanker hit by projectile at Saudi Aramco refinery, UKMTO says",
-   "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086",
-   "source": "Investing.com Commodities",
-   "region": "FX",
-   "published": "2026-12-30T11:48+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
-   "source": "OilPrice.com",
-   "region": "FX",
-   "published": "2026-12-30T11:30+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
-   "source": "OilPrice.com",
-   "region": "FX",
-   "published": "2026-12-30T10:15+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oil extends losses as US inventory build deepens pressure on crude prices",
-   "url": "https://www.investing.com/news/commodities-news/oil-falls-as-us-stockpile-build-offsets-hormuz-risks-renewed-iran-tensions-5106980",
-   "source": "Investing.com Commodities",
-   "region": "FX",
-   "published": "2026-12-30T09:58+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
-   "source": "OilPrice.com",
-   "region": "FX",
-   "published": "2026-12-30T09:15+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Reserve Bank confiscates R14.4m from bank accounts",
-   "url": "https://www.moneyweb.co.za/news/companies-and-deals/reserve-bank-confiscates-r14-4m-from-bank-accounts/",
-   "source": "Moneyweb",
-   "region": "SA",
-   "published": "2026-12-30T09:03+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2026-12-30T08:44+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
-   "source": "OilPrice.com",
-   "region": "FX",
-   "published": "2026-12-30T08:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Festive shopping could follow consumers into 2027 as BNPL reporting approaches",
-   "url": "https://iol.co.za/business-report/budget/2026-12-30-festive-shopping-could-follow-consumers-into-2027-as-bnpl-reporting-approaches/",
-   "source": "IOL Business",
-   "region": "SA",
-   "published": "2026-12-30T07:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Loss of child support grant linked to youth mental decline",
-   "url": "https://www.moneyweb.co.za/news/south-africa/loss-of-child-support-grant-linked-to-youth-mental-decline/",
-   "source": "Moneyweb",
-   "region": "SA",
-   "published": "2026-12-30T04:05+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Gqeberha property market attracts growing interest from semigrants",
-   "url": "https://www.moneyweb.co.za/investing/property/gqeberha-property-market-attracts-growing-interest-from-semigrants/",
-   "source": "Moneyweb",
-   "region": "SA",
-   "published": "2026-12-30T04:05+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "South Africa recycles only one-fifth of its plastic",
-   "url": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/december-south-africa-recycles-only-about-one-fifth-of-its-plastic-waste/",
-   "source": "Moneyweb",
-   "region": "SA",
-   "published": "2026-12-30T04:03+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Curiosity, concern, relief, anger: Moneyweb’s top stories of 2026",
-   "url": "https://www.moneyweb.co.za/news/south-africa/curiosity-concern-relief-anger-moneywebs-top-stories-of-2026/",
-   "source": "Moneyweb",
-   "region": "SA",
-   "published": "2026-12-30T04:01+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "What to expect from Joburg in 2027",
-   "url": "https://www.moneyweb.co.za/news/south-africa/december-subbed-what-to-expect-from-joburg-in-2027/",
-   "source": "Moneyweb",
-   "region": "SA",
-   "published": "2026-12-30T03:01+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oil prices dip despite Gulf tanker attacks",
-   "url": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
-   "source": "Investing.com Commodities",
-   "region": "FX",
-   "published": "2026-12-30T00:36+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Maduro’s security forces terrorized Venezuela. The US is keeping them ‘muzzled’ but in place",
-   "url": "https://www.investing.com/news/commodities-news/maduros-security-forces-terrorized-venezuela-the-us-is-keeping-them-muzzled-but-in-place-5105874",
-   "source": "Investing.com Commodities",
-   "region": "FX",
-   "published": "2026-12-30T00:24+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oil prices fall as Hormuz risks clash with 2027 supply surplus outlook",
-   "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-hormuz-shipping-risks-persist-iran-talks-remain-stalled-5105627",
-   "source": "Investing.com Commodities",
-   "region": "FX",
-   "published": "2026-12-30T00:23+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Dollar holds firm as Cuba strike and chip dispute rattle markets",
-   "url": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
-   "source": "Investing.com Forex",
-   "region": "FX",
-   "published": "2026-12-30T00:11+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "World leaders condemn US strikes on Cuba",
-   "url": "https://www.moneyweb.co.za/news/international/world-leaders-condemn-us-strikes-on-cuba/",
-   "source": "Moneyweb",
-   "region": "SA",
-   "published": "2026-12-29T23:55+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-   "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2026-12-29T23:31+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2026-12-29T23:08+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Dollar reaches 22-month high as Fed minutes loom",
-   "url": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
-   "source": "Investing.com Forex",
-   "region": "FX",
-   "published": "2026-12-29T21:36+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Where can you borrow up to $500 fast?",
-   "url": "https://www.cnbc.com/select/how-to-borrow-500-dollars/",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2026-12-29T20:57+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-   "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2026-12-29T20:28+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Rand hits record correlation with gold prices",
-   "url": "https://www.moneyweb.co.za/news/south-africa/rand-hits-record-correlation-with-gold-prices/",
-   "source": "Moneyweb",
-   "region": "SA",
-   "published": "2026-12-29T20:27+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
-   "url": "https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816",
-   "source": "Investing.com Forex",
-   "region": "FX",
-   "published": "2026-12-29T16:13+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-   "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2026-12-29T16:03+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Sterling today: Pound inches up as Fed outlook and global tensions cap gains",
-   "url": "https://www.investing.com/news/forex-news/sterling-today-pound-inches-up-as-fed-outlook-and-global-tensions-cap-gains-5105836",
-   "source": "Investing.com Forex",
-   "region": "FX",
-   "published": "2026-12-29T12:34+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Global equity markets hit $157.8 trillion with Wall Street leading the race",
-   "url": "https://iol.co.za/business-report/markets/2026-12-29-global-equity-markets-hit-1578-trillion-with-wall-street-leading-the-race/",
-   "source": "IOL Business",
-   "region": "SA",
-   "published": "2026-12-29T08:43+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Youth unemployment: The skills South African businesses need",
-   "url": "https://iol.co.za/business-report/economy/2026-12-29-youth-unemployment-the-skills-south-african-businesses-need/",
-   "source": "IOL Business",
-   "region": "SA",
-   "published": "2026-12-29T07:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Dollar rises as chip curbs and US strike on Cuba hit risk appetite",
-   "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
-   "source": "Investing.com Forex",
-   "region": "FX",
-   "published": "2026-12-29T00:17+02:00",
    "breaking": false,
    "tickers": []
   }
