@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T21:50:00+02:00",
+ "generated": "2026-12-30T21:55:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -11,7 +11,7 @@
   "GB",
   "EU"
  ],
- "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast. South Africa's November PPI consensus was not verified, so that heat row has no forecast. Euro-area December consumer confidence (flash, 21 Dec) is from a news report of the Commission release; it has no chart history yet. December flash PMIs (16 Dec) are reported in news only; PMI heat rows with history are still to be added. Australia's November employment change (+17.9k) is from a secondary source rounding the ABS figure (+18,000); October's employment change is shown as first published. The 18 Dec figures for Japan's CPI, UK and Canadian retail sales and US consumer sentiment are from news reports of the official releases. UK retail sales consensus ranged from -0.1% to -0.3%; the Reuters poll (-0.2%) is used. Canada's retail sales history shows first-published figures. US November core PCE consensus is 3.4% per most previews (one preview showed 3.3%). US December consumer confidence consensus is the Reuters poll (102.0). The US jobless claims release for w/e 26 Dec is assumed for 31 Dec (holiday week), not yet confirmed.",
+ "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast. South Africa's November PPI consensus was not verified, so that heat row has no forecast. Euro-area December consumer confidence (flash, 21 Dec) is from a news report of the Commission release; it has no chart history yet. December flash PMIs (16 Dec) are reported in news only; PMI heat rows with history are still to be added. Australia's November employment change (+17.9k) is from a secondary source rounding the ABS figure (+18,000); October's employment change is shown as first published. The 18 Dec figures for Japan's CPI, UK and Canadian retail sales and US consumer sentiment are from news reports of the official releases. UK retail sales consensus ranged from -0.1% to -0.3%; the Reuters poll (-0.2%) is used. Canada's retail sales history shows first-published figures. US November core PCE consensus is 3.4% per most previews (one preview showed 3.3%). US December consumer confidence consensus is the Reuters poll (102.0). The US jobless claims release for w/e 26 Dec is confirmed for 31 Dec; no consensus was published by 30 Dec.",
  "themes": [
   {
    "h": "Energy shock still driving inflation",
@@ -33,9 +33,9 @@
   },
   {
    "h": "South Africa: upgrade vs. weak growth",
-   "d": "S&P moved SA rand debt back to investment grade on 27 Nov, but the rand slipped past R17.80 on 29 Dec, its weakest since August 2025, as gold fell and the dollar firmed. Growth is thin at 0.4% q/q and AGOA benefits end on 1 Jan 2027.",
-   "src": "IOL, 29 Dec 2026",
-   "url": "https://iol.co.za/capeargus/news/2026-12-29-rand-slides-past-r1780-to-the-dollar-as-falling-gold-and-us-rate-fears-bite/"
+   "d": "S&P moved SA rand debt back to investment grade on 27 Nov, but the rand breached R18 on 30 Dec, its weakest since 2025, as gold fell and the dollar firmed on expected Fed hikes. Growth is thin at 0.4% q/q and AGOA benefits end on 1 Jan 2027.",
+   "src": "Business Explainer, 30 Dec 2026",
+   "url": "https://businessexplainer.co.za/markets/2026/12/30/rand-slides-past-r18-despite-november-budget-surplus/"
   }
  ],
  "economies": {
@@ -54,7 +54,7 @@
     "time": "21:00",
     "expect": "First 2027 meeting. The December projections show a median of 4.6% for end-2027, i.e. two more 25bp hikes."
    },
-   "markets": "Dollar index near a 21-month high at 106.40 after the US strike on Cuba (28 Dec); futures price two 25bp Fed hikes in 2027 and the FOMC minutes are due on 30 Dec.",
+   "markets": "Dollar near a 22-month high into the FOMC minutes (30 Dec), then marginally softer as Treasury yields edged lower; futures price about an 85% chance of a 25bp hike on 27 Jan.",
    "ind": {
     "cpi": {
      "v": "3.7%",
@@ -81,7 +81,7 @@
     {
      "date": "2026-12-30",
      "time": "21:00",
-     "what": "FOMC minutes · 8–9 Dec meeting",
+     "what": "FOMC minutes · 8–9 Dec meeting (released: more hikes seen as likely)",
      "high": true,
      "series": "rate"
     },
@@ -141,6 +141,14 @@
    ],
    "news": [
     {
+     "date": "2026-12-30",
+     "h": "Fed minutes: almost all officials see further hikes as likely appropriate",
+     "d": "Minutes of the 8–9 Dec meeting show almost all participants judged further rate increases would likely be appropriate, and a couple said moves larger than 25bp could become appropriate if inflation does not show convincing progress. Most saw progress towards 2% as stalled and inflation risks tilted to the upside. The dollar and Treasury yields edged lower after the release, suggesting the hawkish tone was largely priced in.",
+     "impact": "high",
+     "src": "Federal Reserve minutes via StockAnalysis and investingLive, 30 Dec 2026",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    },
+    {
      "date": "2026-12-28",
      "h": "Dollar index rises to 106.40 after US strike on Cuba",
      "d": "US warplanes struck military facilities in Havana. The dollar index rose 0.25% to 106.40, near a 21-month high; Brent gave up an initial spike to end 0.85% lower at $90.01 and gold fell 1.4%. US stocks slipped about 0.3%.",
@@ -179,14 +187,6 @@
      "impact": "med",
      "src": "Reuters via Investing.com, 21 Dec 2026",
      "url": "https://za.investing.com/news/economy-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-4638001"
-    },
-    {
-     "date": "2026-12-18",
-     "h": "Consumer sentiment rises to 56.4, a 10-month high",
-     "d": "The final December University of Michigan index rose from 51.5 in November and beat the 55.7 first estimate. One-year inflation expectations eased to 3.5% from 3.7%, and five-year to 3.2% from 3.3%, helped by cheaper petrol.",
-     "impact": "med",
-     "src": "University of Michigan via StockAnalysis",
-     "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
     }
    ],
    "view": "Hawkish. The Fed hiked to 4.00–4.25% on 9 Dec and the median dot points to two more hikes in 2027. Core PCE rose to 3.4% in November, the highest since 2023, and Q3 growth was confirmed at 4.3%, though consumer confidence slumped in December. That keeps US yields high and is USD-positive, a near-term headwind for the rand and JSE rate-sensitives.",
@@ -2398,7 +2398,7 @@
     "time": "Morning",
     "expect": "Ends the 21–22 January meeting. Governor Ueda says there is no preset pace; markets put the odds of a March hike near 65% and see the rate peaking around 2%."
    },
-   "markets": "USD/JPY about 162.7 (29 Dec), the weakest yen since July and close to levels where Tokyo has intervened; the 18 Dec hike to 1.50% was already priced in.",
+   "markets": "USD/JPY close to 163 (28–29 Dec), near levels where Tokyo has intervened; Finance Minister Katayama says Japan will take decisive measures whenever necessary.",
    "ind": {
     "cpi": {
      "v": "2.5%",
@@ -3106,7 +3106,7 @@
     "expect": "First 2027 decision. After the 4–3 hold in November and CPI at 5.4% (core 4.3%), a 25bp hike to 7.50% is live; markets lean towards a hike."
    },
    "nextNote": null,
-   "markets": "USD/ZAR ~R17.82 (29 Dec), weakest since August 2025 as gold fell and the dollar firmed; the 2035 bond yield is 8.54%.",
+   "markets": "USD/ZAR about R17.98 (30 Dec, evening), after briefly breaching R18 for the first time since 2025 as the dollar firmed and gold stayed weak; November showed a R4.45bn budget surplus.",
    "ind": {
     "cpi": {
      "v": "5.4%",
@@ -3165,6 +3165,14 @@
    ],
    "news": [
     {
+     "date": "2026-12-30",
+     "h": "Rand weakens past R18, weakest since 2025, despite a November budget surplus",
+     "d": "The rand slid about 0.5% to trade near R17.98 per dollar in the evening after breaching R18, as the dollar held near a 22-month high on expected Fed hikes and gold stayed weak. Treasury reported a R4.45bn November budget surplus, against a R14.99bn deficit a year earlier. SARB credit and money-supply data and the trade balance are due on 31 Dec.",
+     "impact": "med",
+     "src": "Reuters and Bloomberg via Business Explainer, 30 Dec 2026",
+     "url": "https://businessexplainer.co.za/markets/2026/12/30/rand-slides-past-r18-despite-november-budget-surplus/"
+    },
+    {
      "date": "2026-12-29",
      "h": "Rand slips past R17.80, weakest since August 2025",
      "d": "The rand traded around R17.82 as gold fell more than 1% and the dollar held near a 21-month high on expectations of more Fed hikes in 2027. The 2035 bond yield rose 1.5bp to 8.54%; Treasury budget data are due on 30 Dec and SARB credit and trade figures on 31 Dec.",
@@ -3203,14 +3211,6 @@
      "impact": "high",
      "src": "Stats SA / EWN",
      "url": "https://www.ewn.co.za/sa-s-annual-inflation-rate-edges-higher-to-54-in-november"
-    },
-    {
-     "date": "2026-12-10",
-     "h": "Factory output falls 4.2% in October; mining down 7.3%",
-     "d": "Manufacturing missed the expected 3.1% fall, with nine of ten divisions lower. Mining beat the expected 9.4% drop and rose 4.2% on the month, but coal kept it in a sixth annual decline.",
-     "impact": "med",
-     "src": "Rio Times / Stats SA",
-     "url": "https://www.riotimesonline.com/south-africa-manufacturing-production-october-2026/"
     }
    ],
    "view": "On hold, but the 4–3 split and core inflation rising to 4.3% in November keep a hike at the 28 January meeting live. The S&P upgrade supports SA bonds, banks and the rand. Weak growth, the mining drag and AGOA's expiry on 1 Jan cap the upside for domestic cyclicals.",
