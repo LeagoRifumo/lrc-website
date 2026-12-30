@@ -1,6 +1,6 @@
 {
  "note": "JSE company announcements (SENS) recorded by the LRC JSE Announcements job every weekday. results = published results with headline earnings per share (HEPS) vs the same period last year; trading_statements = expected HEPS change ranges; dividends = declared dividends with the JSE dates. Amounts in cents. Every entry carries its source.",
- "updated": "2026-12-16T18:56+02:00",
+ "updated": "2026-12-30T19:10+02:00",
  "results": [
   {
    "t": "CLS.JO",
@@ -503,6 +503,16 @@
    "unit": "c",
    "dps": 120.0,
    "source": "African Media Entertainment SENS — Unaudited interim results and declaration of interim dividend no. 27 for the six months ended 30 September 2026 (26 Nov 2026), via Listcorp https://www.listcorp.com/jse/ame/african-media-entertainment/news/unaudited-interim-results-and-declaration-of-interim-dividend-no-27-for-the-six-months-ended-30-september-2026-3443448.html"
+  },
+  {
+   "t": "JBL.JO",
+   "name": "Jubilee Metals Group",
+   "date": "2026-12-30",
+   "period": "Year to 30 Jun 2026",
+   "heps": -0.63,
+   "heps_prior": -0.62,
+   "unit": "USc",
+   "source": "Jubilee Metals Group SENS — Audited Results for the year ended 30 June 2026 and Notice of Annual General Meeting (30 Dec 2026, 14:30 SAST), JSE SENS listing https://www.sharenet.co.za/sens/202612300019A ; full text read at https://6ix.com/news/audited-results-and-notice-of-agm-3 (reported in US cents: total headline loss per share 0.63 US cents vs 0.62 US cents; ZAR equivalent shown in the announcement 10.57 cents vs 11.20 cents; basic loss per share 3.74 US cents vs 1.00 US cents; no dividend declared)"
   }
  ],
  "trading_statements": [
