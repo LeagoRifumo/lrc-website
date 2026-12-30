@@ -55,7 +55,7 @@
 "rev_est_low": 16381000000,
 "rev_est_high": 17121000000,
 "rev_yago": 13999000000,
-"eps_est_q": -0.7092,
+"eps_est_q": -0.7053,
 "eps_yago": 0.16,
 "n_est": 15,
 "rcur": "USD",
@@ -14428,7 +14428,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 1.9
+"market_cap_bn": null
 },
 "BL|2026-11-05": {
 "t": "BL",
@@ -30850,6 +30850,27 @@
 "rcur": "USD",
 "qend": "2026-09-30"
 },
+"DRVN|2027-01-04": {
+"t": "DRVN",
+"ticker": "DRVN",
+"name": "Driven Brands Holdings Inc.",
+"m": "US",
+"date": "2027-01-04",
+"when": "Not stated",
+"eps_forecast": "",
+"quarter": "",
+"period": "Expected date (market data feed)",
+"market_cap_bn": 2.0,
+"rev_est": 516727380,
+"rev_est_low": 502100000,
+"rev_est_high": 538200000,
+"rev_yago": 535684000,
+"eps_est_q": 0.2766,
+"eps_yago": 0.34,
+"n_est": 10,
+"rcur": "USD",
+"qend": "2026-09-30"
+},
 "DSGR|2026-11-05": {
 "t": "DSGR",
 "ticker": "DSGR",
@@ -33629,7 +33650,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 21.9,
+"market_cap_bn": 22.0,
 "rev_est": 1043594590,
 "rev_est_low": 1031000000,
 "rev_est_high": 1056000000,
@@ -41383,6 +41404,27 @@
 "result": "miss",
 "result_done": true,
 "source": "Nasdaq"
+},
+"GGG|2027-01-25": {
+"t": "GGG",
+"ticker": "GGG",
+"name": "Graco Inc.",
+"m": "US",
+"date": "2027-01-25",
+"when": "Not stated",
+"eps_forecast": "",
+"quarter": "",
+"period": "Expected date (market data feed)",
+"market_cap_bn": 11.4,
+"rev_est": 626282110,
+"rev_est_low": 620000000,
+"rev_est_high": 630800000,
+"rev_yago": 593156000,
+"eps_est_q": 0.8187,
+"eps_yago": 0.77,
+"n_est": 9,
+"rcur": "USD",
+"qend": "2026-12-31"
 },
 "GGG|2027-01-27": {
 "t": "GGG",
@@ -49240,7 +49282,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 6.0,
+"market_cap_bn": null,
 "rev_est": 0,
 "rev_est_low": 0,
 "rev_est_high": 0,
@@ -52985,7 +53027,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 44.9,
+"market_cap_bn": 14.6,
 "rev_est": 132835803619,
 "rev_est_low": 126513771000,
 "rev_est_high": 141952305000,
@@ -61666,7 +61708,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 4.0,
+"market_cap_bn": null,
 "rev_est": 1537872000,
 "rev_est_low": 1537872000,
 "rev_est_high": 1537872000,
@@ -69400,7 +69442,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 1.6
+"market_cap_bn": null
 },
 "NSC|2026-10-22": {
 "t": "NSC",
@@ -76571,7 +76613,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 3.2
+"market_cap_bn": null
 },
 "PHM|2026-10-22": {
 "t": "PHM",
@@ -97847,7 +97889,7 @@
 "quarter": "",
 "period": "Expected date (market data feed)",
 "market_cap_bn": 1518.8,
-"rev_est": 29129106770,
+"rev_est": 29135453040,
 "rev_est_low": 26676000000,
 "rev_est_high": 32679000000,
 "rev_yago": 24901000000,
@@ -98971,7 +99013,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 10.4,
+"market_cap_bn": null,
 "rev_est": 4569942280,
 "rev_est_low": 4468159140,
 "rev_est_high": 4628000000,
@@ -103089,7 +103131,7 @@
 "VMRK|2027-02-11": {
 "t": "VMRK",
 "ticker": "VMRK",
-"name": "Vivmark Residential",
+"name": "AvalonBay Communities, Inc.",
 "m": "US",
 "date": "2027-02-11",
 "when": "Not stated",
@@ -106372,7 +106414,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 1.8
+"market_cap_bn": null
 },
 "WMS|2026-11-05": {
 "t": "WMS",
