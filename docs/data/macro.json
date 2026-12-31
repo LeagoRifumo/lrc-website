@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T17:55:00+02:00",
+  "generated": "2026-12-31T17:55:00+02:00",
   "agent": "LRC Macro Desk",
   "method": "Surprise = actual minus forecast (consensus). If there is no forecast, actual minus previous. Impact for shares: a surprise in the 'better' direction larger than the threshold = Bullish, the other way = Bearish, otherwise Neutral.",
   "countries": {
@@ -290,14 +290,14 @@
           "better": "lower",
           "threshold": 5,
           "frequency": "weekly",
-          "period": "w/e 19 Dec",
-          "release_date": "2026-12-23",
-          "actual": 181,
-          "forecast": 190,
-          "previous": 181,
+          "period": "w/e 26 Dec",
+          "release_date": "2026-12-31",
+          "actual": 188,
+          "forecast": null,
+          "previous": 182,
           "next_release": null,
           "source": "US Department of Labor",
-          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/23/initial-jobless-claims-unchanged-from-last-week-lower-than-expected"
+          "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261902.pdf"
         },
         {
           "key": "cpi",
