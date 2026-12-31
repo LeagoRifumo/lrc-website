@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T21:55:00+02:00",
+ "generated": "2026-12-31T21:55:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -11,7 +11,7 @@
   "GB",
   "EU"
  ],
- "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast. South Africa's November PPI consensus was not verified, so that heat row has no forecast. Euro-area December consumer confidence (flash, 21 Dec) is from a news report of the Commission release; it has no chart history yet. December flash PMIs (16 Dec) are reported in news only; PMI heat rows with history are still to be added. Australia's November employment change (+17.9k) is from a secondary source rounding the ABS figure (+18,000); October's employment change is shown as first published. The 18 Dec figures for Japan's CPI, UK and Canadian retail sales and US consumer sentiment are from news reports of the official releases. UK retail sales consensus ranged from -0.1% to -0.3%; the Reuters poll (-0.2%) is used. Canada's retail sales history shows first-published figures. US November core PCE consensus is 3.4% per most previews (one preview showed 3.3%). US December consumer confidence consensus is the Reuters poll (102.0). The US jobless claims release for w/e 26 Dec is confirmed for 31 Dec; no consensus was published by 30 Dec.",
+ "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast. South Africa's November PPI consensus was not verified, so that heat row has no forecast. Euro-area December consumer confidence (flash, 21 Dec) is from a news report of the Commission release; it has no chart history yet. December flash PMIs (16 Dec) are reported in news only; PMI heat rows with history are still to be added. Australia's November employment change (+17.9k) is from a secondary source rounding the ABS figure (+18,000); October's employment change is shown as first published. The 18 Dec figures for Japan's CPI, UK and Canadian retail sales and US consumer sentiment are from news reports of the official releases. UK retail sales consensus ranged from -0.1% to -0.3%; the Reuters poll (-0.2%) is used. Canada's retail sales history shows first-published figures. US November core PCE consensus is 3.4% per most previews (one preview showed 3.3%). US December consumer confidence consensus is the Reuters poll (102.0). US claims consensus for w/e 26 Dec varied by source (185k–190k); 189k is used.",
  "themes": [
   {
    "h": "Energy shock still driving inflation",
@@ -88,7 +88,14 @@
     {
      "date": "2026-12-31",
      "time": "15:30",
-     "what": "Initial jobless claims · w/e 26 Dec",
+     "what": "Initial jobless claims · w/e 26 Dec (released: 188k vs 189k forecast)",
+     "series": "claims"
+    },
+    {
+     "date": "2027-01-07",
+     "time": "15:30",
+     "what": "Initial jobless claims · w/e 2 Jan",
+     "high": false,
      "series": "claims"
     },
     {
@@ -141,6 +148,14 @@
    ],
    "news": [
     {
+     "date": "2026-12-31",
+     "h": "Jobless claims rise to 188,000, just under forecast",
+     "d": "Initial claims rose 6,000 in Christmas week to 188,000 (prior revised to 182,000); continuing claims fell to 1.637m, the lowest since early 2023. 2026 averaged the fewest weekly claims since 1969.",
+     "impact": "med",
+     "src": "ActionForex / Bloomberg",
+     "url": "https://www.actionforex.com/live-comments/665501-us-initial-jobless-claims-rise-to-188k-but-continuing-claims-extend-decline/"
+    },
+    {
      "date": "2026-12-30",
      "h": "Fed minutes: almost all officials see further hikes as likely appropriate",
      "d": "Minutes of the 8–9 Dec meeting show almost all participants judged further rate increases would likely be appropriate, and a couple said moves larger than 25bp could become appropriate if inflation does not show convincing progress. Most saw progress towards 2% as stalled and inflation risks tilted to the upside. The dollar and Treasury yields edged lower after the release, suggesting the hawkish tone was largely priced in.",
@@ -179,14 +194,6 @@
      "impact": "med",
      "src": "The Conference Board via Reuters, 22 Dec 2026",
      "url": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579"
-    },
-    {
-     "date": "2026-12-21",
-     "h": "Dollar eases from highs after eighth weekly gain",
-     "d": "The dollar index slipped about 0.3% to 106.1 as stocks firmed, after its longest run of weekly gains since July 2023. Fed funds futures still price two 25bp hikes in 2027, with some chance of a third; November core PCE is due on 23 Dec.",
-     "impact": "med",
-     "src": "Reuters via Investing.com, 21 Dec 2026",
-     "url": "https://za.investing.com/news/economy-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays-4638001"
     }
    ],
    "view": "Hawkish. The Fed hiked to 4.00–4.25% on 9 Dec and the median dot points to two more hikes in 2027. Core PCE rose to 3.4% in November, the highest since 2023, and Q3 growth was confirmed at 4.3%, though consumer confidence slumped in December. That keeps US yields high and is USD-positive, a near-term headwind for the rand and JSE rate-sensitives.",
@@ -1071,9 +1078,9 @@
      "agg": "avg",
      "src": "US Dept. of Labor via FRED (ICSA)",
      "url": "https://fred.stlouisfed.org/series/ICSA",
-     "note": "Chart shows each month's average (Dec 2026 so far: three weeks, w/e 5 Dec revised to 195k); the heatmap shows the latest week.",
+     "note": "Chart shows each month's average (Dec 2026: four weeks, w/e 19 Dec revised to 182k); the heatmap shows the latest week.",
      "signal": "bull",
-     "meaning": "Claims held at 181k in the week to 19 Dec (forecast 190k); the 4-week average fell to 184.5k, the lowest since 1969, and continuing claims eased to 1.652m. Cyberattacks on state systems may be holding filings down, but layoffs remain very low: supportive for USD.",
+     "meaning": "Claims rose to 188k in Christmas week (forecast 189k) from a revised 182k; the 4-week average edged up to 186.3k and continuing claims fell to 1.637m, the lowest since February 2023. 2026 averaged about 205k a week, the lowest since 1969. Layoffs remain very low: supportive for USD.",
      "pts": [
       [
        "2026-01",
@@ -1121,7 +1128,7 @@
       ],
       [
        "2026-12",
-       185.7
+       186.5
       ]
      ],
      "rel": [
@@ -1152,7 +1159,7 @@
       {
        "r": "w/e 19 Dec",
        "d": "2026-12-23",
-       "a": 181,
+       "a": 182,
        "p": 181,
        "f": 190,
        "ft": "cons"
@@ -1160,8 +1167,16 @@
       {
        "r": "w/e 26 Dec",
        "d": "2026-12-31",
+       "a": 188,
+       "p": 182,
+       "f": 189,
+       "ft": "cons"
+      },
+      {
+       "r": "w/e 2 Jan",
+       "d": "2027-01-07",
        "a": null,
-       "p": 181,
+       "p": 188,
        "f": null,
        "ft": "cons"
       }
@@ -2328,16 +2343,16 @@
     {
      "k": "claims",
      "name": "Initial jobless claims",
-     "date": "2026-12-23",
-     "period": "w/e 19 Dec",
-     "a": 181,
-     "f": 190,
-     "p": 181,
+     "date": "2026-12-31",
+     "period": "w/e 26 Dec",
+     "a": 188,
+     "f": 189,
+     "p": 182,
      "unit": "k",
      "thr": 5,
      "dir": "slack",
      "src": "US Dept. of Labor",
-     "url": "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/"
+     "url": "https://www.actionforex.com/live-comments/665501-us-initial-jobless-claims-rise-to-188k-but-continuing-claims-extend-decline/"
     },
     {
      "k": "jolts",
