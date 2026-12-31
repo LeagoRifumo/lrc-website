@@ -14646,7 +14646,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": null
+"market_cap_bn": 1.8
 },
 "BL|2026-11-05": {
 "t": "BL",
@@ -49763,7 +49763,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": null,
+"market_cap_bn": 5.8,
 "rev_est": 0,
 "rev_est_low": 0,
 "rev_est_high": 0,
@@ -52012,6 +52012,27 @@
 "result_done": true,
 "source": "Nasdaq"
 },
+"IOSP|2027-02-11": {
+"t": "IOSP",
+"ticker": "IOSP",
+"name": "Innospec Inc.",
+"m": "US",
+"date": "2027-02-11",
+"when": "Not stated",
+"eps_forecast": "",
+"quarter": "",
+"period": "Expected date (market data feed)",
+"market_cap_bn": 1.8,
+"rev_est": 496066670,
+"rev_est_low": 482000000,
+"rev_est_high": 509300000,
+"rev_yago": 455600000,
+"eps_est_q": 1.42,
+"eps_yago": 1.5,
+"n_est": 3,
+"rcur": "USD",
+"qend": "2026-12-31"
+},
 "IOSP|2027-02-16": {
 "t": "IOSP",
 "ticker": "IOSP",
@@ -53567,7 +53588,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": 15.3,
+"market_cap_bn": 46.9,
 "rev_est": 133539985779,
 "rev_est_low": 126513771000,
 "rev_est_high": 141952305000,
@@ -62309,7 +62330,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": null,
+"market_cap_bn": 4.0,
 "rev_est": 1537872000,
 "rev_est_low": 1537872000,
 "rev_est_high": 1537872000,
@@ -66373,6 +66394,18 @@
 "period": "Operating update for the three months to 30 Sep 2026 (released)",
 "market_cap_bn": 49.0
 },
+"MTM.JO|2027-03-01": {
+"t": "MTM.JO",
+"ticker": "MTM",
+"name": "Momentum Group",
+"m": "JSE",
+"date": "2027-03-01",
+"when": "Not stated",
+"eps_forecast": "",
+"quarter": "",
+"period": "Expected date (market data feed) — confirm on SENS",
+"market_cap_bn": 49.2
+},
 "MTN|2026-09-28": {
 "t": "MTN",
 "ticker": "MTN",
@@ -70085,7 +70118,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": null
+"market_cap_bn": 1.7
 },
 "NSC|2026-10-22": {
 "t": "NSC",
@@ -76392,6 +76425,27 @@
 "rcur": "USD",
 "qend": "2026-12-31"
 },
+"PEBO|2027-01-26": {
+"t": "PEBO",
+"ticker": "PEBO",
+"name": "Peoples Bancorp Inc.",
+"m": "US",
+"date": "2027-01-26",
+"when": "Not stated",
+"eps_forecast": "",
+"quarter": "",
+"period": "Expected date (market data feed)",
+"market_cap_bn": 1.2,
+"rev_est": 129200000,
+"rev_est_low": 127700000,
+"rev_est_high": 132100000,
+"rev_yago": 117321000,
+"eps_est_q": 0.9314,
+"eps_yago": 0.9401,
+"n_est": 6,
+"rcur": "USD",
+"qend": "2026-12-31"
+},
 "PEB|2026-10-29": {
 "t": "PEB",
 "ticker": "PEB",
@@ -77298,7 +77352,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": null
+"market_cap_bn": 3.1
 },
 "PHM|2026-10-22": {
 "t": "PHM",
@@ -99972,7 +100026,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": null,
+"market_cap_bn": 10.4,
 "rev_est": 4569942280,
 "rev_est_low": 4468159140,
 "rev_est_high": 4628000000,
@@ -104144,7 +104198,7 @@
 "VMRK|2027-02-11": {
 "t": "VMRK",
 "ticker": "VMRK",
-"name": "AvalonBay Communities, Inc.",
+"name": "Vivmark Residential",
 "m": "US",
 "date": "2027-02-11",
 "when": "Not stated",
@@ -106423,6 +106477,27 @@
 "rcur": "USD",
 "qend": "2026-12-31"
 },
+"WERN|2027-01-28": {
+"t": "WERN",
+"ticker": "WERN",
+"name": "Werner Enterprises, Inc.",
+"m": "US",
+"date": "2027-01-28",
+"when": "Not stated",
+"eps_forecast": "",
+"quarter": "",
+"period": "Expected date (market data feed)",
+"market_cap_bn": 1.5,
+"rev_est": 963756360,
+"rev_est_low": 934000000,
+"rev_est_high": 1006211840,
+"rev_yago": 737635000,
+"eps_est_q": 0.2399,
+"eps_yago": 0.05,
+"n_est": 12,
+"rcur": "USD",
+"qend": "2026-12-31"
+},
 "WERN|2027-02-04": {
 "t": "WERN",
 "ticker": "WERN",
@@ -106829,7 +106904,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed) — confirm on SENS",
-"market_cap_bn": 31.6
+"market_cap_bn": 32.1
 },
 "WHR|2026-10-26": {
 "t": "WHR",
@@ -107481,7 +107556,7 @@
 "eps_forecast": "",
 "quarter": "",
 "period": "Expected date (market data feed)",
-"market_cap_bn": null
+"market_cap_bn": 1.8
 },
 "WMS|2026-11-05": {
 "t": "WMS",
@@ -108286,6 +108361,27 @@
 "result": "beat",
 "result_done": true,
 "source": "Nasdaq"
+},
+"WTFC|2027-01-19": {
+"t": "WTFC",
+"ticker": "WTFC",
+"name": "Wintrust Financial Corporation",
+"m": "US",
+"date": "2027-01-19",
+"when": "Not stated",
+"eps_forecast": "",
+"quarter": "",
+"period": "Expected date (market data feed)",
+"market_cap_bn": 8.7,
+"rev_est": 770023970,
+"rev_est_low": 766000000,
+"rev_est_high": 772863000,
+"rev_yago": 714264000,
+"eps_est_q": 3.44,
+"eps_yago": 3.15,
+"n_est": 13,
+"rcur": "USD",
+"qend": "2026-12-31"
 },
 "WTFC|2027-01-21": {
 "t": "WTFC",
