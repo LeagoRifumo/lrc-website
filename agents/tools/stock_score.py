@@ -20,27 +20,27 @@ HIST = os.path.join(ROOT, 'agents', 'work', 'stock_score_hist.json')
 COLS = [
     ('tech', 'trend', 'Trend', 'LRC chart trend (price vs its 50- and 200-day averages)'),
     ('tech', 'momentum', 'Momentum', '3- to 6-month price momentum vs the sector'),
-    ('tech', 'stretch', 'Over-extension', 'How far price is stretched from its average; stretched = -1, washed out = +1'),
+    ('tech', 'stretch', 'Over-ext.', 'How far price is stretched from its average; stretched = -1, washed out = +1'),
     ('tech', 'volume', 'Volume', 'Trading volume vs its 20-day average on up / down days'),
-    ('sent', 'rec_mean', 'Analyst ratings', "Analysts' average rating (strong buy to sell)"),
+    ('sent', 'rec_mean', 'Analyst rating', "Analysts' average rating (strong buy to sell)"),
     ('sent', 'tgt_up', 'Target upside', "Upside to the analysts' median price target"),
-    ('sent', 'inst', 'Institutional ownership', 'Share of the company held by institutions'),
+    ('sent', 'inst', 'Inst. owner', 'Share of the company held by institutions'),
     ('sent', 'short_float', 'Short interest', 'Share of the free float sold short (high = bearish)'),
     ('val', 'tpe', 'TTM P/E', 'Price / last 12 months earnings vs the sector (cheaper = higher score)'),
     ('val', 'fpe', 'Forward P/E', "Price / next 12 months' expected earnings vs the sector"),
-    ('val', 'ps', 'Price to sales', 'Market value / revenue vs the sector'),
+    ('val', 'ps', 'P/S', 'Market value / revenue vs the sector'),
     ('val', 'pfcf', 'P/FCF', 'Market value / free cash flow vs the sector'),
     ('val', 'ev_ebitda', 'EV / EBITDA', 'Enterprise value / EBITDA vs the sector'),
-    ('grow', 'rev_growth', 'Revenue growth', 'Latest revenue growth vs the sector'),
-    ('grow', 'eps_growth', 'Earnings growth', 'Latest earnings-per-share growth vs the sector'),
-    ('grow', 'eps_cagr3', '3-yr earnings growth', 'Average yearly EPS growth over 3 years'),
+    ('grow', 'rev_growth', 'Rev. growth', 'Latest revenue growth vs the sector'),
+    ('grow', 'eps_growth', 'EPS growth', 'Latest earnings-per-share growth vs the sector'),
+    ('grow', 'eps_cagr3', '3-yr EPS', 'Average yearly EPS growth over 3 years'),
     ('qual', 'roe', 'ROE', 'Return on equity vs the sector'),
     ('qual', 'profit_margin', 'Profit margin', 'Net margin vs the sector'),
-    ('qual', 'de', 'Debt to equity', 'Debt / equity vs the sector (less debt = higher score)'),
+    ('qual', 'de', 'Debt / equity', 'Debt / equity vs the sector (less debt = higher score)'),
     ('qual', 'current_ratio', 'Current ratio', 'Current assets / current liabilities'),
-    ('inc', 'div_yield', 'Dividend yield', 'Dividend yield vs the sector'),
+    ('inc', 'div_yield', 'Div. yield', 'Dividend yield vs the sector'),
 ]
-GROUPS = [('tech', 'Technical'), ('sent', 'Sentiment'), ('val', 'Valuation'), ('grow', 'Growth'), ('qual', 'Quality & health'), ('inc', 'Income')]
+GROUPS = [('tech', 'Technical'), ('sent', 'Sentiment'), ('val', 'Valuation'), ('grow', 'Growth'), ('qual', 'Quality'), ('inc', 'Income')]
 BUSINESS = {'val', 'grow', 'qual', 'inc'}   # the company; the rest ('tech', 'sent') is how the market treats the share
 LIQUID = {'US': 500, 'JSE': 100}           # default view: the most traded names per market
 

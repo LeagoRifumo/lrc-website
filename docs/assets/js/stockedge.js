@@ -8,36 +8,37 @@
 .stk-box{color:#e9e3d4;background:#0b0f19;border-radius:14px;padding:10px 14px 14px;font-family:inherit}
 .stk-box *{box-sizing:border-box}
 .stk-wrap{overflow:auto;border:1px solid rgba(217,169,62,.35);border-radius:12px;background:#0d1320;max-height:78vh}
-.stk{border-collapse:separate;border-spacing:2px;width:100%;font-size:12.5px;min-width:1500px}
-.stk th{border:0;position:sticky;top:0;z-index:2;background:#0f1626;color:#d9a93e;font-weight:700;font-size:11px;letter-spacing:.2px;padding:7px 4px;text-align:center;white-space:nowrap;line-height:1.15;cursor:pointer;user-select:none}
-.stk thead tr.g th{top:0;font-size:10.5px;letter-spacing:.8px;color:#0f1626;background:#d9a93e;cursor:default;padding:3px 4px}
+.stk{border-collapse:separate;border-spacing:1px;width:100%;font-size:11px;min-width:1040px;table-layout:auto}
+.stk th{border:0;position:sticky;top:0;z-index:2;background:#0f1626;color:#d9a93e;font-weight:700;font-size:9.5px;letter-spacing:0;padding:4px 2px;text-align:center;white-space:nowrap;line-height:1.15;cursor:pointer;user-select:none}
+.stk thead tr.g th{top:0;font-size:9px;letter-spacing:.6px;color:#0f1626;background:#d9a93e;cursor:default;padding:2px}
 .stk thead tr.g th.x{background:#0f1626}
-.stk thead tr.h th{top:21px}
+.stk thead tr.h th{top:16px}
 .stk th.on{color:#fff;text-decoration:underline}
 .stk th.l,.stk td.l{text-align:left}
-.stk td{border:0;padding:6px 4px;text-align:center;border-radius:4px;color:#e9e3d4;white-space:nowrap;font-variant-numeric:tabular-nums}
-.stk td.sym{position:sticky;left:0;z-index:1;background:#0d1320;font-weight:800;color:#fff;min-width:150px;max-width:190px;overflow:hidden;text-overflow:ellipsis}
+.stk td{border:0;padding:3px 2px;line-height:1.2;text-align:center;border-radius:4px;color:#e9e3d4;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stk td.sym{position:sticky;left:0;z-index:1;background:#0d1320;font-weight:800;color:#fff;min-width:112px;max-width:135px;overflow:hidden;text-overflow:ellipsis}
 .stk td.sym a{color:#fff;text-decoration:none}.stk tr:hover td.sym a{color:#d9a93e}
-.stk td.sym small{display:block;color:#8b93a1;font-weight:500;font-size:10.5px;overflow:hidden;text-overflow:ellipsis}
+.stk td.sym small{display:block;color:#8b93a1;font-weight:500;font-size:9px;overflow:hidden;text-overflow:ellipsis}
 .stk .c2,.stk-legend .c2{background:#15803d;color:#fff;font-weight:700}.stk .c1,.stk-legend .c1{background:#1f9d55;color:#fff}
 .stk .c0,.stk-legend .c0{background:#2a3040;color:#aab1bf}.stk .cm1,.stk-legend .cm1{background:#c2413b;color:#fff}.stk .cm2,.stk-legend .cm2{background:#991b1b;color:#fff;font-weight:700}
 .stk .cna,.stk-legend .cna{background:#161c29;color:#4b5363}
-.stk .sc{font-weight:800;font-size:14px}.stk .sub{font-weight:700;color:#cbd2dc}.stk .p{color:#22c55e;font-weight:700}.stk .n{color:#ef4444;font-weight:700}
-.stk-b{display:inline-block;padding:3px 9px;border-radius:999px;font-weight:700;font-size:11.5px}
+.stk .sc{font-weight:800;font-size:12px}.stk .sub{font-weight:700;color:#cbd2dc}.stk .p{color:#22c55e;font-weight:700}.stk .n{color:#ef4444;font-weight:700}
+.stk-b{display:inline-block;padding:1px 6px;border-radius:999px;font-weight:700;font-size:9.5px}
 .stk-b.vb{background:#15803d;color:#fff}.stk-b.b{background:rgba(34,197,94,.18);color:#4ade80;border:1px solid rgba(34,197,94,.45)}
 .stk-b.nn{background:#2a3040;color:#cbd2dc}.stk-b.s{background:rgba(239,68,68,.15);color:#f87171;border:1px solid rgba(239,68,68,.45)}.stk-b.vs{background:#991b1b;color:#fff}
-.stk-ctl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0}
-.stk-box .stk-ctl button{width:auto;margin:0;line-height:1.2;box-shadow:none;background:transparent;border:1px solid rgba(217,169,62,.45);color:#e9e3d4;border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer}
+.stk-ctl{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:6px 0}
+.stk-box .stk-ctl button{width:auto;margin:0;line-height:1.2;box-shadow:none;background:transparent;border:1px solid rgba(217,169,62,.45);color:#e9e3d4;border-radius:999px;padding:3px 9px;font-size:11.5px;cursor:pointer}
 .stk-box .stk-ctl button.on{background:#d9a93e;color:#0f1626;border-color:#d9a93e;font-weight:700}
-.stk-box .stk-ctl select,.stk-box .stk-ctl input{width:auto;max-width:220px;margin:0;height:auto;line-height:1.2;box-shadow:none;background:#0f1626;border:1px solid rgba(217,169,62,.45);color:#e9e3d4;border-radius:999px;padding:5px 11px;font-size:12.5px}
-.stk-box .stk-ctl input{width:170px}.stk-ctl .sep{width:1px;height:22px;background:rgba(217,169,62,.3);margin:0 4px}
+.stk-box .stk-ctl select,.stk-box .stk-ctl input{width:auto;max-width:220px;margin:0;height:auto;line-height:1.2;box-shadow:none;background:#0f1626;border:1px solid rgba(217,169,62,.45);color:#e9e3d4;border-radius:999px;padding:3px 9px;font-size:11.5px}
+.stk-box .stk-ctl input{width:150px}.stk-ctl .sep{width:1px;height:22px;background:rgba(217,169,62,.3);margin:0 4px}
 .stk-box .stk-fs{margin-left:auto!important;background:#d9a93e!important;color:#0f1626!important;border-color:#d9a93e!important;font-weight:700}
-.stk-legend{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:#aab1bf;margin:6px 0 8px}
-.stk-legend span.k{display:inline-block;width:26px;text-align:center;border-radius:4px;padding:2px 0;font-weight:700}
+.stk-legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:11px;color:#aab1bf;margin:6px 0 8px}
+.stk-legend span.k{display:inline-block;width:22px;text-align:center;border-radius:4px;padding:2px 0;font-weight:700}
 .stk-note{font-size:12.5px;color:#8b93a1;line-height:1.5;margin:8px 0 0}
 .stk-box .stk-more{width:auto;display:block;margin:10px auto 0;background:transparent;border:1px solid rgba(217,169,62,.45);color:#d9a93e;border-radius:999px;padding:6px 16px;cursor:pointer;font-weight:700}
 .stk-box.stk-max{position:fixed;inset:0;z-index:9999;border-radius:0;padding:14px 20px;overflow:auto}
-.stk-box.stk-max .stk-wrap{max-height:calc(100vh - 190px)}
+.stk-box.stk-max .stk-wrap{max-height:calc(100vh - 120px)}
+.stk-box.stk-max .stk-note{display:none}
 .stk-count{font-size:12px;color:#8b93a1}
 `;
   if (!document.getElementById("stk-css")) { const st = document.createElement("style"); st.id = "stk-css"; st.textContent = css; document.head.appendChild(st); }
@@ -86,7 +87,7 @@
   }
   function stocks() {
     const d = DATA, rs = rowsNow(), shown = rs.slice(0, ST.lim), href = OPT.href || (t => "analyzer.html?t=" + encodeURIComponent(t));
-    const first = [["t", "Symbol", "l"], ["chg", "1 Day<br>Change"], ["score", "Score", "", "Sum of all 21 readings (−42 to +42)"], ["bias", "Bias"], ["bus", "Business", "", "Valuation + growth + quality + income: the company itself"], ["mkt", "Market", "", "Technical + sentiment: how the market is treating the share"], ["dw", "Δ Week", "", "Change in the score since " + date(d.weekOf)]];
+    const first = [["t", "Symbol", "l"], ["chg", "1D<br>chg"], ["score", "Score", "", "Sum of all 21 readings (−42 to +42)"], ["bias", "Bias"], ["bus", "Busi-<br>ness", "", "Valuation + growth + quality + income: the company itself"], ["mkt", "Mar-<br>ket", "", "Technical + sentiment: how the market is treating the share"], ["dw", "Δ<br>week", "", "Change in the score since " + date(d.weekOf)]];
     const body = shown.map(r => `<tr><td class="l sym"><a href="${esc(href(r.t))}" ${OPT.newTab ? 'target="_blank" rel="noopener"' : ""}>${esc(r.t.replace(/\.JO$/, ""))}</a><small title="${esc(r.n)} · ${esc(r.sec)}">${esc(r.n || "")} · ${esc(r.sec || "")}</small></td>
       <td class="${r.chg > 0 ? "p" : r.chg < 0 ? "n" : ""}">${r.chg == null ? "—" : (r.chg > 0 ? "+" : "") + (r.chg * 100).toFixed(1) + "%"}</td>
       <td class="sc" title="${r.k} of 21 readings have data">${r.score > 0 ? "+" : ""}${r.score}</td><td><span class="stk-b ${biasCls(r.bias)}">${esc(r.bias)}</span></td>
@@ -98,7 +99,7 @@
   function sectors() {
     const d = DATA, rs = d.sectors.filter(s => ST.m === "all" || s.m === ST.m), ci = d.cols.findIndex(c => c[0] === ST.sort);
     rs.sort(cmp(ci >= 0 ? s => s.c[ci] : s => s[ST.sort]));
-    const first = [["sec", "Sector", "l"], ["n", "Stocks"], ["score", "Avg score"], ["bus", "Business"], ["mkt", "Market"]];
+    const first = [["sec", "Sector", "l"], ["n", "Stocks"], ["score", "Avg score"], ["bus", "Busi-<br>ness"], ["mkt", "Mar-<br>ket"]];
     return `<div class="stk-wrap"><table class="stk"><thead>${head(d, first)}</thead><tbody>${rs.map(s => `<tr><td class="l sym" style="cursor:pointer" data-stk="gosec" data-m="${esc(s.m)}" data-s="${esc(s.sec)}">${esc(s.sec)}<small>${s.m === "JSE" ? "JSE" : "New York"} · tap to list the stocks</small></td><td>${s.n}</td>
       <td class="sc">${sgn(s.score)}</td><td class="sub">${sgn(s.bus)}</td><td class="sub">${sgn(s.mkt)}</td>${s.c.map((v, i) => `<td class="${cellCls(v)}" title="${esc(d.cols[i][1])}: sector average ${sgn(v)}">${sgn(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
   }
