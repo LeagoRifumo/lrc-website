@@ -42,7 +42,25 @@ COLS = [
 ]
 GROUPS = [('tech', 'Technical'), ('sent', 'Sentiment'), ('val', 'Valuation'), ('grow', 'Growth'), ('qual', 'Quality'), ('inc', 'Income')]
 BUSINESS = {'val', 'grow', 'qual', 'inc'}   # the company; the rest ('tech', 'sent') is how the market treats the share
-LIQUID = {'US': 500, 'JSE': 100}           # default view: the most traded names per market
+LIQUID = {'US': 500, 'JSE': 100}           # optional filter: the most traded names per market
+SP500_URL = 'https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv'
+SP500_CACHE = os.path.join(ROOT, 'agents', 'work', 'sp500.json')
+JSE_TOP = 100                               # "JSE Top 100" = the 100 largest JSE shares by market value
+
+
+def sp500():
+    """S&P 500 members (GitHub datasets list, refreshed from the S&P / Wikipedia list). Falls back to the last saved copy."""
+    import csv, io, urllib.request
+    try:
+        raw = urllib.request.urlopen(urllib.request.Request(SP500_URL, headers={'User-Agent': 'LRC'}), timeout=30).read().decode('utf-8')
+        syms = sorted({r['Symbol'].strip().replace('.', '-') for r in csv.DictReader(io.StringIO(raw)) if r.get('Symbol')})
+        if len(syms) >= 480:
+            json.dump({'updated': str(dt.date.today()), 'symbols': syms}, open(SP500_CACHE, 'w'))
+            return set(syms)
+    except Exception as e:
+        print('S&P 500 list not fetched, using the saved copy:', str(e)[:80])
+    try: return set(json.load(open(SP500_CACHE))['symbols'])
+    except Exception: return set()
 
 
 def bias(s):
@@ -91,12 +109,15 @@ def main():
     for m, n in LIQUID.items():
         ms = sorted((v['r'] for v in now.values() if v['r'].get('m') == m), key=lambda r: -(r.get('vt') or 0))
         liquid |= {r['t'] for r in ms[:n]}
+    spx = sp500()
+    js = sorted((v['r'] for v in now.values() if v['r'].get('m') == 'JSE'), key=lambda r: -(r.get('mcap') or 0))
+    jtop = {r['t'] for r in js[:JSE_TOP]}
     rows = []
     for t, v in now.items():
         r = v['r']; ws = (week_for_delta.get('scores') or {}).get(t)
         rows.append({'t': t, 'n': r.get('n'), 'm': r.get('m'), 'sec': r.get('sec') or '', 'cur': r.get('cur'), 'px': r.get('px'), 'chg': rnd(r.get('chg')),
                      'score': v['score'], 'bias': bias(v['score']), 'bus': v['bus'], 'mkt': v['mkt'], 'dw': None if ws is None else v['score'] - ws,
-                     'liq': t in liquid, 'c': v['cells'], 'x': v['raw'], 'k': v['n']})
+                     'liq': t in liquid, 'ix': 'sp500' if t in spx else 'jse100' if t in jtop else '', 'c': v['cells'], 'x': v['raw'], 'k': v['n']})
     rows.sort(key=lambda x: (-x['score'], x['t']))
     # sector averages (every stock) for the sector view
     secs = {}
@@ -114,7 +135,7 @@ def main():
     out = {'generated': src.get('generated'), 'scan': src.get('generated'), 'weekOf': week_for_delta.get('date'),
            'cols': [[k, lab, g, note] for g, k, lab, note in COLS], 'groups': GROUPS, 'business': sorted(BUSINESS),
            'bias': '12+ Very Bullish · 6 to 11 Bullish · -5 to 5 Neutral · -6 to -11 Bearish · -12 or less Very Bearish',
-           'liquid': LIQUID, 'rows': rows, 'sectors': sectors}
+           'liquid': LIQUID, 'index': {'sp500': len(spx), 'jse100': len(jtop)}, 'rows': rows, 'sectors': sectors}
     old = json.dumps({k: v for k, v in prev.items() if k not in ('generated', 'scan')}, sort_keys=True)
     if old == json.dumps({k: v for k, v in out.items() if k not in ('generated', 'scan')}, sort_keys=True):
         print('unchanged: stock_scorecard.json'); return
