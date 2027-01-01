@@ -162,14 +162,14 @@
 
   /* ---------- ETF & Commodities scorecards (same look), data = data/scan/asset_scorecard.json ---------- */
   const BS = {}, BD = {}, BO = {}; let BMAX = null;
-  const BRAW = (k, v) => v == null ? "no data" : k === "trend" || k === "momentum" || k === "volume" ? "LRC reading " + sgn(v)
+  const BRAW = (k, v) => v == null ? "no data" : typeof v === "string" ? v : k === "trend" || k === "momentum" || k === "volume" ? "LRC reading " + sgn(v)
     : k === "stretch" ? "RSI " + Number(v).toFixed(0) : k === "range" ? Math.round(v * 100) + "% of the way from the 52-week low to the high"
     : (v * 100).toFixed(1) + "%";
   function bRows(key) {
-    const d = BD[key], b = d.boards[key], st = BS[key], q = st.q.trim().toLowerCase(), ci = d.cols.findIndex(c => c[0] === st.sort);
+    const d = BD[key], b = d.boards[key], st = BS[key], q = st.q.trim().toLowerCase(), ci = b.cols.findIndex(c => c[0] === st.sort);
     const rs = b.rows.filter(r => (st.m === "all" || r.m === st.m) && (st.g === "all" || r.g === st.g) && (st.bias === "all" || r.bias === st.bias) &&
       (!q || String(r.t).toLowerCase().includes(q) || String(r.n || "").toLowerCase().includes(q)));
-    const key2 = ci >= 0 ? r => r.c[ci] : st.sort === "bias" ? r => r.score : r => r[st.sort];
+    const key2 = ci >= 0 ? r => r.c[ci] : st.sort === "bias" ? r => r.score : st.sort.startsWith("sub_") ? r => (r.sub || {})[st.sort.slice(4)] : r => r[st.sort];
     const dir = st.dir;
     rs.sort((a, c) => { const x = key2(a), y = key2(c), tie = String(a.t).localeCompare(String(c.t));
       if (x == null || y == null) return x == null && y == null ? tie : x == null ? 1 : -1;
@@ -178,16 +178,19 @@
   }
   function bBody(key) {
     const d = BD[key], b = d.boards[key], st = BS[key], o = BO[key], rs = bRows(key), href = o.href;
-    const first = [["t", "Symbol", "l"], ["chg", "1D<br>chg"], ["score", "Score", "", "Sum of the readings (−22 to +22)"], ["bias", "Bias"], ["tech", "Tech-<br>nical", "", "Trend + momentum + over-extension + volume"], ["perf", "Perfor-<br>mance", "", "Returns vs the board and the 52-week range"], ["dw", "Δ<br>week", "", "Change in the score since " + date(b.weekOf)]];
-    const gs = d.groups.map(([g, l]) => [l, d.cols.filter(c => c[2] === g).length]);
+    const cols = b.cols, groups = b.groups, n2 = cols.length * 2;
+    const short = l => l.replace("Fundamentals", "Fund.").replace("Performance", "Perf.").replace("Technical", "Tech.");
+    const first = [["t", "Symbol", "l"], ["chg", "1D<br>chg"], ["score", "Score", "", `Sum of the ${cols.length} readings (−${n2} to +${n2})`], ["bias", "Bias"]]
+      .concat(groups.map(([g, l]) => ["sub_" + g, short(l), "", l + " subtotal"])).concat([["dw", "Δ<br>week", "", "Change in the score since " + date(b.weekOf)]]);
+    const gs = groups.map(([g, l]) => [l, cols.filter(c => c[2] === g).length]);
     const th = (k, l, cls, tip) => `<th class="${cls || ""}${st.sort === k ? " on" : ""}" data-stb="sort" data-b="${key}" data-k="${k}"${tip ? ` title="${esc(tip)}"` : ""}>${l}${st.sort === k ? (st.dir < 0 ? " ▼" : " ▲") : ""}</th>`;
-    const head = `<tr class="g"><th class="x" colspan="${first.length}"></th>${gs.map(([l, n]) => `<th colspan="${n}">${esc(l.toUpperCase())}</th>`).join("")}</tr><tr class="h">${first.map(a => th(...a)).join("")}${d.cols.map(c => th(c[0], esc(c[1]).replace(/ (?=\S+$)/, "<br>"), "", c[3])).join("")}</tr>`;
+    const head = `<tr class="g"><th class="x" colspan="${first.length}"></th>${gs.map(([l, n]) => `<th colspan="${n}">${esc(l.toUpperCase())}</th>`).join("")}</tr><tr class="h">${first.map(a => th(...a)).join("")}${cols.map(c => th(c[0], esc(c[1]).replace(/ (?=\S+$)/, "<br>"), "", c[3])).join("")}</tr>`;
     const body = rs.map(r => { const lab = esc(String(r.t).replace(/\.JO$/, "")), link = href ? href(r) : null;
       return `<tr><td class="l sym">${link ? `<a href="${esc(link)}">${lab}</a>` : lab}<small title="${esc(r.n)}">${esc(r.n || "")}${r.g ? " · " + esc(r.g) : ""}</small></td>
       <td class="${r.chg > 0 ? "p" : r.chg < 0 ? "n" : ""}">${r.chg == null ? "—" : ((x => x === "-0.0" ? "0.0" : (r.chg > 0 && x !== "0.0" ? "+" : "") + x)((r.chg * 100).toFixed(1))) + "%"}</td>
-      <td class="sc" title="${r.k} of ${d.cols.length} readings have data">${r.score > 0 ? "+" : ""}${r.score}</td><td><span class="stk-b ${biasCls(r.bias)}">${esc(r.bias)}</span></td>
-      <td class="sub">${sgn(r.tech)}</td><td class="sub">${sgn(r.perf)}</td><td class="${r.dw > 0 ? "p" : r.dw < 0 ? "n" : ""}">${r.dw == null ? "new" : sgn(r.dw)}</td>
-      ${r.c.map((v, i) => `<td class="${cellCls(v)}" title="${esc(d.cols[i][1])}: ${esc(BRAW(d.cols[i][0], r.x[i]))}${v == null ? "" : " · score " + sgn(v)}">${sgn(v)}</td>`).join("")}</tr>`; }).join("");
+      <td class="sc" title="${r.k} of ${cols.length} readings have data">${r.score > 0 ? "+" : ""}${r.score}</td><td><span class="stk-b ${biasCls(r.bias)}">${esc(r.bias)}</span></td>
+      ${groups.map(([g]) => `<td class="sub">${sgn((r.sub || {})[g] ?? 0)}</td>`).join("")}<td class="${r.dw > 0 ? "p" : r.dw < 0 ? "n" : ""}">${r.dw == null ? "new" : sgn(r.dw)}</td>
+      ${r.c.map((v, i) => `<td class="${cellCls(v)}" title="${esc(cols[i][1])}: ${esc(BRAW(cols[i][0], r.x[i]))}${v == null ? "" : " · score " + sgn(v)}">${sgn(v)}</td>`).join("")}</tr>`; }).join("");
     return `<div class="stk-wrap"><table class="stk" style="min-width:860px"><thead>${head}</thead><tbody>${body || `<tr><td colspan="30" class="l" style="padding:14px">Nothing matches these filters.</td></tr>`}</tbody></table></div><p class="stk-count" style="text-align:center;margin:6px 0 0">${rs.length} of ${b.rows.length} shown</p>`;
   }
   function boardHtml(d, key, o) {
@@ -206,7 +209,8 @@
       <input data-stb="q" data-b="${key}" type="search" placeholder="Find a name" value="${esc(st.q)}" aria-label="Search">
       <button class="stk-fs" data-stb="full" data-b="${key}">${BMAX === key ? "✕ Exit full screen" : "⤢ Full screen"}</button></div>`;
     const legend = `<div class="stk-legend"><span class="k c2">+2</span><span class="k c1">+1</span> strong · <span class="k c0">0</span> in line · <span class="k cm1">−1</span><span class="k cm2">−2</span> weak · <span class="k cna">·</span> no data · hover any cell for the number behind it · tap a column to sort</div>`;
-    const note = `<p class="stk-note"><b>How it scores.</b> Up to ${d.cols.length} readings, each −2 to +2. <b>Technical:</b> the LRC chart readings for trend, momentum and volume, plus over-extension (RSI above 70 = −1, below 30 = +1). <b>Performance:</b> ${key === "etf" ? "the 6-month return against the market (SPY for New York ETFs, the JSE All Share for JSE ETFs), " : ""}the 1-week to 1-year returns ranked against the rest of this board (top fifth +2, bottom fifth −2) and where the price sits in its 52-week range. <b>Score</b> = the sum; <b>Bias:</b> ${esc(d.bias)}. Built ${date(b.generated)}${b.weekOf ? "; Δ week vs " + date(b.weekOf) : ""}. A score describes the numbers today; it is not a recommendation to buy or sell. Research and education, not financial advice.</p>`;
+    const note = `<p class="stk-note"><b>How it scores.</b> ${b.cols.length} readings, each −2 to +2 (hover any cell to see the number and source behind it). <b>Technical:</b> the LRC chart readings for trend, momentum and volume, plus over-extension (RSI above 70 = −1, below 30 = +1). <b>Performance:</b> ${key === "etf" ? "the 6-month return against the market (SPY for New York ETFs, the JSE All Share for JSE ETFs), " : ""}the 1-month to 1-year returns ranked against the rest of this board (top fifth +2, bottom fifth −2) and where the price sits in its 52-week range. ${key === "etf" ? "<b>Fundamentals:</b> the median forward P/E, revenue growth, return on equity, analyst target upside and dividend yield of the companies the ETF holds (its sector, industry or index in the LRC Stock Scanner, a proxy for the exact holdings), compared with the whole market and ranked against the other ETFs; international, commodity and bond ETFs have no company data (·). <b>Macro:</b> the economy it invests in (latest GDP, PMI, retail, confidence and jobs data vs forecast), the central bank's direction (hiking = negative), inflation (hot = negative for shares and bonds, positive for gold and miners), the currency move that helps or hurts it (rand for JSE ETFs, US dollar for New York commodity and international ETFs, from the Forex Scorecard), the commodity behind it (Commodities Scorecard) and COT positioning of large speculators in the matching futures (CFTC). " : "<b>Macro:</b> the Fed's direction (hiking = negative), US inflation (hot = positive), the US dollar (stronger = negative, from the Forex Scorecard) and COT positioning of large speculators (CFTC). "}<b>Score</b> = the sum; <b>Bias:</b> ${esc(b.bias || d.bias || "")}. Built ${date(b.generated)}${b.weekOf ? "; Δ week vs " + date(b.weekOf) : "; Δ week starts once a week of history exists"}. A score describes the numbers today; it is not a recommendation to buy or sell. Research and education, not financial advice.</p>`;
+
     return `<div class="stk-box stb${BMAX === key ? " stk-max" : ""}" data-board="${key}">${ctl}${legend}<div class="stk-body">${bBody(key)}</div>${note}</div>`;
   }
   function bRedraw(key, all) {

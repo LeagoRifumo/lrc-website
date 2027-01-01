@@ -285,7 +285,7 @@ h1,.pagehead h1{font-family:var(--font-display);font-weight:700}
 <script src="assets/vendor/supabase.js"></script>
 <script src="assets/js/align.js?v=1.1"></script>
 <script src="assets/js/fxedge.js?v=1.4"></script>
-<script src="assets/js/stockedge.js?v=1.4"></script>
+<script src="assets/js/stockedge.js?v=1.5"></script>
 <script>
 {
 "use strict";
@@ -946,7 +946,7 @@ function viewPicks() {
     return head + sc + (ed ? `<details style="margin-top:18px" ${S.stkOld ? "open" : ""}><summary data-act="stkOld" style="cursor:pointer;font-weight:700">Screening Analyst's bull and bear lists, with full theses (edition ${fmtDate(ed.date)})</summary>${screenLists(ed, tab)}</details>` : "");
   }
   if (tab === "etf" || tab === "cm") {
-    const title = tab === "etf" ? "ETF scorecard · every JSE and New York ETF the scanner covers, scored −2 to +2 on technicals and performance · scores only" : "Commodities scorecard · gold, oil, metals and crops scored −2 to +2 on technicals and performance · scores only";
+    const title = tab === "etf" ? "ETF scorecard · every JSE and New York ETF scored −2 to +2 on technicals, performance, fundamentals of what it holds and macro · scores only" : "Commodities scorecard · gold, oil, metals and crops scored −2 to +2 on technicals, performance and macro (Fed, inflation, dollar, COT) · scores only";
     const sc = `<div class="tbl-title" style="margin-top:4px">${title}</div>` + (S.aseErr && !S.ase ? `<div class="empty">The scorecard couldn't be loaded (${esc(S.aseErr)}). Reload the page.</div>` : window.LRCSTK && S.ase ? window.LRCSTK.board(S.ase, tab) : `<div class="empty">Loading…</div>`);
     const old = tab === "cm" && ed ? `<details style="margin-top:18px" ${S.cmOld ? "open" : ""}><summary data-act="cmOld" style="cursor:pointer;font-weight:700">Technical scoreboard and desk notes (Screening Analyst edition ${fmtDate(ed.date)})</summary>${scoreboard("cm")}</details>` : "";
     return head + sc + old;

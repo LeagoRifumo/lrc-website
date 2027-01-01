@@ -97,7 +97,7 @@
   </div>
   <div id="pane-etfs" hidden>
     <div class="picks-cta" style="margin:18px 0 6px"><div><b>🧭 Sectors, ETFs &amp; macro on one page</b><p>Strongest and weakest sectors, index and sector ETF scores, plus the South Africa vs US economic scorecard.</p></div><a class="btn btn-gold" href="sectors.html#etfs">Open Sectors &amp; ETFs →</a></div>
-    <h3 style="font-size:22px;margin:22px 0 4px;color:#fff">ETF Scorecard</h3><p style="margin:0 0 6px;color:var(--muted);font-size:14px">Every JSE and New York ETF the scanner covers, scored −2 to +2 on trend, momentum, stretch, volume and performance. Scores only — not a buy or sell call.</p>
+    <h3 style="font-size:22px;margin:22px 0 4px;color:#fff">ETF Scorecard</h3><p style="margin:0 0 6px;color:var(--muted);font-size:14px">Every JSE and New York ETF the scanner covers, scored −2 to +2 on 21 readings: technicals, performance, the fundamentals of what it holds and macro (economy, rates, inflation, currency, commodities, COT). Scores only — not a buy or sell call.</p>
     <div id="etfScore"><p class="muted-load">Loading the scorecard…</p></div>
     <details style="margin-top:22px"><summary style="cursor:pointer;font-weight:700;color:#fff">Full ETF table (prices, technical score, grouped or ranked)</summary>
     <div class="scan-filters"><div class="filters" id="etfView" style="margin:0"><button class="chip-btn on" data-v="group">Grouped</button><button class="chip-btn" data-v="rank">Ranked: most bullish → most bearish</button></div></div>
@@ -144,7 +144,7 @@
 <script src="assets/js/snapshot.js?v=15.1"></script>
 <script src="assets/js/fsview.js?v=1.0"></script>
 <script src="assets/js/scanner.js?v=11.6"></script>
-<script src="assets/js/stockedge.js?v=1.4"></script>
+<script src="assets/js/stockedge.js?v=1.5"></script>
 <script>fetch('data/scan/asset_scorecard.json?v=' + Math.floor(Date.now() / 6e5)).then(r => r.ok ? r.json() : null).catch(() => null).then(d => { const el = document.getElementById('etfScore'); if (el) el.innerHTML = d && window.LRCSTK ? LRCSTK.board(d, 'etf') : '<p class="muted-load">The ETF scorecard could not be loaded. Please refresh.</p>'; });</script>
 </body>
 </html>
