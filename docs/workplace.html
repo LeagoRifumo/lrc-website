@@ -285,6 +285,7 @@ h1,.pagehead h1{font-family:var(--font-display);font-weight:700}
 <script src="assets/vendor/supabase.js"></script>
 <script src="assets/js/align.js?v=1.1"></script>
 <script src="assets/js/fxedge.js?v=1.3"></script>
+<script src="assets/js/stockedge.js?v=1.0"></script>
 <script>
 {
 "use strict";
@@ -497,7 +498,7 @@ async function afterSignIn() {
   live(db.doc("config/desks"), snap => { S.config = snap.exists ? snap.data() : null; S.configLoaded = true; render(); }, "settings");
   live(db.collection("ideas"), snap => { S.ideas = snap.docs.map(d => Object.assign({ id: d.id }, d.data())); S.ideasLoaded = true; render(); }, "handover board");
   live(db.collection("flags"), snap => { S.flags = snap.docs.map(d => Object.assign({ id: d.id }, d.data())).sort((a, b) => (b.at || "").localeCompare(a.at || "")); render(); }, "news flags");
-  loadSitePicks(); loadAligned(); loadFxEdge();
+  loadSitePicks(); loadAligned(); loadFxEdge(); loadStkEdge();
   live(db.collection("picks"), snap => { S.picks = {}; S.edition = null; snap.docs.forEach(d => { if (d.id === "edition") S.edition = d.data(); else S.picks[d.id] = d.data(); }); render(); }, "top picks");
   live(db.collection("shows"), snap => { S.shows = {}; snap.docs.forEach(d => S.shows[d.id] = d.data()); render(); }, "shows");
   live(db.collection("forecasts"), snap => { S.forecasts = {}; snap.docs.forEach(d => S.forecasts[d.id] = d.data()); render(); }, "forecasts");
@@ -890,6 +891,12 @@ async function loadFxEdge() {
   if (S.view === "picks") render();
 }
 setInterval(() => { if (S.phase === "ready") loadFxEdge(); }, 15 * 60000);
+async function loadStkEdge() {
+  try { const r = await fetch("data/scan/stock_scorecard.json?t=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error("scorecard " + r.status); S.stk = await r.json(); S.stkErr = ""; }
+  catch (e) { S.stkErr = (e && e.message) || "connection problem"; }
+  if (S.view === "picks" && (S.picksTab === "JSE" || S.picksTab === "US")) render();
+}
+setInterval(() => { if (S.phase === "ready") loadStkEdge(); }, 30 * 60000);
 function alignedModal(id) {
   const d = window.LRCAlign.detail(S.align, id); if (!d) return;
   const i = d.item, desk = i.cls === "fx" ? "fx" : i.cls === "cm" ? "cm" : "eq", canHand = can(desk, "fund") && !S.readOnly && i.align === "Agree";
@@ -915,7 +922,7 @@ function sitePicksView() {
 const meta2 = ed => `<p class="subtle" style="margin:8px 0 0">Edition ${fmtDate(ed.date)} · built ${fmtDT(ed.generated)}${ed.dataAsOf ? ` · prices from the scan of ${esc(ed.dataAsOf)}` : ""}.</p>`;
 function viewPicks() {
   const ed = S.edition, tab = S.picksTab;
-  const tabs = `<div class="filters" role="group" aria-label="Picks">${[["aligned", "Aligned · all markets"], ["site", "Website picks"], ["JSE", "JSE screen"], ["US", "US screen"], ["fx", "Forex"], ["cm", "Commodities"], ["stats", "Analytics"]].map(([k, l]) => `<button class="chip" aria-pressed="${tab === k}" data-act="ptab" data-f="${k}">${l}</button>`).join("")}</div>`;
+  const tabs = `<div class="filters" role="group" aria-label="Picks">${[["aligned", "Aligned · all markets"], ["site", "Website picks"], ["JSE", "JSE stocks"], ["US", "US stocks"], ["fx", "Forex"], ["cm", "Commodities"], ["stats", "Analytics"]].map(([k, l]) => `<button class="chip" aria-pressed="${tab === k}" data-act="ptab" data-f="${k}">${l}</button>`).join("")}</div>`;
   const head = `<div class="pagehead"><div><h1>Top picks</h1><p>The website's Top Picks, plus the Workplace screen picks (bullish and bearish, with full theses) chosen by fixed rules every weekday before the US PM session. They're candidates, not LRC ratings: a name becomes a trade only through the Work-sheet and the handover desk.</p></div>${tabs}</div>`;
   if (tab === "site") return head + sitePicksView();
   if (tab === "aligned") return head + (S.alErr && !S.align ? `<div class="empty">The aligned board couldn't be loaded (${esc(S.alErr)}). Reload the page.</div>` : window.LRCAlign ? window.LRCAlign.view(S.align, { cls: S.alCls, align: S.alAl }) : `<div class="empty">Loading…</div>`);
@@ -925,12 +932,23 @@ function viewPicks() {
     const old = ed ? `<details style="margin-top:18px" ${S.fxeOld ? "open" : ""}><summary data-act="fxeOld" style="cursor:pointer;font-weight:700">Technical scoreboard, currency macro and desk notes (Screening Analyst edition ${fmtDate(ed.date)})</summary>${meta2(ed)}${scoreboard("fx")}</details>` : "";
     return head + sc + old;
   }
+  if (tab === "JSE" || tab === "US") {
+    if (window.LRCSTK && window.LRCSTK.state.m && S.stkTab !== tab) window.LRCSTK.state.m = tab;
+    S.stkTab = tab;
+    const sc = `<div class="tbl-title" style="margin-top:4px">Stock scorecard · every ${tab === "JSE" ? "JSE" : "New York"} share scored −2 to +2 on 21 readings against its own sector · scores only, no trade plans</div>` +
+      (S.stkErr && !S.stk ? `<div class="empty">The scorecard couldn't be loaded (${esc(S.stkErr)}). Reload the page.</div>` : window.LRCSTK && S.stk ? window.LRCSTK.html(S.stk, { market: tab, newTab: true }) : `<div class="empty">Loading…</div>`);
+    return head + sc + (ed ? `<details style="margin-top:18px" ${S.stkOld ? "open" : ""}><summary data-act="stkOld" style="cursor:pointer;font-weight:700">Screening Analyst's bull and bear lists, with full theses (edition ${fmtDate(ed.date)})</summary>${screenLists(ed, tab)}</details>` : "");
+  }
   if (!ed) return head + `<div class="empty">The first edition arrives after the Screening Analyst's next run (weekdays 12:47 SA time).</div>`;
   const meta = `<p class="subtle" style="margin:0">Edition ${fmtDate(ed.date)} · built ${fmtDT(ed.generated)}${ed.dataAsOf ? ` · prices from the scan of ${esc(ed.dataAsOf)}` : ""}. ${esc(ed.note || "")}</p>
     ${(ed.shortfalls || []).length ? `<div class="note warn">${ed.shortfalls.map(esc).join("<br>")}</div>` : ""}`;
   if (tab === "cm") return head + meta + scoreboard(tab);
   if (tab === "stats") return head + picksStats();
+  return head + meta;
+}
+function screenLists(ed, tab) {
   const L = (ed.lists || {})[tab] || {};
+  const meta = `<p class="subtle" style="margin:8px 0">Edition ${fmtDate(ed.date)} · built ${fmtDT(ed.generated)}${ed.dataAsOf ? ` · prices from the scan of ${esc(ed.dataAsOf)}` : ""}.</p>`;
   const col = (side, ids) => `<div class="tblwrap"><div class="tbl-title">${side === "Bull" ? "Bullish" : "Bearish"} · ${ids.length}</div><table><thead><tr><th>#</th><th>Name</th><th>Rating</th><th class="num">Score</th><th class="num">Since listed</th><th></th></tr></thead><tbody>
     ${ids.length ? ids.map((id, n) => { const p = S.picks[id]; if (!p) return `<tr><td>${n + 1}</td><td colspan="5" class="subtle">${esc(id)} loading…</td></tr>`;
       const r = pickRet(p), fl = pickFlags(p);
@@ -938,8 +956,9 @@ function viewPicks() {
         <td>${ratingPill(p.rating)}${p.tier === "Trend pick" ? `<div class="subtle">trend pick</div>` : ""}</td><td class="num">${p.score ?? "—"}</td><td class="num ${r > 0 ? "pos" : r < 0 ? "neg" : ""}">${pct(r)}</td>
         <td>${fl.some(f => f.level !== "amber") ? `<span class="pill red">News</span>` : ""}${p.eventRisk ? `<span class="pill warn" title="${esc(p.eventRisk)}">Results</span>` : ""}${p.isNew ? ` <span class="pill accent">New</span>` : ""}</td></tr>`; }).join("")
       : `<tr><td colspan="6" class="subtle">No names pass the rules today.</td></tr>`}</tbody></table></div>`;
-  return head + meta + `<div class="grid2">${col("Bull", L.bull || [])}${col("Bear", L.bear || [])}</div>
+  return meta + `<div class="grid2">${col("Bull", L.bull || [])}${col("Bear", L.bear || [])}</div>
     <p class="subtle">Rating and score come from the LRC Scanner. "Trend pick" means the scanner rates it HOLD but its trend and momentum pass the rules. Tap a name for the full fundamental and technical thesis.</p>`;
+
 }
 const TONE_CLS = t => /Strong|Firm/.test(t || "") ? "buy" : /Soft|Weak/.test(t || "") ? "sell" : "";
 const ALIGN_CLS = a => a === "Agree" ? "buy" : a === "Conflict" ? "sell" : a ? "warn" : "";
@@ -1526,6 +1545,7 @@ document.addEventListener("click", async e => {
   if (act === "alal") { S.alAl = b.dataset.f; render(true); return; }
   if (act === "alopen") { alignedModal(b.dataset.id); return; }
   if (act === "fxg") { S.fxGroup = b.dataset.f; render(true); return; }
+  if (act === "stkOld") { e.preventDefault(); S.stkOld = !S.stkOld; render(true); return; }
   if (act === "fxeFilter") { S.fxeF = b.dataset.f; render(true); return; }
   if (act === "fxeOld") { e.preventDefault(); S.fxeOld = !S.fxeOld; render(true); return; }
   if (act === "fxeRow") { if (S.edition && (S.edition[b.dataset.cls] || []).some(x => x.code === b.dataset.code)) boardModal(b.dataset.cls, b.dataset.code); return; }

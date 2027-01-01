@@ -212,14 +212,15 @@ window.LRC_MEMBER_NEWS = [
       if (error) { TP.innerHTML = `<p class="muted-load">The picks could not be loaded (${esc(error.message)}). Please refresh.</p>`; return; }
       const live = t => quotes && quotes.q && quotes.q[t] ? quotes.q[t][0] : null;
       let mkt = (() => { try { return JSON.parse(localStorage.getItem('lrc_mkt')) || 'JSE'; } catch (e) { return 'JSE'; } })(); if (mkt !== 'US') mkt = 'JSE';
-      let kind = 'trading';
+      let kind = 'score', stk = null;
+      const stkLoad = () => stk || (stk = fetch(DATA + 'scan/stock_scorecard.json?v=' + Math.floor(Date.now() / 6e5)).then(r => r.ok ? r.json() : null).catch(() => null));
       const draw = () => {
         const list = (rows || []).filter(r => r.market === mkt && r.kind === kind).sort((a, b) => a.rank - b.rank);
         const R = (meta && meta.rules) || {};
         TP.innerHTML = `<div class="tp-bar"><span>Welcome${prof && prof.full_name ? ', <b>' + esc(prof.full_name.split(' ')[0]) + '</b>' : ''} 👋</span><span>Updated <b>${meta ? ago(meta.generated) : '—'}</b></span><a href="${BASE}account.html">My account</a></div>
           <div class="tp-sw"><div class="seg" id="tpM"><button data-v="JSE" class="${mkt === 'JSE' ? 'on' : ''}">JSE · Johannesburg</button><button data-v="US" class="${mkt === 'US' ? 'on' : ''}">New York</button></div>
-          <div class="seg" id="tpK"><button data-v="trading" class="${kind === 'trading' ? 'on' : ''}">Trading · 3–12 months</button><button data-v="investment" class="${kind === 'investment' ? 'on' : ''}">Investment · 5–10 years</button></div></div>
-          ${list.length ? `<div class="tp-list">${list.map(r => {
+          <div class="seg" id="tpK"><button data-v="score" class="${kind === 'score' ? 'on' : ''}">Scorecard · every stock</button><button data-v="trading" class="${kind === 'trading' ? 'on' : ''}">Trading · 3–12 months</button><button data-v="investment" class="${kind === 'investment' ? 'on' : ''}">Investment · 5–10 years</button></div></div>
+          ${kind === 'score' ? `<div id="tpStk"><p class="muted-load">Loading the scorecard…</p></div>` : list.length ? `<div class="tp-list">${list.map(r => {
             const d = r.data, now = live(r.ticker) ?? d.price, since = r.added_price ? now / r.added_price - 1 : null;
             const dn = d.results_date ? Math.round((new Date(d.results_date + 'T12:00:00') - Date.now()) / 864e5) : null;
             return `<article class="tp-card">
@@ -240,16 +241,20 @@ window.LRC_MEMBER_NEWS = [
               ${(d.news || []).length ? `<div class="tp-news"><div class="lbl">LATEST NEWS</div>${d.news.slice(0, 3).map(n => `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}<small>${esc(n.source || '')}${n.published ? ' · ' + ago(n.published) : ''}</small></a>`).join('')}</div>` : ''}
               <div class="tp-links"><a href="${BASE}stock.html?t=${encodeURIComponent(r.ticker)}">One-page summary →</a><a href="${BASE}analyzer.html?t=${encodeURIComponent(r.ticker)}">Analyse every number →</a><a href="${BASE}earnings.html">Earnings calendar →</a></div>
             </article>`; }).join('')}</div>` : `<p class="muted-load">No company passes every rule in this list right now — we would rather show fewer picks than weaker ones.</p>`}
-          <details class="tp-rules"><summary>How Top Picks are chosen</summary>
+          ${kind === 'score' ? '' : `<details class="tp-rules"><summary>How Top Picks are chosen</summary>
             <ol><li><b>Enough volume to trade:</b> at least ${big(((R.markets || {}).JSE || {}).min_value_traded, 'ZAR')} a day on the JSE and ${big(((R.markets || {}).US || {}).min_value_traded, 'USD')} in New York, market value of at least R5bn / $5bn, not flagged thin, fresh data.</li>
             <li><b>Trading picks:</b> the strongest Trading scores (3–12 months) with the price above its averages, not stretched (RSI ${((R.trading || {}).rsi_range || [40, 75]).join('–')}), and no results in the next ${(R.trading || {}).no_results_within_days || 5} days.</li>
             <li><b>Investment picks:</b> the strongest Investment scores (5–10 years), quality grade A or B, not overvalued, a healthy balance sheet and at least ${Math.round(((R.investment || {}).min_margin_of_safety || .15) * 100)}% below our model value, and no results in the next ${(R.investment || {}).no_results_within_days || 3} days.</li>
             <li><b>Spread the risk:</b> best score first, at most ${R.max_per_sector || 2} per sector, ${R.per_market || 5} per market. Fewer when fewer qualify.</li>
-            <li><b>Always up to date:</b> rebuilt after every LRC Stock Scanner run (twice a day on weekdays). "Since added" shows how each pick has moved since it joined the list.</li></ol></details>
+            <li><b>Always up to date:</b> rebuilt after every LRC Stock Scanner run (twice a day on weekdays). "Since added" shows how each pick has moved since it joined the list.</li></ol></details>`}
           ${newsHTML()}
           <p class="edu-note" style="margin-top:26px"><b>EDUCATIONAL ONLY</b> Top Picks show how our rules rank companies. They are general information, not financial advice, and do not consider your circumstances. Prices move and picks change; do your own research.</p>`;
         TP.querySelectorAll('#tpM button').forEach(b => b.onclick = () => { mkt = b.dataset.v; try { localStorage.setItem('lrc_mkt', JSON.stringify(mkt)); } catch (e) {} draw(); });
         TP.querySelectorAll('#tpK button').forEach(b => b.onclick = () => { kind = b.dataset.v; draw(); });
+        if (kind === 'score') stkLoad().then(d => { const el = $('tpStk'); if (!el) return;
+          if (!window.LRCSTK || !d) { el.innerHTML = '<p class="muted-load">The scorecard could not be loaded. Please refresh.</p>'; return; }
+          window.LRCSTK.state.m = mkt;
+          el.innerHTML = window.LRCSTK.html(d, { market: mkt, href: t => BASE + 'analyzer.html?t=' + encodeURIComponent(t) }); });
       };
       draw();
     };

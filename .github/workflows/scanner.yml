@@ -22,6 +22,9 @@ jobs:
         with: { python-version: '3.12' }
       - name: Scan JSE + New York (stocks, ETFs, sectors)
         run: python agents/tools/scanner.py
+      - name: Stock Scorecard (every stock scored -2..+2 on 21 readings vs its sector; Workplace + Top Picks)
+        continue-on-error: true
+        run: python agents/tools/stock_score.py
       - name: Earnings calendar — tick watchlist & coverage, add scanner results dates
         continue-on-error: true
         run: python agents/tools/earnings_sync.py

@@ -1,0 +1,160 @@
+/* LRC Stock Scorecard (shared by the Workplace Top picks and the public Top Picks page). Same look as the Forex Scorecard.
+   window.LRCSTK.html(data, {market, href})  -> HTML       data = data/scan/stock_scorecard.json (agents/tools/stock_score.py)
+   The box re-draws itself when filters, sorting or search change, so the host page only has to insert the HTML once.
+   Scores only: no entries, stops, targets or setups. Research and education, not financial advice. */
+(function () {
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const css = `
+.stk-box{color:#e9e3d4;background:#0b0f19;border-radius:14px;padding:10px 14px 14px;font-family:inherit}
+.stk-box *{box-sizing:border-box}
+.stk-wrap{overflow:auto;border:1px solid rgba(217,169,62,.35);border-radius:12px;background:#0d1320;max-height:78vh}
+.stk{border-collapse:separate;border-spacing:2px;width:100%;font-size:12.5px;min-width:1500px}
+.stk th{border:0;position:sticky;top:0;z-index:2;background:#0f1626;color:#d9a93e;font-weight:700;font-size:11px;letter-spacing:.2px;padding:7px 4px;text-align:center;white-space:nowrap;line-height:1.15;cursor:pointer;user-select:none}
+.stk thead tr.g th{top:0;font-size:10.5px;letter-spacing:.8px;color:#0f1626;background:#d9a93e;cursor:default;padding:3px 4px}
+.stk thead tr.g th.x{background:#0f1626}
+.stk thead tr.h th{top:21px}
+.stk th.on{color:#fff;text-decoration:underline}
+.stk th.l,.stk td.l{text-align:left}
+.stk td{border:0;padding:6px 4px;text-align:center;border-radius:4px;color:#e9e3d4;white-space:nowrap;font-variant-numeric:tabular-nums}
+.stk td.sym{position:sticky;left:0;z-index:1;background:#0d1320;font-weight:800;color:#fff;min-width:150px;max-width:190px;overflow:hidden;text-overflow:ellipsis}
+.stk td.sym a{color:#fff;text-decoration:none}.stk tr:hover td.sym a{color:#d9a93e}
+.stk td.sym small{display:block;color:#8b93a1;font-weight:500;font-size:10.5px;overflow:hidden;text-overflow:ellipsis}
+.stk .c2,.stk-legend .c2{background:#15803d;color:#fff;font-weight:700}.stk .c1,.stk-legend .c1{background:#1f9d55;color:#fff}
+.stk .c0,.stk-legend .c0{background:#2a3040;color:#aab1bf}.stk .cm1,.stk-legend .cm1{background:#c2413b;color:#fff}.stk .cm2,.stk-legend .cm2{background:#991b1b;color:#fff;font-weight:700}
+.stk .cna,.stk-legend .cna{background:#161c29;color:#4b5363}
+.stk .sc{font-weight:800;font-size:14px}.stk .sub{font-weight:700;color:#cbd2dc}.stk .p{color:#22c55e;font-weight:700}.stk .n{color:#ef4444;font-weight:700}
+.stk-b{display:inline-block;padding:3px 9px;border-radius:999px;font-weight:700;font-size:11.5px}
+.stk-b.vb{background:#15803d;color:#fff}.stk-b.b{background:rgba(34,197,94,.18);color:#4ade80;border:1px solid rgba(34,197,94,.45)}
+.stk-b.nn{background:#2a3040;color:#cbd2dc}.stk-b.s{background:rgba(239,68,68,.15);color:#f87171;border:1px solid rgba(239,68,68,.45)}.stk-b.vs{background:#991b1b;color:#fff}
+.stk-ctl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0}
+.stk-box .stk-ctl button{width:auto;margin:0;line-height:1.2;box-shadow:none;background:transparent;border:1px solid rgba(217,169,62,.45);color:#e9e3d4;border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer}
+.stk-box .stk-ctl button.on{background:#d9a93e;color:#0f1626;border-color:#d9a93e;font-weight:700}
+.stk-box .stk-ctl select,.stk-box .stk-ctl input{width:auto;max-width:220px;margin:0;height:auto;line-height:1.2;box-shadow:none;background:#0f1626;border:1px solid rgba(217,169,62,.45);color:#e9e3d4;border-radius:999px;padding:5px 11px;font-size:12.5px}
+.stk-box .stk-ctl input{width:170px}.stk-ctl .sep{width:1px;height:22px;background:rgba(217,169,62,.3);margin:0 4px}
+.stk-box .stk-fs{margin-left:auto!important;background:#d9a93e!important;color:#0f1626!important;border-color:#d9a93e!important;font-weight:700}
+.stk-legend{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:#aab1bf;margin:6px 0 8px}
+.stk-legend span.k{display:inline-block;width:26px;text-align:center;border-radius:4px;padding:2px 0;font-weight:700}
+.stk-note{font-size:12.5px;color:#8b93a1;line-height:1.5;margin:8px 0 0}
+.stk-box .stk-more{width:auto;display:block;margin:10px auto 0;background:transparent;border:1px solid rgba(217,169,62,.45);color:#d9a93e;border-radius:999px;padding:6px 16px;cursor:pointer;font-weight:700}
+.stk-box.stk-max{position:fixed;inset:0;z-index:9999;border-radius:0;padding:14px 20px;overflow:auto}
+.stk-box.stk-max .stk-wrap{max-height:calc(100vh - 190px)}
+.stk-count{font-size:12px;color:#8b93a1}
+`;
+  if (!document.getElementById("stk-css")) { const st = document.createElement("style"); st.id = "stk-css"; st.textContent = css; document.head.appendChild(st); }
+
+  const cellCls = v => v == null ? "cna" : v >= 1.5 ? "c2" : v >= 0.5 ? "c1" : v > -0.5 ? "c0" : v > -1.5 ? "cm1" : "cm2";
+  const sgn = v => v == null ? "·" : (v > 0 ? "+" : "") + (Number.isInteger(v) ? v : v.toFixed(1));
+  const biasCls = b => ({ "Very Bullish": "vb", Bullish: "b", Neutral: "nn", Bearish: "s", "Very Bearish": "vs" }[b] || "nn");
+  const date = s => { if (!s) return "—"; const d = new Date(s); return isNaN(d) ? esc(s) : d.toLocaleDateString("en-ZA", { day: "numeric", month: "short", year: "numeric" }); };
+  const PCT = new Set(["momentum", "tgt_up", "inst", "short_float", "rev_growth", "eps_growth", "eps_cagr3", "roe", "profit_margin", "div_yield"]);
+  const MULT = new Set(["tpe", "fpe", "ps", "pfcf", "ev_ebitda", "current_ratio"]);
+  const TREND = { 2: "strong uptrend", 1: "uptrend", 0: "flat", "-1": "downtrend", "-2": "strong downtrend" };
+  function raw(k, v) {
+    if (v == null) return "no data";
+    if (k === "trend") return TREND[v] || String(v);
+    if (PCT.has(k)) return (v * 100).toFixed(1) + "%";
+    if (MULT.has(k)) return v.toFixed(1) + "×";
+    if (k === "stretch") return "RSI " + v.toFixed(0);
+    if (k === "volume") return v.toFixed(2) + "× up-day vs down-day volume";
+    if (k === "rec_mean") return v.toFixed(2) + " (1 = strong buy · 3 = hold · 5 = sell)";
+    if (k === "de") return v.toFixed(0) + "%";
+    return String(v);
+  }
+
+  // module state: survives the host page re-drawing itself
+  const ST = { m: null, bias: "all", sec: "all", liq: true, q: "", sort: "score", dir: -1, view: "stocks", lim: 100 };
+  let DATA = null, OPT = {}, MAX = false;
+  const BIAS = ["all", "Very Bullish", "Bullish", "Neutral", "Bearish", "Very Bearish"];
+
+  // nulls always last; dir -1 = high to low
+  const cmp = key => (a, b) => { const x = key(a), y = key(b), tie = String(a.t || a.sec).localeCompare(String(b.t || b.sec));
+    if (x == null || y == null) return x == null && y == null ? tie : x == null ? 1 : -1;
+    return (typeof x === "string" ? x.localeCompare(y) : x - y) * ST.dir || tie; };
+  function rowsNow() {
+    const d = DATA, q = ST.q.trim().toLowerCase(), ci = d.cols.findIndex(c => c[0] === ST.sort);
+    let rs = d.rows.filter(r => (ST.m === "all" || r.m === ST.m) && (!ST.liq || r.liq) && (ST.bias === "all" || r.bias === ST.bias) && (ST.sec === "all" || r.sec === ST.sec) &&
+      (!q || r.t.toLowerCase().includes(q) || String(r.n || "").toLowerCase().includes(q)));
+    const key = ci >= 0 ? r => r.c[ci] : ST.sort === "bias" ? r => r.score : r => r[ST.sort];
+    rs.sort(cmp(key));
+    return rs;
+  }
+  function head(d, first) {
+    const gs = d.groups.map(([g, l]) => [l, d.cols.filter(c => c[2] === g).length]);
+    const th = (k, l, cls, tip) => `<th class="${cls || ""}${ST.sort === k ? " on" : ""}" data-stk="sort" data-k="${k}"${tip ? ` title="${esc(tip)}"` : ""}>${l}${ST.sort === k ? (ST.dir < 0 ? " ▼" : " ▲") : ""}</th>`;
+    return `<tr class="g"><th class="x" colspan="${first.length}"></th>${gs.map(([l, n]) => `<th colspan="${n}">${esc(l.toUpperCase())}</th>`).join("")}</tr>
+      <tr class="h">${first.map(a => th(...a)).join("")}${d.cols.map(c => th(c[0], esc(c[1]).replace(/ (?=\S+$)/, "<br>"), "", c[3])).join("")}</tr>`;
+  }
+  function stocks() {
+    const d = DATA, rs = rowsNow(), shown = rs.slice(0, ST.lim), href = OPT.href || (t => "analyzer.html?t=" + encodeURIComponent(t));
+    const first = [["t", "Symbol", "l"], ["chg", "1 Day<br>Change"], ["score", "Score", "", "Sum of all 21 readings (−42 to +42)"], ["bias", "Bias"], ["bus", "Business", "", "Valuation + growth + quality + income: the company itself"], ["mkt", "Market", "", "Technical + sentiment: how the market is treating the share"], ["dw", "Δ Week", "", "Change in the score since " + date(d.weekOf)]];
+    const body = shown.map(r => `<tr><td class="l sym"><a href="${esc(href(r.t))}" ${OPT.newTab ? 'target="_blank" rel="noopener"' : ""}>${esc(r.t.replace(/\.JO$/, ""))}</a><small title="${esc(r.n)} · ${esc(r.sec)}">${esc(r.n || "")} · ${esc(r.sec || "")}</small></td>
+      <td class="${r.chg > 0 ? "p" : r.chg < 0 ? "n" : ""}">${r.chg == null ? "—" : (r.chg > 0 ? "+" : "") + (r.chg * 100).toFixed(1) + "%"}</td>
+      <td class="sc" title="${r.k} of 21 readings have data">${r.score > 0 ? "+" : ""}${r.score}</td><td><span class="stk-b ${biasCls(r.bias)}">${esc(r.bias)}</span></td>
+      <td class="sub">${sgn(r.bus)}</td><td class="sub">${sgn(r.mkt)}</td><td class="${r.dw > 0 ? "p" : r.dw < 0 ? "n" : ""}">${r.dw == null ? "new" : sgn(r.dw)}</td>
+      ${r.c.map((v, i) => `<td class="${cellCls(v)}" title="${esc(d.cols[i][1])}: ${esc(raw(d.cols[i][0], r.x[i]))}${v == null ? "" : " · score " + sgn(v)}">${sgn(v)}</td>`).join("")}</tr>`).join("");
+    return `<div class="stk-wrap"><table class="stk"><thead>${head(d, first)}</thead><tbody>${body || `<tr><td colspan="40" class="l" style="padding:14px">No stocks match these filters.</td></tr>`}</tbody></table></div>
+      ${rs.length > shown.length ? `<button class="stk-more" data-stk="more">Show more · ${shown.length} of ${rs.length}</button>` : ""}`;
+  }
+  function sectors() {
+    const d = DATA, rs = d.sectors.filter(s => ST.m === "all" || s.m === ST.m), ci = d.cols.findIndex(c => c[0] === ST.sort);
+    rs.sort(cmp(ci >= 0 ? s => s.c[ci] : s => s[ST.sort]));
+    const first = [["sec", "Sector", "l"], ["n", "Stocks"], ["score", "Avg score"], ["bus", "Business"], ["mkt", "Market"]];
+    return `<div class="stk-wrap"><table class="stk"><thead>${head(d, first)}</thead><tbody>${rs.map(s => `<tr><td class="l sym" style="cursor:pointer" data-stk="gosec" data-m="${esc(s.m)}" data-s="${esc(s.sec)}">${esc(s.sec)}<small>${s.m === "JSE" ? "JSE" : "New York"} · tap to list the stocks</small></td><td>${s.n}</td>
+      <td class="sc">${sgn(s.score)}</td><td class="sub">${sgn(s.bus)}</td><td class="sub">${sgn(s.mkt)}</td>${s.c.map((v, i) => `<td class="${cellCls(v)}" title="${esc(d.cols[i][1])}: sector average ${sgn(v)}">${sgn(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  }
+  function body() { return ST.view === "sectors" ? sectors() : stocks(); }
+  function html(d, o) {
+    o = o || {};
+    if (!d || !(d.rows || []).length) return `<div class="stk-note">The stock scorecard arrives after the next LRC Stock Scanner run.</div>`;
+    DATA = d; OPT = o;
+    if (ST.m == null) ST.m = o.market || "US";
+    const secs = [...new Set(d.rows.filter(r => (ST.m === "all" || r.m === ST.m) && r.sec).map(r => r.sec))].sort();
+    if (ST.sec !== "all" && !secs.includes(ST.sec)) ST.sec = "all";
+    const n = (m) => d.rows.filter(r => (m === "all" || r.m === m) && (!ST.liq || r.liq)).length;
+    const b = (act, v, l, on) => `<button class="${on ? "on" : ""}" data-stk="${act}" data-v="${esc(v)}">${l}</button>`;
+    const ctl = `<div class="stk-ctl" role="group">${b("m", "US", "New York · " + n("US"), ST.m === "US")}${b("m", "JSE", "JSE · " + n("JSE"), ST.m === "JSE")}${b("m", "all", "Both", ST.m === "all")}<span class="sep"></span>
+      ${b("view", "stocks", "Stocks", ST.view === "stocks")}${b("view", "sectors", "Sector averages", ST.view === "sectors")}<span class="sep"></span>
+      ${b("liq", ST.liq ? "0" : "1", ST.liq ? "Most traded only ✓" : "All stocks", ST.liq)}
+      <select data-stk="bias" aria-label="Bias">${BIAS.map(x => `<option value="${esc(x)}" ${ST.bias === x ? "selected" : ""}>${x === "all" ? "Any bias" : esc(x)}</option>`).join("")}</select>
+      <select data-stk="sec" aria-label="Sector"><option value="all">All sectors</option>${secs.map(s => `<option ${ST.sec === s ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
+      <input data-stk="q" type="search" placeholder="Find a ticker or name" value="${esc(ST.q)}" aria-label="Search">
+      <button class="stk-fs" data-stk="full">${MAX ? "✕ Exit full screen" : "⤢ Full screen"}</button></div>`;
+    const legend = `<div class="stk-legend"><span class="k c2">+2</span><span class="k c1">+1</span> strong vs its sector · <span class="k c0">0</span> in line · <span class="k cm1">−1</span><span class="k cm2">−2</span> weak · <span class="k cna">·</span> no data · hover any cell for the number behind it · tap a column to sort · tap a ticker to open it in the Analyzer</div>`;
+    const note = `<p class="stk-note"><b>How it scores.</b> Every stock gets 21 readings, each −2 to +2, scored against the other companies in its own sector (a bank is compared with banks, a miner with miners). <b>Technical:</b> trend (price vs its 50- and 200-day averages), 6-month momentum, over-extension (RSI: stretched above 70 = −1, washed out below 30 = +1) and up-day vs down-day volume. <b>Sentiment:</b> analysts' average rating and upside to their median target, institutional ownership and short interest (a high short interest scores negative). <b>Valuation:</b> cheaper than the sector scores higher. <b>Growth, Quality &amp; health, Income:</b> stronger than the sector scores higher; less debt scores higher. <b>Score</b> = the sum (−42 to +42); <b>Business</b> = valuation + growth + quality + income (the company); <b>Market</b> = technical + sentiment (the share price). <b>Bias:</b> ${esc(d.bias)}. Missing data shows as · and counts as 0, so check how many readings a stock has (hover the score). "Most traded only" = the ${d.liquid.US} most traded New York and ${d.liquid.JSE} most traded JSE shares. Built ${date(d.generated)} from the LRC Stock Scanner; Δ week vs ${date(d.weekOf)}. A score describes the numbers today; it is not a recommendation to buy or sell. Research and education, not financial advice.</p>`;
+    return `<div class="stk-box${MAX ? " stk-max" : ""}">${ctl}${legend}<div class="stk-body">${body()}</div>${note}</div>`;
+  }
+  function redraw(all) {
+    document.querySelectorAll(".stk-box").forEach(box => {
+      if (all) { const t = document.createElement("div"); t.innerHTML = html(DATA, OPT); box.replaceWith(t.firstElementChild); }
+      else box.querySelector(".stk-body").innerHTML = body();
+    });
+  }
+  function full() {
+    MAX = !MAX; document.body.style.overflow = MAX ? "hidden" : "";
+    try { if (MAX && !document.fullscreenElement && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(() => {}); else if (!MAX && document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch (e) {}
+    redraw(true);
+  }
+  document.addEventListener("click", e => {
+    const el = e.target.closest("[data-stk]"); if (!el || !DATA || el.tagName === "SELECT" || el.tagName === "INPUT") return;
+    const a = el.dataset.stk, v = el.dataset.v;
+    if (a === "m") { ST.m = v; ST.lim = 100; return redraw(true); }
+    if (a === "view") { ST.view = v; if (v === "sectors" && !["score", "bus", "mkt", "n"].includes(ST.sort) && !DATA.cols.some(c => c[0] === ST.sort)) ST.sort = "score"; return redraw(true); }
+    if (a === "liq") { ST.liq = v === "1"; ST.lim = 100; return redraw(true); }
+    if (a === "more") { ST.lim += 200; return redraw(false); }
+    if (a === "full") return full();
+    if (a === "gosec") { ST.view = "stocks"; ST.m = el.dataset.m; ST.sec = el.dataset.s; ST.sort = "score"; ST.dir = -1; return redraw(true); }
+    if (a === "sort") { const k = el.dataset.k; if (ST.sort === k) ST.dir = -ST.dir; else { ST.sort = k; ST.dir = k === "t" || k === "sec" ? 1 : -1; } return redraw(true); }
+  });
+  document.addEventListener("change", e => {
+    const el = e.target.closest("select[data-stk]"); if (!el || !DATA) return;
+    ST[el.dataset.stk] = el.value; ST.lim = 100; redraw(true);
+  });
+  let qT = null;
+  document.addEventListener("input", e => {
+    const el = e.target.closest("input[data-stk=q]"); if (!el || !DATA) return;
+    clearTimeout(qT); qT = setTimeout(() => { ST.q = el.value; ST.lim = 100; redraw(false); }, 150);
+  });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && MAX) full(); });
+  document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement && MAX) full(); });
+  window.LRCSTK = { html, state: ST };
+})();
