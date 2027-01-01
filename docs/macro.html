@@ -56,6 +56,13 @@
   <div class="tp-points"><a href="#overview">🌍 Overview</a><a href="#compare">📈 Compare economies</a><a href="#ZA">🇿🇦 South Africa</a><a href="#US">🇺🇸 United States</a></div>
 </div></section>
 <section style="padding-top:18px"><div class="wrap">
+  <span class="eyebrow">Scorecards</span><h2>Currencies &amp; commodities <span class="gold">scored</span></h2>
+  <h3 class="mc-sub">Forex scorecard <small>— every pair scored on trend, seasonality, COT and the economic data</small></h3>
+  <div id="scFx" class="sc-wide" style="margin-top:12px"><p class="muted-load">Loading…</p></div>
+  <h3 class="mc-sub">Commodities scorecard <small>— technicals, performance and macro (Fed, inflation, dollar, COT)</small></h3>
+  <div id="scCm" class="sc-wide" style="margin-top:12px"><p class="muted-load">Loading…</p></div>
+</div></section>
+<section style="padding-top:18px"><div class="wrap">
   <div id="gm-root"><p class="muted-load">Loading the macro data…</p></div>
 </div></section>
 </main>
@@ -74,6 +81,23 @@
 <script src="assets/js/fsview.js?v=1.0"></script>
 <script src="assets/js/snapshot.js?v=15.1"></script>
 <script src="assets/js/macro.js?v=1.1"></script>
+<script src="assets/js/fxedge.js?v=1.4"></script>
+<script src="assets/js/stockedge.js?v=1.5"></script>
+<script>
+/* LRC scorecards on this page: scores only, not financial advice */
+(function(){const st=document.createElement("style");st.textContent=".sc-wide{position:relative;width:min(1840px,calc(100vw - 40px));left:50%;transform:translateX(-50%)}";document.head.appendChild(st);})();
+(function () {
+  const get = u => fetch('data/' + u + '?v=' + Math.floor(Date.now() / 6e5)).then(r => r.ok ? r.json() : null).catch(() => null);
+  const put = (id, html) => { const el = document.getElementById(id); if (el) el.innerHTML = html; };
+  const fail = '<p class="muted-load">This scorecard could not be loaded. Please refresh.</p>';
+  if (document.getElementById('scSec')) get('scan/stock_scorecard.json').then(d => { if (!d || !window.LRCSTK) return put('scSec', fail); LRCSTK.state.view = 'sectors'; LRCSTK.state.m = 'all'; put('scSec', LRCSTK.html(d, { market: 'all' })); });
+  if (document.getElementById('scEtf') || document.getElementById('scCm')) get('scan/asset_scorecard.json').then(d => { if (!d || !window.LRCSTK) { put('scEtf', fail); put('scCm', fail); return; } put('scEtf', LRCSTK.board(d, 'etf')); put('scCm', LRCSTK.board(d, 'cm')); });
+  const fx = document.getElementById('scFx');
+  if (fx) { let D = null, F = 'all'; const draw = () => { fx.innerHTML = D && window.LRCFX ? LRCFX.scorecard(D, { filter: F }) : fail; };
+    fx.addEventListener('click', e => { const b = e.target.closest('[data-act="fxeFilter"]'); if (!b) return; F = b.dataset.f; draw(); });
+    get('scan/fx_edge.json').then(d => { D = d; draw(); }); }
+})();
+</script>
 <script src="assets/js/main.js?v=15.1"></script>
 </body>
 </html>

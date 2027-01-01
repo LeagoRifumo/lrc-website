@@ -56,17 +56,27 @@
 </div></section>
 <section id="sectors" style="padding-top:34px"><div class="wrap">
   <span class="eyebrow">Sectors</span><h2>Strongest and weakest <span class="gold">sectors</span></h2>
-  <div id="secSec" style="margin-top:14px"><p class="muted-load">Loading…</p></div>
+  <h3 class="mc-sub">Sector scorecard <small>— every sector’s average score on all 21 stock readings, JSE and New York · tap a sector to list its stocks</small></h3>
+  <div id="scSec" class="sc-wide" style="margin-top:12px"><p class="muted-load">Loading…</p></div>
+  <details style="margin-top:18px"><summary style="cursor:pointer;font-weight:700;color:#fff">Sector cards (strongest and weakest names, sector ETF)</summary>
+  <div id="secSec" style="margin-top:14px"><p class="muted-load">Loading…</p></div></details>
 </div></section>
 <section id="etfs" style="padding-top:20px"><div class="wrap">
   <span class="eyebrow">Index &amp; ETF scores</span><h2>Trade the whole market <span class="gold">in one share</span></h2>
-  <div id="secEtf" style="margin-top:18px"><p class="muted-load">Loading…</p></div>
+  <h3 class="mc-sub">ETF scorecard <small>— technicals, performance, fundamentals of the holdings and macro, 21 readings</small></h3>
+  <div id="scEtf" class="sc-wide" style="margin-top:12px"><p class="muted-load">Loading…</p></div>
+  <details style="margin-top:18px"><summary style="cursor:pointer;font-weight:700;color:#fff">ETF cards (top holdings, returns, analyst view)</summary>
+  <div id="secEtf" style="margin-top:18px"><p class="muted-load">Loading…</p></div></details>
 </div></section>
 <section id="macro" style="padding-top:20px"><div class="wrap">
   <span class="eyebrow">Macro scores</span><h2>South Africa <span class="gold">vs</span> United States</h2>
   <p class="lead" style="font-size:16px">The economic data that moves markets — inflation, jobs, growth, factory activity, interest rates — scored against what economists expected. A better-than-expected figure is bullish for shares; a worse one is bearish.</p>
   <div id="secEco" style="margin-top:20px"><p class="muted-load">Loading…</p></div>
   <p style="margin-top:14px"><a class="btn btn-ghost" href="macro.html">See all 8 economies — charts, history &amp; currency calls →</a></p>
+  <h3 class="mc-sub">Forex scorecard <small>— every pair scored on trend, seasonality, COT and the economic data</small></h3>
+  <div id="scFx" class="sc-wide" style="margin-top:12px"><p class="muted-load">Loading…</p></div>
+  <h3 class="mc-sub">Commodities scorecard <small>— technicals, performance and macro (Fed, inflation, dollar, COT)</small></h3>
+  <div id="scCm" class="sc-wide" style="margin-top:12px"><p class="muted-load">Loading…</p></div>
   <h3 class="mc-sub">Markets this week <small>— currencies, bond yields, commodities and indices, week on week</small></h3>
   <div id="secMacro" style="margin-top:12px"><p class="muted-load">Loading…</p></div>
 </div></section>
@@ -91,6 +101,23 @@
 <script src="assets/js/fsview.js?v=1.0"></script>
 <script src="assets/js/snapshot.js?v=15.1"></script>
 <script src="assets/js/sectors.js?v=14.2"></script>
+<script src="assets/js/fxedge.js?v=1.4"></script>
+<script src="assets/js/stockedge.js?v=1.5"></script>
+<script>
+/* LRC scorecards on this page: scores only, not financial advice */
+(function(){const st=document.createElement("style");st.textContent=".sc-wide{position:relative;width:min(1840px,calc(100vw - 40px));left:50%;transform:translateX(-50%)}";document.head.appendChild(st);})();
+(function () {
+  const get = u => fetch('data/' + u + '?v=' + Math.floor(Date.now() / 6e5)).then(r => r.ok ? r.json() : null).catch(() => null);
+  const put = (id, html) => { const el = document.getElementById(id); if (el) el.innerHTML = html; };
+  const fail = '<p class="muted-load">This scorecard could not be loaded. Please refresh.</p>';
+  if (document.getElementById('scSec')) get('scan/stock_scorecard.json').then(d => { if (!d || !window.LRCSTK) return put('scSec', fail); LRCSTK.state.view = 'sectors'; LRCSTK.state.m = 'all'; put('scSec', LRCSTK.html(d, { market: 'all' })); });
+  if (document.getElementById('scEtf') || document.getElementById('scCm')) get('scan/asset_scorecard.json').then(d => { if (!d || !window.LRCSTK) { put('scEtf', fail); put('scCm', fail); return; } put('scEtf', LRCSTK.board(d, 'etf')); put('scCm', LRCSTK.board(d, 'cm')); });
+  const fx = document.getElementById('scFx');
+  if (fx) { let D = null, F = 'all'; const draw = () => { fx.innerHTML = D && window.LRCFX ? LRCFX.scorecard(D, { filter: F }) : fail; };
+    fx.addEventListener('click', e => { const b = e.target.closest('[data-act="fxeFilter"]'); if (!b) return; F = b.dataset.f; draw(); });
+    get('scan/fx_edge.json').then(d => { D = d; draw(); }); }
+})();
+</script>
 <script src="assets/js/main.js?v=15.1"></script>
 </body>
 </html>
