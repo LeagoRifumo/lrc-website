@@ -27,6 +27,7 @@ jobs:
         run: python agents/tools/market_refresh.py
       - name: Earnings calendar — New York
         continue-on-error: true
+        timeout-minutes: 8
         run: python agents/tools/earnings_us.py
       - name: Earnings calendar — tick watchlist & coverage, add scanner results dates
         continue-on-error: true

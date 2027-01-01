@@ -9,6 +9,18 @@ sys.path.insert(0, os.path.dirname(__file__))
 from lrcdata import P, load, http, save_if_changed, now_sast
 
 MIN_CAP = 2e9
+NQ = {'Accept': 'application/json, text/plain, */*', 'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'}
+
+
+def nasdaq(d, tries=1):
+    # short timeout, one try: when Nasdaq blocks the runner every call hangs, and 40 hung calls used to time out the whole daily job
+    return json.loads(http(f'https://api.nasdaq.com/api/calendar/earnings?date={d.isoformat()}', timeout=12, headers=NQ, tries=tries))
+
+
+def reachable():
+    try: nasdaq(now_sast().date(), tries=2); return True
+    except Exception as e: print('Nasdaq calendar not reachable:', str(e)[:80]); return False
+
 
 def cap(s):
     try: return float(re.sub(r'[^\d.]', '', s or ''))
@@ -33,7 +45,7 @@ def past_results(back=30):
         d = today - dt.timedelta(days=k)
         if d.weekday() >= 5: continue
         try:
-            j = json.loads(http(f'https://api.nasdaq.com/api/calendar/earnings?date={d.isoformat()}', headers={'Accept': 'application/json, text/plain, */*', 'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'}))
+            j = nasdaq(d)
         except Exception as e:
             print('  past FAIL', d, str(e)[:60]); continue
         for r in ((j.get('data') or {}).get('rows') or []):
@@ -53,14 +65,14 @@ def past_results(back=30):
     print('earnings results (last', back, 'days):', n, 'rows recorded')
 
 
-def main(days=21):
+def main(days=21, live=True):
     ratings = load(P('docs', 'data', 'ratings.json'), {'ratings': {}})['ratings']
     today = now_sast().date(); rows, ok = [], 0
-    for k in range(days):
+    for k in range(days if live else 0):
         d = today + dt.timedelta(days=k)
         if d.weekday() >= 5: continue
         try:
-            j = json.loads(http(f'https://api.nasdaq.com/api/calendar/earnings?date={d.isoformat()}', headers={'Accept': 'application/json, text/plain, */*', 'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'}))
+            j = nasdaq(d)
             ok += 1
         except Exception as e:
             print('  FAIL', d, str(e)[:80]); continue
@@ -72,14 +84,23 @@ def main(days=21):
                          'eps_forecast': r.get('epsForecast') or '', 'eps_last_year': r.get('lastYearEPS') or '', 'quarter': r.get('fiscalQuarterEnding') or '',
                          'market_cap_bn': round(mc / 1e9, 1) if mc else None, 'covered': t in ratings, 'lrc_rating': ratings.get(t, {}).get('rating')})
     if not ok:
-        old = load(P('docs', 'data', 'earnings_us.json'), {'items': []})
+        # fallback: the LRC Stock Scanner's own next-results dates (Yahoo), refreshed twice a day, for every US stock above $2bn
+        end = (today + dt.timedelta(days=days)).isoformat()
+        scan = (load(P('docs', 'data', 'scan', 'stocks.json'), {}) or {}).get('rows') or []
+        seen = set()
+        for x in scan:
+            ne, t = x.get('ne'), x.get('t')
+            if x.get('m') != 'US' or not ne or not (today.isoformat() <= ne <= end): continue
+            if (x.get('mcap') or 0) < MIN_CAP and t not in ratings: continue
+            seen.add(t)
+            rows.append({'date': ne, 'ticker': t, 'name': x.get('n', ''), 'when': 'Not stated', 'eps_forecast': '', 'eps_last_year': '', 'quarter': '',
+                         'market_cap_bn': round(x['mcap'] / 1e9, 1) if x.get('mcap') else None, 'covered': t in ratings, 'lrc_rating': ratings.get(t, {}).get('rating')})
         snap = {x['ticker']: x for x in load(P('agents', 'work', 'snapshot.json'), [])}
-        keep = [i for i in old.get('items', []) if i['date'] >= today.isoformat() and not i.get('covered')]
         for t, r in ratings.items():
             ne = snap.get(t, {}).get('next_earnings')
-            if ne and ne >= today.isoformat():
-                keep.append({'date': ne, 'ticker': t, 'name': r['name'], 'when': 'Not stated', 'eps_forecast': '', 'eps_last_year': '', 'quarter': '', 'market_cap_bn': None, 'covered': True, 'lrc_rating': r['rating']})
-        rows = keep; src = 'Nasdaq calendar unavailable today — LRC coverage dates from our research snapshot'
+            if t not in seen and ne and today.isoformat() <= ne <= end:
+                rows.append({'date': ne, 'ticker': t, 'name': r['name'], 'when': 'Not stated', 'eps_forecast': '', 'eps_last_year': '', 'quarter': '', 'market_cap_bn': None, 'covered': True, 'lrc_rating': r['rating']})
+        src = 'LRC Stock Scanner results dates (Nasdaq calendar unavailable today; US companies above $2bn market value)'
     else:
         src = 'Nasdaq earnings calendar (US-listed companies above $2bn market value, plus every company LRC covers)'
     rows.sort(key=lambda x: (x['date'], not x['covered'], -(x['market_cap_bn'] or 0)))
@@ -87,8 +108,9 @@ def main(days=21):
     print('earnings_us:', len(rows), 'rows; changed =', save_if_changed(P('docs', 'data', 'earnings_us.json'), out))
 
 if __name__ == '__main__':
-    main()
+    live = reachable()
+    main(live=live)
     try:
-        past_results()
+        if live: past_results()
     except Exception as e:
         print('past results failed:', e)
