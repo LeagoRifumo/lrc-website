@@ -144,7 +144,7 @@
 <script src="assets/js/snapshot.js?v=15.1"></script>
 <script src="assets/js/fsview.js?v=1.0"></script>
 <script src="assets/js/scanner.js?v=11.6"></script>
-<script src="assets/js/stockedge.js?v=1.5"></script>
+<script src="assets/js/stockedge.js?v=1.6"></script>
 <script>fetch('data/scan/asset_scorecard.json?v=' + Math.floor(Date.now() / 6e5)).then(r => r.ok ? r.json() : null).catch(() => null).then(d => { const el = document.getElementById('etfScore'); if (el) el.innerHTML = d && window.LRCSTK ? LRCSTK.board(d, 'etf') : '<p class="muted-load">The ETF scorecard could not be loaded. Please refresh.</p>'; });</script>
 </body>
 </html>

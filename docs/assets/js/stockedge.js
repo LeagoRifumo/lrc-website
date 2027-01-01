@@ -40,6 +40,18 @@
 .stk-box.stk-max .stk-wrap{max-height:calc(100vh - 120px)}
 .stk-box.stk-max .stk-note{display:none}
 .stk-count{font-size:12px;color:#8b93a1}
+.stk tr.det td{background:#0f1626;white-space:normal;text-align:left;padding:12px 14px;border-radius:8px}
+.stk-det{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;font-size:12.5px;line-height:1.55;color:#d8dde6}
+.stk-det h4{margin:0 0 6px;color:#d9a93e;font-size:11px;letter-spacing:.8px;text-transform:uppercase}
+.stk-det p{margin:0 0 10px}.stk-det ul{margin:0 0 10px;padding-left:16px}.stk-det li{margin:2px 0}
+.stk-det .pp{color:#4ade80;font-weight:700}.stk-det .nn{color:#f87171;font-weight:700}
+.stk-det table{border-collapse:separate;border-spacing:1px;width:100%;font-size:11.5px}
+.stk-det th{color:#8b93a1;font-weight:600;text-align:right;padding:3px 5px;white-space:nowrap}.stk-det th:first-child,.stk-det td:first-child{text-align:left}
+.stk-det td{padding:3px 5px;text-align:right;white-space:nowrap;background:#121a2b;border-radius:3px}
+.stk-det td a{color:#fff;font-weight:700;text-decoration:none}.stk-det td a:hover{color:#d9a93e}
+.stk-det small{color:#8b93a1}.stk td.sym.op{cursor:pointer}.stk td.sym.op:hover{color:#d9a93e}
+@media(max-width:900px){.stk-det{grid-template-columns:1fr}}
+
 `;
   if (!document.getElementById("stk-css")) { const st = document.createElement("style"); st.id = "stk-css"; st.textContent = css; document.head.appendChild(st); }
 
@@ -176,6 +188,15 @@
       return (typeof x === "string" ? x.localeCompare(y) : x - y) * dir || tie; });
     return rs;
   }
+  function detail(r) {
+    const why = r.why || { pos: [], neg: [] }, hl = r.hold || [];
+    const li = (a, cls) => a.length ? a.map(([l, v, note]) => `<li><span class="${cls}">${sgn(v)}</span> ${esc(l)}${note ? ` <small>· ${esc(note)}</small>` : ""}</li>`).join("") : "<li><small>none</small></li>";
+    const src = r.hsrc === "estimate" ? "Largest companies in what it tracks (LRC estimate from the Stock Scanner, not the issuer's list)" : r.hsrc === "proxy" ? "Top holdings (LRC estimate; weights not published)" : "Top holdings from the issuer's list";
+    const hold = hl.length ? `<table><thead><tr><th>Company</th><th>Weight</th><th>Score</th><th>Bias</th><th>Business</th><th>Market</th><th>Δ week</th></tr></thead><tbody>${hl.map(h => `<tr><td>${h.sc != null ? `<a href="analyzer.html?t=${encodeURIComponent(h.t)}">${esc(String(h.t).replace(/\.JO$/, ""))}</a>` : esc(String(h.t))} <small>${esc(h.n || "")}</small></td><td>${h.w ? (h.w * 100).toFixed(1) + "%" : "—"}</td>
+      <td class="${h.sc > 0 ? "pp" : h.sc < 0 ? "nn" : ""}">${h.sc == null ? "<small>not scanned</small>" : sgn(h.sc)}</td><td>${h.b ? `<span class="stk-b ${biasCls(h.b)}">${esc(h.b)}</span>` : "—"}</td><td>${h.bus == null ? "—" : sgn(h.bus)}</td><td>${h.mkt == null ? "—" : sgn(h.mkt)}</td><td>${h.dw == null ? "—" : sgn(h.dw)}</td></tr>`).join("")}</tbody></table><p style="margin-top:6px"><small>${esc(src)}${r.hnote ? " · fundamentals from " + esc(r.hnote) : ""}. Scores are from the LRC Stock Scorecard; tap a company to analyse it.</small></p>` : `<p><small>No company holdings for this ETF (commodity, bond or an index we don't scan).</small></p>`;
+    return `<div class="stk-det"><div><h4>Analyst read</h4><p>${esc(r.th || "")}</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><div><h4>Why it scores up</h4><ul>${li(why.pos, "pp")}</ul></div><div><h4>What holds it back</h4><ul>${li(why.neg, "nn")}</ul></div></div>
+      <p><small>Rules-based read of the scores, written for research and education. It describes the numbers; it is not a recommendation to buy or sell.</small></p></div><div><h4>What it holds</h4>${hold}</div></div>`;
+  }
   function bBody(key) {
     const d = BD[key], b = d.boards[key], st = BS[key], o = BO[key], rs = bRows(key), href = o.href;
     const cols = b.cols, groups = b.groups, n2 = cols.length * 2;
@@ -186,11 +207,12 @@
     const th = (k, l, cls, tip) => `<th class="${cls || ""}${st.sort === k ? " on" : ""}" data-stb="sort" data-b="${key}" data-k="${k}"${tip ? ` title="${esc(tip)}"` : ""}>${l}${st.sort === k ? (st.dir < 0 ? " ▼" : " ▲") : ""}</th>`;
     const head = `<tr class="g"><th class="x" colspan="${first.length}"></th>${gs.map(([l, n]) => `<th colspan="${n}">${esc(l.toUpperCase())}</th>`).join("")}</tr><tr class="h">${first.map(a => th(...a)).join("")}${cols.map(c => th(c[0], esc(c[1]).replace(/ (?=\S+$)/, "<br>"), "", c[3])).join("")}</tr>`;
     const body = rs.map(r => { const lab = esc(String(r.t).replace(/\.JO$/, "")), link = href ? href(r) : null;
-      return `<tr><td class="l sym">${link ? `<a href="${esc(link)}">${lab}</a>` : lab}<small title="${esc(r.n)}">${esc(r.n || "")}${r.g ? " · " + esc(r.g) : ""}</small></td>
+      const can = !!(r.th || (r.hold || []).length);
+      return `<tr><td class="l sym${can ? " op" : ""}"${can ? ` data-stb="open" data-b="${key}" data-t="${esc(r.t)}" title="Tap for the analyst read and what it holds"` : ""}>${link ? `<a href="${esc(link)}">${lab}</a>` : lab}${can ? ` <span style="color:#d9a93e;font-size:9px">${st.open === r.t ? "▲" : "▼"}</span>` : ""}<small title="${esc(r.n)}">${esc(r.n || "")}${r.g ? " · " + esc(r.g) : ""}</small></td>
       <td class="${r.chg > 0 ? "p" : r.chg < 0 ? "n" : ""}">${r.chg == null ? "—" : ((x => x === "-0.0" ? "0.0" : (r.chg > 0 && x !== "0.0" ? "+" : "") + x)((r.chg * 100).toFixed(1))) + "%"}</td>
       <td class="sc" title="${r.k} of ${cols.length} readings have data">${r.score > 0 ? "+" : ""}${r.score}</td><td><span class="stk-b ${biasCls(r.bias)}">${esc(r.bias)}</span></td>
       ${groups.map(([g]) => `<td class="sub">${sgn((r.sub || {})[g] ?? 0)}</td>`).join("")}<td class="${r.dw > 0 ? "p" : r.dw < 0 ? "n" : ""}">${r.dw == null ? "new" : sgn(r.dw)}</td>
-      ${r.c.map((v, i) => `<td class="${cellCls(v)}" title="${esc(cols[i][1])}: ${esc(BRAW(cols[i][0], r.x[i]))}${v == null ? "" : " · score " + sgn(v)}">${sgn(v)}</td>`).join("")}</tr>`; }).join("");
+      ${r.c.map((v, i) => `<td class="${cellCls(v)}" title="${esc(cols[i][1])}: ${esc(BRAW(cols[i][0], r.x[i]))}${v == null ? "" : " · score " + sgn(v)}">${sgn(v)}</td>`).join("")}</tr>${st.open === r.t ? `<tr class="det"><td colspan="${first.length + cols.length}">${detail(r)}</td></tr>` : ""}`; }).join("");
     return `<div class="stk-wrap"><table class="stk" style="min-width:860px"><thead>${head}</thead><tbody>${body || `<tr><td colspan="30" class="l" style="padding:14px">Nothing matches these filters.</td></tr>`}</tbody></table></div><p class="stk-count" style="text-align:center;margin:6px 0 0">${rs.length} of ${b.rows.length} shown</p>`;
   }
   function boardHtml(d, key, o) {
@@ -230,6 +252,7 @@
     if (a === "m") { st.m = v; return bRedraw(key, true); }
     if (a === "g") { st.g = v; return bRedraw(key, true); }
     if (a === "full") return bFull(key);
+    if (a === "open") { if (e.target.closest("a")) return; st.open = st.open === el.dataset.t ? null : el.dataset.t; return bRedraw(key, false); }
     if (a === "sort") { const k = el.dataset.k; if (st.sort === k) st.dir = -st.dir; else { st.sort = k; st.dir = k === "t" ? 1 : -1; } return bRedraw(key, true); }
   });
   document.addEventListener("change", e => { const el = e.target.closest("select[data-stb]"); if (!el || !BS[el.dataset.b]) return; BS[el.dataset.b][el.dataset.stb] = el.value; bRedraw(el.dataset.b, true); });

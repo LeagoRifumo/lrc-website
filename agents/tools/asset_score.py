@@ -159,19 +159,45 @@ def fundamentals(etfs, SC):
             big = sorted(rs, key=lambda r: -mcap.get(r['t'], 0))[:100]
             rs = sorted([r for r in big if val(r, arg) is not None], key=lambda r: -val(r, arg))[:30]
         return m, rs
-    rel, info = {}, {}
+    by_t = {r['t']: r for r in rows}
+    def wmean(pairs):
+        pairs = [(v, w) for v, w in pairs if isinstance(v, (int, float))]
+        if pairs and not any(w for _, w in pairs): pairs = [(v, 1) for v, _ in pairs]   # no weights published: equal weight
+        pairs = [(v, w) for v, w in pairs if w]
+        tw = sum(w for _, w in pairs)
+        if len(pairs) < 4: return None
+        return sum(v * w for v, w in pairs) / tw if tw else None
+    rel, info, holds = {}, {}, {}
     for e in etfs:
-        m, rs = members(e['t'])
-        if not rs: continue
+        t = e['t']; hs = []
+        for h in e.get('hold') or []:
+            k = h['s'] if h['s'] in by_t else (h['s'] + '.JO') if (h['s'] + '.JO') in by_t else None
+            hs.append((k, h))
+        mapped = [(by_t[k], h.get('w') or 0) for k, h in hs if k]
+        m_own, rs = members(t)
+        use_hold = len(mapped) >= 4
+        if not use_hold and not rs: continue
+        m = (mapped[0][0]['m'] if use_hold else m_own)
+        # a JSE-listed feeder ETF that holds US shares is compared with the US market
         mk = market[m]; d = {}
         for k, fn in METRIC.items():
-            v, b = med(rs, fn), mk[k]
+            v = wmean([(fn(r), w) for r, w in mapped]) if use_hold else med(rs, fn)
+            b = mk[k]
             if v is None or b is None: continue
             d[k] = (b / v - 1) if k == 'f_val' else (v - b)      # P/E: a lower multiple than the market = positive
             d[k + '_raw'] = v
-        rel[e['t']] = d; info[e['t']] = len(rs)
+        rel[t] = d
+        if use_hold:
+            wsum = sum(w for _, w in mapped)
+            info[t] = f"top {len(mapped)} holdings ({wsum * 100:.0f}% of the fund), weighted" if wsum else f"top {len(mapped)} holdings"
+            holds[t] = {'src': 'issuer' if (e.get('hsrc') or '').startswith(('issuer', 'mirror')) else 'proxy',
+                        'list': [{'t': k or h['s'], 'n': h.get('n'), 'w': h.get('w'), **({'sc': by_t[k]['score'], 'b': by_t[k]['bias'], 'bus': by_t[k]['bus'], 'mkt': by_t[k]['mkt'], 'dw': by_t[k].get('dw')} if k else {})} for k, h in hs]}
+        else:
+            info[t] = f"median of {len(rs)} companies in what it tracks (LRC estimate)"
+            top = sorted(rs, key=lambda r: -mcap.get(r['t'], 0))[:8]
+            holds[t] = {'src': 'estimate', 'list': [{'t': r['t'], 'n': r['n'], 'w': None, 'sc': r['score'], 'b': r['bias'], 'bus': r['bus'], 'mkt': r['mkt'], 'dw': r.get('dw')} for r in top]}
     rk = {k: ranker([d.get(k) for d in rel.values()]) for k in METRIC}
-    return {t: {k: rk[k](d.get(k)) for k in METRIC} for t, d in rel.items()}, rel, info
+    return {t: {k: rk[k](d.get(k)) for k in METRIC} for t, d in rel.items()}, rel, info, holds
 
 
 def econ(M, ccys):
@@ -236,6 +262,69 @@ def pack(r, code, name, grp, mkt, cols, c, x):
             'sub': sub, 'c': cells, 'x': raw, 'k': sum(v is not None for v in cells)}
 
 
+NICE = {'trend': 'the trend', 'momentum': 'momentum', 'stretch': 'RSI', 'volume': 'buying volume', 'rs': 'performance against the market',
+        'p1m': 'the 1-month return', 'p3m': 'the 3-month return', 'p6m': 'the 6-month return', 'p1y': 'the 1-year return', 'range': 'its place in the 52-week range',
+        'f_val': 'valuation', 'f_grow': 'revenue growth', 'f_qual': 'return on equity', 'f_ana': "analysts' target upside", 'f_div': 'dividend yield',
+        'm_econ': 'economic growth', 'm_rates': 'the rate outlook', 'm_infl': 'inflation', 'm_fx': 'the currency', 'm_cm': 'the commodity behind it', 'm_cot': 'futures positioning (COT)',
+        'm_cot_c': 'futures positioning (COT)'}
+
+
+def pct(v): return '—' if v is None else f"{v * 100:+.1f}%"
+
+
+def thesis(row, cols, src):
+    """Plain-language analyst read of the readings and holdings (rules-based, no buy/sell calls)."""
+    keys = [k for _, k, _, _ in cols]
+    cell = dict(zip(keys, row['c'])); raw = dict(zip(keys, row['x']))
+    sub = row['sub']
+    pos = [k for k in keys if (cell.get(k) or 0) >= 1]; neg = [k for k in keys if (cell.get(k) or 0) <= -1]
+    pos.sort(key=lambda k: -cell[k]); neg.sort(key=lambda k: cell[k])
+    row['why'] = {'pos': [[NICE.get(k, k), cell[k], raw[k] if isinstance(raw[k], str) else None] for k in pos[:6]],
+                  'neg': [[NICE.get(k, k), cell[k], raw[k] if isinstance(raw[k], str) else None] for k in neg[:6]]}
+    lvl = lambda v, n: 'strong' if v >= n * .6 else 'positive' if v >= n * .2 else 'weak' if v <= -n * .6 else 'soft' if v <= -n * .2 else 'mixed'
+    name = (row.get('full') or row['n'] or row['t']) + f" ({str(row['t']).replace('.JO', '')})"
+    tr = {2: 'a strong uptrend', 1: 'an uptrend', 0: 'a flat trend', -1: 'a downtrend', -2: 'a strong downtrend'}.get(raw.get('trend'), 'no clear trend')
+    parts = [f"{name} scores {row['score']:+d} ({row['bias']})."]
+    parts.append(f"The chart is {lvl(sub.get('tech', 0), 8)}: {tr}, RSI {raw['stretch']:.0f}" if raw.get('stretch') is not None else f"The chart is {lvl(sub.get('tech', 0), 8)}: {tr}")
+    parts[-1] += f", {pct(src.get('p6m'))} over 6 months" + (f" ({pct(src.get('rs'))} against the market)." if src.get('rs') is not None else '.')
+    hl = row.get('hold') or []
+    scored = [h for h in hl if h.get('sc') is not None]
+    if 'fund' in sub and any(cell.get(k) is not None for k in ('f_val', 'f_grow', 'f_qual')):
+        good = [NICE[k] for k in ('f_val', 'f_grow', 'f_qual', 'f_ana', 'f_div') if (cell.get(k) or 0) >= 1]
+        bad = [NICE[k] for k in ('f_val', 'f_grow', 'f_qual', 'f_ana', 'f_div') if (cell.get(k) or 0) <= -1]
+        t = f"Underneath, the companies it holds look {lvl(sub.get('fund', 0), 10)} against the market"
+        jj = lambda a: a[0] if len(a) == 1 else ', '.join(a[:-1]) + ' and ' + a[-1]
+        if good: t += f" — better on {jj(good)}"
+        if bad: t += (f" but weaker on {jj(bad)}" if good else f" — weaker on {jj(bad)}")
+        parts.append(t + '.')
+    if scored:
+        lead = scored[:3]
+        nb = sum(1 for h in scored if 'Bullish' in (h.get('b') or '')); ns = sum(1 for h in scored if 'Bearish' in (h.get('b') or ''))
+        lead_txt = ', '.join(f"{str(h['t']).replace('.JO', '')} ({h['sc']:+d}{', ' + format(h['w'] * 100, '.0f') + '%' if h.get('w') else ''})" for h in lead)
+        parts.append(f"{'Its biggest holdings' if row.get('hsrc') != 'estimate' else 'The largest companies in what it tracks'} are {lead_txt} on the Stock Scorecard; {nb} of the {len(scored)} score bullish and {ns} bearish.")
+        best = max(scored, key=lambda h: h['sc']); worst = min(scored, key=lambda h: h['sc'])
+        if best['sc'] - worst['sc'] >= 8:
+            b_, w_ = str(best['t']).replace('.JO', ''), str(worst['t']).replace('.JO', '')
+            parts.append(f"The spread is wide: {b_} ({best['sc']:+d}) is carrying the fund while {w_} ({worst['sc']:+d}) drags." if worst['sc'] < 0 else f"{b_} ({best['sc']:+d}) is the strongest of them and {w_} ({worst['sc']:+d}) the weakest.")
+    mac = [NICE[k] for k in keys if k.startswith('m_') and (cell.get(k) or 0) >= 1]; mneg = [NICE[k] for k in keys if k.startswith('m_') and (cell.get(k) or 0) <= -1]
+    if mac or mneg:
+        j = lambda a: a[0] if len(a) == 1 else ', '.join(a[:-1]) + ' and ' + a[-1]
+        parts.append('On macro, ' + (f"{j(mac)} {'help' if len(mac) > 1 else 'helps'}" if mac else '') + (' while ' if mac and mneg else '') + (f"{j(mneg)} {'hurt' if len(mneg) > 1 else 'hurts'}" if mneg else '') + '.')
+    T, F = sub.get('tech', 0) + sub.get('perf', 0), sub.get('fund', 0)
+    weakest = NICE.get(neg[0], '') if neg else ''; strongest = NICE.get(pos[0], '') if pos else ''
+    has_f = any(cell.get(k) is not None for k in ('f_val', 'f_grow', 'f_qual'))
+    if 'Bullish' in row['bias']:
+        if has_f and F <= -2: end = f"Price is running ahead of the fundamentals: the strength is mostly in the chart, so watch whether {weakest or 'the weakest readings'} improve or the trend fades."
+        else: end = f"Price{' and fundamentals point' if has_f and F > 0 else ' points'} the right way{'; the weakest reading is ' + weakest if weakest else ''}. A break in the trend is what would change the picture."
+    elif 'Bearish' in row['bias']:
+        if has_f and F >= 2: end = f"The companies look better than the price: fundamentals are holding up, so a turn in the trend is the signal to watch."
+        else: end = f"Most readings point down{'; ' + strongest + ' is the main support' if strongest else ''}. A change in trend would be needed before the picture improves."
+    else:
+        end = f"Signals are mixed — {strongest or 'a few readings'} on one side, {weakest or 'a few readings'} on the other — so there is no clear edge until one side gives."
+    parts.append(end)
+    row['th'] = ' '.join(parts)
+
+
 def main():
     import fx_edge as F
     etf = load(os.path.join(SCAN, 'etfs.json'), {}) or {}
@@ -264,7 +353,7 @@ def main():
 
     # ---- ETFs
     er = etf.get('rows') or []
-    fund, rel, nhold = fundamentals(er, SC) if SC.get('rows') else ({}, {}, {})
+    fund, rel, nhold, holds = fundamentals(er, SC) if SC.get('rows') else ({}, {}, {}, {})
     ecols = TECH + PERF + FUND + MACRO_E
     erow = []
     for r, c, x in base_cells(er):
@@ -272,7 +361,7 @@ def main():
         f, fr = fund.get(t) or {}, rel.get(t) or {}
         for k in ('f_val', 'f_grow', 'f_qual', 'f_ana', 'f_div'):
             c[k] = f.get(k); v = fr.get(k + '_raw')
-            x[k] = None if v is None else (f'median {v:.1f}× P/E' if k == 'f_val' else f'median {v * 100:.1f}%') + f" across {nhold[t]} holdings (proxy from the LRC Stock Scanner)"
+            x[k] = None if v is None else (f'{v:.1f}× P/E' if k == 'f_val' else f'{v * 100:.1f}%') + f" · {nhold[t]}"
         resource = t in CMLINK
         local_jse = r['m'] == 'JSE' and t not in US_EXPOSED_JSE and kind in ('equity', 'bond') and not resource and t not in ECON_OVERRIDE
         # economy
@@ -303,7 +392,11 @@ def main():
             c['m_cm'] = band(sum(vs) / len(vs) / 8, .75, .3)
             x['m_cm'] = ', '.join(f"{code} {cm_score[code]:+d}" for code, _ in lk if code in cm_score) + ' on the Commodities Scorecard' + (' (higher oil hurts airlines)' if t == 'JETS' else '')
         k = COTMAP.get(t); c['m_cot'] = cot_cell(cot, k) if k else None; x['m_cot'] = cot_note(cot, k) if k else None
-        erow.append(pack(r, t, r.get('n'), r.get('g'), r.get('m'), ecols, c, x))
+        row = pack(r, t, r.get('n'), r.get('g'), r.get('m'), ecols, c, x)
+        if t in holds: row['hold'] = holds[t]['list']; row['hsrc'] = holds[t]['src']; row['hnote'] = nhold.get(t)
+        row['full'] = r.get('full') or r.get('n')
+        thesis(row, ecols, r)
+        erow.append(row)
 
     boards = {
         'etf': {'title': 'ETFs', 'generated': etf.get('generated'), 'markets': True, 'rows': erow, 'cols': [[k, l, g, n] for g, k, l, n in ecols],
