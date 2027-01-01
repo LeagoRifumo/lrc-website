@@ -98,10 +98,10 @@ def main():
                      'score': v['score'], 'bias': bias(v['score']), 'bus': v['bus'], 'mkt': v['mkt'], 'dw': None if ws is None else v['score'] - ws,
                      'liq': t in liquid, 'c': v['cells'], 'x': v['raw'], 'k': v['n']})
     rows.sort(key=lambda x: (-x['score'], x['t']))
-    # sector averages (liquid names) for the sector view
+    # sector averages (every stock) for the sector view
     secs = {}
     for x in rows:
-        if not x['liq'] or not x['sec']: continue
+        if not x['sec']: continue
         s = secs.setdefault((x['m'], x['sec']), {'m': x['m'], 'sec': x['sec'], 'n': 0, 'score': 0, 'bus': 0, 'mkt': 0, 'c': [0] * len(COLS), 'cn': [0] * len(COLS)})
         s['n'] += 1; s['score'] += x['score']; s['bus'] += x['bus']; s['mkt'] += x['mkt']
         for i, c in enumerate(x['c']):

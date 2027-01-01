@@ -63,7 +63,7 @@
   }
 
   // module state: survives the host page re-drawing itself
-  const ST = { m: null, bias: "all", sec: "all", liq: true, q: "", sort: "score", dir: -1, view: "stocks", lim: 100 };
+  const ST = { m: null, bias: "all", sec: "all", liq: false, q: "", sort: "score", dir: -1, view: "stocks", lim: 300 };
   let DATA = null, OPT = {}, MAX = false;
   const BIAS = ["all", "Very Bullish", "Bullish", "Neutral", "Bearish", "Very Bearish"];
 
@@ -94,7 +94,7 @@
       <td class="sub">${sgn(r.bus)}</td><td class="sub">${sgn(r.mkt)}</td><td class="${r.dw > 0 ? "p" : r.dw < 0 ? "n" : ""}">${r.dw == null ? "new" : sgn(r.dw)}</td>
       ${r.c.map((v, i) => `<td class="${cellCls(v)}" title="${esc(d.cols[i][1])}: ${esc(raw(d.cols[i][0], r.x[i]))}${v == null ? "" : " · score " + sgn(v)}">${sgn(v)}</td>`).join("")}</tr>`).join("");
     return `<div class="stk-wrap"><table class="stk"><thead>${head(d, first)}</thead><tbody>${body || `<tr><td colspan="40" class="l" style="padding:14px">No stocks match these filters.</td></tr>`}</tbody></table></div>
-      ${rs.length > shown.length ? `<button class="stk-more" data-stk="more">Show more · ${shown.length} of ${rs.length}</button>` : ""}`;
+      ${rs.length > shown.length ? `<div style="text-align:center"><button class="stk-more" style="display:inline-block;margin:10px 4px 0" data-stk="more">Show 500 more · ${shown.length} of ${rs.length}</button><button class="stk-more" style="display:inline-block;margin:10px 4px 0" data-stk="all">Show all ${rs.length}</button></div>` : `<p class="stk-count" style="text-align:center;margin:8px 0 0">Showing all ${rs.length} stocks</p>`}`;
   }
   function sectors() {
     const d = DATA, rs = d.sectors.filter(s => ST.m === "all" || s.m === ST.m), ci = d.cols.findIndex(c => c[0] === ST.sort);
@@ -115,13 +115,13 @@
     const b = (act, v, l, on) => `<button class="${on ? "on" : ""}" data-stk="${act}" data-v="${esc(v)}">${l}</button>`;
     const ctl = `<div class="stk-ctl" role="group">${b("m", "US", "New York · " + n("US"), ST.m === "US")}${b("m", "JSE", "JSE · " + n("JSE"), ST.m === "JSE")}${b("m", "all", "Both", ST.m === "all")}<span class="sep"></span>
       ${b("view", "stocks", "Stocks", ST.view === "stocks")}${b("view", "sectors", "Sector averages", ST.view === "sectors")}<span class="sep"></span>
-      ${b("liq", ST.liq ? "0" : "1", ST.liq ? "Most traded only ✓" : "All stocks", ST.liq)}
+      ${b("liq", ST.liq ? "0" : "1", ST.liq ? "Most traded only ✓" : "Most traded only", ST.liq)}
       <select data-stk="bias" aria-label="Bias">${BIAS.map(x => `<option value="${esc(x)}" ${ST.bias === x ? "selected" : ""}>${x === "all" ? "Any bias" : esc(x)}</option>`).join("")}</select>
       <select data-stk="sec" aria-label="Sector"><option value="all">All sectors</option>${secs.map(s => `<option ${ST.sec === s ? "selected" : ""}>${esc(s)}</option>`).join("")}</select>
       <input data-stk="q" type="search" placeholder="Find a ticker or name" value="${esc(ST.q)}" aria-label="Search">
       <button class="stk-fs" data-stk="full">${MAX ? "✕ Exit full screen" : "⤢ Full screen"}</button></div>`;
     const legend = `<div class="stk-legend"><span class="k c2">+2</span><span class="k c1">+1</span> strong vs its sector · <span class="k c0">0</span> in line · <span class="k cm1">−1</span><span class="k cm2">−2</span> weak · <span class="k cna">·</span> no data · hover any cell for the number behind it · tap a column to sort · tap a ticker to open it in the Analyzer</div>`;
-    const note = `<p class="stk-note"><b>How it scores.</b> Every stock gets 21 readings, each −2 to +2, scored against the other companies in its own sector (a bank is compared with banks, a miner with miners). <b>Technical:</b> trend (price vs its 50- and 200-day averages), 6-month momentum, over-extension (RSI: stretched above 70 = −1, washed out below 30 = +1) and up-day vs down-day volume. <b>Sentiment:</b> analysts' average rating and upside to their median target, institutional ownership and short interest (a high short interest scores negative). <b>Valuation:</b> cheaper than the sector scores higher. <b>Growth, Quality &amp; health, Income:</b> stronger than the sector scores higher; less debt scores higher. <b>Score</b> = the sum (−42 to +42); <b>Business</b> = valuation + growth + quality + income (the company); <b>Market</b> = technical + sentiment (the share price). <b>Bias:</b> ${esc(d.bias)}. Missing data shows as · and counts as 0, so check how many readings a stock has (hover the score). "Most traded only" = the ${d.liquid.US} most traded New York and ${d.liquid.JSE} most traded JSE shares. Built ${date(d.generated)} from the LRC Stock Scanner; Δ week vs ${date(d.weekOf)}. A score describes the numbers today; it is not a recommendation to buy or sell. Research and education, not financial advice.</p>`;
+    const note = `<p class="stk-note"><b>How it scores.</b> Every stock gets 21 readings, each −2 to +2, scored against the other companies in its own sector (a bank is compared with banks, a miner with miners). <b>Technical:</b> trend (price vs its 50- and 200-day averages), 6-month momentum, over-extension (RSI: stretched above 70 = −1, washed out below 30 = +1) and up-day vs down-day volume. <b>Sentiment:</b> analysts' average rating and upside to their median target, institutional ownership and short interest (a high short interest scores negative). <b>Valuation:</b> cheaper than the sector scores higher. <b>Growth, Quality &amp; health, Income:</b> stronger than the sector scores higher; less debt scores higher. <b>Score</b> = the sum (−42 to +42); <b>Business</b> = valuation + growth + quality + income (the company); <b>Market</b> = technical + sentiment (the share price). <b>Bias:</b> ${esc(d.bias)}. Missing data shows as · and counts as 0, so check how many readings a stock has (hover the score). Every stock the LRC Stock Scanner covers is listed; "Most traded only" narrows it to the ${d.liquid.US} most traded New York and ${d.liquid.JSE} most traded JSE shares. Built ${date(d.generated)} from the LRC Stock Scanner; Δ week vs ${date(d.weekOf)}. A score describes the numbers today; it is not a recommendation to buy or sell. Research and education, not financial advice.</p>`;
     return `<div class="stk-box${MAX ? " stk-max" : ""}">${ctl}${legend}<div class="stk-body">${body()}</div>${note}</div>`;
   }
   function redraw(all) {
@@ -138,22 +138,23 @@
   document.addEventListener("click", e => {
     const el = e.target.closest("[data-stk]"); if (!el || !DATA || el.tagName === "SELECT" || el.tagName === "INPUT") return;
     const a = el.dataset.stk, v = el.dataset.v;
-    if (a === "m") { ST.m = v; ST.lim = 100; return redraw(true); }
+    if (a === "m") { ST.m = v; ST.lim = 300; return redraw(true); }
     if (a === "view") { ST.view = v; if (v === "sectors" && !["score", "bus", "mkt", "n"].includes(ST.sort) && !DATA.cols.some(c => c[0] === ST.sort)) ST.sort = "score"; return redraw(true); }
-    if (a === "liq") { ST.liq = v === "1"; ST.lim = 100; return redraw(true); }
-    if (a === "more") { ST.lim += 200; return redraw(false); }
+    if (a === "liq") { ST.liq = v === "1"; ST.lim = 300; return redraw(true); }
+    if (a === "more") { ST.lim += 500; return redraw(false); }
+    if (a === "all") { ST.lim = 1e6; return redraw(false); }
     if (a === "full") return full();
     if (a === "gosec") { ST.view = "stocks"; ST.m = el.dataset.m; ST.sec = el.dataset.s; ST.sort = "score"; ST.dir = -1; return redraw(true); }
     if (a === "sort") { const k = el.dataset.k; if (ST.sort === k) ST.dir = -ST.dir; else { ST.sort = k; ST.dir = k === "t" || k === "sec" ? 1 : -1; } return redraw(true); }
   });
   document.addEventListener("change", e => {
     const el = e.target.closest("select[data-stk]"); if (!el || !DATA) return;
-    ST[el.dataset.stk] = el.value; ST.lim = 100; redraw(true);
+    ST[el.dataset.stk] = el.value; ST.lim = 300; redraw(true);
   });
   let qT = null;
   document.addEventListener("input", e => {
     const el = e.target.closest("input[data-stk=q]"); if (!el || !DATA) return;
-    clearTimeout(qT); qT = setTimeout(() => { ST.q = el.value; ST.lim = 100; redraw(false); }, 150);
+    clearTimeout(qT); qT = setTimeout(() => { ST.q = el.value; ST.lim = 300; redraw(false); }, 150);
   });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && MAX) full(); });
   document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement && MAX) full(); });
