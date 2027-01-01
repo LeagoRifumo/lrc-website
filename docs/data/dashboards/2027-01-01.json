@@ -1,0 +1,237 @@
+{
+ "week_ending": "2027-01-01",
+ "title": "Market dashboard — week to 1 Jan 2027",
+ "live": false,
+ "generated": "2027-01-02T00:10+02:00",
+ "groups": [
+  {
+   "name": "South Africa",
+   "rows": [
+    {
+     "name": "JSE All Share (J203)",
+     "unit": "index",
+     "latest": 111013.65,
+     "week_ago": 111711.5,
+     "year_ago": 115832.2969,
+     "as_of": "2026-12-31",
+     "source": "Yahoo Finance ^J203.JO daily close (2026-12-31; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "note": "",
+     "carried": false
+    },
+    {
+     "name": "JSE Top 40 (J200)",
+     "unit": "index",
+     "latest": 102689.97,
+     "week_ago": 103469.6016,
+     "year_ago": 107977.8984,
+     "as_of": "2026-12-31",
+     "source": "Yahoo Finance ^J200.JO daily close (2026-12-31; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "note": "",
+     "carried": false
+    },
+    {
+     "name": "USD / ZAR",
+     "unit": "rand per $",
+     "latest": 18.0398,
+     "week_ago": 17.78,
+     "year_ago": 16.5855,
+     "as_of": "2027-01-01",
+     "source": "Yahoo Finance ZAR=X daily close (2027-01-01; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "note": "",
+     "carried": false
+    },
+    {
+     "name": "EUR / ZAR",
+     "unit": "rand per €",
+     "latest": 19.0141,
+     "week_ago": 18.9845,
+     "year_ago": 19.487,
+     "as_of": "2027-01-01",
+     "source": "Yahoo Finance EURZAR=X daily close (2027-01-01; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "note": "",
+     "carried": false
+    },
+    {
+     "name": "GBP / ZAR",
+     "unit": "rand per £",
+     "latest": 22.8345,
+     "week_ago": 22.6789,
+     "year_ago": 22.33,
+     "as_of": "2027-01-01",
+     "source": "Yahoo Finance GBPZAR=X daily close (2027-01-01; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "note": "",
+     "carried": false
+    },
+    {
+     "name": "SA repo rate",
+     "unit": "%",
+     "latest": 7.25,
+     "week_ago": 7.25,
+     "year_ago": 6.75,
+     "as_of": "2026-11-19",
+     "source": "SARB, November 2026 MPC statement (19 Nov 2026), https://www.resbank.co.za/en/home/publications/publication-detail-pages/statements/monetary-policy-statements/2026/november; no MPC meeting since, next statement 28 Jan 2027. Year-ago: SAnews, 'Repo rate reduced to 6.75%', 20 Nov 2025, https://www.sanews.gov.za/south-africa/repo-rate-reduced-675-0 (opened 12 Dec 2026). Checked 26 Dec 2026: no MPC meeting since 19 Nov; next statement 28 Jan 2027 per the SARB schedule cited in the 19 Nov statement",
+     "note": "Unchanged at 7.25% since the 19 Nov hold; no meeting this week. Nedbank expects a hike at the 28 Jan 2027 decision (Business Day, 24 Dec).",
+     "carried": true
+    },
+    {
+     "name": "SA 10-year government bond",
+     "unit": "%",
+     "latest": 8.63,
+     "week_ago": 8.63,
+     "year_ago": 8.31,
+     "as_of": "2026-12-24",
+     "source": "Trading Economics, South Africa 10-Year Government Bond Yield: eased to 8.63% (8.625%) on 24 Dec 2026, -0.02pp on the day, -0.25pp over the month, +0.32pp y/y, https://tradingeconomics.com/south-africa/government-bond-yield (accessed 26 Dec 2026). Week-ago: 8.63% on 18 Dec 2026 (previous edition, same page). Year-ago derived as 8.63 - 0.32",
+     "note": "Flat on the week at 8.63% and 0.25pp lower over the month, but 0.32pp higher than a year ago.",
+     "carried": true
+    },
+    {
+     "name": "SA CPI inflation (y/y)",
+     "unit": "%",
+     "latest": 5.4,
+     "week_ago": 5.4,
+     "year_ago": 3.5,
+     "as_of": "2026-11",
+     "source": "Stats SA November 2026 CPI (released 15 Dec 2026), as reported by Daba Finance via allAfrica, https://allafrica.com/stories/202612160070.html, and Trading Economics, https://tradingeconomics.com/south-africa/inflation-cpi. No release this week, so week-ago is the same November print; October was 5.2%. Year-ago: November 2025 3.5%, EWN, 17 Dec 2025, https://ewn.co.za/2025/12/17/stats-sa-consumer-price-inflation-drops-to-35-in-nov (accessed 19 Dec 2026; next print, December CPI, due 20 Jan 2027)",
+     "note": "No new release this week: November stays at 5.4%, the highest since February 2024, driven by fuel. December CPI is due 20 Jan 2027.",
+     "carried": true
+    }
+   ]
+  },
+  {
+   "name": "United States & global",
+   "rows": [
+    {
+     "name": "S&P 500",
+     "unit": "index",
+     "latest": 7265.61,
+     "week_ago": 7430.9302,
+     "year_ago": 6845.5,
+     "as_of": "2026-12-31",
+     "source": "Yahoo Finance ^GSPC daily close (2026-12-31; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "note": "",
+     "carried": false
+    },
+    {
+     "name": "Nasdaq Composite",
+     "unit": "index",
+     "latest": 24493.168,
+     "week_ago": 25187.1504,
+     "year_ago": 23241.9902,
+     "as_of": "2026-12-31",
+     "source": "Yahoo Finance ^IXIC daily close (2026-12-31; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "note": "",
+     "carried": false
+    },
+    {
+     "name": "MSCI Emerging Markets",
+     "unit": "index",
+     "latest": 1464.87,
+     "week_ago": 1457.47,
+     "year_ago": null,
+     "as_of": "2026-12-24",
+     "source": "MarketScreener, MSCI Emerging Markets, end-of-day close 1,464.87 on 24 Dec 2026 (+0.86% on the day; +4.31% year to date), https://www.marketscreener.com/quote/index/MSCI-EMERGING-MARKETS-107361476/. Week-ago: 1,457.47 close on 18 Dec 2026 (same page). Year-ago level not published on the page opened (accessed 26 Dec 2026)",
+     "note": "Up 0.5% on the week to 1,464.87 and 4.3% higher in 2026, lagging US shares as the dollar strengthened.",
+     "carried": true
+    },
+    {
+     "name": "US Fed funds rate (upper)",
+     "unit": "%",
+     "latest": 4.25,
+     "week_ago": 4.25,
+     "year_ago": 3.75,
+     "as_of": "2026-12-09",
+     "source": "Federal Reserve press release, 9 Dec 2026: target range raised 25bp to 4.00-4.25%, vote 12-0, https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm. Year-ago: range cut to 3.50-3.75% on 10 Dec 2025, https://federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm (opened 12 Dec 2026). Checked 26 Dec 2026: no FOMC meeting since 9 Dec; Kitco, 24 Dec 2026, reports markets pricing about an 85% chance of a quarter-point hike in January, https://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading",
+     "note": "Unchanged at 4.00-4.25% since the 9 Dec hike; markets price about an 85% chance of another hike in January after core PCE rose 3.4% y/y.",
+     "carried": true
+    },
+    {
+     "name": "US 10-year Treasury",
+     "unit": "%",
+     "latest": 5.2,
+     "week_ago": 5.028,
+     "year_ago": 4.163,
+     "as_of": "2026-12-31",
+     "source": "Yahoo Finance ^TNX daily close (2026-12-31; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "note": "",
+     "carried": false
+    },
+    {
+     "name": "US CPI inflation (y/y)",
+     "unit": "%",
+     "latest": 3.7,
+     "week_ago": 3.7,
+     "year_ago": 2.7,
+     "as_of": "2026-11",
+     "source": "BLS CPI release for November 2026 (10 Dec 2026): all items +3.7% y/y, -0.1% m/m seasonally adjusted, core +2.9% y/y, https://www.bls.gov/news.release/archives/cpi_12102026.htm. Week-ago column is the same November print (no CPI release this week; December CPI is due in January 2027). Year-ago: November 2025 2.7%, Yahoo Finance, 18 Dec 2025, https://finance.yahoo.com/news/inflation-expected-to-remain-above-fed-target-in-november-as-economic-data-schedule-gets-back-on-track-200305545.html (opened 12 Dec 2026; checked 26 Dec 2026). Related: November core PCE +3.4% y/y, Kitco, 24 Dec 2026",
+     "note": "No new CPI this week: November stays at 3.7%; the Fed's preferred core PCE gauge rose to 3.4%, its highest in three years.",
+     "carried": true
+    }
+   ]
+  },
+  {
+   "name": "Commodities",
+   "rows": [
+    {
+     "name": "Gold",
+     "unit": "$/oz",
+     "latest": 3588.9,
+     "week_ago": 3646.7,
+     "year_ago": 4341.1001,
+     "as_of": "2026-12-31",
+     "source": "Yahoo Finance GC=F daily close (2026-12-31; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "note": "",
+     "carried": false
+    },
+    {
+     "name": "Platinum",
+     "unit": "$/oz",
+     "latest": 1450.9,
+     "week_ago": 1378.9,
+     "year_ago": 2034.5,
+     "as_of": "2026-12-31",
+     "source": "Yahoo Finance PL=F daily close (2026-12-31; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "note": "",
+     "carried": false
+    },
+    {
+     "name": "Brent crude",
+     "unit": "$/bbl",
+     "latest": 90.26,
+     "week_ago": 90.8,
+     "year_ago": 60.85,
+     "as_of": "2026-12-31",
+     "source": "Yahoo Finance BZ=F daily close (2026-12-31; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "note": "",
+     "carried": false
+    },
+    {
+     "name": "Copper",
+     "unit": "$/t",
+     "latest": 13285.0401,
+     "week_ago": 12026.2019,
+     "year_ago": 12412.0109,
+     "as_of": "2026-12-31",
+     "source": "Yahoo Finance HG=F daily close (2026-12-31; week-ago 2026-12-24; year-ago 2025-12-31) — converted $/lb × 2,204.62 to $/t",
+     "note": "",
+     "carried": false
+    },
+    {
+     "name": "Iron ore",
+     "unit": "$/t",
+     "latest": 85.5,
+     "week_ago": 86.6,
+     "year_ago": null,
+     "as_of": "2026-12-24",
+     "source": "Business Recorder (Reuters), 24 Dec 2026: Singapore Exchange January benchmark $85.5/t, +0.11%, at 03:01 GMT, https://www.brecorder.com/news/40455147/iron-ore-consolidates-as-fortescue-concludes-sales-contract-talks-with-china; weekly loss of 0.6% (SGX closed 25 Dec), Business Recorder, 25 Dec 2026, https://www.brecorder.com/news/40455292/iron-ore-set-for-third-weekly-loss-as-china-demand-sags-supply-looms; 21 Dec low of $85.25, lowest since 7 Nov 2022, https://www.brecorder.com/news/40454605/iron-ore-hits-over-4-year-low-on-concerns-over-swelling-stocks. Week-ago: $86.6/t on 18 Dec 2026 (Kitco, previous edition). Year-ago level not found on the pages opened (accessed 26 Dec 2026)",
+     "note": "Third weekly loss, near $85.5/t after touching a four-year low on 21 Dec, as Chinese hot-metal output hit a nine-month low and port stocks swelled; a drag on Kumba and the diversified miners.",
+     "carried": true
+    }
+   ]
+  }
+ ],
+ "auto_view": "The JSE All Share moved -0.6% on the week to 111,014 and the rand weakened 1.5% to R18.04/$. In New York the S&P 500 moved -2.2% and the Nasdaq -2.8%, with the US 10-year at 5.20%. Commodities: gold -1.6%, platinum +5.2%, Brent -0.6%, copper +10.5%.",
+ "missing": [],
+ "agent": "LRC Dashboard automation",
+ "movers": [],
+ "market_view": ""
+}
