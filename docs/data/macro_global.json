@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:55:00+02:00",
+ "generated": "2027-01-01T21:41:00+02:00",
  "agent": "LRC Global Macro Desk",
  "order": [
   "US",
@@ -11,7 +11,7 @@
   "GB",
   "EU"
  ],
- "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast. South Africa's November PPI consensus was not verified, so that heat row has no forecast. Euro-area December consumer confidence (flash, 21 Dec) is from a news report of the Commission release; it has no chart history yet. December flash PMIs (16 Dec) are reported in news only; PMI heat rows with history are still to be added. Australia's November employment change (+17.9k) is from a secondary source rounding the ABS figure (+18,000); October's employment change is shown as first published. The 18 Dec figures for Japan's CPI, UK and Canadian retail sales and US consumer sentiment are from news reports of the official releases. UK retail sales consensus ranged from -0.1% to -0.3%; the Reuters poll (-0.2%) is used. Canada's retail sales history shows first-published figures. US November core PCE consensus is 3.4% per most previews (one preview showed 3.3%). US December consumer confidence consensus is the Reuters poll (102.0). US claims consensus for w/e 26 Dec varied by source (185k–190k); 189k is used.",
+ "note": "Research and education, not financial advice. Currency calls are LRC research views for the next 1-3 months. Canada's November core CPI ex food & energy was not verified; the core tile still shows October. Canada's December CPI date (18 Jan 2027) and South Africa's December CPI date (20 Jan 2027) are from release calendars, not yet confirmed by the statistics offices. US November PPI y/y consensus was not verified, so that heat row has no forecast. South Africa's November PPI consensus was not verified, so that heat row has no forecast. Euro-area December consumer confidence (flash, 21 Dec) is from a news report of the Commission release; it has no chart history yet. December flash PMIs (16 Dec) are reported in news only; PMI heat rows with history are still to be added. Australia's November employment change (+17.9k) is from a secondary source rounding the ABS figure (+18,000); October's employment change is shown as first published. The 18 Dec figures for Japan's CPI, UK and Canadian retail sales and US consumer sentiment are from news reports of the official releases. UK retail sales consensus ranged from -0.1% to -0.3%; the Reuters poll (-0.2%) is used. Canada's retail sales history shows first-published figures. US November core PCE consensus is 3.4% per most previews (one preview showed 3.3%). US December consumer confidence consensus is the Reuters poll (102.0). US claims consensus for w/e 26 Dec varied by source (185k–190k); 189k is used. 1 Jan 2027: New Year holiday, no releases or decisions; US ISM December dates (4 and 6 Jan) follow the usual first- and third-business-day schedule.",
  "themes": [
   {
    "h": "Energy shock still driving inflation",
@@ -90,6 +90,27 @@
      "time": "15:30",
      "what": "Initial jobless claims · w/e 26 Dec (released: 188k vs 189k forecast)",
      "series": "claims"
+    },
+    {
+     "date": "2027-01-04",
+     "time": "17:00",
+     "what": "ISM manufacturing PMI · Dec 2026",
+     "high": true,
+     "series": "ism_m"
+    },
+    {
+     "date": "2027-01-06",
+     "time": "15:15",
+     "what": "ADP private payrolls · Dec 2026",
+     "high": false,
+     "series": "adp"
+    },
+    {
+     "date": "2027-01-06",
+     "time": "17:00",
+     "what": "ISM services PMI · Dec 2026",
+     "high": true,
+     "series": "ism_s"
     },
     {
      "date": "2027-01-07",
@@ -2098,6 +2119,14 @@
        "p": 55.5,
        "f": 55.0,
        "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-04",
+       "a": null,
+       "p": 55.4,
+       "f": null,
+       "ft": "cons"
       }
      ]
     },
@@ -2130,6 +2159,14 @@
        "a": 55.8,
        "p": 54.5,
        "f": 54.6,
+       "ft": "cons"
+      },
+      {
+       "r": "Dec 2026",
+       "d": "2027-01-06",
+       "a": null,
+       "p": 55.8,
+       "f": null,
        "ft": "cons"
       }
      ]
