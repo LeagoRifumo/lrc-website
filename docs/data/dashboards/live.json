@@ -2,7 +2,7 @@
  "week_ending": "2027-01-08",
  "title": "Live — as of Fri 01 Jan 2027",
  "live": true,
- "generated": "2027-01-01T10:37+02:00",
+ "generated": "2027-01-01T23:13+02:00",
  "agent": "LRC Market Dashboard",
  "groups": [
   {
@@ -33,18 +33,18 @@
     {
      "name": "USD / ZAR",
      "unit": "rand per $",
-     "latest": 18.0255,
+     "latest": 18.0387,
      "week_ago": 17.78,
      "year_ago": 16.5855,
-     "as_of": "2026-12-31",
-     "source": "Yahoo Finance ZAR=X daily close (2026-12-31; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "as_of": "2027-01-01",
+     "source": "Yahoo Finance ZAR=X daily close (2027-01-01; week-ago 2026-12-24; year-ago 2025-12-31)",
      "note": "",
      "carried": false
     },
     {
      "name": "EUR / ZAR",
      "unit": "rand per €",
-     "latest": 18.9991,
+     "latest": 19.0004,
      "week_ago": 18.9845,
      "year_ago": 19.487,
      "as_of": "2027-01-01",
@@ -55,11 +55,11 @@
     {
      "name": "GBP / ZAR",
      "unit": "rand per £",
-     "latest": 22.8096,
+     "latest": 22.8331,
      "week_ago": 22.6789,
      "year_ago": 22.33,
-     "as_of": "2026-12-31",
-     "source": "Yahoo Finance GBPZAR=X daily close (2026-12-31; week-ago 2026-12-24; year-ago 2025-12-31)",
+     "as_of": "2027-01-01",
+     "source": "Yahoo Finance GBPZAR=X daily close (2027-01-01; week-ago 2026-12-24; year-ago 2025-12-31)",
      "note": "",
      "carried": false
     },
@@ -232,6 +232,6 @@
  ],
  "movers": [],
  "market_view": "",
- "auto_view": "The JSE All Share moved -0.6% on the week to 111,014 and the rand weakened 1.4% to R18.03/$. In New York the S&P 500 moved -2.2% and the Nasdaq -2.8%, with the US 10-year at 5.20%. Commodities: gold -1.6%, platinum +5.2%, Brent -0.6%, copper +10.5%.",
+ "auto_view": "The JSE All Share moved -0.6% on the week to 111,014 and the rand weakened 1.5% to R18.04/$. In New York the S&P 500 moved -2.2% and the Nasdaq -2.8%, with the US 10-year at 5.20%. Commodities: gold -1.6%, platinum +5.2%, Brent -0.6%, copper +10.5%.",
  "missing": []
 }
