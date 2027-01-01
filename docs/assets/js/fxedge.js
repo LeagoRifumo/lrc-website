@@ -5,28 +5,29 @@
 (function () {
   const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const css = `
-.fxe-wrap{overflow-x:auto;border:1px solid rgba(217,169,62,.35);border-radius:12px;background:#0d1320}
-.fxe{border-collapse:separate;border-spacing:2px;width:100%;font-size:13px;min-width:1180px}
-.fxe th{position:sticky;top:0;background:#0f1626;color:#d9a93e;font-weight:700;font-size:11.5px;letter-spacing:.3px;padding:8px 6px;text-align:center;white-space:nowrap;line-height:1.15}
+.fxe-wrap{overflow:auto;max-height:78vh;border:1px solid rgba(217,169,62,.35);border-radius:12px;background:#0d1320}
+.fxe{border-collapse:separate;border-spacing:1px;width:100%;font-size:11px;min-width:960px}
+.fxe th{position:sticky;top:0;background:#0f1626;color:#d9a93e;font-weight:700;font-size:9.5px;letter-spacing:0;padding:4px 2px;text-align:center;white-space:nowrap;line-height:1.15;z-index:2}
 .fxe th.l,.fxe td.l{text-align:left}
-.fxe td{padding:7px 6px;text-align:center;border-radius:4px;color:#e9e3d4;white-space:nowrap;font-variant-numeric:tabular-nums}
-.fxe td.sym{font-weight:800;color:#fff;cursor:pointer}.fxe td.sym small{display:block;color:#8b93a1;font-weight:500;font-size:11px}
+.fxe td{padding:3px 2px;line-height:1.2;text-align:center;border-radius:4px;color:#e9e3d4;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fxe td.sym{font-weight:800;color:#fff;cursor:pointer}.fxe td.sym small{display:block;color:#8b93a1;font-weight:500;font-size:9px;max-width:130px;overflow:hidden;text-overflow:ellipsis}
 .fxe tr:hover td.sym{color:#d9a93e}
 .fxe .c2,.fxe-legend .c2{background:#15803d;color:#fff;font-weight:700}.fxe .c1,.fxe-legend .c1{background:#1f9d55;color:#fff}
 .fxe .c0,.fxe-legend .c0{background:#2a3040;color:#aab1bf}.fxe .cm1,.fxe-legend .cm1{background:#c2413b;color:#fff}.fxe .cm2,.fxe-legend .cm2{background:#991b1b;color:#fff;font-weight:700}
 .fxe .cna,.fxe-legend .cna{background:#161c29;color:#4b5363}
-.fxe .sc{font-weight:800;font-size:15px}.fxe .d1p{color:#22c55e;font-weight:700}.fxe .d1n{color:#ef4444;font-weight:700}
-.fxe-b{display:inline-block;padding:3px 10px;border-radius:999px;font-weight:700;font-size:12px}
+.fxe .sc{font-weight:800;font-size:12px}.fxe .d1p{color:#22c55e;font-weight:700}.fxe .d1n{color:#ef4444;font-weight:700}
+.fxe-b{display:inline-block;padding:1px 6px;border-radius:999px;font-weight:700;font-size:9.5px}
 .fxe-b.vb{background:#15803d;color:#fff}.fxe-b.b{background:rgba(34,197,94,.18);color:#4ade80;border:1px solid rgba(34,197,94,.45)}
 .fxe-b.n{background:#2a3040;color:#cbd2dc}.fxe-b.s{background:rgba(239,68,68,.15);color:#f87171;border:1px solid rgba(239,68,68,.45)}.fxe-b.vs{background:#991b1b;color:#fff}
-.fxe-legend{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:#aab1bf;margin:8px 0}
-.fxe-legend span.k{display:inline-block;width:26px;text-align:center;border-radius:4px;padding:2px 0;font-weight:700}
-.fxe-chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
-.fxe-chips button{background:transparent;border:1px solid rgba(217,169,62,.45);color:#e9e3d4;border-radius:999px;padding:5px 12px;font-size:12.5px;cursor:pointer}
+.fxe-legend{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:11px;color:#aab1bf;margin:8px 0}
+.fxe-legend span.k{display:inline-block;width:22px;text-align:center;border-radius:4px;padding:2px 0;font-weight:700}
+.fxe-chips{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0}
+.fxe-chips button{background:transparent;border:1px solid rgba(217,169,62,.45);color:#e9e3d4;border-radius:999px;padding:3px 9px;font-size:11.5px;cursor:pointer}
 .fxe-chips button.on{background:#d9a93e;color:#0f1626;border-color:#d9a93e;font-weight:700}
 .fxe-box.fxe-max{position:fixed;inset:0;z-index:9999;background:#0b0f19;padding:14px 20px;overflow:auto}
-.fxe-box.fxe-max .fxe-wrap{max-height:calc(100vh - 170px);overflow:auto}
-.fxe-box.fxe-max .fxe{font-size:14px}.fxe-box.fxe-max .fxe td{padding:9px 6px}
+.fxe-box.fxe-max .fxe-wrap{max-height:calc(100vh - 110px);overflow:auto}
+.fxe-box.fxe-max .fxe-note{display:none}
+
 .fxe-fs{margin-left:auto;background:#d9a93e!important;color:#0f1626!important;border-color:#d9a93e!important;font-weight:700}
 .fxe-note{font-size:12.5px;color:#8b93a1;line-height:1.5;margin:8px 0 0}
 .cot{border-collapse:separate;border-spacing:0 2px;width:100%;font-size:13.5px;min-width:1100px}
