@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:59+02:00",
+ "generated": "2027-01-01T12:22+02:00",
  "agent": "LRC Forex & Commodities scan",
  "source": "Yahoo Finance daily prices (futures front month for commodities); LRC technical rules",
  "method": "Same points as the LRC Scanner for ETFs: trend, momentum and setup ±2, stretch and volume ±1 (max 8). Score 50 = neutral. Bull 60+, Bear 40 or less.",
@@ -1110,47 +1110,6 @@
    "rank": 6
   },
   {
-   "code": "COFFEE",
-   "sym": "KC=F",
-   "n": "Coffee (arabica)",
-   "cls": "cm",
-   "g": "Softs",
-   "unit": "US cents/lb",
-   "date": "2026-12-31",
-   "px": 281.45,
-   "chg": -0.008106,
-   "p1w": -0.047385,
-   "p1m": 0.053134,
-   "p3m": -0.023591,
-   "p6m": -0.108348,
-   "ytd": -0.192975,
-   "rsi": 48.568123,
-   "atr": 6.384772,
-   "sma20": 282.227502,
-   "sma50": 282.707003,
-   "sma200": 299.031751,
-   "hi52": 383.850006,
-   "lo52": 242.699997,
-   "tp": {
-    "trend": -2,
-    "momentum": 0,
-    "setup": 0,
-    "extension": 0,
-    "volume": 0
-   },
-   "pts": -2,
-   "max": 8,
-   "score": 38,
-   "v": "SELL",
-   "bias": "Bear",
-   "setup": null,
-   "lvl": null,
-   "plan": null,
-   "sup": 278.524994,
-   "res": 283.962502,
-   "rank": 7
-  },
-  {
    "code": "EUR/CHF",
    "sym": "EURCHF=X",
    "n": "Euro / Swiss franc",
@@ -1271,7 +1230,7 @@
    "plan": null,
    "sup": null,
    "res": 55.2575,
-   "rank": 8
+   "rank": 7
   },
   {
    "code": "EUR/AUD",
@@ -1353,7 +1312,7 @@
    "plan": null,
    "sup": 438.0,
    "res": 450.6,
-   "rank": 9
+   "rank": 8
   },
   {
    "code": "AUD/JPY",
@@ -1517,7 +1476,7 @@
    "plan": null,
    "sup": 79.75,
    "res": 85.308,
-   "rank": 10
+   "rank": 9
   },
   {
    "code": "NATGAS",
@@ -1558,6 +1517,47 @@
    "plan": null,
    "sup": 2.569167,
    "res": 2.814286,
+   "rank": 10
+  },
+  {
+   "code": "COFFEE",
+   "sym": "KC=F",
+   "n": "Coffee (arabica)",
+   "cls": "cm",
+   "g": "Softs",
+   "unit": "US cents/lb",
+   "date": "2026-12-31",
+   "px": 273.55,
+   "chg": -0.035947,
+   "p1w": -0.074124,
+   "p1m": 0.023573,
+   "p3m": -0.050997,
+   "p6m": -0.133376,
+   "ytd": -0.215627,
+   "rsi": 43.078826,
+   "atr": 6.384772,
+   "sma20": 281.832502,
+   "sma50": 282.549003,
+   "sma200": 298.992251,
+   "hi52": 383.850006,
+   "lo52": 242.699997,
+   "tp": {
+    "trend": -2,
+    "momentum": -1,
+    "setup": 0,
+    "extension": 0,
+    "volume": 0
+   },
+   "pts": -3,
+   "max": 8,
+   "score": 31,
+   "v": "SELL",
+   "bias": "Bear",
+   "setup": null,
+   "lvl": null,
+   "plan": null,
+   "sup": 264.850006,
+   "res": 278.524994,
    "rank": 11
   },
   {
