@@ -17,7 +17,10 @@ First follow `agents/workplace/common.md` (pull the snapshot).
    B. New (or side flipped): research and write the full card. Open at least two sources: the latest results / SENS /
       8-K / investor presentation, and one recent quality article. ETFs: holdings and drivers.
       fund = {"case": 120–200 words, the bull or bear case over weeks to 6 months with 3–4 dated numbers; "drivers":
-      2–4 tags; "valuation": one line; "target6m": the screen's analyst_target_6m or null; "catalyst"; "catalystDate"
+      2–4 tags; "valuation": one line; "target6m": the screen's analyst_target_median (the analysts' consensus) or null; "modelValue": the screen's
+      lrc_model_value (LRC's own valuation model) or null. These are two different numbers: call the first "the analysts'
+      median target" and the second "LRC's model value"; never call the model value an analyst target. On a Trend pick the
+      model value often points the other way from the trade: say so plainly in the case or otherSide; "catalyst"; "catalystDate"
       (YYYY-MM-DD or ""); "changesIf": what breaks the case; "otherSide": 40–80 words, the strongest counter-argument;
       "sources": [{"title","url"}]}.
       tech = {"trend": plain words, "setup": the screen's setup or "No setup yet – wait", "timeframe": "Daily",

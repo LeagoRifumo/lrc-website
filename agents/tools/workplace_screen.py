@@ -27,6 +27,15 @@ def liquid(r, mk):
             and (r.get('px') or 0) >= mk['min_price'] and r.get('liq') != 'thin' and not r.get('stale'))
 
 
+def analyst_median(t):
+    """Analysts' median 12-month price target from the company's detail file (None if not covered)."""
+    try:
+        d = load(P('docs', 'data', 'scan', 't', t.replace('^', '_') + '.json')) or {}
+    except Exception:
+        return None
+    return (d.get('f') or {}).get('target_median') or (d.get('targets') or {}).get('analyst_median')
+
+
 def card(r, kind, side, rank, flag):
     tp = r.get('tp') or {}
     base = {'rank': rank, 'side': side, 'kind': kind, 'ticker': r['t'], 'name': r.get('n'), 'market': r.get('m'),
@@ -41,7 +50,9 @@ def card(r, kind, side, rank, flag):
             'volume_note': (None if r.get('rv') is None else f"Volume today {r['rv']:.1f}x normal: " + ('strong, trades are flowing' if r['rv'] >= 1.5 else 'normal' if r['rv'] >= 0.8 else 'quiet, wait for volume before entering'))}
     if kind == 'stock':
         base.update({'groups': {k: (r.get('grp') or {}).get(k) for k in GROUPS}, 'valuation': r.get('val'),
-                     'investment_rating': r.get('iv_v'), 'analyst_target_6m': r.get('tgt'), 'next_results': r.get('ne'),
+                     'investment_rating': r.get('iv_v'),
+                     # two different numbers, never mix them up: LRC's own valuation model vs the analysts' consensus
+                     'lrc_model_value': r.get('tgt'), 'analyst_target_median': analyst_median(r['t']), 'next_results': r.get('ne'),
                      'catalysts': r.get('cat'), 'market_cap': r.get('mcap'), 'value_traded': r.get('vt'),
                      'quality': (r.get('inv') or {}).get('g'), 'margin_of_safety': (r.get('inv') or {}).get('mos'),
                      'readings': {k: (v[0] if isinstance(v, list) else v) for k, v in (r.get('rd') or {}).items()}})

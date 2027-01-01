@@ -981,6 +981,13 @@ function picksStats() {
   <div class="tblwrap"><div class="tbl-title">Recently closed</div><table><thead><tr><th>Name</th><th>Side</th><th>Listed</th><th>Left</th><th class="num">Return</th><th>Why it left</th></tr></thead><tbody>
   ${recent.length ? recent.map(h => `<tr><td class="mono"><b>${esc(h.ticker)}</b></td><td>${h.side === "Bull" ? `<span class="pill buy">Bull</span>` : `<span class="pill sell">Bear</span>`}</td><td>${fmtDate(h.listedOn)}</td><td>${fmtDate(h.exitOn)}</td><td class="num ${h.ret > 0 ? "pos" : h.ret < 0 ? "neg" : ""}">${pct(h.ret)}</td><td style="white-space:normal">${esc(h.reason || "")}</td></tr>`).join("") : `<tr><td colspan="6" class="subtle">No picks have left the lists yet.</td></tr>`}</tbody></table></div>`;
 }
+// a target against today's price, flagged when it points the other way from the call
+function tgtCell(v, p, model) {
+  v = num(v); if (!v || !p.price) return "";
+  const up = v / p.price - 1, against = (p.side === "Bull" && up < 0) || (p.side === "Bear" && up > 0);
+  return `<span class="mono">${fmtP(v)}</span> <span class="${up >= 0 ? "pos" : "neg"}">(${up >= 0 ? "+" : ""}${(up * 100).toFixed(0)}%)</span>` +
+    (against ? ` <span class="pill outline" title="${model ? "LRC's valuation model" : "The analysts' consensus"} disagrees with this ${p.side === "Bull" ? "bullish" : "bearish"} call">disagrees with the call</span>` : "");
+}
 function pickModal(id) {
   const p = S.picks[id]; if (!p) return;
   const f = p.fund || {}, t = p.tech || {}, desk = "eq", canHand = can(desk, "fund") && !S.readOnly;
@@ -992,7 +999,7 @@ function pickModal(id) {
     <div class="halves" style="border:1px solid var(--line);border-radius:8px">
       <div class="half"><h3>${p.side === "Bull" ? "Bull case" : "Bear case"} · fundamental</h3><p class="thesis">${esc(f.case || "—")}</p>
         ${(f.drivers || []).length ? `<div class="checks">${f.drivers.map(d => `<span class="pill outline">${esc(d)}</span>`).join("")}</div>` : ""}
-        ${kv([["Valuation", esc(f.valuation)], ["6-month target", f.target6m ? `<span class="mono">${fmtP(f.target6m)}</span>` : ""], ["Catalyst", f.catalyst ? esc(f.catalyst) + (f.catalystDate ? ` · ${fmtDate(f.catalystDate)}` : "") : ""]])}
+        ${kv([["Valuation", esc(f.valuation)], ["Analysts' median target", tgtCell(f.target6m, p)], ["LRC model value", tgtCell(f.modelValue, p, true)], ["Catalyst", f.catalyst ? esc(f.catalyst) + (f.catalystDate ? ` · ${fmtDate(f.catalystDate)}` : "") : ""]])}
         ${f.changesIf ? `<div><div class="subtle">Case changes if</div><p class="thesis">${esc(f.changesIf)}</p></div>` : ""}
         ${f.otherSide ? `<div><div class="subtle">What the other side says</div><p class="thesis">${esc(f.otherSide)}</p></div>` : ""}</div>
       <div class="half"><h3>Technical</h3>${kv([["Trend", esc(t.trend)], ["Setup", esc(t.setup)], ["Timeframe", esc(t.timeframe || "Daily")]])}
@@ -1003,7 +1010,7 @@ function pickModal(id) {
   openModal({ title: `${esc(p.name)}`, wide: true, body,
     buttons: canHand ? `<button class="btn primary" type="submit">Send to handover</button>` : "",
     onSubmit: async () => { try { await sendToHandover(desk, { asset: String(p.ticker).replace(/\.JO$/, ""), company: p.name, exchange: p.market === "JSE" ? "JSE" : "", bias: p.side === "Bull" ? "Buy" : "Sell",
-      thesis: f.case || "", invalidation: f.changesIf || "", catalyst: f.catalyst || "", catalystDate: f.catalystDate || "", fairValue: num(f.target6m), price: num(p.price),
+      thesis: f.case || "", invalidation: f.changesIf || "", catalyst: f.catalyst || "", catalystDate: f.catalystDate || "", fairValue: num(f.modelValue ?? f.target6m), price: num(p.price),
       valuation: /under/i.test(f.valuation || "") ? "Undervalued" : /over/i.test(f.valuation || "") ? "Overvalued" : f.valuation ? "Fair value" : "", drivers: [] }, `From Top picks (${p.market} ${p.side.toLowerCase()} #${p.rank})`); } catch (e) { return writeErr(e); } } });
 }
 function boardModal(cls, code) {
