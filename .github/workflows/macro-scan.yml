@@ -29,5 +29,8 @@ jobs:
       - name: Forex scorecard + COT tracker
         continue-on-error: true
         run: python agents/tools/fx_edge.py
+      - name: ETF & Commodities Scorecards
+        continue-on-error: true
+        run: python agents/tools/asset_score.py
       - name: Publish
         run: bash agents/tools/publish.sh "Forex & Commodities scan + scorecard + COT"

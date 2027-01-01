@@ -285,7 +285,7 @@ h1,.pagehead h1{font-family:var(--font-display);font-weight:700}
 <script src="assets/vendor/supabase.js"></script>
 <script src="assets/js/align.js?v=1.1"></script>
 <script src="assets/js/fxedge.js?v=1.4"></script>
-<script src="assets/js/stockedge.js?v=1.3"></script>
+<script src="assets/js/stockedge.js?v=1.4"></script>
 <script>
 {
 "use strict";
@@ -498,7 +498,7 @@ async function afterSignIn() {
   live(db.doc("config/desks"), snap => { S.config = snap.exists ? snap.data() : null; S.configLoaded = true; render(); }, "settings");
   live(db.collection("ideas"), snap => { S.ideas = snap.docs.map(d => Object.assign({ id: d.id }, d.data())); S.ideasLoaded = true; render(); }, "handover board");
   live(db.collection("flags"), snap => { S.flags = snap.docs.map(d => Object.assign({ id: d.id }, d.data())).sort((a, b) => (b.at || "").localeCompare(a.at || "")); render(); }, "news flags");
-  loadSitePicks(); loadAligned(); loadFxEdge(); loadStkEdge();
+  loadSitePicks(); loadAligned(); loadFxEdge(); loadStkEdge(); loadAssetEdge();
   live(db.collection("picks"), snap => { S.picks = {}; S.edition = null; snap.docs.forEach(d => { if (d.id === "edition") S.edition = d.data(); else S.picks[d.id] = d.data(); }); render(); }, "top picks");
   live(db.collection("shows"), snap => { S.shows = {}; snap.docs.forEach(d => S.shows[d.id] = d.data()); render(); }, "shows");
   live(db.collection("forecasts"), snap => { S.forecasts = {}; snap.docs.forEach(d => S.forecasts[d.id] = d.data()); render(); }, "forecasts");
@@ -897,6 +897,12 @@ async function loadStkEdge() {
   if (S.view === "picks" && (S.picksTab === "JSE" || S.picksTab === "US")) render();
 }
 setInterval(() => { if (S.phase === "ready") loadStkEdge(); }, 30 * 60000);
+async function loadAssetEdge() {
+  try { const r = await fetch("data/scan/asset_scorecard.json?t=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error("scorecard " + r.status); S.ase = await r.json(); S.aseErr = ""; }
+  catch (e) { S.aseErr = (e && e.message) || "connection problem"; }
+  if (S.view === "picks" && (S.picksTab === "etf" || S.picksTab === "cm")) render();
+}
+setInterval(() => { if (S.phase === "ready") loadAssetEdge(); }, 30 * 60000);
 function alignedModal(id) {
   const d = window.LRCAlign.detail(S.align, id); if (!d) return;
   const i = d.item, desk = i.cls === "fx" ? "fx" : i.cls === "cm" ? "cm" : "eq", canHand = can(desk, "fund") && !S.readOnly && i.align === "Agree";
@@ -922,7 +928,7 @@ function sitePicksView() {
 const meta2 = ed => `<p class="subtle" style="margin:8px 0 0">Edition ${fmtDate(ed.date)} · built ${fmtDT(ed.generated)}${ed.dataAsOf ? ` · prices from the scan of ${esc(ed.dataAsOf)}` : ""}.</p>`;
 function viewPicks() {
   const ed = S.edition, tab = S.picksTab;
-  const tabs = `<div class="filters" role="group" aria-label="Picks">${[["aligned", "Aligned · all markets"], ["site", "Website picks"], ["JSE", "JSE stocks"], ["US", "US stocks"], ["fx", "Forex"], ["cm", "Commodities"], ["stats", "Analytics"]].map(([k, l]) => `<button class="chip" aria-pressed="${tab === k}" data-act="ptab" data-f="${k}">${l}</button>`).join("")}</div>`;
+  const tabs = `<div class="filters" role="group" aria-label="Picks">${[["aligned", "Aligned · all markets"], ["site", "Website picks"], ["JSE", "JSE stocks"], ["US", "US stocks"], ["etf", "ETFs"], ["fx", "Forex"], ["cm", "Commodities"], ["stats", "Analytics"]].map(([k, l]) => `<button class="chip" aria-pressed="${tab === k}" data-act="ptab" data-f="${k}">${l}</button>`).join("")}</div>`;
   const head = `<div class="pagehead"><div><h1>Top picks</h1><p>The website's Top Picks, plus the Workplace screen picks (bullish and bearish, with full theses) chosen by fixed rules every weekday before the US PM session. They're candidates, not LRC ratings: a name becomes a trade only through the Work-sheet and the handover desk.</p></div>${tabs}</div>`;
   if (tab === "site") return head + sitePicksView();
   if (tab === "aligned") return head + (S.alErr && !S.align ? `<div class="empty">The aligned board couldn't be loaded (${esc(S.alErr)}). Reload the page.</div>` : window.LRCAlign ? window.LRCAlign.view(S.align, { cls: S.alCls, align: S.alAl }) : `<div class="empty">Loading…</div>`);
@@ -938,6 +944,12 @@ function viewPicks() {
     const sc = `<div class="tbl-title" style="margin-top:4px">Stock scorecard · every ${tab === "JSE" ? "JSE" : "New York"} share scored −2 to +2 on 21 readings against its own sector · scores only, no trade plans</div>` +
       (S.stkErr && !S.stk ? `<div class="empty">The scorecard couldn't be loaded (${esc(S.stkErr)}). Reload the page.</div>` : window.LRCSTK && S.stk ? window.LRCSTK.html(S.stk, { market: tab, newTab: true }) : `<div class="empty">Loading…</div>`);
     return head + sc + (ed ? `<details style="margin-top:18px" ${S.stkOld ? "open" : ""}><summary data-act="stkOld" style="cursor:pointer;font-weight:700">Screening Analyst's bull and bear lists, with full theses (edition ${fmtDate(ed.date)})</summary>${screenLists(ed, tab)}</details>` : "");
+  }
+  if (tab === "etf" || tab === "cm") {
+    const title = tab === "etf" ? "ETF scorecard · every JSE and New York ETF the scanner covers, scored −2 to +2 on technicals and performance · scores only" : "Commodities scorecard · gold, oil, metals and crops scored −2 to +2 on technicals and performance · scores only";
+    const sc = `<div class="tbl-title" style="margin-top:4px">${title}</div>` + (S.aseErr && !S.ase ? `<div class="empty">The scorecard couldn't be loaded (${esc(S.aseErr)}). Reload the page.</div>` : window.LRCSTK && S.ase ? window.LRCSTK.board(S.ase, tab) : `<div class="empty">Loading…</div>`);
+    const old = tab === "cm" && ed ? `<details style="margin-top:18px" ${S.cmOld ? "open" : ""}><summary data-act="cmOld" style="cursor:pointer;font-weight:700">Technical scoreboard and desk notes (Screening Analyst edition ${fmtDate(ed.date)})</summary>${scoreboard("cm")}</details>` : "";
+    return head + sc + old;
   }
   if (!ed) return head + `<div class="empty">The first edition arrives after the Screening Analyst's next run (weekdays 12:47 SA time).</div>`;
   const meta = `<p class="subtle" style="margin:0">Edition ${fmtDate(ed.date)} · built ${fmtDT(ed.generated)}${ed.dataAsOf ? ` · prices from the scan of ${esc(ed.dataAsOf)}` : ""}. ${esc(ed.note || "")}</p>
@@ -1545,6 +1557,7 @@ document.addEventListener("click", async e => {
   if (act === "alal") { S.alAl = b.dataset.f; render(true); return; }
   if (act === "alopen") { alignedModal(b.dataset.id); return; }
   if (act === "fxg") { S.fxGroup = b.dataset.f; render(true); return; }
+  if (act === "cmOld") { e.preventDefault(); S.cmOld = !S.cmOld; render(true); return; }
   if (act === "stkOld") { e.preventDefault(); S.stkOld = !S.stkOld; render(true); return; }
   if (act === "fxeFilter") { S.fxeF = b.dataset.f; render(true); return; }
   if (act === "fxeOld") { e.preventDefault(); S.fxeOld = !S.fxeOld; render(true); return; }

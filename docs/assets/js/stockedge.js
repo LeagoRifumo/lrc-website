@@ -125,7 +125,7 @@
     return `<div class="stk-box${MAX ? " stk-max" : ""}">${ctl}${legend}<div class="stk-body">${body()}</div>${note}</div>`;
   }
   function redraw(all) {
-    document.querySelectorAll(".stk-box").forEach(box => {
+    document.querySelectorAll(".stk-box:not(.stb)").forEach(box => {
       if (all) { const t = document.createElement("div"); t.innerHTML = html(DATA, OPT); box.replaceWith(t.firstElementChild); }
       else box.querySelector(".stk-body").innerHTML = body();
     });
@@ -136,7 +136,7 @@
     redraw(true);
   }
   document.addEventListener("click", e => {
-    const el = e.target.closest("[data-stk]"); if (!el || !DATA || el.tagName === "SELECT" || el.tagName === "INPUT") return;
+    const el = e.target.closest("[data-stk]"); if (!el || el.closest(".stb") || !DATA || el.tagName === "SELECT" || el.tagName === "INPUT") return;
     const a = el.dataset.stk, v = el.dataset.v;
     if (a === "m") { ST.m = v; if ((v === "JSE" && ST.ix === "sp500") || (v === "US" && ST.ix === "jse100")) ST.ix = ""; ST.lim = 300; return redraw(true); }
     if (a === "view") { ST.view = v; if (v === "sectors" && !["score", "bus", "mkt", "n"].includes(ST.sort) && !DATA.cols.some(c => c[0] === ST.sort)) ST.sort = "score"; return redraw(true); }
@@ -157,7 +157,81 @@
     const el = e.target.closest("input[data-stk=q]"); if (!el || !DATA) return;
     clearTimeout(qT); qT = setTimeout(() => { ST.q = el.value; ST.lim = 300; redraw(false); }, 150);
   });
-  document.addEventListener("keydown", e => { if (e.key === "Escape" && MAX) full(); });
-  document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement && MAX) full(); });
-  window.LRCSTK = { html, state: ST };
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && MAX && !BMAX) full(); });
+  document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement && MAX && !BMAX) full(); });
+
+  /* ---------- ETF & Commodities scorecards (same look), data = data/scan/asset_scorecard.json ---------- */
+  const BS = {}, BD = {}, BO = {}; let BMAX = null;
+  const BRAW = (k, v) => v == null ? "no data" : k === "trend" || k === "momentum" || k === "volume" ? "LRC reading " + sgn(v)
+    : k === "stretch" ? "RSI " + Number(v).toFixed(0) : k === "range" ? Math.round(v * 100) + "% of the way from the 52-week low to the high"
+    : (v * 100).toFixed(1) + "%";
+  function bRows(key) {
+    const d = BD[key], b = d.boards[key], st = BS[key], q = st.q.trim().toLowerCase(), ci = d.cols.findIndex(c => c[0] === st.sort);
+    const rs = b.rows.filter(r => (st.m === "all" || r.m === st.m) && (st.g === "all" || r.g === st.g) && (st.bias === "all" || r.bias === st.bias) &&
+      (!q || String(r.t).toLowerCase().includes(q) || String(r.n || "").toLowerCase().includes(q)));
+    const key2 = ci >= 0 ? r => r.c[ci] : st.sort === "bias" ? r => r.score : r => r[st.sort];
+    const dir = st.dir;
+    rs.sort((a, c) => { const x = key2(a), y = key2(c), tie = String(a.t).localeCompare(String(c.t));
+      if (x == null || y == null) return x == null && y == null ? tie : x == null ? 1 : -1;
+      return (typeof x === "string" ? x.localeCompare(y) : x - y) * dir || tie; });
+    return rs;
+  }
+  function bBody(key) {
+    const d = BD[key], b = d.boards[key], st = BS[key], o = BO[key], rs = bRows(key), href = o.href;
+    const first = [["t", "Symbol", "l"], ["chg", "1D<br>chg"], ["score", "Score", "", "Sum of the readings (−22 to +22)"], ["bias", "Bias"], ["tech", "Tech-<br>nical", "", "Trend + momentum + over-extension + volume"], ["perf", "Perfor-<br>mance", "", "Returns vs the board and the 52-week range"], ["dw", "Δ<br>week", "", "Change in the score since " + date(b.weekOf)]];
+    const gs = d.groups.map(([g, l]) => [l, d.cols.filter(c => c[2] === g).length]);
+    const th = (k, l, cls, tip) => `<th class="${cls || ""}${st.sort === k ? " on" : ""}" data-stb="sort" data-b="${key}" data-k="${k}"${tip ? ` title="${esc(tip)}"` : ""}>${l}${st.sort === k ? (st.dir < 0 ? " ▼" : " ▲") : ""}</th>`;
+    const head = `<tr class="g"><th class="x" colspan="${first.length}"></th>${gs.map(([l, n]) => `<th colspan="${n}">${esc(l.toUpperCase())}</th>`).join("")}</tr><tr class="h">${first.map(a => th(...a)).join("")}${d.cols.map(c => th(c[0], esc(c[1]).replace(/ (?=\S+$)/, "<br>"), "", c[3])).join("")}</tr>`;
+    const body = rs.map(r => { const lab = esc(String(r.t).replace(/\.JO$/, "")), link = href ? href(r) : null;
+      return `<tr><td class="l sym">${link ? `<a href="${esc(link)}">${lab}</a>` : lab}<small title="${esc(r.n)}">${esc(r.n || "")}${r.g ? " · " + esc(r.g) : ""}</small></td>
+      <td class="${r.chg > 0 ? "p" : r.chg < 0 ? "n" : ""}">${r.chg == null ? "—" : ((x => x === "-0.0" ? "0.0" : (r.chg > 0 && x !== "0.0" ? "+" : "") + x)((r.chg * 100).toFixed(1))) + "%"}</td>
+      <td class="sc" title="${r.k} of ${d.cols.length} readings have data">${r.score > 0 ? "+" : ""}${r.score}</td><td><span class="stk-b ${biasCls(r.bias)}">${esc(r.bias)}</span></td>
+      <td class="sub">${sgn(r.tech)}</td><td class="sub">${sgn(r.perf)}</td><td class="${r.dw > 0 ? "p" : r.dw < 0 ? "n" : ""}">${r.dw == null ? "new" : sgn(r.dw)}</td>
+      ${r.c.map((v, i) => `<td class="${cellCls(v)}" title="${esc(d.cols[i][1])}: ${esc(BRAW(d.cols[i][0], r.x[i]))}${v == null ? "" : " · score " + sgn(v)}">${sgn(v)}</td>`).join("")}</tr>`; }).join("");
+    return `<div class="stk-wrap"><table class="stk" style="min-width:860px"><thead>${head}</thead><tbody>${body || `<tr><td colspan="30" class="l" style="padding:14px">Nothing matches these filters.</td></tr>`}</tbody></table></div><p class="stk-count" style="text-align:center;margin:6px 0 0">${rs.length} of ${b.rows.length} shown</p>`;
+  }
+  function boardHtml(d, key, o) {
+    o = o || {};
+    const b = d && d.boards && d.boards[key];
+    if (!b || !(b.rows || []).length) return `<div class="stk-note">This scorecard arrives after the next scan.</div>`;
+    BD[key] = d; BO[key] = o;
+    const st = BS[key] = BS[key] || { m: o.market || "all", g: "all", bias: "all", q: "", sort: "score", dir: -1 };
+    const grps = [...new Set(b.rows.filter(r => st.m === "all" || r.m === st.m).map(r => r.g).filter(Boolean))];
+    if (st.g !== "all" && !grps.includes(st.g)) st.g = "all";
+    const btn = (act, v, l, on) => `<button class="${on ? "on" : ""}" data-stb="${act}" data-b="${key}" data-v="${esc(v)}">${l}</button>`;
+    const n = m => b.rows.filter(r => m === "all" || r.m === m).length;
+    const ctl = `<div class="stk-ctl" role="group">${b.markets ? btn("m", "all", "All · " + n("all"), st.m === "all") + btn("m", "US", "New York · " + n("US"), st.m === "US") + btn("m", "JSE", "JSE · " + n("JSE"), st.m === "JSE") + `<span class="sep"></span>` : ""}
+      ${btn("g", "all", "All groups", st.g === "all")}${grps.map(g => btn("g", g, esc(g), st.g === g)).join("")}<span class="sep"></span>
+      <select data-stb="bias" data-b="${key}" aria-label="Bias">${BIAS.map(x => `<option value="${esc(x)}" ${st.bias === x ? "selected" : ""}>${x === "all" ? "Any bias" : esc(x)}</option>`).join("")}</select>
+      <input data-stb="q" data-b="${key}" type="search" placeholder="Find a name" value="${esc(st.q)}" aria-label="Search">
+      <button class="stk-fs" data-stb="full" data-b="${key}">${BMAX === key ? "✕ Exit full screen" : "⤢ Full screen"}</button></div>`;
+    const legend = `<div class="stk-legend"><span class="k c2">+2</span><span class="k c1">+1</span> strong · <span class="k c0">0</span> in line · <span class="k cm1">−1</span><span class="k cm2">−2</span> weak · <span class="k cna">·</span> no data · hover any cell for the number behind it · tap a column to sort</div>`;
+    const note = `<p class="stk-note"><b>How it scores.</b> Up to ${d.cols.length} readings, each −2 to +2. <b>Technical:</b> the LRC chart readings for trend, momentum and volume, plus over-extension (RSI above 70 = −1, below 30 = +1). <b>Performance:</b> ${key === "etf" ? "the 6-month return against the market (SPY for New York ETFs, the JSE All Share for JSE ETFs), " : ""}the 1-week to 1-year returns ranked against the rest of this board (top fifth +2, bottom fifth −2) and where the price sits in its 52-week range. <b>Score</b> = the sum; <b>Bias:</b> ${esc(d.bias)}. Built ${date(b.generated)}${b.weekOf ? "; Δ week vs " + date(b.weekOf) : ""}. A score describes the numbers today; it is not a recommendation to buy or sell. Research and education, not financial advice.</p>`;
+    return `<div class="stk-box stb${BMAX === key ? " stk-max" : ""}" data-board="${key}">${ctl}${legend}<div class="stk-body">${bBody(key)}</div>${note}</div>`;
+  }
+  function bRedraw(key, all) {
+    document.querySelectorAll(`.stb[data-board="${key}"]`).forEach(box => {
+      if (all) { const t = document.createElement("div"); t.innerHTML = boardHtml(BD[key], key, BO[key]); box.replaceWith(t.firstElementChild); }
+      else box.querySelector(".stk-body").innerHTML = bBody(key);
+    });
+  }
+  function bFull(key) {
+    BMAX = BMAX ? null : key; document.body.style.overflow = BMAX ? "hidden" : "";
+    try { if (BMAX && !document.fullscreenElement && document.documentElement.requestFullscreen) document.documentElement.requestFullscreen().catch(() => {}); else if (!BMAX && document.fullscreenElement) document.exitFullscreen().catch(() => {}); } catch (e) {}
+    bRedraw(key, true);
+  }
+  document.addEventListener("click", e => {
+    const el = e.target.closest("[data-stb]"); if (!el || el.tagName === "SELECT" || el.tagName === "INPUT") return;
+    const key = el.dataset.b, st = BS[key], a = el.dataset.stb, v = el.dataset.v; if (!st) return;
+    if (a === "m") { st.m = v; return bRedraw(key, true); }
+    if (a === "g") { st.g = v; return bRedraw(key, true); }
+    if (a === "full") return bFull(key);
+    if (a === "sort") { const k = el.dataset.k; if (st.sort === k) st.dir = -st.dir; else { st.sort = k; st.dir = k === "t" ? 1 : -1; } return bRedraw(key, true); }
+  });
+  document.addEventListener("change", e => { const el = e.target.closest("select[data-stb]"); if (!el || !BS[el.dataset.b]) return; BS[el.dataset.b][el.dataset.stb] = el.value; bRedraw(el.dataset.b, true); });
+  let bqT = null;
+  document.addEventListener("input", e => { const el = e.target.closest("input[data-stb=q]"); if (!el || !BS[el.dataset.b]) return; clearTimeout(bqT); bqT = setTimeout(() => { BS[el.dataset.b].q = el.value; bRedraw(el.dataset.b, false); }, 150); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && BMAX) bFull(BMAX); });
+  document.addEventListener("fullscreenchange", () => { if (!document.fullscreenElement && BMAX) bFull(BMAX); });
+  window.LRCSTK = { html, state: ST, board: boardHtml };
 })();
