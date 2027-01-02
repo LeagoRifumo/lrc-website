@@ -1,294 +1,326 @@
 {
- "date": "2026-12-26",
- "note": "Pool taken from the LRC Scanner (docs/data/scan/stocks.json, generated 26 Dec 2026 07:24 SAST, prices to 24 Dec; fresh). Screens: Swing Long = BUY/STRONG BUY with Breakout or Retest; Swing Short = SELL/STRONG SELL with Breakdown or Failed retest; Investment = grade A, BUY/STRONG BUY investment rating, positive margin of safety; US market cap > $2bn and > $20m daily value traded, JSE market cap > R5bn; names on the LRC watchlist lists and the 19 Dec candidates/dropped names excluded. The strongest names per screen were checked on StockAnalysis forecast pages (stored copies, dated in each source); company IR pages were not opened. No Swing Short name passed: all four checked had published targets above the price. Not added to the watchlist: a name enters only after the analyst completes a Work-sheet.",
+ "date": "2027-01-02",
+ "note": "Pool taken from the LRC Scanner (docs/data/scan/stocks.json, generated 2 Jan 2027 07:02 SAST, prices to 31 Dec 2026; fresh). Screens: Swing Long = BUY/STRONG BUY with Breakout or Retest; Swing Short = SELL/STRONG SELL with Breakdown or Failed retest; Investment = grade A, BUY/STRONG BUY investment rating, positive margin of safety; US market cap > $2bn and > $20m daily value traded, JSE market cap > R5bn; names on the LRC watchlist lists and the 26 Dec candidates excluded. The strongest names per screen were checked on StockAnalysis forecast pages (stored copies, dated in each source); company IR pages were not opened. No Swing Short name passed: the strongest five (American Airlines, SLB, Cooper, IDACORP, Mondi) all carry consensus targets above the price in the scanner data, so they were not opened. The JSE produced no Swing Long pass. Not added to the watchlist: a name enters only after the analyst completes a Work-sheet.",
  "candidates": [
   {
-   "ticker": "NBIX",
-   "name": "Neurocrine Biosciences, Inc.",
+   "ticker": "ATAT",
+   "name": "Atour Lifestyle Holdings Limited",
    "market": "US",
    "screen": "Swing Long",
-   "price": 164.4,
-   "price_date": "2026-12-24 close (Yahoo via LRC Scanner)",
-   "consensus_target": 206.22,
-   "key_fact": "Scanner STRONG BUY 77 with a Retest. Published consensus avg $206.22 (median $211.50, 29 analysts, Strong Buy); EPS growth +60.7% this year, revenue +36.5%. +25% from $164.4.",
+   "price": 36.62,
+   "price_date": "2026-12-31 close (Yahoo via LRC Scanner)",
+   "consensus_target": 49.18,
+   "key_fact": "Scanner BUY 79 with a Retest (level 36.17). Published consensus avg $49.18 (median $47.20, 21 analysts, Strong Buy); revenue +31.1% and non-GAAP EPS +23.3% this year. +34% from $36.62.",
    "sources": [
-    "https://stockanalysis.com/stocks/nbix/forecast/ (stored copy 25 Oct 2026; targets updated 16 Oct 2026) (opened 26 Dec 2026)"
+    "https://stockanalysis.com/stocks/atat/forecast/ (stored copy 24 Oct 2026; last target update 7 Oct 2026) (opened 2 Jan 2027)"
    ],
-   "notes": "Also passes the Investment screen (grade A). Targets are two months old.",
+   "notes": "Also passes the Investment screen (grade A, margin of safety 34%). Targets are nearly three months old.",
    "scanner": {
-    "rating": "STRONG BUY",
-    "score": 77,
-    "setup": "Retest",
-    "level": 160.4,
-    "plan": {
-     "side": "Long",
-     "entry": 166.7,
-     "stop": 156.6,
-     "t1": 186.9,
-     "t2": 197.0,
-     "risk_pct": 0.06069
-    },
-    "inv_rating": "STRONG BUY",
-    "inv_score": 78,
-    "inv_grade": "A",
-    "mos": 0.2266,
-    "scanner_target": 201.7,
-    "close_2026_12_24": 164.4,
-    "p1w": 0.01494,
-    "mcap": 16642368512,
-    "next_results_feed": "2027-02-11"
-   },
-   "drop": false,
-   "drop_reason": null
-  },
-  {
-   "ticker": "KSPI",
-   "name": "Joint Stock Company Kaspi.kz",
-   "market": "US",
-   "screen": "Swing Long",
-   "price": 89.75,
-   "price_date": "2026-12-24 close (Yahoo via LRC Scanner)",
-   "consensus_target": 104.69,
-   "key_fact": "Scanner STRONG BUY 79 with a Retest. Published consensus avg $104.69 (median $102.73, 7 analysts, Buy); revenue growth +15.4% this year; EPS forecast not published on the page. +17% from $89.75.",
-   "sources": [
-    "https://stockanalysis.com/stocks/kspi/forecast/ (stored copy 26 Oct 2026; targets updated 8 Sep 2026) (opened 26 Dec 2026)"
-   ],
-   "notes": "Targets are over three months old; EPS growth could not be confirmed.",
-   "scanner": {
-    "rating": "STRONG BUY",
+    "rating": "BUY",
     "score": 79,
     "setup": "Retest",
-    "level": 89.67,
+    "level": 36.17,
     "plan": {
      "side": "Long",
-     "entry": 90.12,
-     "stop": 87.76,
-     "t1": 94.85,
-     "t2": 97.21,
-     "risk_pct": 0.02623
+     "entry": 37.52,
+     "stop": 35.31,
+     "t1": 41.96,
+     "t2": 44.18,
+     "risk_pct": 0.05907
     },
     "inv_rating": "BUY",
-    "inv_score": 89,
-    "inv_grade": "B",
-    "mos": 0.2016,
-    "scanner_target": 107.8,
-    "close_2026_12_24": 89.75,
-    "p1w": 0.03625,
-    "mcap": 17054947328,
-    "next_results_feed": "2027-03-01"
+    "inv_score": 79,
+    "inv_grade": "A",
+    "mos": 0.3414,
+    "scanner_target": 49.12,
+    "close_2026_12_31": 36.62,
+    "p1w": -0.0307,
+    "mcap": 5060369408,
+    "next_results_feed": "2027-03-16"
    },
    "drop": false,
    "drop_reason": null
   },
   {
-   "ticker": "BZ",
-   "name": "Kanzhun Limited",
+   "ticker": "MMED",
+   "name": "MiniMed Group, Inc.",
    "market": "US",
    "screen": "Swing Long",
-   "price": 15.45,
-   "price_date": "2026-12-24 close (Yahoo via LRC Scanner)",
-   "consensus_target": 21.72,
-   "key_fact": "Scanner STRONG BUY 77 with a Retest. Published consensus avg $21.72 (median $21.79, 23 analysts, Strong Buy); EPS growth +9.4% this year, revenue +12.4%. +41% from $15.45.",
+   "price": 19.64,
+   "price_date": "2026-12-31 close (Yahoo via LRC Scanner)",
+   "consensus_target": 26.35,
+   "key_fact": "Scanner STRONG BUY 75 with a Retest (level 19.05). Published consensus avg $26.35 (median $27, 17 analysts, Strong Buy, updated 22 Dec 2026); revenue +9.9% this year; non-GAAP EPS 0.26 this year from -0.56, 1.09 next year. +34% from $19.64.",
    "sources": [
-    "https://stockanalysis.com/stocks/bz/forecast/ (stored copy 1 Oct 2026; targets updated 2 Sep 2026) (opened 26 Dec 2026)"
+    "https://stockanalysis.com/stocks/mmed/forecast/ (stored copy 29 Dec 2026; updated 22 Dec 2026) (opened 2 Jan 2027)"
    ],
-   "notes": "Also passes the Investment screen (grade A). Targets are almost four months old.",
+   "notes": "Investment track is only HOLD (grade C). Results due 16 Feb 2027 (feed).",
    "scanner": {
     "rating": "STRONG BUY",
-    "score": 77,
+    "score": 75,
     "setup": "Retest",
-    "level": 14.8,
+    "level": 19.05,
     "plan": {
      "side": "Long",
-     "entry": 15.63,
-     "stop": 14.37,
-     "t1": 18.14,
-     "t2": 19.4,
-     "risk_pct": 0.08053
+     "entry": 19.93,
+     "stop": 18.51,
+     "t1": 22.77,
+     "t2": 24.2,
+     "risk_pct": 0.07134
     },
+    "inv_rating": "HOLD",
+    "inv_score": 63,
+    "inv_grade": "C",
+    "mos": 0.2499,
+    "scanner_target": 24.55,
+    "close_2026_12_31": 19.64,
+    "p1w": -0.03961,
+    "mcap": 5528442368,
+    "next_results_feed": "2027-02-16"
+   },
+   "drop": false,
+   "drop_reason": null
+  },
+  {
+   "ticker": "SBLK",
+   "name": "Star Bulk Carriers Corp.",
+   "market": "US",
+   "screen": "Swing Long",
+   "price": 29.46,
+   "price_date": "2026-12-31 close (Yahoo via LRC Scanner)",
+   "consensus_target": 34.44,
+   "key_fact": "Scanner STRONG BUY 75 with a Retest (level 28.67). Published consensus avg $34.44 (median $34, 5 analysts, Buy); non-GAAP EPS 4.53 this year from 0.97; revenue +14.1%. +17% from $29.46.",
+   "sources": [
+    "https://stockanalysis.com/stocks/sblk/forecast/ (stored copy 26 Oct 2026; last target update 22 May 2026) (opened 2 Jan 2027)"
+   ],
+   "notes": "Targets are over seven months old; scanner target $46.96 is well above the published average. Revenue and EPS forecast to fall next year.",
+   "scanner": {
+    "rating": "STRONG BUY",
+    "score": 75,
+    "setup": "Retest",
+    "level": 28.67,
+    "plan": {
+     "side": "Long",
+     "entry": 30.02,
+     "stop": 28.13,
+     "t1": 33.8,
+     "t2": 35.69,
+     "risk_pct": 0.06291
+    },
+    "inv_rating": "BUY",
+    "inv_score": 74,
+    "inv_grade": "B",
+    "mos": 0.5939,
+    "scanner_target": 46.96,
+    "close_2026_12_31": 29.46,
+    "p1w": 0.0272,
+    "mcap": 3419462912,
+    "next_results_feed": "2027-02-24"
+   },
+   "drop": false,
+   "drop_reason": null
+  },
+  {
+   "ticker": "TEL",
+   "name": "TE Connectivity plc",
+   "market": "US",
+   "screen": "Swing Long",
+   "price": 211.1,
+   "price_date": "2026-12-31 close (Yahoo via LRC Scanner)",
+   "consensus_target": 251.79,
+   "key_fact": "Scanner BUY 73 with a Retest. Published consensus avg $251.79 (median $243, 19 analysts, Buy); FY2026 revenue +15.0%, non-GAAP EPS +30.8%. +19% from $211.10.",
+   "sources": [
+    "https://stockanalysis.com/stocks/tel/forecast/ (stored copy 17 Oct 2026; updated 15 Oct 2026) (opened 2 Jan 2027)"
+   ],
+   "notes": "Results due 20 Jan 2027 (feed): event risk inside the swing window.",
+   "scanner": {
+    "rating": "BUY",
+    "score": 73,
+    "setup": "Retest",
+    "level": 206.2,
+    "plan": {
+     "side": "Long",
+     "entry": 216.3,
+     "stop": 201.5,
+     "t1": 245.8,
+     "t2": 260.6,
+     "risk_pct": 0.0683
+    },
+    "inv_rating": "BUY",
+    "inv_score": 76,
+    "inv_grade": "A",
+    "mos": 0.1084,
+    "scanner_target": 234.0,
+    "close_2026_12_31": 211.1,
+    "p1w": -0.03223,
+    "mcap": 60521336832,
+    "next_results_feed": "2027-01-20"
+   },
+   "drop": false,
+   "drop_reason": null
+  },
+  {
+   "ticker": "B",
+   "name": "Barrick Mining Corporation",
+   "market": "US",
+   "screen": "Investment",
+   "price": 34.88,
+   "price_date": "2026-12-31 close (Yahoo via LRC Scanner)",
+   "consensus_target": 51.58,
+   "key_fact": "Investment grade A, BUY 91, margin of safety 5.3%. Published consensus avg $51.58 (median $52.50, 24 analysts, Buy); revenue +26.6% and non-GAAP EPS +50.1% this year. +48% from $34.88.",
+   "sources": [
+    "https://stockanalysis.com/stocks/b/forecast/ (stored copy 21 Oct 2026; updated 20 Oct 2026) (opened 2 Jan 2027)"
+   ],
+   "notes": "Low target $29 is below the price. Gold fell 17% over 2026.",
+   "scanner": {
+    "rating": "HOLD",
+    "score": 71,
+    "setup": null,
+    "level": null,
+    "plan": null,
+    "inv_rating": "BUY",
+    "inv_score": 91,
+    "inv_grade": "A",
+    "mos": 0.05345,
+    "scanner_target": 36.74,
+    "close_2026_12_31": 34.88,
+    "p1w": -0.01552,
+    "mcap": 56806719488,
+    "next_results_feed": "2027-02-04"
+   },
+   "drop": false,
+   "drop_reason": null
+  },
+  {
+   "ticker": "IAG",
+   "name": "IAMGOLD Corporation",
+   "market": "US",
+   "screen": "Investment",
+   "price": 16.31,
+   "price_date": "2026-12-31 close (Yahoo via LRC Scanner)",
+   "consensus_target": 22.79,
+   "key_fact": "Investment grade A, BUY 90, margin of safety 13.1%. Published consensus avg $22.79 (median $23, 14 analysts, Buy); revenue +28.9% and EPS +61.1% this year. +40% from $16.31.",
+   "sources": [
+    "https://stockanalysis.com/stocks/iag/forecast/ (stored copy 25 Oct 2026; updated 22 Oct 2026) (opened 2 Jan 2027)"
+   ],
+   "notes": "",
+   "scanner": {
+    "rating": "HOLD",
+    "score": 73,
+    "setup": null,
+    "level": null,
+    "plan": null,
+    "inv_rating": "BUY",
+    "inv_score": 90,
+    "inv_grade": "A",
+    "mos": 0.1309,
+    "scanner_target": 18.45,
+    "close_2026_12_31": 16.31,
+    "p1w": -0.0621,
+    "mcap": 9185862656,
+    "next_results_feed": "2027-02-16"
+   },
+   "drop": false,
+   "drop_reason": null
+  },
+  {
+   "ticker": "GFI",
+   "name": "Gold Fields Limited",
+   "market": "US",
+   "screen": "Investment",
+   "price": 35.68,
+   "price_date": "2026-12-31 close (Yahoo via LRC Scanner)",
+   "consensus_target": 47.34,
+   "key_fact": "Investment grade A, BUY 89, margin of safety 1.7%. Published consensus avg $47.34 (median $47.60, 8 analysts, Buy); revenue +36.8% and EPS +60.5% this year. +33% from $35.68.",
+   "sources": [
+    "https://stockanalysis.com/stocks/gfi/forecast/ (stored copy 25 Oct 2026; updated 15 Oct 2026) (opened 2 Jan 2027)"
+   ],
+   "notes": "NYSE ADR of the JSE-listed Gold Fields (GFI.JO, not on the watchlist). Margin of safety is thin.",
+   "scanner": {
+    "rating": "HOLD",
+    "score": 75,
+    "setup": null,
+    "level": null,
+    "plan": null,
+    "inv_rating": "BUY",
+    "inv_score": 89,
+    "inv_grade": "A",
+    "mos": 0.01663,
+    "scanner_target": 36.27,
+    "close_2026_12_31": 35.68,
+    "p1w": -0.03332,
+    "mcap": 31062069248,
+    "next_results_feed": "2027-02-19"
+   },
+   "drop": false,
+   "drop_reason": null
+  },
+  {
+   "ticker": "ZTO",
+   "name": "ZTO Express (Cayman) Inc.",
+   "market": "US",
+   "screen": "Investment",
+   "price": 20.99,
+   "price_date": "2026-12-31 close (Yahoo via LRC Scanner)",
+   "consensus_target": 27.66,
+   "key_fact": "Investment grade A, BUY 87, margin of safety 33.9%. Published consensus avg $27.66 (median $28.14, 17 analysts, Buy); revenue +17.7% and non-GAAP EPS +16.4% this year (CNY). +32% from $20.99.",
+   "sources": [
+    "https://stockanalysis.com/stocks/zto/forecast/ (stored copy 14 Oct 2026; updated 28 Sep 2026) (opened 2 Jan 2027)"
+   ],
+   "notes": "Targets are three months old.",
+   "scanner": {
+    "rating": "HOLD",
+    "score": 70,
+    "setup": "Near breakout",
+    "level": 21.31,
+    "plan": {
+     "side": "Long",
+     "entry": 21.37,
+     "stop": 20.69,
+     "t1": 22.73,
+     "t2": 23.41,
+     "risk_pct": 0.03173
+    },
+    "inv_rating": "BUY",
+    "inv_score": 87,
+    "inv_grade": "A",
+    "mos": 0.3388,
+    "scanner_target": 28.1,
+    "close_2026_12_31": 20.99,
+    "p1w": -0.001902,
+    "mcap": 15656588288,
+    "next_results_feed": "2027-03-16"
+   },
+   "drop": false,
+   "drop_reason": null
+  },
+  {
+   "ticker": "SLM",
+   "name": "Sanlam",
+   "market": "JSE",
+   "screen": "Investment",
+   "price": 82.62,
+   "price_date": "2026-12-31 close (Yahoo via LRC Scanner)",
+   "consensus_target": 100.36,
+   "key_fact": "Investment grade A, BUY 80, margin of safety 16.8%. Published consensus avg R100.36 (median R103.50, 6 analysts, Buy); non-GAAP EPS +4.3% this year and +17.7% next. +21% from R82.62.",
+   "sources": [
+    "https://stockanalysis.com/quote/jse/SLM/forecast/ (stored copy 19 Oct 2026; no update date shown) (opened 2 Jan 2027)"
+   ],
+   "notes": "Low target R76.94 is below the price.",
+   "scanner": {
+    "rating": "HOLD",
+    "score": 72,
+    "setup": null,
+    "level": null,
+    "plan": null,
     "inv_rating": "BUY",
     "inv_score": 80,
     "inv_grade": "A",
-    "mos": 0.2268,
-    "scanner_target": 18.95,
-    "close_2026_12_24": 15.45,
-    "p1w": 0.04959,
-    "mcap": 6594243584,
-    "next_results_feed": "2027-03-17"
-   },
-   "drop": false,
-   "drop_reason": null
-  },
-  {
-   "ticker": "PDD",
-   "name": "PDD Holdings Inc.",
-   "market": "US",
-   "screen": "Investment",
-   "price": 90.13,
-   "price_date": "2026-12-24 close (Yahoo via LRC Scanner)",
-   "consensus_target": 114.92,
-   "key_fact": "Scanner BUY 88, investment grade A, margin of safety +25%. Published consensus avg $114.92 (median $114.84, 36 analysts, Buy); EPS -5.3% this year then +20.4% next year, revenue +7.9%. +28% from $90.13.",
-   "sources": [
-    "https://stockanalysis.com/stocks/pdd/forecast/ (stored copy 25 Oct 2026; targets updated 10 Sep 2026) (opened 26 Dec 2026)"
-   ],
-   "notes": "Scanner trading rating is also STRONG BUY (79) but there is no Breakout/Retest setup.",
-   "scanner": {
-    "rating": "STRONG BUY",
-    "score": 79,
-    "setup": null,
-    "level": null,
-    "plan": null,
-    "inv_rating": "BUY",
-    "inv_score": 88,
-    "inv_grade": "A",
-    "mos": 0.2458,
-    "scanner_target": 112.3,
-    "close_2026_12_24": 90.13,
-    "p1w": 0.0445,
-    "mcap": 128290717696,
-    "next_results_feed": "2027-03-25"
-   },
-   "drop": false,
-   "drop_reason": null
-  },
-  {
-   "ticker": "INTU",
-   "name": "Intuit Inc.",
-   "market": "US",
-   "screen": "Investment",
-   "price": 284.4,
-   "price_date": "2026-12-24 close (Yahoo via LRC Scanner)",
-   "consensus_target": 356.21,
-   "key_fact": "Scanner STRONG BUY 83, investment grade A, margin of safety +50%. Published consensus avg $356.21 (median $332.50, 35 analysts, Buy); EPS -5.4% this year then +12.9%, revenue +8.0%. +25% from $284.4.",
-   "sources": [
-    "https://stockanalysis.com/stocks/intu/forecast/ (stored copy 13 Dec 2026; targets updated 13 Dec 2026) (opened 26 Dec 2026)"
-   ],
-   "notes": "Scanner target $428 is above the published average and median; use the published figure. Watch the EPS dip this year.",
-   "scanner": {
-    "rating": "HOLD",
-    "score": 62,
-    "setup": null,
-    "level": null,
-    "plan": null,
-    "inv_rating": "STRONG BUY",
-    "inv_score": 83,
-    "inv_grade": "A",
-    "mos": 0.505,
-    "scanner_target": 428.0,
-    "close_2026_12_24": 284.4,
-    "p1w": 0.03792,
-    "mcap": 74933321728,
-    "next_results_feed": "2027-02-25"
-   },
-   "drop": false,
-   "drop_reason": null
-  },
-  {
-   "ticker": "FSLR",
-   "name": "First Solar, Inc.",
-   "market": "US",
-   "screen": "Investment",
-   "price": 149.8,
-   "price_date": "2026-12-24 close (Yahoo via LRC Scanner)",
-   "consensus_target": 273.67,
-   "key_fact": "Scanner STRONG BUY 82, investment grade A, margin of safety +100%. Published consensus avg $273.67 (median $270, 36 analysts, Buy); EPS growth +23.7% this year and +33.7% next year, revenue -3.5%. +83% from $149.8.",
-   "sources": [
-    "https://stockanalysis.com/stocks/fslr/forecast (stored copy 27 Oct 2026; targets updated 21 Oct 2026) (opened 26 Dec 2026)"
-   ],
-   "notes": "Price has fallen from $168 (26 Oct) to $149.80, so the published upside is partly a lower price; targets two months old.",
-   "scanner": {
-    "rating": "HOLD",
-    "score": 59,
-    "setup": null,
-    "level": null,
-    "plan": null,
-    "inv_rating": "STRONG BUY",
-    "inv_score": 82,
-    "inv_grade": "A",
-    "mos": 1.0,
-    "scanner_target": 299.6,
-    "close_2026_12_24": 149.8,
-    "p1w": 0.01059,
-    "mcap": 16098527232,
-    "next_results_feed": "2027-02-23"
-   },
-   "drop": false,
-   "drop_reason": null
-  },
-  {
-   "ticker": "TSM",
-   "name": "Taiwan Semiconductor Manufacturing Company Limited",
-   "market": "US",
-   "screen": "Investment",
-   "price": 348.1,
-   "price_date": "2026-12-24 close (Yahoo via LRC Scanner)",
-   "consensus_target": 592.09,
-   "key_fact": "Scanner BUY 83, investment grade A, margin of safety +61%. Published consensus avg $592.09 (median $560, 21 analysts, Strong Buy); EPS growth +67.1% this year and +35.5% next year, revenue +46.8%. +70% from $348.1.",
-   "sources": [
-    "https://stockanalysis.com/stocks/tsm/forecast/ (stored copy 22 Dec 2026; targets updated 19 Nov 2026) (opened 26 Dec 2026)"
-   ],
-   "notes": "Results due 14 Jan 2027 (feed). Chart shows a Failed retest, so timing is weak even if the investment case passes.",
-   "scanner": {
-    "rating": "HOLD",
-    "score": 61,
-    "setup": "Failed retest",
-    "level": 351.0,
-    "plan": {
-     "side": "Short",
-     "entry": 346.2,
-     "stop": 362.5,
-     "t1": 313.5,
-     "t2": 297.2,
-     "risk_pct": 0.04722
-    },
-    "inv_rating": "BUY",
-    "inv_score": 83,
-    "inv_grade": "A",
-    "mos": 0.6087,
-    "scanner_target": 560.0,
-    "close_2026_12_24": 348.1,
-    "p1w": -0.02509,
-    "mcap": 1805463060480,
-    "next_results_feed": "2027-01-14"
-   },
-   "drop": false,
-   "drop_reason": null
-  },
-  {
-   "ticker": "AVI",
-   "name": "AVI",
-   "market": "JSE",
-   "screen": "Investment",
-   "price": 87.25,
-   "price_date": "2026-12-24 close (Yahoo via LRC Scanner)",
-   "consensus_target": 108.25,
-   "key_fact": "Scanner BUY 68, investment grade A, margin of safety +13%. Published consensus avg R108.25 (median R110, 4 analysts, Buy); EPS growth about +4-6% a year, revenue +3.8%. +24% from R87.25.",
-   "sources": [
-    "https://stockanalysis.com/quote/jse/AVI/forecast/ (stored copy 14 Oct 2026; target date not given) (opened 26 Dec 2026)"
-   ],
-   "notes": "Only 4 analysts; scanner shows a Near-breakout chart, not yet a confirmed setup.",
-   "scanner": {
-    "rating": "HOLD",
-    "score": 63,
-    "setup": "Near breakout",
-    "level": 87.35,
-    "plan": {
-     "side": "Long",
-     "entry": 87.61,
-     "stop": 84.94,
-     "t1": 92.96,
-     "t2": 95.63,
-     "risk_pct": 0.03049
-    },
-    "inv_rating": "BUY",
-    "inv_score": 68,
-    "inv_grade": "A",
-    "mos": 0.1256,
-    "scanner_target": 98.21,
-    "close_2026_12_24": 87.25,
-    "p1w": 0.02659,
-    "mcap": 29260560384,
-    "next_results_feed": "2027-03-08"
+    "mos": 0.1676,
+    "scanner_target": 96.47,
+    "close_2026_12_31": 82.62,
+    "p1w": -0.001088,
+    "mcap": 172655476736,
+    "next_results_feed": "2027-03-11"
    },
    "drop": false,
    "drop_reason": null
@@ -296,25 +328,20 @@
  ],
  "dropped": [
   {
-   "ticker": "PNW",
-   "screen": "Swing Short",
-   "drop_reason": "Scanner target $91.04 vs published average $102.93 (17 analysts, Hold; StockAnalysis, targets updated 5 Oct 2026) and EPS forecast +17.9% next year; target does not support a SELL."
+   "ticker": "GCT",
+   "screen": "Swing Long",
+   "drop_reason": "Price $64.68 is above the published average target $61.33 (median $58, 3 analysts, Buy; StockAnalysis, updated 7 Aug 2026); scanner target $73.34 not supported."
   },
   {
-   "ticker": "MTRN",
-   "screen": "Swing Short",
-   "drop_reason": "Scanner target $155.80 vs published average $303.75 (5 analysts, Buy; StockAnalysis, updated 2 Sep 2026); EPS +29% this year."
+   "ticker": "KIO",
+   "screen": "Investment",
+   "drop_reason": "Published consensus is Sell (8 analysts; avg R244.50) with 2026 EPS forecast -51%; the scanner's 100% margin of safety is not supported (StockAnalysis JSE:KIO forecast, stored copy 20 Dec 2026)."
   },
   {
-   "ticker": "PSMT",
-   "screen": "Swing Short",
-   "drop_reason": "Scanner target $88.13 vs published average $181.50 (3 analysts, Buy; StockAnalysis, updated 27 Oct 2026); results due 6 Jan 2027 (event risk)."
-  },
-  {
-   "ticker": "RIG",
-   "screen": "Swing Short",
-   "drop_reason": "Scanner target $3.96 vs published average $6.55 (13 analysts, Buy; StockAnalysis, updated 14 Oct 2026)."
+   "ticker": "AU",
+   "screen": "Investment",
+   "drop_reason": "Passes (avg target $110.30, 10 analysts, Buy) but is the NYSE listing of AngloGold Ashanti, already on the JSE Investment BUY list as ANG."
   }
  ],
- "research_layer_gaps": "docs/data/research/ holds no company files: all 37 companies on the LRC watchlist lists have no research file (ratings.json is empty). The 5-company research refresh was not run this Saturday."
+ "research_layer_gaps": "docs/data/research/ still holds no company files (README only): all 38 companies on the LRC watchlist lists have no research file (ratings.json is empty). The 5-company research refresh was not run this Saturday."
 }
