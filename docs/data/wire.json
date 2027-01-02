@@ -1,9 +1,24 @@
 {
- "generated": "2027-01-02T17:26+02:00",
+ "generated": "2027-01-02T17:43+02:00",
  "agent": "LRC Live Wire",
- "sources_ok": 15,
- "sources_failed": [],
+ "sources_ok": 10,
+ "sources_failed": [
+  "Google News: HTTP Error 503: Service Unavailable",
+  "Google News: HTTP Error 503: Service Unavailable",
+  "Google News: HTTP Error 503: Service Unavailable",
+  "Google News: HTTP Error 503: Service Unavailable",
+  "Google News: HTTP Error 503: Service Unavailable"
+ ],
  "items": [
+  {
+   "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+   "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2027-01-02T17:38+02:00",
+   "breaking": false,
+   "tickers": []
+  },
   {
    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
    "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
@@ -32,29 +47,11 @@
    "tickers": []
   },
   {
-   "title": "Eskom may have beaten load-shedding, but South Africans are still going solar",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWNVV3B2TDBHbVY3REhoVmJzUVBMdU9kZjZQZmNpcE9fYnl4Z3YxZVNMY2hCcF83S3ZLY3RHMXZiV190dXlwb0JPV0haVENrcW5fZ3p2UlhBYVliVW80OUJxLWZQaWhFWmMwMnFnbmtZNnNQcl9XRnJJVk9nOEI0V2xNWnBOOTI4bEtPQkpjM0NZZzNPNV9QaEdTTXIwbjZJa1pVbEZtcU1GR1h3?oc=5",
-   "source": "Joburg ETC",
-   "region": "SA",
-   "published": "2027-01-02T17:15+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Highly successful people achieve more by ‘doing less,’ says Harvard-trained psychologist",
    "url": "https://www.cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html",
    "source": "CNBC",
    "region": "US",
    "published": "2027-01-02T17:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "South Africa sweat on Mulder fitness for decisive Test against England",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVSjAxdDNDTEkwMlNBenFfZ3FzbXdJSlFxeEgxLTNPOEtuWHRsVVkwX0xITG02WVBFN1ZfSkY5NTVnbk9tZkVwOUtYVWlIOGdh?oc=5",
-   "source": "bdnews24.com",
-   "region": "SA",
-   "published": "2027-01-02T16:56+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -68,47 +65,11 @@
    "tickers": []
   },
   {
-   "title": "Gold Rate Today in Raigarh (02 Jan 2027)",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZYjg4eUxUQmYxdUE0c3kzZmVPS242dUQ4ZkhXUUFGNEYxWHJISVpBcG1JeUtGNTNPVTNtUE13WVpFQU9jUVRZZk02OGw2eUEwbEhKSmdYMVJxc3RjQ0RZaEVJMHU4ZGQtTDF0Z0dRVnk?oc=5",
-   "source": "Kotak Neo",
-   "region": "FX",
-   "published": "2027-01-02T16:39+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: These were the most popular retirement stories of 2026",
    "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
    "source": "MarketWatch",
    "region": "US",
    "published": "2027-01-02T16:32+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "African Union asks US to reconsider three measures",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yREl0SVhORzZ0aERtd2cyaExmZTdpSUprZGFXNERSYVBDZVRVMGozak1aVklDb1k0TEliZmVUekIxZUNqR3l2X3ZyZHZRdFh6UDVycUJiczF6VmhpR0QwZ3lqZjVCcTl1bmRNQWFhcGxBQQ?oc=5",
-   "source": "DNE Africa",
-   "region": "SA",
-   "published": "2027-01-02T16:31+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Gold Price Recovery Stalls as Rising Treasury Yields and Oil Bite and GLD Loses $4.8 Billion",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUkpnOXpBOHJjSG1IaTBJQ1pmVlF5dHhaV0xuMUhfRlhkNk80N1ZMRVJXQnZRT1VwdC10X19jMDZ4eUNiWXZ3VUN4ay1VSG5pcmR5dWZ0UEpsQ014RzlQOTVDNVAybVdlQVlESVNVZGNFYkVVc2ZNTTN3QU96RHBNZEcxUmxKUTFVb2xwZVlDekhQaTVlS0xEZFNZS28wd2Q0MkdvbmRBbkRNSG9qa1lBVUlWcm1ZRzhnUWhrN2Z4SkpBYUVUNFpSTHpta1ppLUtmZ0tLdC03Z2hPSE4zMG5vTGVOSDUyQQ?oc=5",
-   "source": "Benzinga",
-   "region": "FX",
-   "published": "2027-01-02T16:30+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Is Now a Good Time to Buy Gold? Price Near $3,580 as Iran Strikes Set Up a Tense Reopening for Markets",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTm12WHE2RmlSbWRSZ2lzVUsyVlRpZW14OTk4cVhGQzdZVkJGb3dTVTR5VVUyQWJPWkIwVjh6VFFPcHkwSHRvcG5OTTgxTFlKYkhPWG45Vy1xenV1RHFfbU9EV3JPSmJwdEx4ZVdBWXZQdHlfSVBLRkdLWHV0b01lODl3?oc=5",
-   "source": "International Business Times Australia",
-   "region": "FX",
-   "published": "2027-01-02T16:25+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -131,74 +92,11 @@
    "tickers": []
   },
   {
-   "title": "Oil heads back toward $100 and fuel bills feel it first",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTnQxM1c5MncyT283SEtEN0hjS0c5X2Z5elpBbS0zaEU5MVAyeEc0VG5WTlNOWFFNV2xkS2ZnYUtrcGpUaWVBc0x4dy05bjhmOFQ1Tmp4REROWEptY0ZZT3g5TzhYUXVyaF9vNkFqcDA5YURkMmV4elJjcGVEb3JlTDBpLWZkOEFQNlVTT2FEc3FIQQ?oc=5",
-   "source": "Daily Voice Of Asia",
-   "region": "FX",
-   "published": "2027-01-02T16:06+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Morgan Stanley has a blunt oil price message as Iran war heats up",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSjUyTGFiVFgyOWRrSFJCMXBFTTY1NVFFbWVpaFU2c1lVeC1IOFdHUFNybHZhUmNlWTdkTjhya3M4VzV0RHlRZ0tiUEpnc2VzREh1NVNxcTZaZTFPTnRaRDhncjAzQnNVdER0eTh0VU5ZVG0tUFVDSTVKV3d6aUpKQkRRN2wtcEhTZmk4eTVhZ3RHVkFzYkhGOEpuS1ZtTHVHSVlR?oc=5",
-   "source": "TheStreet",
-   "region": "FX",
-   "published": "2027-01-02T16:03+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "No human driving allowed, Trump quits, and China beats America back to the Moon – here are crazy predictions for 2027",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMExuQUZKMmllc1dObktOU2dfZHFLUTlwSEZKZS0xWHZxUF8tLUFSc3JBX3hGZXFCMmlXOW5JWDdWbnZrdEg3a2FTNjl0cnhjY01DeEZQN0J6ZG9YanFsb19wYjV5bjNvMVRjNWI0b2VDMEV3bDJWbWVSVUhULU44bTQ2bXlLRk9fcU1pcVloc2FlWFgyYzg0MjYweVRBa1Mzb2EzaXA1d2Q1TDJlSkl6SXpfX1ZJNkpWNTE2R1p2aElWRzgyX3FfeURDQ0ZwSXpMdXlLRG5BOXlQTHkyNG9RcktMWndpVjN4eFpUUkhCajEyZ0xKSGhrUjJSSERfUVk?oc=5",
-   "source": "BusinessTech",
-   "region": "SA",
-   "published": "2027-01-02T16:01+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "The small Eastern Cape town that produces the product used in Ricoffy, South Africa’s most popular coffee brand",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcGRlc2lNSFhnd2o3bUhzZG5pNU1kVHRjMktaWGE3OHcxbDlCUTBmbE1kR1NuR3M4b2QzZUtacFAtdTY3X1dKQTlXRG9DVFlLNExhWk1PX1lUbFlGb1A5ckI2NFdEUUJmdEJGQm5Dc1VtZEhOaUZ2TlJmNHNVTW5jekVUVWdjeTlZM1Y5dC1yWEl2eHJvUm1uOTNYcjd5NENHbk1jTG9NdHRqbmFBbURBdnVKNDlsOEVKZGZaZlU2RUo0ZzBsdFJyc0tVU0IxQkZwS3poSVlLUVBHRzd4TzhoUjc3VGJ6Z3VNT2M0eQ?oc=5",
-   "source": "Daily Investor",
-   "region": "SA",
-   "published": "2027-01-02T16:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Iran War Triggers Widespread Disruptions Across Gulf Energy Ports",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Triggers-Widespread-Disruptions-Across-Gulf-Energy-Ports.html",
    "source": "OilPrice.com",
    "region": "FX",
    "published": "2027-01-02T15:57+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Will Trump’s new offensive disrupt oil price stability after last year’s surge?",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSHV0SkJGVHlPNHp6ZzZ2TUh5UDlQblljeHhFdEMxZmY0c3o3YTl6MmVuWUFhc2M2cGZnTE5lVFVnWFpCT0RrMUw0U3ZJajVpLWxnSEVNaDByQ3FSS0VLay0yOHhpTjFac1RLUXd4V0lCSXZ2aUxrc1B1SzlMRkdJN2NjMU5Kc2NXVGo0ZUNRNW1MNVZwd09hWnNUQWNLTkgyVlVSWkRn?oc=5",
-   "source": "FlipItMoney",
-   "region": "FX",
-   "published": "2027-01-02T15:50+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "source": "CNBC",
-   "region": "US",
-   "published": "2027-01-02T15:49+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "This 12.7% Yield Doesn't Need A Bullish Oil Price Forecast - Kimbell Royalty Partners",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMGYwUl9MaHpCYlcxUDZRZ05qdzBXZ3JyUDQ2SkNMYm4wZlRwUy1SRWtSMUEzMkZEV3hfZjF3Tkd3SkRycVA2a0tYWU1BRFF6cTRibkplenVVazVBNldDVXUzbzNGR2NLUGU3R21mbGJjSHRhSEFXVE5nODNuOXozdnRoWDgtcGVuWm5JSnZ6aUZ2MXd2MFFrTTc3SktwTW1EMXhqWHNqYlFlRVdxMWpaQnFRNnBfYk5sTnBRZERvLWdsY3hOX1duUHBn?oc=5",
-   "source": "Seeking Alpha",
-   "region": "FX",
-   "published": "2027-01-02T15:30+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -230,83 +128,11 @@
    "tickers": []
   },
   {
-   "title": "Lunchtime results today, Saturday January 2, 2027: UK 49s",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tTlJjczBFallwbFc0VzZzenl4X2FnR3MwYnhFbjFxSnpnSmF3VC0tSzNoZ0dqYjBQTlJMVmZxT1hLWC1UMUlOTHp3RUUyWmJCa3laYzlkOHk2MUJFdGJlSnF6Rk9lQnpXT0xoTzhwbUpORVdySXhuZWJ5OA?oc=5",
-   "source": "NOWinSA",
-   "region": "SA",
-   "published": "2027-01-02T14:59+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oil Price After US-Israeli Strikes on Iran: 2 January 2027",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUWZ0TVowTWxwS3FaZjU0M1F3QWJCcHJpYkFkbTRQMEQ4NHpzcFJLaFQ0a2F6NHlwc3RCQ19CS0pxdTFld1N4T3pyODg5NHdNRnlENFM3RGhOM0MtUG1DaDhHQnJTS0c1Ti1LYW42MmFhOC1JdDF6VjJtUWJya3dzdTIxZ0Q5WnRmUTFnQWdlaWQ?oc=5",
-   "source": "Admirals",
-   "region": "FX",
-   "published": "2027-01-02T14:56+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Tinubu emerges Africa’s second-best-performing president in 2026 ranking [Full list]",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeHZ2YXZabzd3N3JGUkV5cTZvTF9JRFAtZ1llblBjUWF0Z25zNThWbVlZSllBQ0RYS0VYR25OYUZjUUNxT2ZLMWlsOUhtODdJOUE1bDBIMXlOdVJCeTJhVk11a3Z6UHROdGZyN2ZnYWRaMS1FR0FfUjRaNlVwTmhBRHVZU1ZvQWc4dWVfZnViSDVNbHlZbEJCSnNSQnpza3hzVnlTWkswckZUNV8wYzVfa1lJWV8?oc=5",
-   "source": "Daily Post Nigeria",
-   "region": "SA",
-   "published": "2027-01-02T14:42+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oil Price Today: Brent Falls 2.6% to $87 as US Stockpiles Jump, Despite Attacks on Saudi Energy Sites",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOW5aY29FakV0V1JoWmRVc2tock1FblozNnd6OGhwX2dPVWZkeE5WRnN5c3padUZOYTNVY1JPcHZ0T00yX1BzV2wtYmNkdENtcE5OUkx2ZTRFNzdXaWVtaF85NzJVcEJEbURucXVuWVozbXN4R2RCWVY3WFF1dU9SNkpCVmlocjE1Umg5WnlCaDQ?oc=5",
-   "source": "BBN Times",
-   "region": "FX",
-   "published": "2027-01-02T14:38+02:00",
-   "breaking": true,
-   "tickers": []
-  },
-  {
-   "title": "South African companies are kissing work from home goodbye",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFByU3F2MW5PdGtNWjVraWNuYXZpRzVIQWdmYmt1RUlYUGJQMkVZbGVkTGlYeFJVN3ZDbWVRdXVQZzhsSFAtT2pCcUJPTm9FY19PZHJ4MDdDS3loUHBhWWJlUzIyazVqWVhITVdCQUFuUmd3MFZOdG1nVURmc2phaWdpcV9uc0JBX20wWlpZb0prZl9rcHJLT2pHRWdjaTdmX3Fn?oc=5",
-   "source": "Daily Investor",
-   "region": "SA",
-   "published": "2027-01-02T14:30+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Standard Bank Holds $232.5 Billion in Assets, More Than Any Other Bank in Africa",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc0RVaXNkVjNhNEhDOUNKLTZKNE5QNTBpV1lzX2h5SGozUjhKVjR5enJueFJVcTQ0MnhZVW8xc0tQN3Y3b0V1c3VMY2dqbl9Mc0ZQUmRrbW1XTktyRE5IU3k4UjJiYVNldnR6QnoxVEN6UnhOcndHM0tiWmdVRERQeEpqa3hlaHFiRjBWbHdtRDI0cXRuTy1MR29iVkRHaWVlYkN4V192NGlsdzhYSllyVA?oc=5",
-   "source": "The African Exponent",
-   "region": "SA",
-   "published": "2027-01-02T14:28+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Oil price seen surging towards $100 after US attacks on Iran",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
-   "source": "Reuters",
+   "url": "https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+   "source": "Investing.com Commodities",
    "region": "FX",
-   "published": "2027-01-02T14:22+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Billionaire Nicky Oppenheimer adds $775m to fortune in 2026",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYi1ZX201ZThhbzF5VnhCYW94YTFRRFlkQ3cyY3ZXWUdqOW5YbXVqN2lVbER2WG5oR2gxcFhLSmxhTm01ODFJeFFzQlhjS0tRdVlndVVSeFltRDY0WWlJX2xfWHkwTDJrZ3hKNkI1N0RoeExUS0QxOEtfM2Zjb1lZaFMwSkV1dU9aZG1CY2NoWE03UmZxbmdpbzhHZzVZWG5RLUk5ODBKRG9Eam12OG0ybDA1VkpBUlhPOWlBOUJONUpuWkg1Wlo4?oc=5",
-   "source": "Billionaires.Africa",
-   "region": "SA",
-   "published": "2027-01-02T14:18+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Emirates flights cancelled: Johannesburg and Cape Town list",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMU5YQkpwSE15ODNPWi1KNnRpUFE4OWVfNk9mTGhXWGViRVQ2bm1QMkNNSTNfdDFUbzJucHo5b2o4NElTMUUxVTZ5enVleHJadmJLaE4tclJ4dk40MGdYYlYzdkVsVUxSX25KTm5oM0J4NEVlRExqY3B3bDRVVHFYbXlaMTJpdmI0OEdZT3V0bDVnN0lpN0VOcUtmN0xOMGROOVpVdVYwQnpKcHI3VlE?oc=5",
-   "source": "NOWinSA",
-   "region": "SA",
-   "published": "2027-01-02T14:16+02:00",
+   "published": "2027-01-02T14:24+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -316,24 +142,6 @@
    "source": "MarketWatch",
    "region": "US",
    "published": "2027-01-02T14:15+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Medical aid price hikes for 2027: Discovery vs Bonitas vs Momentum",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaE1aQ3RTWmRvYi1HNm13aktWakh5VksxY21kVHBwVmUydnZSd2ZMLU1zQ2E0ZjdiU0JRX3VaaU1IQlhnSTV5aEdOa25kVjVXZjVEd0pkX1N0bDVlODVoMmVnY0lDQ21pY0ZKdzJrRzhFdHAwWTJUVTBHZnBMRFBPdHROWGZOOFhiZDFJOF9hYkxIVk4yZl9ySTV6aGIwckZCdU9lVjRoX2x6ZWFmeHNaend2NzJjQ3B1VUxNRXdOTQ?oc=5",
-   "source": "BusinessTech",
-   "region": "SA",
-   "published": "2027-01-02T14:01+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Energy Substantiation WTI Crude Oil Price | WTIC Price Today, Live Chart, USD converter, Market Capitalization",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pWG5wYkNmLXdOOHYzNWpaWnpzZjlaM0t1N01qc1J5X3JJNWRsYVZVV0dSY000ZGRzdkFKZmVDMlRqTkNjYlliMTRRRF9Gd0hoWEtNbDN2MUhLSUV0enpJck5wRkdJcy1zelFReUxTZ20?oc=5",
-   "source": "CryptoRank",
-   "region": "FX",
-   "published": "2027-01-02T13:44+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -356,60 +164,6 @@
    "tickers": []
   },
   {
-   "title": "Sibanye Stillwater (JSE:SSW) Stock May Be Undervalued On Earnings Power",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcHdNaW53LWVFaVhFQnB3bHkxYlRIRWVDTHU2VUN6SEdBRW1SZE1qbWhtSlFwcDJuSVFyLVJia1VXRXB2Y0VnZUhvS18yVE5DZXFwZzg5SkVneXJ5SHpEVU9IZXdjc1liRU9DVnJEbU9qakg0Rk52UTVlWHZxSlEwbHBlR2taVHljVmtFQVFiMmNsa3pEM3htQTZLMFEzdWl6aU9SaE1SV3lnZFU0Rld1TllXVWV2dkFkck50TEZDekdGNmZqbEFlZ1JYalp0ZmJxTENWd2hJNlHSAd4BQVVfeXFMTWxVaXN6MHZVbVYyWGR1ZGVNOFNQYUZhT283elFnTFcxMjlCNWVpN2s0M0xrelNkUWswOVlRTGRyWlVKTkY5QWdOdGxjeEFaMm03d2kwcWJhMnRybG8tUXV0RTgtUFo4ODRyVF92NFBZTjlCSkFsbkRiRzIzRjVDLUZBNjhMalBGVGtPSEFJaTBTQWhwQnpMUlI1SGdSODNZRjJ4OTkteUNvQ3ZocWJVaHZzdVZZWTlHUk83M1FRNUlzcjl3N1psTVVva1ByRV9LdWNHa09zajUtYXJSTW5B?oc=5",
-   "source": "Simply Wall St",
-   "region": "SA",
-   "published": "2027-01-02T13:08+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Fast-growing South African coffee chain eyes the United States and the Netherlands",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcFh1eXduSnlzbW1hdDRWRUtQbkFCVEpsM2xPOGlpY1k4SU5sdkN0VUtFbTdZbldRdWczZkhIVko5WllkNTBpTTN6Wmc4TjVCcGlJejFMY2NGR2xZTGN4MEE0eGVtWXI1a09oNEpwQjh5bFY2cHdwalRnYlAxVVlNUkxpdzhoalVHOC1VaG5JQVM1ODJ0ZXJsS25VR2g3eTB0bHVYV2JfU0JHWlNEOV82bXdUa2NsSV9QWFZiTlNNY2FpckE?oc=5",
-   "source": "Daily Investor",
-   "region": "SA",
-   "published": "2027-01-02T13:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "US attack on Iran: How will SA be affected?",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSUhEQVI0U3VvWHc1RURlVDI3cmFPRjhiZ2o5TTBEMzNmVlMyamNEWk81RXpGZGFEWkt5eWlpYnlCVl9haHBEeDJLanBZY3A2SGRDYzlhNXFtckVPSVgydlRIdlY1RV9qQ204eHFEVEhEZGNKeFFTZS0yNl9MdmdiYlBBaw?oc=5",
-   "source": "The Citizen",
-   "region": "SA",
-   "published": "2027-01-02T12:58+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oil price spike feared as US-Iran conflict resumes",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEhMMklfVGVQSW8zVXA1aDNacU1SR2RzZkZGUHFSbF9PUnVTTU5LcXZLNHZoZlg5U0gybnQ0OGhiakJiNDJoaXkxOE9zWFE5RUxra3JxS3FVQ2RUYnl4ZVFtRjZnM1RaNHNSa2RJc3doeDY3YXFGTU5hR01sQ25NYldfUUhaYlVuaFdSYkd1cVQwTnk4cXB5X2Y2UHdVQUVwMUdUYg?oc=5",
-   "source": "Bangkok Post",
-   "region": "FX",
-   "published": "2027-01-02T12:42+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Gold price at the close of the session on January 2nd: Strong increase, more major banks forecast gold price to reach 4,500 USD/ounce",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbjJNbGtnRUZSZC01eWkzUVFNQXExVVYwU3lnMXNXRU55aVVRTUQ1UXJTM3R3bVdFX21lQzFIb0hFSmprTm9jMEpQVHhXOHRHSW9pZ3BrWlFPNVkzMHpBNFVZOG1Zb09PU3NpSURmQWhmZ2R4Wm1BbnByT2N4N1BNWWZXSDZCRlM5RUl0U3FRc1RocjlPc3k0QmRoTi1qZ0VxdTFCdnRUX1NfTHJIWjBBamV0VEd1d2U3ODl3R1BmaE5JemdUR2tLNjNMN2ZzOTNxX3c?oc=5",
-   "source": "Laodong.vn",
-   "region": "FX",
-   "published": "2027-01-02T12:39+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Iran Strikes Raise Oil Price Risks As Global Supply Buffers Dwindle",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDhzUVNfQndxYy1qNG5qd09QS25hMzc0YlRockRORXk1VHJYS05fVnl1Tko5STFrcVVYQjluM3ZvUzFQZzRpc2h4UDcyUEhZOHlvSmN4LVUxVHNiQ3gtb29rX2NSNUk2cTFaS0trMlRHRnNaS0RxVjBHbjcxaXlnYmhCeHhfX2M4QV9PVmsyU2ZXdXhHZVlxUG5LSkR3d2o3UE1lYXVBSFpGQ1kyVWZtdg?oc=5",
-   "source": "BW Businessworld",
-   "region": "FX",
-   "published": "2027-01-02T12:30+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran",
    "url": "https://www.investing.com/news/commodities-news/oillinked-crypto-futures-surge-on-hyperliquid-after-usisrael-strikes-on-iran-5109740",
    "source": "Investing.com Commodities",
@@ -419,36 +173,9 @@
    "tickers": []
   },
   {
-   "title": "US-Israeli strikes on Iran spark global oil price concerns",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTBPdlRrTnpGa0o1OFhPV2hQSkhFMnNzRGtGejBEYl92ZGo5WDhFdzd3SXpKOGs2WXkxN2FEZmpTY1Y2cG5Pa3F0dUdFLTBRSjU1X3hNNHBPd2FkcTJqam5vVFJtT0FtU1BQR2ktODh5RW5EOTVYRi1FR19mU3F5QzFxM1VDclZmaFJyUWhEWXFadWpkalg4NA?oc=5",
-   "source": "SABC News",
-   "region": "SA",
-   "published": "2027-01-02T12:06+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "US Crude Oil Price Surges as Iran Strikes Escalate; NASDAQ 100 Faces Potential 10,000-Point Correction",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXdhWTRYa3NQbEtRTml4TTJWT2VibDMzLU56aWJaZEI1dmd1Yy1wWGxzZEQ1cVBQTUROTG1QUURINzY3MjNPYTZJcktNem5XdEl5Mlpodnl0bHJudEZ1dEpoSjFvZG00bG5ocHVKWkw4NVE3T0tFTUlnWVNfdVFqZVRlLXZ1Z0xldVVxX3JZRFVMSHNJQkxGUXZ1d0V2a0FwSmRzbFlYVWFnd2QyRm1mZm43S3RlV1ZUU0hvcDE0cEp0eDBLeTNNcnFtMmFuZFk?oc=5",
-   "source": "Brave New Coin",
-   "region": "FX",
-   "published": "2027-01-02T12:02+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Who are the 100 Most Influential Africans of 2026? New African magazine’s much anticipated list is now out",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbWY4eGJ1Mm96aVB3NzBwQ2Nrejg5azlxUFE2UTRGZHRLSmlrODhLV254bkc2a1RYbUxxajg0Q0xaaTVZYzF1RVR0TmZ6a2p6UXVLd2c4ZWJUX3I5MzZXZV83NVU3QmRSblVNRWZ4dFhBUXF4T2hzZTdzVnY0Q2JHX1FwMFROc3NxWHcwcUVxWlJ2SXN3bksydU51dHI1NGZQajUzX2ZRTW5WYnBLenZKRjNkbER3MGZ2cUxDZzB6QXF0TFMyaGIwYVhINVZSa3FLN3VSQmpHcnFsSkhMSnkwQ3FBU19wZmhiTDJBVHFiZWZuak94WHBhTkRXa0hKbXVZZFlN?oc=5",
-   "source": "Zawya",
-   "region": "SA",
-   "published": "2027-01-02T12:01+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Deadly Airstrikes Sweep Iraq as U.S. Embassy Comes Under Attack",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2RGOVM5NzhOTTRJcTUxem5aY1VzRTE4U19LSTNONjhIWVRpZENRRncxX3hxQnE0YUgxMHVRaVo4Q0ZwUjN4V2xhQm5wZ1N3Z0ZaMzR5cGNjOXlWYWhuX1l6NG9VeW55R0ZvSWF5ZnNGTk9XYUtHZ25UQTlGUGxhMkZEQnNkRHZHcXBtN2FGcHh2OXBKRFNIUHZfbjhBcDFQYVpORDZ2VVN3VWtWWFpGa2E2bkVQLTli0gG-AUFVX3lxTE1KUVd4ZGQtZVpTWXZ4Q3pwREpZYmhIb1lHa0hWbEl1ZHk2My0tQ2toM1p2R3NfNlVUVVZ0aWJxclRVRFFab1RHWkZTU1JFNVlzQ2g4RXlrMDNBME5kb3E0cWxSaXdmS2NBU0d6VnFKMXl3ejZKOHF3T3hqVTd5enBoMmlzOEJiTVNKTUdrMV9GS3lQbHEwTC1Gai1QTzZzOVkwYU9FUDVBV25QVW1PWmRESUFtbjBiMmc3MzJKZUE?oc=5",
-   "source": "Crude Oil Prices Today | OilPrice.com",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Deadly-Airstrikes-Sweep-Iraq-as-US-Embassy-Comes-Under-Attack.html",
+   "source": "OilPrice.com",
    "region": "FX",
    "published": "2027-01-02T11:42+02:00",
    "breaking": false,
@@ -464,281 +191,11 @@
    "tickers": []
   },
   {
-   "title": "The Reserve Bank’s plan to roll out new ATMs across South Africa",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR3ZZOW9wX1B1WlpjU1lrMkwzZEZtTlhFRkw3Q3pEMU0ya0U0bHhXVzRFNmFhZ0hpbDBIV0QxVnRNWWVqOHRPQUZtLUxTOUhqN0trMTc3a3VfVDZQemJHbnZYVkg5LTdfYk1uNkZ1Zk9jVEtlTEZEUnRVb19vX1pCdUZFQmZycHBGcElCc1dxa09IeGdjc0xYbHdGRFMzdUdSRTdCbW8teEw?oc=5",
-   "source": "Daily Investor",
-   "region": "SA",
-   "published": "2027-01-02T11:30+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Trump and Eisenkot say Iran operation aimed against nuclear missile programme: oil price jumps by 10%",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSkMyY0d2aUlTRHFOT1h2MXNmUzRVRUZkSEwxT2ZWQW5yaGVlaFhEZWplMTNVZV9EZERQWVJGdFRVUEZHclFTeEdjdjJ5bFFZUFpQQ0hCT1lwOHBMVUZBVm9RdFZUNjB1cWRjWFB0YmUxbEpLQVd5Z29zak5wUzZiRWw2M0xfTVpRUXRhcUpNVmZYV0NpeGFTcVBaWl9TUGVvUXF6WVdDRGZuMnFKQVUybm55QW5maXV5cl81OS1Fa1VXWDNaN2ktVElacw?oc=5",
-   "source": "The Maltese Herald",
-   "region": "FX",
-   "published": "2027-01-02T11:29+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Mixed oil price movement seen on 1st week of 2027",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEhDYVZjVWpOZURrOHVJRk5Bc0Z5YTMwSUhHQ1FSRUlDMTNoTVo0dnJfcVBkcnZyd2h4eDBZTmQyZnU4VzVPT29VUldIMGM5TzR6TS00VlBQVkJ4cXZMU2pPcDBKcWNpX2VCNHp5R1NHSHg0MVJnLWZsVVN1Y1pnR0ZxMy1IVU0?oc=5",
-   "source": "Philippine News Agency",
-   "region": "FX",
-   "published": "2027-01-02T11:22+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Zimbabwe restricts lithium concentrate exports as Africa seeks a bigger share of the battery value chain",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSVVkT0RCemhXX0dmMjdfUVloc0E2MDRQNDFkZURWUWpONmZaTkdrWDNPMmZzNWNqNGQ0V3laekNBaURCd3FPZlRGanJYT093cXA2eXlVODVXbk9qTzV0RlNHV2NRdDZqME1tTzJwSzBoOC1kNHJmOEU2ek12bG8xLURB?oc=5",
-   "source": "CEO Magazyn",
-   "region": "SA",
-   "published": "2027-01-02T11:19+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "U.S. and Israel Reignite Iran War With Massive Wave of Strikes",
    "url": "https://oilprice.com/Latest-Energy-News/World-News/US-and-Israel-Reignite-Iran-War-With-Massive-Wave-of-Strikes.html",
    "source": "OilPrice.com",
    "region": "FX",
    "published": "2027-01-02T11:09+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Kospi to start year under pressure as renewed offensives in Middle East threaten to push oil prices up",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOU1dVeGdCVTgtY09uVlMweENxMWdzUjZIQ0d6dXBKOHN2YmNTelA1cnFfdTFpTjNyWTEzZ1ctVGZiOXFCOXN5czVCMWtNUkp5bmxmd3U4bjhVbzZMcmk4TzRlOHo0Y0Z4WGlrZUxxbmpIeWNTOW1yNWVGRU9uazdoaHpFRUNfNXg0dEJQaXVWRHItWkNBOWNYMFZ5bkNNeUswWV9GbmVBYTZNcnBJX1hxOUEtZ3NTTGJyTTZibHBYLXBIMGFpV25wRGpJZWViUVhvcS1PSWcxN1pzalNwOExvQ1JiVmt4cjVaUFJF?oc=5",
-   "source": "Korea JoongAng Daily",
-   "region": "FX",
-   "published": "2027-01-02T10:52+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "After losing AGOA benefits, South Africa's $16 billion car industry faces another US trade challenge under Trump",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdE5EdEZTWEdEQlk2QnI5UlFoZzdOc1J3NUNDczVfTEhxM09DUUZGcFctUVRoYk9TMGRFb1VOWHozbzZqVWNNRXU2X1VzZThQamk4V0o2RjRWclBidTZMRXFjLU81b2JDY1Jmd0xiaHY0ODVpRzMxU05CTEtZS3VuNllvdG1ocWpfVkxBRXEycmViaG5xc3RZM0szend3amRZNTFYdk5TQ1VSa3g4N2wxR1dvQ2QzODc5VUZhMjVfVmZCdXUwZi1oNldGZFl1TTZWSTVXU19JaGk?oc=5",
-   "source": "Business Insider Africa",
-   "region": "SA",
-   "published": "2027-01-02T10:47+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Somalia: Nearly 90% of Remittances Used for Basic Needs, Study Finds",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLW01RzNnaUV6X1FuLTJJdTBSR1gybkhiejlWS19Ec1JiSnVWS1laU0s5SDRWaHNrejl2UDN0QmNWUUp4WkxTRkhwb0hReVZoWUdJYlZIWDdZeV9oOV9BRUE4eVhGU3owRTdibHh6U3RSUHpFYTU2ZG1yTG9SZXlXOVNDZnpXQlJYVFZDZWhCaUpEamFiT29SVnN3bndPeWhxdzJrQjlrYmZHYWJjUnNZSFgzdjZ4VDBUeXZvNlpYNA?oc=5",
-   "source": "Garowe Online",
-   "region": "SA",
-   "published": "2027-01-02T10:40+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Load-shedding 2027: Will it return and who still faces power cuts?",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVNUoxMkhDVVNVNUFLTVlVd3UxUWMwMVJCbGNaV0N3TmpYQjBSUVBNN0NNUnRYTnlNTHlDcTNETVJDb0VSRU53YVRqS0dpVlhqdjZNaW5TdlVNVnBidzFRSWh1YzlmRWd3SEJTNHVvRU0?oc=5",
-   "source": "NOWinSA",
-   "region": "SA",
-   "published": "2027-01-02T10:32+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Funding for entrepreneurs: three calls open in January",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNczdYbEhqWnNFb24zT1RFbnQ2OG4xdGF3anRaaDE0NmhQQmRsUFhDaWtTNXk5NFR1MEVfb1hReGpxUjZzYXFmZFRoMFQ2blRNTVpmZEFBSXF5blJEYzIxSGRXQVhTM2hPN0FzOEFFckI3RWl3MDBzV0Q1RHhKS2tCbWtCdHIyd3htU1BaTDBuSGpyaDYwQ3JzdHo3aTBqU3FXYVItVGhYblhCcVZjMUk5WExyRHZockFVU0YtQ1JGVjhlYWF4NFJ1V3lHTnRYb0ZxRk5xeGFGRQ?oc=5",
-   "source": "businessnewssouthafrica.co.za",
-   "region": "SA",
-   "published": "2027-01-02T10:30+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Renewed US-Israeli Strikes On Iran Raise Oil Price Concerns",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR0lnWHZIcWNULVViVXZWSC14TlBnMHRQTmpseS15NEpEamRmOE1sYmZBVUYwb3k3X2JoR3lhdklwdjBCR0RCelpnUnNXM3BCVU5sMTRtSktfYkQxQk1PaDhnRTdMSms5STNvaWxXZFJHNlA3WDh2NVpoSTZEWE9uamJ0NzFDLWp4?oc=5",
-   "source": "Arise News",
-   "region": "FX",
-   "published": "2027-01-02T10:05+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Government Considers Reintroducing Gasoline Price Cap Amid Oil Price Surge",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjAtcnk4bkN4akRKaER1cHVkY2FGZFNqUFhCYzVpZ3BOR0hUT1RXYzBwelRMNERJaGYwTVZTMmNCa3Z3dEtIejFIaHBWYU9aUnpWdjVJSWwyYW81VmlSWFNtelRIQ3ZySXYxNmtRX3hRVmhTTTJqVzdlTTg1cmxRXzhrWmtvY1pI?oc=5",
-   "source": "조선일보",
-   "region": "FX",
-   "published": "2027-01-02T10:02+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "R292.8 billion state-owned agency with just two cybersecurity employees ordered to destroy 7 million personal records",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMjFndFJwSENjUlpHQjY3TGNtXzBiWWE2eC1XRUtpMmJBSTVrYWFnVHlUd2ppckdQa1p6NVZtMGRmZ2IwXzNGX09Qb0dMdnREdFFSLTNYS3RWTWljWWlFSEZ2dTNva1kxYUpJUWR3a0Nmem9MejFyLTA3U01LLTJVY0YtTklpZGV3c3E0dk1GYmVWWmNYazhVd0hYMkJKNzBEejJzY0pCTW81eEtXcUtOX09na2xTUUFWaWJhQ0ppSVhpeGI4NHhQNGxyLXFUWmNGTWU5dVpnWjd1UVZrRGhpdi1pUXVJWEgzaGJIX05FRjNWMlVfVnpZ?oc=5",
-   "source": "Daily Investor",
-   "region": "SA",
-   "published": "2027-01-02T10:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "US and Israel launch fresh attacks on Iran as conflict escalates",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObEpOdWNwZWUwWnFvUFJpeFkwMTBMVTFYNmtOSHN6T1R6ckc3bHBxMDRieHJxT2drWDBSTVEzdzVFNzd6dHdHMnlXRzhWSnF5QVM4SEhyY2kzd19aSXpLdTBic0JORjg0ZllFcnlsZmU4Q1NSNXVEOHQ5VnItLTVWVGpiN2FjZUxucmFjTlBBTHdDTFRHcm5BVDZVWFpLV1E?oc=5",
-   "source": "Cape Town ETC",
-   "region": "SA",
-   "published": "2027-01-02T09:55+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "South Africa Ends 2026 Without National Load Shedding as Eskom Reports 594-Day Milestone",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOclVkMGlZNVhJdGYwTDhMUEwtMFNZNUdZaGNldGRQcjFESHYxTGhDZlFVMFltc1dwOF9iUEhoQmxTN2t1UUZSd2hrWlRmeWJMeXBhSXA2RGNyc1FhcnktYlZYQlZMRlh1dDRxN0FFNG16eW5xUTladGJxaWxuSWcyRE5TVURXY2ZFX1I5cC1IUThtc3l3Vm1xSkZNcVA2QVVt?oc=5",
-   "source": "The Voice of Africa",
-   "region": "SA",
-   "published": "2027-01-02T09:53+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Dollar to rand today, Saturday January 2: Rand at R18.06 before markets react to Iran strikes",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FcHRYdTd1OC1sV0RBMTNkMEU3VldMYldRUFZzaGxVUXhELVk4TWVDeEktaV94akIzSEpFZmp6eTdFY1lYd3hJR2g3eEJ6V1p1WklubFM1T05IdlNSTHNYeVZ4bWNtRUNnbmY2SV9Id1EyUHpzRmc?oc=5",
-   "source": "NOWinSA",
-   "region": "SA",
-   "published": "2027-01-02T09:41+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Indonesia’s growth to slow to 5.2% in 2027, missing 6% goal – AMRO",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOThDVlFHRFllU3ItVVllQmFtcXpTYXdMR1UzVFNxbjZBNnI2SmlMVERqcEtBVHpVemdubzQzVmFweFBybWdybWN1MGI0cm16MHpKTmNoRGh6bVpOa2VmWE4zRVAtNzY4OU04clBkNFVOVUdtejRmakI3RDB0djcxZW5EYnhZZUphSmxXcVpvdms5N1k?oc=5",
-   "source": "IntelliNews",
-   "region": "SA",
-   "published": "2027-01-02T09:39+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Citi Raises Brent Forecast for 2026; Sees $150 Oil if Hormuz Disruption Persists",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk5UVWpBQWFNVy1reG1ZeFlEdlQxcWlxWkMzTFNfUmFKdVFZaWRqNm4zTFo5V05Pd2o5b3hpOXNLeWJ3Tm9XdzR1aEk1VWd1S29vaW1GUVZ1OTU5c0hsUE5fWnhUV1RoakRubVlGcW14cHBhaER0VzZmeDVFNGZkeEVUb2l6WGhtTVlBUXBMTFFYNkMwalRYZmYzQUItWEhDLUhiVkdaOFBoU0Q4Vnc?oc=5",
-   "source": "EnergyNow.com",
-   "region": "FX",
-   "published": "2027-01-02T09:36+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "The man who dropped out of university and now has a Microsoft stake worth $150 billion, and South African retailers eye insurance offerings",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQSHAwWEJXMW5GT0pWaHhUbjZBTEt1di1tU09tQURxSVVPYUlPclZqZEhqTGJMUG5SakphaURNXzRjMVlVNS02WDY1aUJsRFpvNlpBUHNldXBmdXdMRkd5SWJtdGJ1VkR6UWlQcmJtNUM4ajRLVzVlc0M5Z0NfLTgwQ3FpblJ6MXdEejFITjVzZU54LU53WTd2bFZiUE5mWkZ3N1J5VTdubWFObVpaUjYtY3lUb01aOTV3dmNEU0cyUXA0Y21RaU9BbUl4UG1JSmVrWDZXUnR4d3VmcDNsLTNyZzU1VVF6dFE4ZGJiTGlhNkE0cDBtSk5IemxuTm9fU2g3bE4xN0kwMUxBb05xdnc?oc=5",
-   "source": "Daily Investor",
-   "region": "SA",
-   "published": "2027-01-02T09:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "UAE–Sierra Leone CEPA Takes Effect in 2027",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWE5lYkRpZDhwNUlQU2NhZFdZRk1HUk03T0FsdTJvR194TWY4YThKWUp3OUV1d0ZQNlRqc1Y1M3RXeWZ4UVAtbjM1d1NxM3F3SnNtTHc0UXBfR1pZR0NVMFVIVHFIelppVnB6Z3p2dlNhWmRqZG9XSXhRcFVRdkU5ZE5QVEoyQ1lNRzIw?oc=5",
-   "source": "The Voice of Africa",
-   "region": "SA",
-   "published": "2027-01-02T08:55+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oil Price Today: Brent $90.33, Iran Strikes Before Reopen",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3ZtQ1lBS1JmcGFKY3ZHWUYzWkEzYWt5czNmQ3BPV05fdjJreDE4MElxS3pQQmRLT3pBWHV0TndaRVFseFdWM2Y1dmRremV5SDlWQmUxV2ZuUzM3QzZCVi1jTHotVXBEZmN5R09ZNExYRlhZZjhiQkJuNm1PYUdfNnQzODlfLU1VZWV3R0NxSVUzTXE1X05Qd0hxQS1RUjZydDBfbXJqSkMyakxCY3NiUENR?oc=5",
-   "source": "FinanceFeeds",
-   "region": "FX",
-   "published": "2027-01-02T08:54+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Africa’s 2027 Global Summit Calendar: From the AU Summit to COP32 and the G20",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORkkxNmMxSXp0OU40Z1RCODNTY3hyeVR6MW1taHUycktWUlhvMzJwZWZuaS1ROHl0SGdHcXdJdnhVYXQ5d0NEU1c3cUNBejRaNDl5cWtKeUZhcEROc2FiSjVQWm9HM21ORFJEd2xJbXJzOUpOZjdlUmpVZkdocHIxVXFUWXYzTUtiZU9CZzFUall1Zw?oc=5",
-   "source": "The Voice of Africa",
-   "region": "SA",
-   "published": "2027-01-02T08:45+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Dubai World Sports Summit Unveils Global Sports Cities Index: Where African Cities Rank and What Comes Next",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2pSM0VqUHV2alRneDZBTFlPNFlVSDg4bTlPNkU4WnM5M3RGYThBVEhFUmRjNjluY0N1MDdWUEJHTldJOUxKX25fUGNhZWRPdC1XN1NsakM5UmlGdWR0YUJNT25ZS2xrUjVwUXQwb0R5dlltRW1aM3R2dFA5cFpablBWNXpVellmNmd5U2VXZU1DTVZmRVE0UE8wUVUyaGFISHYtWFhqZw?oc=5",
-   "source": "The Voice of Africa",
-   "region": "SA",
-   "published": "2027-01-02T08:41+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Célestin Monga: The dangerous myth of 'Africa Rising'",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YeFh0VjV0NUF3QzFjZVJzVHhUTmZJLWloc3FoV19zOEtlZ21IcFB2OWN1WVZhQjRHNHlhZ2ZVMTQ0SEFRc3lrLS1pOE15WjJGb3ZubUh3OWhNY1V5cnZPSlFiWUVNVHRDd0hkekd2T1BYUHc?oc=5",
-   "source": "Irish Examiner",
-   "region": "SA",
-   "published": "2027-01-02T08:35+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Gold prices gain",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZXhBM1lVLThXY3kxeU1EMGN6cGtXaGJOblhfREJxUWg5ZXFaM2FjOVQ0eEVpc1ozV3RuZk9Qd1pjLUtFUVR4MVpQMUp3dTRnOC04RmM5cUp2U2xOVFUtX3lHcUdVZnBOQk01Q3A2TmFXYmNfeTdLRkp2ck5xRmV2ag?oc=5",
-   "source": "VnExpress International",
-   "region": "FX",
-   "published": "2027-01-02T08:34+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Mark your calendar for these big agricultural events of 2027",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMUs3MDJfSGw2ZW1yY3FZRmNPOW1YQS1lSFhqamJYZFh3TlZaV1ZfR0ZpODhqZnh4bjNrak1RaUFORUpUbG5tdWVienJxZWtadVhlM2dER3NqMWhEOXFqYkhNcDdkRWh0V25DckE1cDJRZkFLUXBWY1RPRnNZSkUzQ2dfWTQxczU0OGdnNGhSamVvV1pYczkzbA?oc=5",
-   "source": "Food For Mzansi",
-   "region": "SA",
-   "published": "2027-01-02T08:14+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "What Vodacom Group (JSE:VOD) Doubters Overlooked",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOUxBZk84YUFZVDZYUmRsYkRPZGNmbTVjeUROM1JBeGIza2J5VnRpU2tHY2p4bWNndEgxOTVYZE5SXzZ5NGx0MlNQNEJpbE54OW5pSzBETWpSV0F6QS1hcFpDVVJWcFVFbHVXMUF6dDJpaW1xSmIwVldXOVUxWDUwUmRCXzEzSkg4OFRJa0lLMTBoOG5KVnhDVWtpQQ?oc=5",
-   "source": "Yahoo Finance",
-   "region": "SA",
-   "published": "2027-01-02T08:07+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Ghana keeps duty-free access to the US as South Africa and Rwanda lose theirs",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUh3QlpJWVVLV2FfSlJvZ0UtdmZfSjNjS3Z3TG14Qnh1XzFKR0dQZnVsVEdJWWVnbG56UjV4V09xTDNVeF9ZaEkyeFN5WDFDRlFYYXdUVVpYVVhXSWV3Wnh1djdiWnNFUkNGTXNYT0dibVc5bnY2VF95ZFh2MkJjRUlwTzJRNThwLTRKV0N3?oc=5",
-   "source": "3News",
-   "region": "SA",
-   "published": "2027-01-02T08:06+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Iran Moves to Control Tanker Traffic Again; Fears Mount of an Oil Price Crisis in the New Year",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42ZWY5NG1hVk1LS1ZkRkdVY0hFV0wtczZBZEtHLXhUaEdOc1IyOUwxTUw0Ni1kb3Z1RUVMSXRBSVdjSGVIaXJTdHlIZXVuUGs?oc=5",
-   "source": "매일경제",
-   "region": "FX",
-   "published": "2027-01-02T08:02+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Will older South Africans get a bigger SASSA payout this year? Here's when the answer is coming",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbjVLQjNfdnR0ZV9fMTFkeUVQdzdfZkc1WnNubW9BSVY5cjBlSVNxQUZPc1JTTWc1SmhsTENRMjZqQzB2N3BqWnlOeGppYzJ0QV9WM3Y4TkdWMGpPYUNMUWF2WUwzRmlDVFloUENuMW9SMmcyaWg5bnV4c01pb2FUMS1UZVVwcEsxcHRCZHQ3WUh2UGVzTFJOMFFEZ25BWG1tZjQ3b2RiWW5rMTJ4Q201ZzctZ0NzTEpnTHJQS3ZZMXRSRGxVMllVUHhieTg?oc=5",
-   "source": "IOL",
-   "region": "SA",
-   "published": "2027-01-02T08:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Warning about hackers draining bank accounts in South Africa, and WeBuyCars co-CEO says South Africans must expect to get less money for their cars",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRWd4Rm1MYld5Y1p5Qmg3dWFrRjZDT1A0R2dhM1dzU0d5SjVWOFNjNTJLbnU2Y2dWM0YyR1YzNkxwWW1oZHkxb1FlTWFBWGI1SUpnQjZLbmdQWlBOQkhOTmtQZ1FkYWllTjlGd0xzOFoydVphRmMzTG01OUpuX21ZUS1fR0JickFpQjZjTmZRcndBbFFvZ2dJMzBqc1ZzOXkyY0VyTFlLdWVWZGxiai1JaGRRX1paUVA0cmh6OGVTWUVKTjBsdkNpN29QYnJ2Q1pqUHlLNXc3UzBTdEJUWksyTXUtaUJsb1U5bTlZZ0o4aWlXZ3plMlJVWHM1V3lNeFEzMHItYXYteXNhNllVbXFodUUxYkdTWmw5TXFTbVB0TGc?oc=5",
-   "source": "BusinessTech",
-   "region": "SA",
-   "published": "2027-01-02T07:51+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -752,83 +209,11 @@
    "tickers": []
   },
   {
-   "title": "Oil prices soared 48% in 2026, is 2027 another year of rally?",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTjYtTFVWX2ptalZXT1lVTmdRWVRyMVQ0aFVxWTVfa2FTRVE4UTVCOXIwRFNQbEdxWDJjNGhjaENJUVRyQnZvUEFzLXpHdkY2RWNqX3YzZnlIc19LSjJMd2tsTjM2Tk1VUVp0ZzNmdXhMZ1ZYNEtYVmpwZjN6UTZGeFQtMWRJcmxMeFdkdHJuTE5UUm9hb01qTGpVSDRxMDVLTS1RTGdXVXBya0Q1WFFuR1FZYzZKRjQ1VG9UY3dCX1Vsbmg4Yk44V2NLVVkwNXpIMGw5ZkFuemdtcEZ6WUJrcldMX2d5dGfSAewBQVVfeXFMT0QtV1E3RTNfRllRVXZqWUxtN0xaSHJLUVVoVHJpdWE3UmZfZlBpLWh6WWd2VERYNzNHNTZpYWhpTTJjcVhaTmxlOWl5SFJSZ2RqWThsMWRhbFYwaFZkamRGWU91ZWNVWW1UWDlkU1VIWFp3LU1VMFJoMnBuTDdYeU13ZV9kSTAwV01JTXpMTWNDQlZBWHUyQkJOOU9DV1JnalBrWkNNVHY5V1VVdFdvTVhycGxBZm8tZlhPY2pDazM1ZVg5eExiWU9aemVlUFRqRFZZS1otbk9BNWZrdjk4enZzN0h2TE1zNHJUZHU?oc=5",
-   "source": "The Times of India",
-   "region": "FX",
-   "published": "2027-01-02T07:26+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oman Crude Oil Price Drops by USD 2.81",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4LU1VM2NmeVNNS0lQMElqaml6U1p3RngzSGpDR1NoZEVfek5sWlQxYkhhNkNZenNwa0dqcW5jUGJJR0xRTkN2YUN1MnhhbDJjbHk3cUw4RFFVLUlZ?oc=5",
-   "source": "وكالة الأنباء العمانية (العمانية)",
-   "region": "FX",
-   "published": "2027-01-02T07:24+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Domain experts: How industry experience can help you land your dream AI job",
    "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
    "source": "CNBC",
    "region": "US",
    "published": "2027-01-02T07:01+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Energy Substantiation WTI Crude Oil Price in Vietnamese Dong (WTIC/VND): Live Chart & Market Cap",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yVWd4eDVQako0VGR1c0J4RGVQcWN1Ykk1dkxxZi0weWRHUk83ZFdrbGhkRllRYXVtLUppRXNsel8zbDMtLVhLeEZpb1BxTW9XZUU1TFp1WkJjQWFmVFlMZjBVai1sMF9lRW11eVVGaUw1Uks5bmc?oc=5",
-   "source": "CryptoRank",
-   "region": "FX",
-   "published": "2027-01-02T07:01+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "The highest-paid CEO in South Africa who makes R405,000 per day",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUxYcURwUlMzYlJZZWNjQ2pnajdSbHpzSF9TOFlGQnlSWThSdDNFSnYtWGowRk4zbjFpNXUwd2tlbmtMU3pvQkI1NG9RcEI5aGRPR0Y3TjlrNThObG1ndXZRNDk5eGxXMlFjYnZHYTdmYUY2RWdsMzE4Mmh5NDhhU1BPSG42MDMxVmFxNTR5dmpkZGZ0bmhXWS1hcWxCR1drNVFRZHcxZw?oc=5",
-   "source": "Daily Investor",
-   "region": "SA",
-   "published": "2027-01-02T07:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Energy Substantiation WTI Crude Oil Price in Indonesian Rupiah (WTIC/IDR): Live Chart & Market Cap",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxbmtaeFEzODVkM1FuNkd1bi01Rm5NTTJFTWlkYWFkVG94cjk1OGRuWC1kODlWd19KQUVZcmFGT295V1NKdmFZb193VVdGZDZMbm15eTVXb3lDTVhBYkFQNE1PU0NCaEFnWWRrSFVRX080dm5sZWc?oc=5",
-   "source": "CryptoRank",
-   "region": "FX",
-   "published": "2027-01-02T06:59+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Beat the January financial crunch with these 10 money-saving tips",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY1BXQXNIUF9Qc0lTRG50SFlGWm9tMllNZ1pWc2JSa2NQVkoyb0htYi04R3U3c2lEZDVick5LbEVqTHBiRlRlbWxwMEpBUEM5ekdDOFpVejBXLVdyWTg5Y1d3S25fZXdJRTNRdjBuYXBSemxUa1VIajFNREZGVmNQbllJMm9UTEczLVJzdlVxYjFLUC1sRllkYnBLMmN2SFpDXzFTTTktam5lS2hMQlF0aDV6cWNBcmNyUUZUdGphaWtSYkl3Z05GNVdKTDUtamd1aVA3c3JZakkzRHFwaTVkWnlDZw?oc=5",
-   "source": "The Citizen",
-   "region": "SA",
-   "published": "2027-01-02T06:57+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Ghana Tops Africa’s Stock Markets With 68.09% Gain In 2026",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeGM4YzRjZXpuNFRPV09vSGdHOFNnR2tLVGNRYXZ6QW9vV2ZqWWdYQWxYWGJ3bG1oVF9lQ3BmUEVxSDNzdFJ4QzNtdU81Qmx5ZHkybi1za282NFNxS05BYmpxRW1XSGV2RlpwdmtGN25PUVFoaGhjd2N1d1U5YnFSUldrdmhmZw?oc=5",
-   "source": "LEADERSHIP Newspapers",
-   "region": "SA",
-   "published": "2027-01-02T06:35+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "2026 Reprise: Do we really understand South Africa?",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNVdod2luNUk5Z2ZsWTg2S213UFItZVZDTHpWUGZPSkx0NXRna3N6WDdQNkF5eHlKanIzYjBrUEt1MjFkeUFLVDRDTC1CaUxyWnJuVnZkcVJ6UER1cldjV0NFb3RveGJKY0lWRFBBdjNESm9sNGtoR0VxZUo0UE5RRkx3RjV5bDA2aTl1enhUSjk?oc=5",
-   "source": "Daily Friend",
-   "region": "SA",
-   "published": "2027-01-02T04:27+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -851,15 +236,6 @@
    "tickers": []
   },
   {
-   "title": "3 Stocks Retail Investors Are Using To Hedge Oil Price Risk Now",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWFlemM1NG92c2ppd3ZLR3FSUnlxNGpOVWlvZU1nNUtxeDdGaC1RLW54UEZGSzNHUWV3RnFCT2xiYms0U1lnWUYycDVyWHJXYk81T1d5TXNCR2NLWVpDNV8tS0h1NW9JNVFJSmgyQkhBeTB5cmpmRmJmYkpqTEh6Qm9Ldi1EeUhmX2hYYmJnR29GUDR5aEdRTlRqa3ZCWnBnaVlJ?oc=5",
-   "source": "Yahoo Finance",
-   "region": "FX",
-   "published": "2027-01-02T04:05+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Winning isn’t everything: Beyond the ESG scorecard",
    "url": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/winning-isnt-everything-beyond-the-esg-scorecard/",
    "source": "Moneyweb",
@@ -869,29 +245,11 @@
    "tickers": []
   },
   {
-   "title": "Six years of red flags: Ramaphosa orders SIU to investigate R370 SRD grants",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWWhUeDJmOEtWODFDVTRYSnFiSGd1OXJobm5zanBCbHM0aV81c3FuMGpYeXBvdUduSHI3bE54MUMzODF3dndaMWxJSGVINWdRWnFHNlZxWUY0Ujl3X0RDdzh6dHdwVVBKcmpOWUFmeXcxdFJsa3VDV1BtS2V3NG1NRnI4Y0dDREdnQTFWRmJxNzRvZlRlX1U1a3AyQjJPMnpRdG11UGFqVUpQUl9PYVpPN1FUX0pJLWRFSkJSWmlndFVxZw?oc=5",
-   "source": "News24",
-   "region": "SA",
-   "published": "2027-01-02T04:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Explainer: Why cannabis use is legal but sales remain restricted",
    "url": "https://www.moneyweb.co.za/news/south-africa/explainer-why-buying-cannabis-is-still-illegal/",
    "source": "Moneyweb",
    "region": "SA",
    "published": "2027-01-02T03:03+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Top bank resets gold price target for 2027",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KX0J5TVcwRDVCSms2cm51ek5qWEF0QmVlWHpJeS11VGE3Mm1ubzRmdzBiV1hXVHJTME5nTHYtVU44M0NuQ25QRnZIQmJ0dk5ORnhJQjJ0d1ZFTS1mdTczbWI1eXV4eEtFYVBCZXNmRDFMNVlsVW1CLVZiaDN0VE0?oc=5",
-   "source": "TheStreet",
-   "region": "FX",
-   "published": "2027-01-02T02:33+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -914,24 +272,6 @@
    "tickers": []
   },
   {
-   "title": "Oil Price Today: Brent Stands at $90.33 as US and Israel Strike Iran With Markets Closed Until Sunday Night",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYS1OcUZoanN1TXhDUHctLXlPc25weVhyVzhwNVc4Y0FRWGl2Ui12OW91RmxyQ3dXRXQ4c2xaQ0hRbUNlcVZjMFZYV3FUZ0RHdG1iZ0FmWDBKZTdWYkQ0UURKOVh6N241ZjlwbWVQSWhLaW9KeDNvdmpWTXA3U0FpWDVmMjZ4bjctdEIxS3JscGxzdWNtYTdKbXRudTE5N0dTaHpJRVIwNjVZeEdtaGNvaTd5Z0NRQ2l3M1U3UDc4NU1FM05rc0hzajAweFI5aktVRDAtM05fbw?oc=5",
-   "source": "BBN Times",
-   "region": "FX",
-   "published": "2027-01-02T01:28+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "South Africa's salaries down 2.3% in real terms – here's what the average earner takes home",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTEdDTHdmaTZYc2RvX3R1bW1RNGJPSXp1eWw2MkQ0S01GSTdsNDFNTWR3Ujlmcy01ZC01VWZDaFpuZ3V4allncTZfQ0VJVV81THk3QWlRQmJQMFRTd0ZxdFg4YjNZdUNGeWhnU0hsRk10N3V0SlpoMjVjNk9sMk9TUVJ3WUZJVlVMMHdFSHpMeHlOeldfU3NObGlkYUVMdmN3M1FxcU9XLVA3VWc2TTR1Z2lIbzRncXllN2lrcUZsNUFvU2ROWjVnSHIwOWlmZENH?oc=5",
-   "source": "dailynews.co.za",
-   "region": "SA",
-   "published": "2027-01-02T01:19+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
    "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
    "url": "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html",
    "source": "CNBC",
@@ -946,15 +286,6 @@
    "source": "OilPrice.com",
    "region": "FX",
    "published": "2027-01-02T01:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Standard Bank Expands Smart ID and Passport Services in 2027 as JSE: SBK Share Price Resumes Uptrend",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbnJ1WEJCX0pKT0RtQTlySlBpTU5BT3F3MUs0M3NsSjhvTXlPSlA0R243RFZybnFvZzN3LWxfWkhqdldaUzdWMFY0aGhzZzZfTWJGcG5lWUJzdkpDZDhNcjhqWm5BMGVGcnJmRGY4QnF5Y1ZKQlNfTDhreTFmN2J3bEpYYnpIcWNzVnRJSXZSRXZDMjh2OEQwWTRjREN3VG9XNTF6ZHZENkllZmdfTFY4RzVGeDhrRGZYUnVpVHVhOFVKcXFqZnpUT3AwaHY3ZFRQUjM2Sjg3aFBQUQ?oc=5",
-   "source": "FXLeaders",
-   "region": "SA",
-   "published": "2027-01-02T00:55+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -977,38 +308,11 @@
    "tickers": []
   },
   {
-   "title": "Democrats Prepare to Challenge Trump's Grip on US Foreign Policy",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa2xPWGNhQzROaVNlS3ZnTjlNc2t4bmxLa0habTk4Sjl6MnJKUHNuMWN4RDZHVFYtV2RLLTZsWlU4NUZsMUgyRXhuOUFqSE10N004UWI0OGVWTWFyMVZDQTVHbU1ZdDVhY1pQLUU2SXFoVENFTGpuM3VwLW04b0xMZnJ4bTI0R0lJQzE0ODllUjBQanljcUtWZS0zZXFpd0JkZGpKM3kxaDhObFczVXFfYtIBtgFBVV95cUxNbE9Ld3hCLTE4ZHJOYklDLUNHWmpEQUJJeGUwNGJ0ckQtd3RRNWF4d21kQzlBY3lUYnMwTlVWRElMNENaY2txUm5YU3NYcmlHRHZKNjFwb055S1pVZWJ2VEtwUkFvcXN1TlVOWVd3VExFbFRTWDNhTnU4MHZUR2doSnFqeUwzWlVjcDZmZmZiRDlYcEdlaFJiUWZXaEdWSWh2YzZISTFKRmEtaGJWaGt4S19hRUpuZw?oc=5",
-   "source": "Crude Oil Prices Today | OilPrice.com",
+   "title": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
+   "url": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+   "source": "OilPrice.com",
    "region": "FX",
    "published": "2027-01-02T00:00+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oil Price Today, 1 Jan 2027: Brent $90.26, WTI $80.64 | GOS",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZcE9UNHB6SE9CQmdtYWtRY01xX0NsU0NGWXdtMVZ4MzdpWVhnUmdlWnRuZFFwZHpRVDE4ZkZYVnRjdkVsLWs5cXJpLU0xc3dVV3BiNHJ2QmZVUQ?oc=5",
-   "source": "globaloilshock.com",
-   "region": "FX",
-   "published": "2027-01-01T23:51+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Oil Price Today: Brent Slips Back to $90 After Topping $91 as Hormuz Attack Kills Sailor and Iran Sets Terms",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnppUllkQVVPRTl6a0VtVDNpckdTeHVQZElGYnZ0M1huWTU0VGhEMmR3dld1Um1jNm5CN0xuNW91V1FpTUNrT2JVajVTb1haOVp0UU1nczVvQ2liMElONXMxd3NVQ2pvR1RBQmJINE9hcDVYWUFucEYwOTlDMUhJYVhGNmJINjhy?oc=5",
-   "source": "BBN Times",
-   "region": "FX",
-   "published": "2027-01-01T23:38+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "Ramaphosa weighs economic struggles on eve of 2027",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tVTFEaWVKVjNLeHNiNnhUNXUyRDJ6SjBtdmlyQm9yVjRFODdmdzVMRjJva3dsOE0xQWdLYmN3WWR0Nkd3Vm5DakYzT0k0aDNUcW93UE9vWERIUG1rdFpOLTZnU0IxcVZQaXAxUUsyRWVHdmpCYUlGMGNHUWhGdw?oc=5",
-   "source": "EWN",
-   "region": "SA",
-   "published": "2027-01-01T23:24+02:00",
    "breaking": false,
    "tickers": []
   },
@@ -1022,65 +326,353 @@
    "tickers": []
   },
   {
-   "title": "American fast-food giant behind KFC moves to acquire one of West Africa’s largest restaurant chains",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVzh4MTJXQU1kaU1lMV9uXzRlNGVZY3VjM1hUMDl3dFcwTzZVZjJ3QWs3aVowXzJhZmtVaXFSa1RIeE5ZOXFVYjBuRVJoU1haQTViRnJockpmdGc0ajBFRUNrdWxiVks1RkVtVzdzTG1PMWdJRzdpSnIyWG5SS0xIYlk4djlLa3ZVR2Q0amNZc21WWHdBNjFUY1lEQlpXQlYwMjg2bkRJaXFGZ3BySzZ0LTRBWTBJYzBndlplX1Z6ZWFXek9XcXNjUGFVbUc5QkpCbFFB?oc=5",
-   "source": "Business Insider Africa",
-   "region": "SA",
-   "published": "2027-01-01T23:01+02:00",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "region": "US",
+   "published": "2027-01-01T20:04+02:00",
    "breaking": false,
    "tickers": []
   },
   {
-   "title": "Billionaire Johann Rupert leads R56bn loss by SA's richest",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUZ3eE52aU9acHhMSWZsN0x2dEVzOUFsa2tyWEU3a3A5WVA5cXhLZEgtZllxUW1fNTBSdkpPcDhqb0trOE5YTURjN3R4UWtPUUpYRmlTeVB2VTJDb3VtemE1M050ZmxzcTY2TGVXVG4yUEhONmZsUmVoTmVIQ0hBc0Rvd29iV2lodWZ0emR3dWk2bFdUMHNjeTN5a2JFYlVXR3pUYUMyeG5zWkc1blJWaVMyVmx0ZnFUX1hQamN3U25PZw?oc=5",
-   "source": "Billionaires.Africa",
-   "region": "SA",
-   "published": "2027-01-01T22:48+02:00",
-   "breaking": false,
-   "tickers": []
-  },
-  {
-   "title": "How Brent crude reacted to twelve turning points of the Iran war",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TU2pLaHktUzdhcVI0MEpSbXZLNjQ0NXBKckZQUnRpUlR5X0d4UmRfanhmZjJ0NGxiOFVvZk9QZUNOR1loVVppYjFPRXRxajZfbDNuZG9SLVE4eFZUWWxDTHlvX091MURPb1ZMdXZQV2I?oc=5",
-   "source": "globaloilshock.com",
+   "title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+   "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+   "source": "OilPrice.com",
    "region": "FX",
-   "published": "2027-01-01T22:25+02:00",
+   "published": "2027-01-01T20:00+02:00",
    "breaking": false,
    "tickers": []
   },
   {
-   "title": "Iran war latest: what is confirmed, what is not, and what it means for prices",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zQzFlWEhEMmxFdWU5V0c1SWxET0lLMHFGdzZoam1UaGxxdzljQWhyNHVNS1ktalhDTmpsNlJfeHQxdFJQWnlHajRFWWRuX1VpWDd0MFNOMTk5QQ?oc=5",
-   "source": "globaloilshock.com",
+   "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+   "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2027-01-01T19:29+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2027-01-01T19:22+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+   "url": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2027-01-01T16:12+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Trump considering more strikes on Iran and Cuba, say reports",
+   "url": "https://www.moneyweb.co.za/news-fast-news/trump-considering-more-strikes-on-iran-and-cuba-say-reports/",
+   "source": "Moneyweb",
+   "region": "SA",
+   "published": "2027-01-01T13:15+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+   "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2027-01-01T12:53+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2027-01-01T10:05+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2027-01-01T07:01+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Five South African industries to watch for investment opportunities in 2027",
+   "url": "https://iol.co.za/business-report/companies/2027-01-01-five-south-african-industries-to-watch-for-investment-opportunities-in-2027/",
+   "source": "IOL Business",
+   "region": "SA",
+   "published": "2027-01-01T07:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Libya’s Oil Revival Faces a Crisis of Confidence",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
+   "source": "OilPrice.com",
    "region": "FX",
-   "published": "2027-01-01T22:17+02:00",
+   "published": "2027-01-01T02:00+02:00",
    "breaking": false,
    "tickers": []
   },
   {
-   "title": "Ghana beats Nigeria, Egypt, Kenya and South Africa to top African stock market rankings in 2026",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTzdCVVRMR1QwbTZjbUZMNjdYMHJyUXZpcjdPWFhzZUc4Mkx6bFNpV3dwXy1VRV9QbkxSMTR4cmVvMlVmX1RZYklMVHVpVmdGLW5xMl9QbnNhV1lHaG9ncmczd0VUdWFKQUVxQ3YzUEtZM1JhbWNBTVE0Ti1pNjJEWmMyR1NmVnhIZFpCMUM2TnRtekZlSHNOc0M3TXpjenlVZUtnaUNGbHhZbDVYZUYtQWg2YVpITERhN0E3NG83aw?oc=5",
-   "source": "MyJoyOnline",
-   "region": "SA",
-   "published": "2027-01-01T22:15+02:00",
+   "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+   "url": "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2027-01-01T01:47+02:00",
    "breaking": false,
    "tickers": []
   },
   {
-   "title": "Daily Lotto results: Friday, January 1, 2027 winning numbers | South Africa",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04Q1Zhc2haN1lsbEM3YU1iWmloUDYzajBfR01kT1Z6cGJnS0VwOFNCc1NCTm10alEycVp4UWlVb0I2MHhjVkU1UzlJXzk0UWljRXZDTFFNQkVfSUJ6Q1ZiZy1NUk84T2JtT1J3NDRIMzNvSXd3Y0tkS2doMWRldw?oc=5",
-   "source": "NOWinSA",
-   "region": "SA",
-   "published": "2027-01-01T21:50+02:00",
+   "title": "How does your wealth stack up? Our 10 most read personal-finance stories of 2026",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=132140da-9d8c-423e-a572-5af35eef27e1&mod=mw_rss_bulletins",
+   "source": "MarketWatch Bulletins",
+   "region": "US",
+   "published": "2027-01-01T01:24+02:00",
    "breaking": false,
    "tickers": []
   },
   {
-   "title": "PowerBall & PowerBall Xtra results: Friday, January 1, 2027 | South Africa",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMzhPZkRGZHBjN0MtZm84TGJPVVp6Wk1yLXJITXA2V1g5UXQtUzcwX3JSZkhobDE1TThjOWMzcjJ4Um9xUHlHOGNnZllQT3JpcGVxOHJNc2lqMVJvWGs3TVdBRGRtWVNNWVBWNlhlNjNIbzJVcTRQejlSUEhKZFMyT21n?oc=5",
-   "source": "NOWinSA",
+   "title": "Trump hikes Canada auto tariffs to 35%",
+   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2027-01-01T01:22+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Loonie ends 2026 on a sour note, drops about 5% for the year",
+   "url": "https://www.investing.com/news/forex-news/loonie-ends-2026-on-a-sour-note-drops-about-5-for-the-year-5109495",
+   "source": "Investing.com Forex",
+   "region": "FX",
+   "published": "2027-01-01T00:57+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Tokyo is being reshaped by a historic real estate boom",
+   "url": "https://www.moneyweb.co.za/news/international/tokyo-is-being-reshaped-by-a-historic-real-estate-boom/",
+   "source": "Moneyweb",
    "region": "SA",
-   "published": "2027-01-01T21:47+02:00",
+   "published": "2027-01-01T00:25+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "ServiceNow stands out on this list of stocks expected to recover in 2027",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=ce0fceb3-ccbb-4516-baad-f8a24bf88b49&mod=mw_rss_bulletins",
+   "source": "MarketWatch Bulletins",
+   "region": "US",
+   "published": "2027-01-01T00:17+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Gold prices see worst year since 2013, with spot prices down 36% from record high",
+   "url": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418",
+   "source": "Investing.com Commodities",
+   "region": "FX",
+   "published": "2027-01-01T00:01+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+   "url": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
+   "source": "OilPrice.com",
+   "region": "FX",
+   "published": "2027-01-01T00:00+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Why SpaceX's $1 trillion revenue goal in 2027 isn’t as ‘outlandish’ as it sounds",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=f13db55e-cfec-4c05-b393-1d52ca92b407&mod=mw_rss_bulletins",
+   "source": "MarketWatch Bulletins",
+   "region": "US",
+   "published": "2026-12-31T23:33+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Dow, S&P 500 and Nasdaq close lower, as stocks end turbulent 2026 on a down note",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=9835d84e-1938-4831-85b4-ea82574cedfa&mod=mw_rss_bulletins",
+   "source": "MarketWatch Bulletins",
+   "region": "US",
+   "published": "2026-12-31T23:04+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+   "url": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-31T23:03+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
+   "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+   "source": "Investing.com Forex",
+   "region": "FX",
+   "published": "2026-12-31T22:58+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-31T22:07+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Stocks down sharply in final hour of 2026 as inflation fears push up bond yields",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=07d7dff2-ac3a-4f79-8ba0-02578534941c&mod=mw_rss_bulletins",
+   "source": "MarketWatch Bulletins",
+   "region": "US",
+   "published": "2026-12-31T22:07+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
+   "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
+   "source": "Investing.com Commodities",
+   "region": "FX",
+   "published": "2026-12-31T22:06+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "After a rough year-end selloff, why Micron’s stock could regain its mojo in 2027",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=8cfa566b-a287-4c90-b9b4-0d886f69323a&mod=mw_rss_bulletins",
+   "source": "MarketWatch Bulletins",
+   "region": "US",
+   "published": "2026-12-31T21:38+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+   "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-31T21:29+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-31T21:21+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Trump hits refined copper imports with 15% tariff",
+   "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+   "source": "Investing.com Forex",
+   "region": "FX",
+   "published": "2026-12-31T20:54+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&mod=mw_rss_bulletins",
+   "source": "MarketWatch Bulletins",
+   "region": "US",
+   "published": "2026-12-31T20:47+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "US sugar consumers worry about higher prices from proposed tariff increase",
+   "url": "https://www.investing.com/news/commodities-news/us-sugar-consumers-worry-about-higher-prices-from-proposed-tariff-increase-5109001",
+   "source": "Investing.com Commodities",
+   "region": "FX",
+   "published": "2026-12-31T20:06+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-31T19:45+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Three big things that will shape the U.S. economy in 2027",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=6988baaf-4359-4303-9ee9-b568c9dfde69&mod=mw_rss_bulletins",
+   "source": "MarketWatch Bulletins",
+   "region": "US",
+   "published": "2026-12-31T19:37+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Trump vetoes amendment to infrastructure bill as Democrats ready to control Congress",
+   "url": "https://www.investing.com/news/commodities-news/trump-vetoes-amendment-to-infrastructure-bill-as-democrats-ready-to-control-congress-5108401",
+   "source": "Investing.com Commodities",
+   "region": "FX",
+   "published": "2026-12-31T19:36+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-31T19:03+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Energy investing outlook for 2027: Four themes to watch",
+   "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+   "source": "CNBC",
+   "region": "US",
+   "published": "2026-12-31T19:02+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "1 of the Dow’s 30 components is on the rise as the index slides 500 points",
+   "url": "https://www.marketwatch.com/bulletins/redirect/go?g=2542736c-ad3a-45b9-bd16-38f5f08a106e&mod=mw_rss_bulletins",
+   "source": "MarketWatch Bulletins",
+   "region": "US",
+   "published": "2026-12-31T18:32+02:00",
+   "breaking": false,
+   "tickers": []
+  },
+  {
+   "title": "Central Asia Courts Global Investors as Its Energy Crisis Deepens",
+   "url": "https://oilprice.com/Energy/Energy-General/Central-Asia-Courts-Global-Investors-as-Its-Energy-Crisis-Deepens.html",
+   "source": "OilPrice.com",
+   "region": "FX",
+   "published": "2026-12-31T18:00+02:00",
    "breaking": false,
    "tickers": []
   }
